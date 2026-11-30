@@ -17,7 +17,7 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
   }
   let printed: string | null = null;
   // Parts manuals: traced plates get a column of their own, beside the parts list on wide screens.
-  const plated = m.data.layout === "parts" && out.some((b) => b.t === "fig" && plateFor(b.id));
+  const plated = m.data.layout === "parts" && out.some((b) => b.t === "fig" && plateFor(m.id, b.id));
   const body = (
     <div className="tm-body">
       {out.map((b, i) => {
@@ -62,7 +62,7 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
               </div>
             );
           case "fig":
-            return plated && plateFor(b.id) ? null : <FigureBlock key={i} m={m} id={b.id} />;
+            return plated && plateFor(m.id, b.id) ? null : <FigureBlock key={i} m={m} id={b.id} />;
           case "tbl":
             return <TableBlock key={i} m={m} k={b.key} id={b.id} printed={printed} />;
         }
@@ -73,7 +73,7 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
   return (
     <div className="tm-plated">
       <div className="tm-plates">
-        {out.map((b, i) => (b.t === "fig" && plateFor(b.id) ? <PlateBlock key={i} m={m} id={b.id} /> : null))}
+        {out.map((b, i) => (b.t === "fig" && plateFor(m.id, b.id) ? <PlateBlock key={i} m={m} id={b.id} /> : null))}
       </div>
       {body}
     </div>
@@ -81,7 +81,7 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
 }
 
 function PlateBlock({ m, id }: { m: Manual; id: string }) {
-  const f = m.data.figures[id], plate = plateFor(id)!;
+  const f = m.data.figures[id], plate = plateFor(m.id, id)!;
   return (
     <PartsPlate plate={plate} src={`/diagrams/${plate.file}`} title={f?.caption ?? id}
       subtitle={`${m.number} · page ${f?.printed_page ?? plate.page}`}>
@@ -94,7 +94,7 @@ function PlateBlock({ m, id }: { m: Manual; id: string }) {
 function FigureBlock({ m, id }: { m: Manual; id: string }) {
   const f = m.data.figures[id];
   if (!f) return null;
-  const procs = proceduresForFigure(id);
+  const procs = proceduresForFigure(m.id, id);
   return (
     <figure className="tm-fig" id={id}>
       <a href={`/${f.image}`}>
