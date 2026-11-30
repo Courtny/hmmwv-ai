@@ -1,0 +1,546 @@
+{
+ "id": "p271-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 271,
+ "printed_page": "10-9",
+ "kind": "exploded view",
+ "caption": "10-24.1. ENGINE RIGHT SPLASH SHIELD MAINTENANCE",
+ "alt": "Exploded view of the engine right splash shield with its brackets, hardware, plate and headlight housing.",
+ "size_px": [
+  2088,
+  1588
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Splash shield"
+  },
+  {
+   "n": "2",
+   "label": "Capscrew"
+  },
+  {
+   "n": "3",
+   "label": "Capscrew"
+  },
+  {
+   "n": "4",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "5",
+   "label": "Washer"
+  },
+  {
+   "n": "6",
+   "label": "Washer"
+  },
+  {
+   "n": "7",
+   "label": "Locknut"
+  },
+  {
+   "n": "8",
+   "label": "Lower airlift bracket"
+  },
+  {
+   "n": "9",
+   "label": "Airlift bracket"
+  },
+  {
+   "n": "10",
+   "label": "Splash shield bracket"
+  },
+  {
+   "n": "11",
+   "label": "Washer"
+  },
+  {
+   "n": "12",
+   "label": "Locknut"
+  },
+  {
+   "n": "13",
+   "label": "Capscrew"
+  },
+  {
+   "n": "14",
+   "label": "Headlight housing"
+  },
+  {
+   "n": "15",
+   "label": "Spring nut"
+  },
+  {
+   "n": "16",
+   "label": "Harness"
+  },
+  {
+   "n": "17",
+   "label": "Clamp"
+  },
+  {
+   "n": "19",
+   "label": "Plate"
+  },
+  {
+   "n": "22",
+   "label": "Capscrew"
+  },
+  {
+   "n": "23",
+   "label": "Spring nut"
+  },
+  {
+   "n": "24",
+   "label": "Capscrew"
+  },
+  {
+   "n": "25",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "26",
+   "label": "Washer"
+  },
+  {
+   "n": "27",
+   "label": "Support bracket"
+  },
+  {
+   "n": "28",
+   "label": "Washer"
+  },
+  {
+   "n": "29",
+   "label": "Capscrew"
+  },
+  {
+   "n": "30",
+   "label": "Washer"
+  },
+  {
+   "n": "31",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "32",
+   "label": "Capscrew"
+  },
+  {
+   "n": "33",
+   "label": "Washer"
+  },
+  {
+   "n": "34",
+   "label": "Capscrew"
+  },
+  {
+   "n": "35",
+   "label": "Locknut"
+  },
+  {
+   "n": "36",
+   "label": "Washer"
+  },
+  {
+   "n": "37",
+   "label": "Harness"
+  },
+  {
+   "n": "38",
+   "label": "Clamp"
+  },
+  {
+   "n": "16",
+   "label": null
+  },
+  {
+   "n": "17",
+   "label": null
+  },
+  {
+   "n": "22",
+   "label": null
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "16",
+  "17",
+  "22"
+ ],
+ "rings": [
+  {
+   "x": 115.5,
+   "y": 192.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 344.5,
+   "y": 199.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 445.5,
+   "y": 158.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 520.5,
+   "y": 124.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 610.5,
+   "y": 139.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 679.5,
+   "y": 331.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 809.5,
+   "y": 427.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 761.5,
+   "y": 505.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 963.5,
+   "y": 49.0,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1323.5,
+   "y": 303.0,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1270.0,
+   "y": 534.0,
+   "r": 35.0,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 11×5, 1×1"
+   ]
+  },
+  {
+   "x": 1345.0,
+   "y": 496.5,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1483.5,
+   "y": 524.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1747.0,
+   "y": 585.5,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1411.5,
+   "y": 972.5,
+   "r": 35.5,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 690.0,
+   "y": 1225.5,
+   "r": 35.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1023.5,
+   "y": 1332.5,
+   "r": 35.5,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1198.5,
+   "y": 1519.5,
+   "r": 35.5,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 786.5,
+   "y": 1339.5,
+   "r": 35.5,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 755.5,
+   "y": 897.0,
+   "r": 35.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 836.5,
+   "y": 846.5,
+   "r": 35.5,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 910.5,
+   "y": 804.0,
+   "r": 35.2,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 399.0,
+   "y": 1089.0,
+   "r": 35.0,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 305.5,
+   "y": 1156.0,
+   "r": 35.2,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 212.0,
+   "y": 1112.5,
+   "r": 35.2,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 626.5,
+   "y": 715.5,
+   "r": 35.5,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 560.0,
+   "y": 773.5,
+   "r": 35.2,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 287.5,
+   "y": 833.0,
+   "r": 35.2,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 300.5,
+   "y": 751.0,
+   "r": 35.2,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 136.0,
+   "y": 794.5,
+   "r": 35.2,
+   "text": "34",
+   "n": "34",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 48.5,
+   "y": 788.0,
+   "r": 35.2,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 48.5,
+   "y": 577.0,
+   "r": 35.2,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 212.5,
+   "y": 394.0,
+   "r": 35.2,
+   "text": "37",
+   "n": "37",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 294.5,
+   "y": 389.5,
+   "r": 35.5,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1390.0,
+   "y": 1056.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": []
+  },
+  {
+   "x": 1330.5,
+   "y": 1104.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p271-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2088.0,
+  1588.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 200,
+ "svg_snapped": 0
+}

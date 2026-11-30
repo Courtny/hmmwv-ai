@@ -1,0 +1,42 @@
+{
+ "id": "p028-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 28,
+ "printed_page": "2-6",
+ "kind": "assembly view",
+ "caption": "Table 2-1. Unit Level Preventive Maintenance Checks and Services HMMWV (Cont'd), item 3 Geared Fan Drive",
+ "alt": "Geared fan drive with fan, showing the fill plug and fluid reservoir.",
+ "size_px": [
+  838,
+  792
+ ],
+ "key": [
+  {
+   "n": "FILL PLUG",
+   "label": "Fill plug"
+  },
+  {
+   "n": "RESERVOIR",
+   "label": "Reservoir"
+  }
+ ],
+ "expected": [
+  "FILL PLUG",
+  "RESERVOIR"
+ ],
+ "rings": [],
+ "missing": [
+  "FILL PLUG",
+  "RESERVOIR"
+ ],
+ "svg": "clean/p028-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  838.0,
+  792.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 325,
+ "svg_snapped": 2
+}

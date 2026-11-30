@@ -1,0 +1,192 @@
+{
+ "id": "p175-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 175,
+ "printed_page": "6-11",
+ "kind": "exploded view",
+ "caption": "6-7. HALFSHAFT MAINTENANCE (Cont’d)",
+ "alt": "Halfshaft, rotor, geared hub and knuckle with capscrews, lockwashers, washer and access plug for installation.",
+ "size_px": [
+  1268,
+  1175
+ ],
+ "key": [
+  {
+   "n": "10",
+   "label": "Rotor"
+  },
+  {
+   "n": "11",
+   "label": "Two-piece lockwasher"
+  },
+  {
+   "n": "12",
+   "label": "Capscrew"
+  },
+  {
+   "n": "13",
+   "label": "Geared hub"
+  },
+  {
+   "n": "14",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "15",
+   "label": "Halfshaft retaining capscrew"
+  },
+  {
+   "n": "16",
+   "label": "Washer"
+  },
+  {
+   "n": "17",
+   "label": "Access plug"
+  },
+  {
+   "n": "18",
+   "label": "Halfshaft"
+  },
+  {
+   "n": "19",
+   "label": "Output flange"
+  }
+ ],
+ "expected": [
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 153.5,
+   "y": 465.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 517.5,
+   "y": 372.0,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 11×5, 17×1"
+   ]
+  },
+  {
+   "x": 205.5,
+   "y": 295.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 601.5,
+   "y": 366.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 965.0,
+   "y": 612.0,
+   "r": 35.0,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1081.5,
+   "y": 710.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1109.0,
+   "y": 798.0,
+   "r": 35.0,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1207.5,
+   "y": 775.5,
+   "r": 35.5,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 265.0,
+   "y": 47.5,
+   "r": 35.2,
+   "text": "17",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 17×3, 11×3"
+   ]
+  },
+  {
+   "x": 1094.5,
+   "y": 1089.5,
+   "r": 35.5,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 577.5,
+   "y": 1091.5,
+   "r": 35.5,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 233.5,
+   "y": 648.0,
+   "r": 35.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p175-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1268.0,
+  1175.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 94,
+ "svg_snapped": 0
+}

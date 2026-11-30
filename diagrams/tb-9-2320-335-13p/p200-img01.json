@@ -1,0 +1,100 @@
+{
+ "id": "p200-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 200,
+ "printed_page": "7-20",
+ "kind": "assembly view",
+ "caption": "7-7.1. BRAKE LINES REPLACEMENT (SERIAL NUMBERS 300000 AND ABOVE)(Cont’d)",
+ "alt": "Master cylinder and valve block with front and rear brake lines at the proportioning and pressure limiter valves.",
+ "size_px": [
+  1851,
+  2072
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Brake line"
+  },
+  {
+   "n": "2",
+   "label": "Pressure limiter valve"
+  },
+  {
+   "n": "3",
+   "label": "Pressure limiter valve"
+  },
+  {
+   "n": "4",
+   "label": "Proportioning valve"
+  },
+  {
+   "n": "5",
+   "label": "Brake line"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 157.5,
+   "y": 209.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 940.0,
+   "y": 80.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1073.5,
+   "y": 80.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1586.0,
+   "y": 564.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 107.5,
+   "y": 500.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p200-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1851.0,
+  2072.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 173,
+ "svg_snapped": 0
+}

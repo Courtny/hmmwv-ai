@@ -1,0 +1,268 @@
+{
+ "id": "p407-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 407,
+ "printed_page": "24-23",
+ "kind": "exploded view",
+ "caption": "24-17.1. FRONT SUSPENSION REAR CROSSMEMBER REPLACEMENT",
+ "alt": "Exploded view of the rear crossmember, mounting brackets and fasteners at the frame rails.",
+ "size_px": [
+  2119,
+  1287
+ ],
+ "key": [
+  {
+   "n": "5",
+   "label": "Frame rail"
+  },
+  {
+   "n": "6",
+   "label": "Frame rail"
+  },
+  {
+   "n": "7",
+   "label": "Shims"
+  },
+  {
+   "n": "8",
+   "label": "Washers"
+  },
+  {
+   "n": "9",
+   "label": "Locknuts"
+  },
+  {
+   "n": "10",
+   "label": "Capscrews"
+  },
+  {
+   "n": "11",
+   "label": "Brackets"
+  },
+  {
+   "n": "12",
+   "label": "Washers"
+  },
+  {
+   "n": "13",
+   "label": "Washers"
+  },
+  {
+   "n": "14",
+   "label": "Capscrews"
+  },
+  {
+   "n": "15",
+   "label": "Locknuts"
+  },
+  {
+   "n": "16",
+   "label": "Left and right rear crossmember mounting brackets"
+  },
+  {
+   "n": "17",
+   "label": "Locknuts"
+  },
+  {
+   "n": "18",
+   "label": "Washers"
+  },
+  {
+   "n": "19",
+   "label": "Washers"
+  },
+  {
+   "n": "20",
+   "label": "Capscrews"
+  },
+  {
+   "n": "21",
+   "label": "Rear crossmember"
+  }
+ ],
+ "expected": [
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "rings": [
+  {
+   "x": 615.5,
+   "y": 148.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1652.5,
+   "y": 65.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1831.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1920.5,
+   "y": 50.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 2017.5,
+   "y": 64.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 2065.0,
+   "y": 334.0,
+   "r": 35.0,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1956.5,
+   "y": 354.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1184.5,
+   "y": 652.0,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1122.5,
+   "y": 739.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1006.5,
+   "y": 687.0,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1051.0,
+   "y": 862.5,
+   "r": 35.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1419.5,
+   "y": 1094.5,
+   "r": 35.5,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1202.5,
+   "y": 1050.5,
+   "r": 35.5,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1072.0,
+   "y": 1197.5,
+   "r": 35.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 819.5,
+   "y": 869.5,
+   "r": 35.5,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 700.5,
+   "y": 847.0,
+   "r": 35.2,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 316.5,
+   "y": 793.0,
+   "r": 35.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p407-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2119.0,
+  1287.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 107,
+ "svg_snapped": 0
+}

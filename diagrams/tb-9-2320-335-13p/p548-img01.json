@@ -1,0 +1,488 @@
+{
+ "id": "p548-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 548,
+ "printed_page": "E-54",
+ "kind": "exploded view",
+ "caption": "Figure 19. Rear Control Arms, Ball Joints, and Mounting Hardware (Serial Number 300000 and Above).",
+ "alt": "Exploded view of rear upper and lower control arms with ball joints, bushings, bolts, nuts and cotter pins.",
+ "size_px": [
+  1980,
+  2276
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "2",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "3",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "4",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "5",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "6",
+   "label": "Arm, control, vehicul"
+  },
+  {
+   "n": "7",
+   "label": "Bushing, sleeve"
+  },
+  {
+   "n": "8",
+   "label": "Parts kit, ball join"
+  },
+  {
+   "n": "9",
+   "label": "Fitting, lubrication"
+  },
+  {
+   "n": "10",
+   "label": "Nut, plain, slotted, hexagon"
+  },
+  {
+   "n": "11",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "12",
+   "label": "Pin, cotter"
+  },
+  {
+   "n": "13",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "14",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "15",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "16",
+   "label": "Parts kit, ball join"
+  },
+  {
+   "n": "17",
+   "label": "Nut, plain, slotted, hexagon"
+  },
+  {
+   "n": "18",
+   "label": "Fitting, lubrication"
+  },
+  {
+   "n": "19",
+   "label": "Arm, control, vehicul"
+  },
+  {
+   "n": "20",
+   "label": "Bushing, sleeve"
+  },
+  {
+   "n": "21",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "*a",
+   "label": null
+  },
+  {
+   "n": "*b",
+   "label": null
+  },
+  {
+   "n": "*c",
+   "label": null
+  },
+  {
+   "n": "*d",
+   "label": null
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "*a",
+  "*b",
+  "*c",
+  "*d"
+ ],
+ "rings": [
+  {
+   "x": 393.5,
+   "y": 68.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 68.3,
+   "y": 68.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 214.5,
+   "y": 68.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1034.3,
+   "y": 68.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1190.1,
+   "y": 68.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "20",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 709.1,
+   "y": 68.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 516.5,
+   "y": 440.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 410.2,
+   "y": 473.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 851.3,
+   "y": 1058.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 389.5,
+   "y": 1168.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 251.9,
+   "y": 1208.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 831.4,
+   "y": 1255.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "20",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1294.2,
+   "y": 1400.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1267.3,
+   "y": 1477.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 962.4,
+   "y": 1040.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "21",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1036.8,
+   "y": 333.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1101.9,
+   "y": 324.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1454.6,
+   "y": 279.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1726.0,
+   "y": 289.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1698.5,
+   "y": 379.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1292.3,
+   "y": 2041.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1274.0,
+   "y": 2127.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 935.3,
+   "y": 2126.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 682.3,
+   "y": 1872.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 774.6,
+   "y": 2243.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1861.3,
+   "y": 1255.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1858.4,
+   "y": 1346.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1493.7,
+   "y": 1259.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1448.5,
+   "y": 1002.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1007.9,
+   "y": 805.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p548-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1980.0,
+  2276.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 84,
+ "svg_snapped": 0,
+ "review_notes": [
+  "Items *a, *b, *c, *d have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+ ]
+}

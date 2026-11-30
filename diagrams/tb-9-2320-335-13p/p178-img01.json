@@ -1,0 +1,114 @@
+{
+ "id": "p178-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 178,
+ "printed_page": "6-14",
+ "kind": "assembly view",
+ "caption": "6-14.2. REAR DIFFERENTIAL VENT LINE REPLACEMENT",
+ "alt": "Rear differential vent line, tee fittings and vent line adapter on the differential.",
+ "size_px": [
+  1340,
+  1279
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Vent line adapter"
+  },
+  {
+   "n": "2",
+   "label": "Vent line"
+  },
+  {
+   "n": "3",
+   "label": "Differential"
+  },
+  {
+   "n": "4",
+   "label": "Tee fitting"
+  },
+  {
+   "n": "5",
+   "label": "Vent line"
+  },
+  {
+   "n": "6",
+   "label": "Tee fitting"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 378.5,
+   "y": 659.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 459.5,
+   "y": 538.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 516.5,
+   "y": 473.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1177.0,
+   "y": 1066.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 988.5,
+   "y": 1149.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 824.5,
+   "y": 1230.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p178-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1340.0,
+  1279.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 101,
+ "svg_snapped": 0
+}

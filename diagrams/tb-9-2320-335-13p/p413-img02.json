@@ -1,0 +1,355 @@
+{
+ "id": "p413-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 413,
+ "printed_page": "24-29",
+ "kind": "exploded view",
+ "caption": "24-18.1. REAR SUSPENSION FRONT CROSSMEMBER REPLACEMENT",
+ "alt": "Exploded view of the tiedown bracket, reinforcement plates and vent line bracket on the frame.",
+ "size_px": [
+  1058,
+  1244
+ ],
+ "key": [
+  {
+   "n": "7",
+   "label": "Washers"
+  },
+  {
+   "n": "8",
+   "label": "Capscrews"
+  },
+  {
+   "n": "9",
+   "label": "Vent line bracket"
+  },
+  {
+   "n": "10",
+   "label": "Reinforcement plate"
+  },
+  {
+   "n": "11",
+   "label": "Reinforcement plate"
+  },
+  {
+   "n": "12",
+   "label": "Washers"
+  },
+  {
+   "n": "13",
+   "label": "Capscrews"
+  },
+  {
+   "n": "14",
+   "label": "Frame"
+  },
+  {
+   "n": "15",
+   "label": "Washers"
+  },
+  {
+   "n": "16",
+   "label": "Locknuts"
+  },
+  {
+   "n": "17",
+   "label": "Crossmember mount"
+  },
+  {
+   "n": "18",
+   "label": "Tiedown bracket"
+  },
+  {
+   "n": "19",
+   "label": "Washers"
+  },
+  {
+   "n": "20",
+   "label": "Locknuts"
+  },
+  {
+   "n": "6",
+   "label": "Crossmember"
+  },
+  {
+   "n": "21",
+   "label": "Washer"
+  },
+  {
+   "n": "22",
+   "label": "Capscrew"
+  },
+  {
+   "n": "33",
+   "label": "Locknut"
+  },
+  {
+   "n": "31",
+   "label": "Locknuts"
+  },
+  {
+   "n": "32",
+   "label": "Washers"
+  },
+  {
+   "n": "29",
+   "label": "Capscrew"
+  },
+  {
+   "n": "30",
+   "label": "Washers"
+  },
+  {
+   "n": "28",
+   "label": "Washer"
+  },
+  {
+   "n": "24",
+   "label": "Washers"
+  },
+  {
+   "n": "26",
+   "label": "Washer"
+  },
+  {
+   "n": "23",
+   "label": "Capscrews"
+  },
+  {
+   "n": "25",
+   "label": "Locknut"
+  },
+  {
+   "n": "27",
+   "label": "Radius rod"
+  }
+ ],
+ "expected": [
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "6",
+  "21",
+  "22",
+  "33",
+  "31",
+  "32",
+  "29",
+  "30",
+  "28",
+  "24",
+  "26",
+  "23",
+  "25",
+  "27"
+ ],
+ "rings": [
+  {
+   "x": 266.5,
+   "y": 125.0,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 428.0,
+   "y": 1039.0,
+   "r": 35.0,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 831.0,
+   "y": 382.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "OCR read '6', not in the key"
+   ]
+  },
+  {
+   "x": 545.5,
+   "y": 405.0,
+   "r": 35.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 1,
+   "notes": [
+    "OCR read '21', not in the key"
+   ]
+  },
+  {
+   "x": 624.5,
+   "y": 466.5,
+   "r": 35.5,
+   "text": "22",
+   "n": "22",
+   "confidence": 1,
+   "notes": [
+    "OCR read '22', not in the key"
+   ]
+  },
+  {
+   "x": 286.5,
+   "y": 590.0,
+   "r": 35.2,
+   "text": "33",
+   "n": "33",
+   "confidence": 1,
+   "notes": [
+    "OCR read '33', not in the key"
+   ]
+  },
+  {
+   "x": 176.0,
+   "y": 604.0,
+   "r": 35.0,
+   "text": "31",
+   "n": "31",
+   "confidence": 1,
+   "notes": [
+    "OCR read '31', not in the key"
+   ]
+  },
+  {
+   "x": 363.5,
+   "y": 659.5,
+   "r": 35.5,
+   "text": "32",
+   "n": "32",
+   "confidence": 1,
+   "notes": [
+    "OCR read '32', not in the key"
+   ]
+  },
+  {
+   "x": 89.0,
+   "y": 746.5,
+   "r": 35.2,
+   "text": "29",
+   "n": "29",
+   "confidence": 1,
+   "notes": [
+    "OCR read '29', not in the key"
+   ]
+  },
+  {
+   "x": 160.5,
+   "y": 808.0,
+   "r": 35.2,
+   "text": "30",
+   "n": "30",
+   "confidence": 1,
+   "notes": [
+    "OCR read '30', not in the key"
+   ]
+  },
+  {
+   "x": 49.0,
+   "y": 963.0,
+   "r": 35.0,
+   "text": "28",
+   "n": "28",
+   "confidence": 1,
+   "notes": [
+    "OCR read '28', not in the key"
+   ]
+  },
+  {
+   "x": 770.5,
+   "y": 1098.5,
+   "r": 35.5,
+   "text": "24",
+   "n": "24",
+   "confidence": 1,
+   "notes": [
+    "OCR read '24', not in the key"
+   ]
+  },
+  {
+   "x": 252.5,
+   "y": 1099.5,
+   "r": 35.5,
+   "text": "26",
+   "n": "26",
+   "confidence": 1,
+   "notes": [
+    "OCR read '26', not in the key"
+   ]
+  },
+  {
+   "x": 879.5,
+   "y": 1120.0,
+   "r": 35.2,
+   "text": "23",
+   "n": "23",
+   "confidence": 1,
+   "notes": [
+    "OCR read '23', not in the key"
+   ]
+  },
+  {
+   "x": 345.5,
+   "y": 1151.5,
+   "r": 35.5,
+   "text": "25",
+   "n": "25",
+   "confidence": 1,
+   "notes": [
+    "OCR read '25', not in the key"
+   ]
+  },
+  {
+   "x": 174.0,
+   "y": 1166.0,
+   "r": 35.0,
+   "text": "27",
+   "n": "27",
+   "confidence": 1,
+   "notes": [
+    "OCR read '27', not in the key"
+   ]
+  }
+ ],
+ "missing": [
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "18",
+  "19",
+  "20"
+ ],
+ "svg": "traced/p413-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1058.0,
+  1244.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 67,
+ "svg_snapped": 0
+}

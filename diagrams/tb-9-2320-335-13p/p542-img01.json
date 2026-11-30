@@ -1,0 +1,375 @@
+{
+ "id": "p542-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 542,
+ "printed_page": "E-48",
+ "kind": "exploded view",
+ "caption": "Figure 16. Rear Differential Assembly and Related Parts (Serial Number 300000 and Above)",
+ "alt": "Exploded view of a rear differential with its mounting brackets, bolts, washers, vent hose and fittings.",
+ "size_px": [
+  1980,
+  2406
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Tee, hose"
+  },
+  {
+   "n": "2",
+   "label": "Tubing, nonmetallic"
+  },
+  {
+   "n": "3",
+   "label": "Bracket, vehicular c"
+  },
+  {
+   "n": "4",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "5",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "6",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "7",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "8",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "9",
+   "label": "Differential, drivin"
+  },
+  {
+   "n": "10",
+   "label": "Bolt, machine"
+  },
+  {
+   "n": "11",
+   "label": "Plug, pipe"
+  },
+  {
+   "n": "12",
+   "label": "Cover, access"
+  },
+  {
+   "n": "13",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "14",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "15",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "16",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "17",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "18",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "19",
+   "label": "Adapter, straight, pi"
+  },
+  {
+   "n": "*a",
+   "label": null
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "*a"
+ ],
+ "rings": [
+  {
+   "x": 766.7,
+   "y": 704.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1112.7,
+   "y": 1222.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 459.8,
+   "y": 1280.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 320.9,
+   "y": 1502.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 312.6,
+   "y": 1396.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 401.0,
+   "y": 1233.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1042.7,
+   "y": 535.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1422.7,
+   "y": 563.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1540.3,
+   "y": 309.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1558.2,
+   "y": 223.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1724.5,
+   "y": 153.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1827.1,
+   "y": 334.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1602.9,
+   "y": 1446.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1605.8,
+   "y": 1723.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 618.8,
+   "y": 2136.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 507.6,
+   "y": 2216.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 319.4,
+   "y": 2175.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1838.2,
+   "y": 404.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1872.4,
+   "y": 812.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1829.5,
+   "y": 932.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1196.5,
+   "y": 1947.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 68.3,
+   "y": 68.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p542-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1980.0,
+  2406.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 162,
+ "svg_snapped": 0,
+ "review_notes": [
+  "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+ ]
+}

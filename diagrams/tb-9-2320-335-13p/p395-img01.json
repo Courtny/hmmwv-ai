@@ -1,0 +1,213 @@
+{
+ "id": "p395-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 395,
+ "printed_page": "24-11",
+ "kind": "exploded view",
+ "caption": "24-10. LEFT ENGINE MOUNT BRACKET REPLACEMENT (Cont'd)",
+ "alt": "Exploded view of the left engine mount bracket with clamps and fasteners, plus a second view of the engine oil pan supported on a jack.",
+ "size_px": [
+  1672,
+  1376
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Brake line clamp"
+  },
+  {
+   "n": "2",
+   "label": "Capscrews"
+  },
+  {
+   "n": "3",
+   "label": "Oil line clamp"
+  },
+  {
+   "n": "4",
+   "label": "Engine mount bracket"
+  },
+  {
+   "n": "5",
+   "label": "Insulator"
+  },
+  {
+   "n": "6",
+   "label": "Washers"
+  },
+  {
+   "n": "7",
+   "label": "Locknuts"
+  },
+  {
+   "n": "8",
+   "label": "Capscrews"
+  },
+  {
+   "n": "9",
+   "label": "Washers"
+  },
+  {
+   "n": "10",
+   "label": "Frame rail"
+  },
+  {
+   "n": "11",
+   "label": "Locknuts"
+  },
+  {
+   "n": "12",
+   "label": "Engine oil pan"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "rings": [
+  {
+   "x": 391.5,
+   "y": 453.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 467.0,
+   "y": 182.0,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 980.5,
+   "y": 247.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1037.5,
+   "y": 412.0,
+   "r": 35.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1208.0,
+   "y": 282.0,
+   "r": 36.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1617.5,
+   "y": 738.0,
+   "r": 35.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1487.5,
+   "y": 897.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1540.0,
+   "y": 983.0,
+   "r": 36.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1379.5,
+   "y": 1201.0,
+   "r": 39.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1268.0,
+   "y": 1188.0,
+   "r": 36.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "readings 9×3, G×1"
+   ]
+  },
+  {
+   "x": 231.5,
+   "y": 1283.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "readings 9×3, G×1"
+   ]
+  },
+  {
+   "x": 432.5,
+   "y": 1326.0,
+   "r": 35.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 54.0,
+   "y": 1300.5,
+   "r": 35.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [
+  "12"
+ ],
+ "svg": "traced/p395-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1672.0,
+  1376.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 94,
+ "svg_snapped": 0
+}

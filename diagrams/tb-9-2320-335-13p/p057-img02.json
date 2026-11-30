@@ -1,0 +1,66 @@
+{
+ "id": "p057-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 57,
+ "printed_page": "2-35",
+ "kind": "diagram/chart",
+ "caption": "Electronic speedometer system: speedometer harness connector pins (battery voltage test, second case)",
+ "alt": "Six-pin speedometer harness connector face with pins A to F and circuit numbers.",
+ "size_px": [
+  815,
+  473
+ ],
+ "key": [
+  {
+   "n": "A",
+   "label": "CKT 27N"
+  },
+  {
+   "n": "B",
+   "label": "CKT 43A"
+  },
+  {
+   "n": "C",
+   "label": "CKT 44A"
+  },
+  {
+   "n": "D",
+   "label": "CKT 58K"
+  },
+  {
+   "n": "E",
+   "label": "CKT 58L"
+  },
+  {
+   "n": "F",
+   "label": "CKT 40T"
+  }
+ ],
+ "expected": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "rings": [],
+ "missing": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "svg": "clean/p057-img02.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  815.0,
+  473.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 51,
+ "svg_snapped": 2
+}

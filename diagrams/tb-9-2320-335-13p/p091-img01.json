@@ -177,16 +177,16 @@
   "34",
   "35"
  ],
- "svg": "clean/p091-img01.svg",
- "svg_source": "VectorMagic",
+ "svg": "traced/p091-img01.svg",
+ "svg_source": "potrace",
  "viewbox": [
-  536.0,
-  755.0
+  1072.0,
+  1509.0
  ],
- "scale": 0.5,
+ "scale": 1.0,
  "svg_problems": [],
- "svg_kb": 70,
- "svg_snapped": 2,
+ "svg_kb": 44,
+ "svg_snapped": 0,
  "review_notes": [
   "Key numbers 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 are not drawn on this figure; they belong to the other figures on the page."
  ]

@@ -1,0 +1,58 @@
+{
+ "id": "p309-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 309,
+ "printed_page": "15-13",
+ "kind": "assembly view",
+ "caption": "15-5. RIGHT CYLINDER HEAD REPLACEMENT (Cont’d)",
+ "alt": "Right cylinder head showing the cold-advance switch and wiring.",
+ "size_px": [
+  899,
+  917
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Cylinder head"
+  },
+  {
+   "n": "2",
+   "label": "Cold-advance switch"
+  }
+ ],
+ "expected": [
+  "1",
+  "2"
+ ],
+ "rings": [
+  {
+   "x": 621.0,
+   "y": 49.0,
+   "r": 34.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 769.0,
+   "y": 609.0,
+   "r": 34.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p309-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  899.0,
+  917.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 64,
+ "svg_snapped": 0
+}

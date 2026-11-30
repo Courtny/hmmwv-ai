@@ -1,0 +1,257 @@
+{
+ "id": "p568-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 568,
+ "printed_page": "E-74",
+ "kind": "exploded view",
+ "caption": "Figure 26. Hydroboost Master Cylinder (Serial Number 300000 and Above).",
+ "alt": "Exploded view of a hydroboost master cylinder with reservoir cap, hose fittings, mounting bracket and hardware.",
+ "size_px": [
+  1570,
+  1899
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Tee, hose"
+  },
+  {
+   "n": "2",
+   "label": "Tube make from tubing, nonmetallic"
+  },
+  {
+   "n": "3",
+   "label": "Elbow, hose"
+  },
+  {
+   "n": "4",
+   "label": "Tubing, nonmetallic"
+  },
+  {
+   "n": "5",
+   "label": "Cap, filler opening"
+  },
+  {
+   "n": "6",
+   "label": "Cylinder assembly,  hydraulic"
+  },
+  {
+   "n": "7",
+   "label": "O-ring"
+  },
+  {
+   "n": "8",
+   "label": "Nut, flanged"
+  },
+  {
+   "n": "9",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "10",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "11",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "12",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "13",
+   "label": "Bracket, vehicular c"
+  },
+  {
+   "n": "*a",
+   "label": null
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "*a"
+ ],
+ "rings": [
+  {
+   "x": 1250.5,
+   "y": 1833.4,
+   "r": 35.4,
+   "text": "2",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 770.8,
+   "y": 1711.4,
+   "r": 35.4,
+   "text": "2",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1330.7,
+   "y": 1857.1,
+   "r": 35.4,
+   "text": "2",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 852.4,
+   "y": 1753.5,
+   "r": 35.4,
+   "text": "2",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 660.2,
+   "y": 1702.3,
+   "r": 35.4,
+   "text": "2",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1332.7,
+   "y": 441.5,
+   "r": 35.4,
+   "text": "2",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1345.0,
+   "y": 604.3,
+   "r": 35.4,
+   "text": "2",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1410.8,
+   "y": 711.8,
+   "r": 35.4,
+   "text": "2",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1177.6,
+   "y": 348.4,
+   "r": 35.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 821.5,
+   "y": 350.9,
+   "r": 35.4,
+   "text": "2",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 967.5,
+   "y": 1213.8,
+   "r": 35.4,
+   "text": "2",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 508.1,
+   "y": 1603.8,
+   "r": 35.4,
+   "text": "2",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1518.0,
+   "y": 1699.6,
+   "r": 35.4,
+   "text": "2",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 22.1,
+   "y": 68.2,
+   "r": 35.4,
+   "text": "2",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p568-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1570.0,
+  1899.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 130,
+ "svg_snapped": 0,
+ "review_notes": [
+  "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+ ]
+}

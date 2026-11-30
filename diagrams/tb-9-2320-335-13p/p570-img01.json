@@ -1,0 +1,142 @@
+{
+ "id": "p570-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 570,
+ "printed_page": "E-76",
+ "kind": "exploded view",
+ "caption": "Figure 27. Hydroboost (Serial Number 300000 and Above).",
+ "alt": "Exploded view of a hydroboost brake booster with dust boot, gasket, hose, elbow and mounting nuts and washers.",
+ "size_px": [
+  2074,
+  1498
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Brake booster assem"
+  },
+  {
+   "n": "2",
+   "label": "Boot, dust and moist"
+  },
+  {
+   "n": "3",
+   "label": "Gasket"
+  },
+  {
+   "n": "4",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "5",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "6",
+   "label": "Tubing, nonmetallic"
+  },
+  {
+   "n": "7",
+   "label": "Elbow, pipe to hose"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 302.5,
+   "y": 325.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1582.9,
+   "y": 616.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1706.0,
+   "y": 1125.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 809.5,
+   "y": 1168.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 553.8,
+   "y": 1304.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1794.3,
+   "y": 1162.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1448.1,
+   "y": 342.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p570-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2074.0,
+  1498.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 72,
+ "svg_snapped": 0
+}

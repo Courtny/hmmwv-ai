@@ -1,0 +1,139 @@
+{
+ "id": "p019-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 19,
+ "printed_page": "1-9",
+ "kind": "assembly view",
+ "caption": "1-26. SERVICE BRAKE SYSTEM OPERATION (Cont’d)",
+ "alt": "Layout of hydraulic brake lines, calipers, rotors and pads for vehicles with S/N 299999 and below.",
+ "size_px": [
+  1709,
+  1180
+ ],
+ "key": [
+  {
+   "n": "A",
+   "label": "Hydraulic brake lines"
+  },
+  {
+   "n": "B",
+   "label": "Brake caliper"
+  },
+  {
+   "n": "C",
+   "label": "Brake rotor"
+  },
+  {
+   "n": "D",
+   "label": "Brake pads"
+  }
+ ],
+ "expected": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "rings": [
+  {
+   "x": 863.5,
+   "y": 395.5,
+   "r": 37.5,
+   "text": "A",
+   "n": "A",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1446.5,
+   "y": 564.5,
+   "r": 37.5,
+   "text": "A",
+   "n": "A",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1425.5,
+   "y": 1129.5,
+   "r": 37.5,
+   "text": "B",
+   "n": "B",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 50.5,
+   "y": 696.5,
+   "r": 37.5,
+   "text": "D",
+   "n": "D",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 89.5,
+   "y": 134.5,
+   "r": 37.5,
+   "text": "BR",
+   "n": "B",
+   "confidence": 1,
+   "notes": [
+    "OCR read 'BR', not in the key"
+   ]
+  },
+  {
+   "x": 632.5,
+   "y": 608.5,
+   "r": 37.5,
+   "text": null,
+   "n": "C",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 1197.5,
+   "y": 801.0,
+   "r": 37.2,
+   "text": null,
+   "n": "C",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 991.5,
+   "y": 914.0,
+   "r": 37.2,
+   "text": null,
+   "n": "C",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 1358.5,
+   "y": 1046.5,
+   "r": 37.5,
+   "text": "A",
+   "n": "D",
+   "confidence": 1,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p019-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1709.0,
+  1180.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 78,
+ "svg_snapped": 0
+}

@@ -1,0 +1,36 @@
+{
+ "id": "p049-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 49,
+ "printed_page": "2-27",
+ "kind": "assembly view",
+ "caption": "Brake system reference: master cylinder reservoir (S/N 299999 and below)",
+ "alt": "Brake master cylinder, reservoir and hydro-booster assembly for vehicles S/N 299999 and below.",
+ "size_px": [
+  926,
+  472
+ ],
+ "key": [
+  {
+   "n": "None",
+   "label": "Master cylinder reservoir"
+  }
+ ],
+ "expected": [
+  "None"
+ ],
+ "rings": [],
+ "missing": [
+  "None"
+ ],
+ "svg": "clean/p049-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  926.0,
+  472.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 102,
+ "svg_snapped": 2
+}

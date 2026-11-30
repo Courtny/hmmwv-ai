@@ -1,0 +1,223 @@
+{
+ "id": "p528-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 528,
+ "printed_page": "E-34",
+ "kind": "exploded view",
+ "caption": "Figure 10. Transmission Vent Lines and Attaching Hardware (Serial Number 300000 and Above).",
+ "alt": "Exploded view of transmission vent tubing, tees, tiedown straps, clamp, bracket and sleeving.",
+ "size_px": [
+  1756,
+  1762
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Strap, tiedown electrical"
+  },
+  {
+   "n": "2",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "3",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "4",
+   "label": "Tube"
+  },
+  {
+   "n": "5",
+   "label": "Tee, hose"
+  },
+  {
+   "n": "6",
+   "label": "Tube"
+  },
+  {
+   "n": "7",
+   "label": "Strap, tiedown, electrical"
+  },
+  {
+   "n": "8",
+   "label": "Tubing, nonmetallic"
+  },
+  {
+   "n": "9",
+   "label": "Bracket, mounting"
+  },
+  {
+   "n": "10",
+   "label": "Insulation sleeving"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 199.2,
+   "y": 454.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 963.4,
+   "y": 440.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 887.1,
+   "y": 506.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1271.1,
+   "y": 328.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1481.2,
+   "y": 81.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1376.2,
+   "y": 689.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1410.0,
+   "y": 1095.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 958.5,
+   "y": 977.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 689.6,
+   "y": 1004.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 474.4,
+   "y": 858.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1642.6,
+   "y": 1028.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 525.7,
+   "y": 479.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 667.0,
+   "y": 552.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p528-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1756.0,
+  1762.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 125,
+ "svg_snapped": 0
+}

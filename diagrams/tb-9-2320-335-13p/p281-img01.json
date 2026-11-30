@@ -1,0 +1,72 @@
+{
+ "id": "p281-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 281,
+ "printed_page": "10-19",
+ "kind": "assembly view",
+ "caption": "10-96. SPARE TIRE CARRIER REPLACEMENT (Cont’d)",
+ "alt": "Closeup of the bumper lock, locking block and pin used to secure the tire carrier.",
+ "size_px": [
+  1456,
+  1119
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Bumper lock"
+  },
+  {
+   "n": "2",
+   "label": "Locking block"
+  },
+  {
+   "n": "3",
+   "label": "Pin"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3"
+ ],
+ "rings": [
+  {
+   "x": 258.5,
+   "y": 74.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 757.0,
+   "y": 263.5,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1225.0,
+   "y": 634.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p281-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1456.0,
+  1119.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 49,
+ "svg_snapped": 0
+}

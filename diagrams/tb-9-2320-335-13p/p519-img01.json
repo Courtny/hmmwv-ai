@@ -1,0 +1,37 @@
+{
+ "id": "p519-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 519,
+ "printed_page": "E-25",
+ "kind": "assembly view",
+ "caption": "Figure 8. Body Harness (Serial Number 300000 and Above) (Sheet 1 of 2)",
+ "alt": "Layout of the body wiring harness with its branches and connectors (sheet 1).",
+ "size_px": [
+  1903,
+  2471
+ ],
+ "key": [
+  {
+   "n": "*a",
+   "label": null
+  }
+ ],
+ "expected": [
+  "*a"
+ ],
+ "rings": [],
+ "missing": [],
+ "svg": "clean/p519-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  952.0,
+  1236.0
+ ],
+ "scale": 0.5002627430373096,
+ "svg_problems": [],
+ "svg_kb": 530,
+ "svg_snapped": 2,
+ "review_notes": [
+  "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+ ]
+}

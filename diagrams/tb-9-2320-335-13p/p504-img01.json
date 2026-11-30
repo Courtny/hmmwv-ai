@@ -1,0 +1,568 @@
+{
+ "id": "p504-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 504,
+ "printed_page": "E-10",
+ "kind": "exploded view",
+ "caption": "Figure 3. Radiator, Shroud, and Related Parts (Serial Number 300000 and Above).",
+ "alt": "Exploded view of the radiator, upper and lower fan shrouds, baffles, retainers and mounting hardware.",
+ "size_px": [
+  2094,
+  1782
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Standoff, threaded s"
+  },
+  {
+   "n": "2",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "3",
+   "label": "Bracket, vehicular c"
+  },
+  {
+   "n": "4",
+   "label": "Retainer, radiator"
+  },
+  {
+   "n": "5",
+   "label": "Radiator, engine coo"
+  },
+  {
+   "n": "6",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "7",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "8",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "9",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "10",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "11",
+   "label": "Retainer, radiator"
+  },
+  {
+   "n": "12",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "13",
+   "label": "Shroud, fan, radiator"
+  },
+  {
+   "n": "14",
+   "label": "Baffle, radiator r.h."
+  },
+  {
+   "n": "15",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "16",
+   "label": "Baffle, radiator r.h., lower"
+  },
+  {
+   "n": "17",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "18",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "19",
+   "label": "Baffle, radiator"
+  },
+  {
+   "n": "20",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "21",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "22",
+   "label": "Mount, resilient, wea"
+  },
+  {
+   "n": "23",
+   "label": "Shroud, fan, radiator"
+  },
+  {
+   "n": "24",
+   "label": "Nut, plain extended"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "rings": [
+  {
+   "x": 1491.2,
+   "y": 1342.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1419.3,
+   "y": 1345.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1561.4,
+   "y": 1309.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1193.9,
+   "y": 1028.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 976.7,
+   "y": 563.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 924.9,
+   "y": 587.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 539.8,
+   "y": 686.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "23",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 615.4,
+   "y": 1078.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "22",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1001.4,
+   "y": 1048.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1063.0,
+   "y": 1126.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 601.0,
+   "y": 962.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "21",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 861.0,
+   "y": 1173.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 813.7,
+   "y": 1681.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "20",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 774.2,
+   "y": 1431.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 474.1,
+   "y": 1266.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "21",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 654.0,
+   "y": 1218.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "22",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1586.2,
+   "y": 766.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1334.5,
+   "y": 972.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1419.2,
+   "y": 703.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 846.4,
+   "y": 550.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "24",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1361.2,
+   "y": 742.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1168.3,
+   "y": 331.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1537.6,
+   "y": 640.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1490.2,
+   "y": 585.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1565.6,
+   "y": 523.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1514.6,
+   "y": 1015.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1457.7,
+   "y": 395.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1762.7,
+   "y": 41.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1540.5,
+   "y": 40.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1422.6,
+   "y": 247.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1500.3,
+   "y": 237.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1661.9,
+   "y": 32.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 91.7,
+   "y": 162.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 168.5,
+   "y": 155.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 231.6,
+   "y": 146.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 737.9,
+   "y": 73.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 354.1,
+   "y": 133.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1077.2,
+   "y": 346.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p504-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2094.0,
+  1782.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 239,
+ "svg_snapped": 0
+}

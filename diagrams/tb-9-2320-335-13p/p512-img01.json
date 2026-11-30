@@ -1,0 +1,244 @@
+{
+ "id": "p512-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 512,
+ "printed_page": "E-18",
+ "kind": "exploded view",
+ "caption": "Figure 6. Geared Fan Drive (Serial Number 300000 and Above) (Sheet 2 of 2)",
+ "alt": "Exploded view of the fan drive lubrication and vent tubing, tees, clamps and bracket bolts (sheet 2).",
+ "size_px": [
+  2128,
+  2177
+ ],
+ "key": [
+  {
+   "n": "18",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "19",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "20",
+   "label": "Clamp, hose"
+  },
+  {
+   "n": "21",
+   "label": "Adapter, straight, pi"
+  },
+  {
+   "n": "22",
+   "label": "Tee, pipe to hose"
+  },
+  {
+   "n": "23",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "24",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "25",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "26",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "27",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "28",
+   "label": "Tee, hose"
+  },
+  {
+   "n": "29",
+   "label": "Tubing, nonmetallic"
+  }
+ ],
+ "expected": [
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29"
+ ],
+ "rings": [
+  {
+   "x": 585.5,
+   "y": 560.8,
+   "r": 35.4,
+   "text": "20",
+   "n": "23",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 381.6,
+   "y": 502.1,
+   "r": 35.4,
+   "text": "20",
+   "n": "20",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 345.9,
+   "y": 411.7,
+   "r": 35.4,
+   "text": "20",
+   "n": "21",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 677.6,
+   "y": 511.8,
+   "r": 35.4,
+   "text": "20",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 775.7,
+   "y": 483.9,
+   "r": 35.4,
+   "text": "20",
+   "n": "29",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 649.8,
+   "y": 260.9,
+   "r": 35.4,
+   "text": "20",
+   "n": "24",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 442.1,
+   "y": 198.3,
+   "r": 35.4,
+   "text": "20",
+   "n": "22",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 971.2,
+   "y": 126.5,
+   "r": 35.4,
+   "text": "20",
+   "n": "25",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1154.6,
+   "y": 160.9,
+   "r": 35.4,
+   "text": "20",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1402.7,
+   "y": 416.0,
+   "r": 35.4,
+   "text": "20",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1176.7,
+   "y": 236.4,
+   "r": 35.4,
+   "text": "20",
+   "n": "26",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1342.9,
+   "y": 469.6,
+   "r": 35.4,
+   "text": "20",
+   "n": "26",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1339.1,
+   "y": 246.4,
+   "r": 35.4,
+   "text": "20",
+   "n": "27",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1329.5,
+   "y": 759.5,
+   "r": 35.4,
+   "text": "20",
+   "n": "28",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p512-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2128.0,
+  2177.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 488,
+ "svg_snapped": 0
+}

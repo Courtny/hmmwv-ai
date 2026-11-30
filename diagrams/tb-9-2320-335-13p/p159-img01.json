@@ -1,0 +1,170 @@
+{
+ "id": "p159-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 159,
+ "printed_page": "5-9",
+ "kind": "assembly view",
+ "caption": "5-17.1. SENDER GENERATOR (ELECTRONIC) REPLACEMENT (Cont’d)",
+ "alt": "Sender generator with shielding sleeve and tiedown straps near the transfer case.",
+ "size_px": [
+  2126,
+  2243
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Speedometer harness connector"
+  },
+  {
+   "n": "2",
+   "label": "Sender generator harness connector"
+  },
+  {
+   "n": "3",
+   "label": "Excess wiring"
+  },
+  {
+   "n": "4",
+   "label": "Sender generator"
+  },
+  {
+   "n": "5",
+   "label": "Pinion adapter"
+  },
+  {
+   "n": "6",
+   "label": "Transfer case"
+  },
+  {
+   "n": "7",
+   "label": "Sender generator drive tang"
+  },
+  {
+   "n": "8",
+   "label": "Tiedown strap"
+  },
+  {
+   "n": "9",
+   "label": "Tiedown strap"
+  },
+  {
+   "n": "10",
+   "label": "Shielding sleeve"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 122.5,
+   "y": 337.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 276.0,
+   "y": 265.5,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 656.5,
+   "y": 51.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1508.5,
+   "y": 195.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1902.5,
+   "y": 215.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 2077.5,
+   "y": 1297.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1347.0,
+   "y": 1724.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 817.5,
+   "y": 2044.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 431.5,
+   "y": 2000.0,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 226.5,
+   "y": 1822.0,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p159-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2126.0,
+  2243.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 145,
+ "svg_snapped": 0
+}

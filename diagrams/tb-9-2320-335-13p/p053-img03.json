@@ -1,0 +1,42 @@
+{
+ "id": "p053-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 53,
+ "printed_page": "2-31",
+ "kind": "exploded view",
+ "caption": "Brake system reference: service brake pedal",
+ "alt": "Service brake pedal assembly with mounting bracket, return spring and nylon bushing.",
+ "size_px": [
+  987,
+  1260
+ ],
+ "key": [
+  {
+   "n": "None",
+   "label": "Brake pedal return spring"
+  },
+  {
+   "n": "None",
+   "label": "Nylon brake pedal bushing"
+  }
+ ],
+ "expected": [
+  "None",
+  "None"
+ ],
+ "rings": [],
+ "missing": [
+  "None",
+  "None"
+ ],
+ "svg": "clean/p053-img03.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  987.0,
+  1260.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 162,
+ "svg_snapped": 2
+}

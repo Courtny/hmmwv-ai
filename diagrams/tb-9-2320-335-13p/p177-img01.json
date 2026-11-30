@@ -1,0 +1,156 @@
+{
+ "id": "p177-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 177,
+ "printed_page": "6-13",
+ "kind": "assembly view",
+ "caption": "6-14.1. FRONT DIFFERENTIAL VENT LINE REPLACEMENT",
+ "alt": "Front differential area with vent lines, tee fittings, clamps and vent line adapter.",
+ "size_px": [
+  2128,
+  1221
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Tee fitting"
+  },
+  {
+   "n": "2",
+   "label": "Vent line"
+  },
+  {
+   "n": "3",
+   "label": "Clamp"
+  },
+  {
+   "n": "4",
+   "label": "Clamp"
+  },
+  {
+   "n": "5",
+   "label": "Tee fitting"
+  },
+  {
+   "n": "6",
+   "label": "Vent line"
+  },
+  {
+   "n": "7",
+   "label": "Vent line"
+  },
+  {
+   "n": "8",
+   "label": "Vent line adapter"
+  },
+  {
+   "n": "9",
+   "label": "Differential"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 443.5,
+   "y": 212.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 501.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1001.5,
+   "y": 297.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1292.0,
+   "y": 143.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1404.5,
+   "y": 128.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1722.0,
+   "y": 465.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1717.0,
+   "y": 711.0,
+   "r": 35.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1589.0,
+   "y": 1088.5,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 707.5,
+   "y": 346.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p177-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2128.0,
+  1221.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 268,
+ "svg_snapped": 0
+}

@@ -1,0 +1,114 @@
+{
+ "id": "p413-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 413,
+ "printed_page": "24-29",
+ "kind": "assembly view",
+ "caption": "24-18.1. REAR SUSPENSION FRONT CROSSMEMBER REPLACEMENT",
+ "alt": "View of the vent line, clamps and capscrews on the rear front crossmember.",
+ "size_px": [
+  1207,
+  1006
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Capscrew"
+  },
+  {
+   "n": "2",
+   "label": "Clamp"
+  },
+  {
+   "n": "3",
+   "label": "Capscrew"
+  },
+  {
+   "n": "4",
+   "label": "Clamp"
+  },
+  {
+   "n": "5",
+   "label": "Vent line"
+  },
+  {
+   "n": "6",
+   "label": "Crossmember"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 276.5,
+   "y": 176.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 355.5,
+   "y": 228.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 599.5,
+   "y": 82.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 677.0,
+   "y": 123.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 819.5,
+   "y": 85.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1147.0,
+   "y": 200.0,
+   "r": 35.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p413-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1207.0,
+  1006.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 41,
+ "svg_snapped": 0
+}

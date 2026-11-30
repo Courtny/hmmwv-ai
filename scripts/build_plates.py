@@ -28,9 +28,14 @@ def main() -> None:
     data = json.loads((ROOT / "data" / "manuals" / f"{tm}.json").read_text())
     credit = f"US Army technical manual {manual_number(tm)}"
     plates, skipped = [], []
+    # A manual that is not all parts list prints its plates in one appendix (TB 13&P: Appendix E).
+    parts_figs = None if data.get("layout") == "parts" else {
+        b["id"] for s in data["sections"] if s["kind"] == "appendix" and s["id"] == "E" for b in s["blocks"] if b["t"] == "fig"}
     for p in sorted((ROOT / "diagrams" / tm).glob("*.json")):
         reviewed = json.loads(p.read_text())
         fid = reviewed["id"]
+        if parts_figs is not None and fid not in parts_figs:
+            continue
         unsure = [r for r in reviewed["rings"] if r.get("confidence", 0) < 0.95]
         if unsure or reviewed.get("missing"):
             skipped.append(f"{fid} (review not finished)")

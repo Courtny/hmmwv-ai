@@ -34,6 +34,9 @@ are kept in `diagrams/<tm>/<id>.json`, which is in git, so commit them after a r
    art settings (no blending, high quality, 2 colours), export SVG to `out/` keeping the
    file names. Any uniform scale is fine (VectorMagic exported at half the PNG size):
    ingest scales the callouts to the SVG's viewBox and flags a changed aspect ratio.
+   On thin line art with small lettering (the TB 9-2320-335-13&P drawings) VectorMagic broke up
+   numbers and fine lines; potrace was sharper and about half the size, so that manual uses
+   `ingest CAPTURE --potrace-only`, with no VectorMagic batch.
 3. **Ingest**: check the SVGs (aspect, two colours, white background, size).
    ```bash
    .venv/bin/python scripts/tm_diagrams.py ingest CAPTURE            # VectorMagic only

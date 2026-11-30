@@ -1,0 +1,142 @@
+{
+ "id": "p205-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 205,
+ "printed_page": "7-25",
+ "kind": "assembly view",
+ "caption": "7-10. PROPORTIONING VALVE AND DIFFERENTIAL VALVE REPLACEMENT (Cont’d)",
+ "alt": "Proportioning valve on its bracket with brake lines, locknut, washer and screw.",
+ "size_px": [
+  940,
+  1045
+ ],
+ "key": [
+  {
+   "n": "10",
+   "label": "Bracket"
+  },
+  {
+   "n": "11",
+   "label": "Screw"
+  },
+  {
+   "n": "12",
+   "label": "Proportioning valve bracket"
+  },
+  {
+   "n": "13",
+   "label": "Washer"
+  },
+  {
+   "n": "14",
+   "label": "Locknut"
+  },
+  {
+   "n": "15",
+   "label": "Brake lines"
+  },
+  {
+   "n": "16",
+   "label": "Proportioning valve"
+  },
+  {
+   "n": "17",
+   "label": "Brake lines"
+  }
+ ],
+ "expected": [
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 701.5,
+   "y": 64.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 846.0,
+   "y": 426.5,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 719.0,
+   "y": 872.5,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 588.5,
+   "y": 986.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 179.5,
+   "y": 911.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 115.5,
+   "y": 779.5,
+   "r": 35.5,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 176.5,
+   "y": 692.0,
+   "r": 35.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 86.5,
+   "y": 282.5,
+   "r": 35.5,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p205-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  940.0,
+  1045.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 41,
+ "svg_snapped": 0
+}

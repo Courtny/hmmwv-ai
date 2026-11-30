@@ -1,0 +1,58 @@
+{
+ "id": "p235-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 235,
+ "printed_page": "8-15",
+ "kind": "assembly view",
+ "caption": "8-7.1. INNER RIM STUD MAINTENANCE (24-STUD) (Cont’d)",
+ "alt": "Tire and wheel with a stud and locknut shown on a common axis, for driving studs out of the inner rim.",
+ "size_px": [
+  937,
+  804
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Studs"
+  },
+  {
+   "n": "2",
+   "label": "Inner rim"
+  }
+ ],
+ "expected": [
+  "1",
+  "2"
+ ],
+ "rings": [
+  {
+   "x": 48.5,
+   "y": 250.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 770.5,
+   "y": 85.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p235-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  937.0,
+  804.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 80,
+ "svg_snapped": 0
+}

@@ -1,0 +1,100 @@
+{
+ "id": "p211-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 211,
+ "printed_page": "7-31",
+ "kind": "exploded view",
+ "caption": "7-12.1. SERVICE BRAKE ROTOR REPLACEMENT",
+ "alt": "Exploded view of a rear differential output flange, brake rotor, halfshaft, lockwashers and capscrews.",
+ "size_px": [
+  2073,
+  2073
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Output flange"
+  },
+  {
+   "n": "2",
+   "label": "Rotor"
+  },
+  {
+   "n": "3",
+   "label": "Halfshaft"
+  },
+  {
+   "n": "4",
+   "label": "Two-piece lockwashers"
+  },
+  {
+   "n": "5",
+   "label": "Capscrews"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 652.5,
+   "y": 441.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1129.5,
+   "y": 709.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1313.5,
+   "y": 943.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1459.0,
+   "y": 961.0,
+   "r": 35.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1579.5,
+   "y": 1037.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p211-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2073.0,
+  2073.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 54,
+ "svg_snapped": 0
+}

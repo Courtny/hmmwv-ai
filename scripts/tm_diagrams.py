@@ -125,12 +125,12 @@ def cmd_ingest(a) -> None:
         vm = w / "out" / f"{fid}.svg"
         po = w / "traced" / f"{fid}.svg"
         snapped = 0
-        if vm.exists():
+        if vm.exists() and not a.potrace_only:
             # Review and emit use a two-tone copy; out/ stays as VectorMagic wrote it.
             path = w / "clean" / f"{fid}.svg"
             snapped = svg.snap_two_tone(vm, path)
             src, n_vm = "VectorMagic", n_vm + 1
-        elif a.potrace:
+        elif a.potrace or a.potrace_only:
             if not svg.potrace_available():
                 raise SystemExit("potrace is not installed (brew install potrace).")
             if not po.exists() or a.force:
@@ -331,6 +331,7 @@ def main() -> None:
     s.add_argument("capture")
     s.add_argument("--ids", nargs="+")
     s.add_argument("--potrace", action="store_true", help="trace figures that have no VectorMagic SVG with potrace")
+    s.add_argument("--potrace-only", action="store_true", help="use potrace even where a VectorMagic SVG exists (keeps thin lines and small lettering)")
     s.add_argument("--force", action="store_true", help="re-run potrace even if a trace exists")
     s.set_defaults(fn=cmd_ingest)
 

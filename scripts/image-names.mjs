@@ -6,7 +6,9 @@ import { join } from "node:path";
 
 const OUT = "out";
 const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : [p]; });
-const REF = /(?:images|thumbs|tables|manuals\/[a-z0-9.-]+(?:\/(?:images|thumbs|tables))?)\/[a-z0-9-]+--[A-Za-z0-9_.-]+?\.webp/g;
+// Only whole root-relative or site URLs: Next splits long strings across script chunks, which can
+// leave the tail of a path ("tables/...") standing alone.
+const REF = /(?<=(?:["'(=\s]|\.ai)\/)(?:images|thumbs|tables|manuals\/[a-z0-9.-]+(?:\/(?:images|thumbs|tables))?)\/[a-z0-9-]+--[A-Za-z0-9_.-]+?\.webp/g;
 
 const wanted = new Set();
 for (const f of walk(OUT)) if (/\.(html|txt|xml|json|js)$/.test(f)) for (const m of readFileSync(f, "utf8").matchAll(REF)) wanted.add(m[0]);

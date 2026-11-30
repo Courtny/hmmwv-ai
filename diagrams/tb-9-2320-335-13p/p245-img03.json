@@ -1,0 +1,184 @@
+{
+ "id": "p245-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 245,
+ "printed_page": "8-25",
+ "kind": "assembly view",
+ "caption": "8-24.2. POWER STEERING HYDRAULIC SYSTEM PRESSURE AND RETURN HOSES",
+ "alt": "Hydro-boost unit with pressure and return hoses, adapters, nuts, O-rings, clamp and tie strap.",
+ "size_px": [
+  1230,
+  1360
+ ],
+ "key": [
+  {
+   "n": "6",
+   "label": "Pressure hose"
+  },
+  {
+   "n": "14",
+   "label": "Return hose"
+  },
+  {
+   "n": "20",
+   "label": "Nut"
+  },
+  {
+   "n": "21",
+   "label": "Adapter"
+  },
+  {
+   "n": "22",
+   "label": "Pressure hose"
+  },
+  {
+   "n": "23",
+   "label": "Nut"
+  },
+  {
+   "n": "24",
+   "label": "O-ring"
+  },
+  {
+   "n": "25",
+   "label": "Hydro-boost"
+  },
+  {
+   "n": "26",
+   "label": "Clamp"
+  },
+  {
+   "n": "27",
+   "label": "Tie strap"
+  },
+  {
+   "n": "28",
+   "label": "O-ring"
+  }
+ ],
+ "expected": [
+  "6",
+  "14",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28"
+ ],
+ "rings": [
+  {
+   "x": 505.5,
+   "y": 424.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 852.0,
+   "y": 44.5,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 604.5,
+   "y": 304.5,
+   "r": 35.5,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 732.5,
+   "y": 274.5,
+   "r": 35.5,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1155.5,
+   "y": 582.5,
+   "r": 35.5,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1145.0,
+   "y": 807.5,
+   "r": 35.2,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1006.5,
+   "y": 997.0,
+   "r": 35.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 777.5,
+   "y": 1240.5,
+   "r": 35.5,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 522.5,
+   "y": 823.0,
+   "r": 35.2,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 500.5,
+   "y": 733.0,
+   "r": 35.2,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 928.5,
+   "y": 1012.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "25",
+   "confidence": 1,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p245-img03.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1230.0,
+  1360.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 85,
+ "svg_snapped": 0
+}

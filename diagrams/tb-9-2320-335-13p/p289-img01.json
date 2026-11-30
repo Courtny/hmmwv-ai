@@ -1,0 +1,114 @@
+{
+ "id": "p289-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 289,
+ "printed_page": "11-5",
+ "kind": "assembly view",
+ "caption": "11-104.2. DRIVER’S CLOSEOUT PANEL REPLACEMENT (Cont’d)",
+ "alt": "Driver's closeout panel and throttle handle removed from the instrument panel area of the cab.",
+ "size_px": [
+  1927,
+  1875
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Instrument panel"
+  },
+  {
+   "n": "2",
+   "label": "Washer"
+  },
+  {
+   "n": "3",
+   "label": "Capscrew"
+  },
+  {
+   "n": "4",
+   "label": "Throttle handle"
+  },
+  {
+   "n": "5",
+   "label": "Drivers close out panel"
+  },
+  {
+   "n": "6",
+   "label": "Capscrew"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 1607.0,
+   "y": 714.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1542.5,
+   "y": 1472.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1582.0,
+   "y": 1778.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1077.0,
+   "y": 1562.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 133.5,
+   "y": 1652.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 202.0,
+   "y": 1003.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p289-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1927.0,
+  1875.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 168,
+ "svg_snapped": 0
+}

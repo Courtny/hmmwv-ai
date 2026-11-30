@@ -1,0 +1,86 @@
+{
+ "id": "p520-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 520,
+ "printed_page": "E-26",
+ "kind": "assembly view",
+ "caption": "Figure 8. Body Harness (Serial Number 300000 and Above) (Sheet 2 of 2).",
+ "alt": "Harness branch with a connector at A and an exploded detail, view A, of a connector nut, bushing and receptacle.",
+ "size_px": [
+  1688,
+  2002
+ ],
+ "key": [
+  {
+   "n": "2",
+   "label": "Nut, bushing retaine"
+  },
+  {
+   "n": "3",
+   "label": "Bushing, nonmetallic"
+  },
+  {
+   "n": "4",
+   "label": "Connector, receptacle"
+  },
+  {
+   "n": "A",
+   "label": null
+  }
+ ],
+ "expected": [
+  "2",
+  "3",
+  "4",
+  "A"
+ ],
+ "rings": [
+  {
+   "x": 1065.3,
+   "y": 1537.0,
+   "r": 35.4,
+   "text": "2",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 898.1,
+   "y": 1458.9,
+   "r": 35.4,
+   "text": "2",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 790.2,
+   "y": 1411.8,
+   "r": 35.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p520-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1688.0,
+  2002.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 26,
+ "svg_snapped": 0,
+ "review_notes": [
+  "Items A have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+ ]
+}

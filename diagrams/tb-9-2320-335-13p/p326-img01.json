@@ -1,0 +1,198 @@
+{
+ "id": "p326-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 326,
+ "printed_page": "17-10",
+ "kind": "exploded view",
+ "caption": "17-5. DIFFERENTIAL/TRANSFER CASE COOLER LINES REPLACEMENT > B. Installation",
+ "alt": "Exploded view of two cooler tubes, brackets, capscrews, washers and nuts on the frame.",
+ "size_px": [
+  1328,
+  1427
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Washer"
+  },
+  {
+   "n": "2",
+   "label": "Capscrew"
+  },
+  {
+   "n": "3",
+   "label": "Bracket"
+  },
+  {
+   "n": "4",
+   "label": "Washer"
+  },
+  {
+   "n": "5",
+   "label": "Nut"
+  },
+  {
+   "n": "6",
+   "label": "Capscrew"
+  },
+  {
+   "n": "7",
+   "label": "Capscrew"
+  },
+  {
+   "n": "8",
+   "label": "Tube"
+  },
+  {
+   "n": "9",
+   "label": "Tube"
+  },
+  {
+   "n": "10",
+   "label": "Nut"
+  },
+  {
+   "n": "11",
+   "label": "Washer"
+  },
+  {
+   "n": "12",
+   "label": "Bracket"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "rings": [
+  {
+   "x": 280.0,
+   "y": 81.0,
+   "r": 35.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 427.0,
+   "y": 83.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1218.0,
+   "y": 739.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1196.5,
+   "y": 1044.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1279.5,
+   "y": 1067.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 896.0,
+   "y": 1115.0,
+   "r": 35.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 764.0,
+   "y": 1046.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 620.0,
+   "y": 1201.5,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 554.0,
+   "y": 956.0,
+   "r": 35.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 413.0,
+   "y": 1070.5,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 163.5,
+   "y": 974.0,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 182.5,
+   "y": 732.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p326-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1328.0,
+  1427.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 107,
+ "svg_snapped": 0
+}

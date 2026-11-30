@@ -1,0 +1,322 @@
+{
+ "id": "p572-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 572,
+ "printed_page": "E-78",
+ "kind": "exploded view",
+ "caption": "Figure 28. Wheel and Runflat Assembly (24 Bolt Wheel) (Serial Number 246890 and Above).",
+ "alt": "Exploded view of a 24-bolt wheel with inner and outer rims, run-flat insert, valve parts, nuts, lubricant tube and balance weight.",
+ "size_px": [
+  1990,
+  1785
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Wheel, pneumatic tir"
+  },
+  {
+   "n": "2",
+   "label": "Rim, wheel, pneumatic tire, inner"
+  },
+  {
+   "n": "3",
+   "label": "Bolt, ribbed neck"
+  },
+  {
+   "n": "4",
+   "label": "O-ring"
+  },
+  {
+   "n": "5",
+   "label": "Run-flat kit, insert"
+  },
+  {
+   "n": "6",
+   "label": "Rim, wheel, pneumatic tire, outer"
+  },
+  {
+   "n": "7",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "8",
+   "label": "Nut, plain, cone seat"
+  },
+  {
+   "n": "9",
+   "label": "Cap, pneumatic valve"
+  },
+  {
+   "n": "10",
+   "label": "Valve core"
+  },
+  {
+   "n": "11",
+   "label": "Valve, pneumatic tir"
+  },
+  {
+   "n": "12",
+   "label": "Adapter, straight, pi"
+  },
+  {
+   "n": "13",
+   "label": "O-ring"
+  },
+  {
+   "n": "14",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "15",
+   "label": "Lubricant, runflat"
+  },
+  {
+   "n": "16",
+   "label": "Weight, wheel balanc"
+  },
+  {
+   "n": "*a",
+   "label": null
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "*a"
+ ],
+ "rings": [
+  {
+   "x": 1068.9,
+   "y": 646.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1805.0,
+   "y": 1019.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1915.5,
+   "y": 1130.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1956.2,
+   "y": 1330.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1923.4,
+   "y": 1430.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1833.0,
+   "y": 1474.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1762.3,
+   "y": 1509.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1648.2,
+   "y": 1546.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1579.2,
+   "y": 1565.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1518.4,
+   "y": 1411.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 435.0,
+   "y": 1306.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 258.7,
+   "y": 962.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 455.9,
+   "y": 410.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 770.5,
+   "y": 602.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 22.1,
+   "y": 68.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 347.3,
+   "y": 68.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 493.4,
+   "y": 68.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p572-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1990.0,
+  1785.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 147,
+ "svg_snapped": 0,
+ "review_notes": [
+  "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+ ]
+}

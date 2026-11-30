@@ -1,0 +1,100 @@
+{
+ "id": "p239-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 239,
+ "printed_page": "8-19",
+ "kind": "exploded view",
+ "caption": "8-20.1. STEERING GEAR, CENTER LINK, AND PITMAN ARM REPLACEMENT",
+ "alt": "Pitman arm on the steering gear with the bolt and lock ring lifted off, showing the locking tabs and bolt slot.",
+ "size_px": [
+  1133,
+  1159
+ ],
+ "key": [
+  {
+   "n": "4",
+   "label": "Pitman arm"
+  },
+  {
+   "n": "7",
+   "label": "Slot"
+  },
+  {
+   "n": "8",
+   "label": "Bolt"
+  },
+  {
+   "n": "9",
+   "label": "Locking tab"
+  },
+  {
+   "n": "10",
+   "label": "Lock ring"
+  }
+ ],
+ "expected": [
+  "4",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 1084.5,
+   "y": 609.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 872.5,
+   "y": 899.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 765.5,
+   "y": 923.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 668.5,
+   "y": 898.0,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 598.5,
+   "y": 681.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p239-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1133.0,
+  1159.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 65,
+ "svg_snapped": 0
+}

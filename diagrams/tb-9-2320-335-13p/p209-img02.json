@@ -1,0 +1,216 @@
+{
+ "id": "p209-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 209,
+ "printed_page": "7-29",
+ "kind": "exploded view",
+ "caption": "7-11.1. BRAKE PROTECTION GUARDS REPLACEMENT",
+ "alt": "Exploded view of installing rear brake protection guard brackets and fasteners on the crossmembers.",
+ "size_px": [
+  1414,
+  1322
+ ],
+ "key": [
+  {
+   "n": "31",
+   "label": "Locknuts"
+  },
+  {
+   "n": "32",
+   "label": "Washers"
+  },
+  {
+   "n": "33",
+   "label": "Crossmember"
+  },
+  {
+   "n": "34",
+   "label": "Crossmember"
+  },
+  {
+   "n": "35",
+   "label": "Washers"
+  },
+  {
+   "n": "36",
+   "label": "Capscrews"
+  },
+  {
+   "n": "37",
+   "label": "Brake protection guards"
+  },
+  {
+   "n": "38",
+   "label": "Capscrew"
+  },
+  {
+   "n": "39",
+   "label": "Washer"
+  },
+  {
+   "n": "40",
+   "label": "Bracket"
+  },
+  {
+   "n": "41",
+   "label": "Washer"
+  },
+  {
+   "n": "42",
+   "label": "Locknut"
+  }
+ ],
+ "expected": [
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42"
+ ],
+ "rings": [
+  {
+   "x": 269.5,
+   "y": 112.0,
+   "r": 35.2,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 517.5,
+   "y": 160.5,
+   "r": 35.5,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 615.5,
+   "y": 419.0,
+   "r": 35.2,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 659.0,
+   "y": 773.5,
+   "r": 35.2,
+   "text": "34",
+   "n": "34",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 728.0,
+   "y": 945.5,
+   "r": 35.2,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 471.5,
+   "y": 1265.0,
+   "r": 35.2,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 758.5,
+   "y": 1031.5,
+   "r": 35.5,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 749.0,
+   "y": 1261.5,
+   "r": 35.2,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 724.0,
+   "y": 1147.0,
+   "r": 35.0,
+   "text": "37",
+   "n": "37",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 323.5,
+   "y": 1257.5,
+   "r": 35.5,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 302.5,
+   "y": 1112.0,
+   "r": 35.2,
+   "text": "39",
+   "n": "39",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 180.5,
+   "y": 963.0,
+   "r": 35.2,
+   "text": "40",
+   "n": "40",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 279.5,
+   "y": 857.5,
+   "r": 35.5,
+   "text": "41",
+   "n": "41",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 176.5,
+   "y": 830.0,
+   "r": 35.2,
+   "text": "42",
+   "n": "42",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p209-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1414.0,
+  1322.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 243,
+ "svg_snapped": 0
+}

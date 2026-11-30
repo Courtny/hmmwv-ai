@@ -1,0 +1,58 @@
+{
+ "id": "p265-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 265,
+ "printed_page": "10-3",
+ "kind": "assembly view",
+ "caption": "10-23.1. ENGINE LEFT SPLASH SHIELD MAINTENANCE",
+ "alt": "Hood harness and connector on the left front of the vehicle.",
+ "size_px": [
+  755,
+  763
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Hood harness"
+  },
+  {
+   "n": "2",
+   "label": "Connector"
+  }
+ ],
+ "expected": [
+  "1",
+  "2"
+ ],
+ "rings": [
+  {
+   "x": 193.5,
+   "y": 86.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 266.5,
+   "y": 75.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p265-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  755.0,
+  763.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 50,
+ "svg_snapped": 0
+}

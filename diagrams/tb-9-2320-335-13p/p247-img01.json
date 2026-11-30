@@ -1,0 +1,128 @@
+{
+ "id": "p247-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 247,
+ "printed_page": "8-27",
+ "kind": "assembly view",
+ "caption": "8-24.2. POWER STEERING HYDRAULIC SYSTEM PRESSURE AND RETURN HOSES",
+ "alt": "Oil cooler with return hoses, clamps and inlet and outlet tubes.",
+ "size_px": [
+  1417,
+  1260
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Outlet tube"
+  },
+  {
+   "n": "2",
+   "label": "Clamp"
+  },
+  {
+   "n": "3",
+   "label": "Return hose"
+  },
+  {
+   "n": "4",
+   "label": "Return hose"
+  },
+  {
+   "n": "5",
+   "label": "Clamp"
+  },
+  {
+   "n": "6",
+   "label": "Inlet tube"
+  },
+  {
+   "n": "7",
+   "label": "Oil cooler"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 562.0,
+   "y": 48.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 676.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 848.0,
+   "y": 48.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 985.0,
+   "y": 960.0,
+   "r": 35.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 797.5,
+   "y": 1022.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 580.5,
+   "y": 1150.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 56.0,
+   "y": 526.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p247-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1417.0,
+  1260.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 231,
+ "svg_snapped": 0
+}

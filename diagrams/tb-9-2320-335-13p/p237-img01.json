@@ -1,0 +1,113 @@
+{
+ "id": "p237-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 237,
+ "printed_page": "8-17",
+ "kind": "assembly view",
+ "caption": "8-20.1. STEERING GEAR, CENTER LINK, AND PITMAN ARM REPLACEMENT",
+ "alt": "Underside view of the steering center link with cotter pins, slotted nuts and tie rod ends and the idler/pitman arm area called out.",
+ "size_px": [
+  2066,
+  1243
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Center link"
+  },
+  {
+   "n": "2",
+   "label": "Cotter pin"
+  },
+  {
+   "n": "3",
+   "label": "Slotted nut"
+  },
+  {
+   "n": "4",
+   "label": "Tie rod"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "rings": [
+  {
+   "x": 905.5,
+   "y": 133.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1977.5,
+   "y": 75.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 137.5,
+   "y": 125.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1947.0,
+   "y": 259.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 91.5,
+   "y": 518.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1976.0,
+   "y": 414.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 835.5,
+   "y": 1116.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p237-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2066.0,
+  1243.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 89,
+ "svg_snapped": 0
+}

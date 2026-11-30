@@ -1,0 +1,201 @@
+{
+ "id": "p415-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 415,
+ "printed_page": "24-31",
+ "kind": "exploded view",
+ "caption": "24-19.1. REAR SUSPENSION REAR CROSSMEMBER REPLACEMENT",
+ "alt": "Exploded view of the rear crossmember, mounting brackets and fasteners at the frame rails.",
+ "size_px": [
+  2058,
+  2135
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Frame rails"
+  },
+  {
+   "n": "2",
+   "label": "Locknuts"
+  },
+  {
+   "n": "3",
+   "label": "Washers"
+  },
+  {
+   "n": "4",
+   "label": "Brackets"
+  },
+  {
+   "n": "5",
+   "label": "Washers"
+  },
+  {
+   "n": "6",
+   "label": "Capscrews"
+  },
+  {
+   "n": "7",
+   "label": "Locknuts"
+  },
+  {
+   "n": "8",
+   "label": "Washers"
+  },
+  {
+   "n": "9",
+   "label": "Rear crossmember"
+  },
+  {
+   "n": "10",
+   "label": "Rear crossmember mounting brackets"
+  },
+  {
+   "n": "11",
+   "label": "Washers"
+  },
+  {
+   "n": "12",
+   "label": "Capscrews"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "rings": [
+  {
+   "x": 310.0,
+   "y": 556.0,
+   "r": 35.0,
+   "text": null,
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading",
+    "only unmatched ring, paired with the only missing label"
+   ]
+  },
+  {
+   "x": 538.0,
+   "y": 224.5,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 663.5,
+   "y": 279.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1309.5,
+   "y": 629.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1329.5,
+   "y": 748.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1475.0,
+   "y": 825.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1316.0,
+   "y": 1020.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1197.5,
+   "y": 1063.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1863.0,
+   "y": 1425.0,
+   "r": 35.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 582.5,
+   "y": 1542.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 482.5,
+   "y": 1383.0,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 320.0,
+   "y": 1497.0,
+   "r": 35.0,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p415-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2058.0,
+  2135.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 85,
+ "svg_snapped": 0
+}

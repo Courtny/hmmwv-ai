@@ -1,0 +1,102 @@
+{
+ "id": "p235-img04",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 235,
+ "printed_page": "8-15",
+ "kind": "assembly view",
+ "caption": "8-7.1. INNER RIM STUD MAINTENANCE (24-STUD) (Cont’d)",
+ "alt": "Assembled tire and wheel with valve core, locknut and studs shown for installation, inflation and leak check.",
+ "size_px": [
+  765,
+  924
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Studs"
+  },
+  {
+   "n": "5",
+   "label": "Tire assembly"
+  },
+  {
+   "n": "6",
+   "label": "Locknuts"
+  },
+  {
+   "n": "7",
+   "label": "Valve core"
+  },
+  {
+   "n": "8",
+   "label": "Valve bore"
+  }
+ ],
+ "expected": [
+  "1",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 254.5,
+   "y": 204.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 110.0,
+   "y": 250.0,
+   "r": 35.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 336.0,
+   "y": 175.0,
+   "r": 35.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "readings 6×2, 9×1"
+   ]
+  },
+  {
+   "x": 571.0,
+   "y": 49.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 615.0,
+   "y": 329.5,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p235-img04.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  765.0,
+  924.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 82,
+ "svg_snapped": 0
+}

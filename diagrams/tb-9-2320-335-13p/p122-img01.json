@@ -106,15 +106,14 @@
   "7",
   "8"
  ],
- "svg": "clean/p122-img01.svg",
- "svg_source": "VectorMagic",
+ "svg": "traced/p122-img01.svg",
+ "svg_source": "potrace",
  "viewbox": [
   593.0,
   1292.0
  ],
  "scale": 1.0,
  "svg_problems": [],
- "svg_kb": 73,
- "svg_snapped": 2
+ "svg_kb": 26,
+ "svg_snapped": 0
 }
-

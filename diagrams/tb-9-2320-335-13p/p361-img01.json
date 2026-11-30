@@ -1,0 +1,156 @@
+{
+ "id": "p361-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 361,
+ "printed_page": "21-3",
+ "kind": "exploded view",
+ "caption": "21-3.1. REAR DIFFERENTIAL OUTPUT SHAFT SEAL REPLACEMENT",
+ "alt": "Exploded view of the rear differential output shaft showing brake adapter, flange, O-ring, locknut, seal and installer.",
+ "size_px": [
+  2113,
+  1470
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Brake adapter"
+  },
+  {
+   "n": "2",
+   "label": "Capscrews"
+  },
+  {
+   "n": "3",
+   "label": "Locknut"
+  },
+  {
+   "n": "4",
+   "label": "O-ring"
+  },
+  {
+   "n": "5",
+   "label": "Output flange"
+  },
+  {
+   "n": "6",
+   "label": "Axle shaft and seal installer"
+  },
+  {
+   "n": "7",
+   "label": "Output shaft seal"
+  },
+  {
+   "n": "8",
+   "label": "Output shaft"
+  },
+  {
+   "n": "9",
+   "label": "Differential"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 1285.5,
+   "y": 49.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1768.5,
+   "y": 80.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1467.5,
+   "y": 1130.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1318.5,
+   "y": 1087.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1225.0,
+   "y": 1036.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1131.5,
+   "y": 1179.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 850.0,
+   "y": 1210.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 593.5,
+   "y": 1116.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 387.5,
+   "y": 1086.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p361-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2113.0,
+  1470.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 267,
+ "svg_snapped": 0
+}

@@ -1,0 +1,558 @@
+{
+ "id": "p496-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 496,
+ "printed_page": "E-2",
+ "kind": "exploded view",
+ "caption": "Figure 1. Engine, Power Steering, and Transmission Oil Cooler, Engine Oil Cooler Lines, and Related Parts (Serial Number 300000 and Above).",
+ "alt": "Exploded view of the engine, power steering and transmission oil cooler with its brackets, hoses, clamps and hardware.",
+ "size_px": [
+  2034,
+  2270
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Protector, edge"
+  },
+  {
+   "n": "2",
+   "label": "Screw, machine"
+  },
+  {
+   "n": "3",
+   "label": "Bracket, engine acce"
+  },
+  {
+   "n": "4",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "5",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "6",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "7",
+   "label": "Rod, support, vehicular"
+  },
+  {
+   "n": "8",
+   "label": "Clip, spring tension"
+  },
+  {
+   "n": "9",
+   "label": "Cooler, lubricating"
+  },
+  {
+   "n": "10",
+   "label": "Elbow, pipe to hose"
+  },
+  {
+   "n": "11",
+   "label": "Adapter, straight pi"
+  },
+  {
+   "n": "12",
+   "label": "Screw, shoulder"
+  },
+  {
+   "n": "13",
+   "label": "Washer, spring tension"
+  },
+  {
+   "n": "14",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "15",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "16",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "17",
+   "label": "Hose assy, nonmetallic"
+  },
+  {
+   "n": "18",
+   "label": "Hose assembly, nonmetallic"
+  },
+  {
+   "n": "19",
+   "label": "Strap, tiedown, electrical"
+  },
+  {
+   "n": "20",
+   "label": "Bracket, oil cooler"
+  },
+  {
+   "n": "21",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "22",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "23",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "24",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "25",
+   "label": "Screw, shoulder"
+  },
+  {
+   "n": "26",
+   "label": "Bracket, mounting"
+  },
+  {
+   "n": "27",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "*a",
+   "label": null
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "*a"
+ ],
+ "rings": [
+  {
+   "x": 22.1,
+   "y": 68.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1140.0,
+   "y": 1036.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1255.5,
+   "y": 1081.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1323.1,
+   "y": 1158.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 232.1,
+   "y": 394.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1263.6,
+   "y": 459.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1202.9,
+   "y": 676.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1650.8,
+   "y": 1552.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1825.9,
+   "y": 1903.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1765.4,
+   "y": 1940.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "20",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1817.9,
+   "y": 1997.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "21",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1863.4,
+   "y": 2039.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "22",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1782.1,
+   "y": 2227.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "23",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1432.0,
+   "y": 1703.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1275.5,
+   "y": 1771.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1017.7,
+   "y": 2199.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1524.8,
+   "y": 2053.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 2001.1,
+   "y": 1680.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1659.8,
+   "y": 1438.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1479.2,
+   "y": 1611.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1489.2,
+   "y": 1525.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1605.2,
+   "y": 2142.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "24",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1396.9,
+   "y": 2046.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1507.0,
+   "y": 549.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1508.5,
+   "y": 635.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1991.5,
+   "y": 1335.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 276.4,
+   "y": 611.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "27",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 319.4,
+   "y": 459.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 694.3,
+   "y": 388.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 739.0,
+   "y": 474.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 657.5,
+   "y": 273.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 477.9,
+   "y": 177.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 670.1,
+   "y": 839.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "25",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 333.1,
+   "y": 697.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "26",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 773.9,
+   "y": 555.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p496-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2034.0,
+  2270.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 202,
+ "svg_snapped": 0,
+ "review_notes": [
+  "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+ ]
+}

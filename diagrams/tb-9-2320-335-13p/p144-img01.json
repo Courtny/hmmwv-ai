@@ -1,0 +1,158 @@
+{
+ "id": "p144-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 144,
+ "printed_page": "4-6",
+ "kind": "assembly view",
+ "caption": "4-18.1. SPEEDOMETER HARNESS ASSEMBLY REPLACEMENT",
+ "alt": "Speedometer harness clamps and capscrews on the cowl, with locknuts.",
+ "size_px": [
+  1668,
+  1086
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Clamp"
+  },
+  {
+   "n": "2",
+   "label": "Capscrew"
+  },
+  {
+   "n": "3",
+   "label": "Harness"
+  },
+  {
+   "n": "4",
+   "label": "Harness"
+  },
+  {
+   "n": "5",
+   "label": "Locknut"
+  },
+  {
+   "n": "6",
+   "label": "Clamp"
+  },
+  {
+   "n": "7",
+   "label": "Capscrew"
+  },
+  {
+   "n": "8",
+   "label": "Cowl"
+  },
+  {
+   "n": "9",
+   "label": "Locknut"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 903.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1062.0,
+   "y": 156.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1143.5,
+   "y": 184.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1238.5,
+   "y": 231.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1590.0,
+   "y": 667.0,
+   "r": 35.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1535.5,
+   "y": 802.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1288.5,
+   "y": 1037.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1034.5,
+   "y": 850.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "readings 8×5, 1×1"
+   ]
+  },
+  {
+   "x": 685.5,
+   "y": 889.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p144-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1668.0,
+  1086.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 65,
+ "svg_snapped": 0
+}

@@ -1,0 +1,422 @@
+{
+ "id": "p558-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 558,
+ "printed_page": "E-64",
+ "kind": "exploded view",
+ "caption": "Figure 22. Front Service Brake Caliper Assembly and Rotor (Serial Number 300000 and Above).",
+ "alt": "Exploded view of front axle brake rotors, calipers, pads, adapters and mounting hardware on both sides of a differential.",
+ "size_px": [
+  2126,
+  1458
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Bolt, machine"
+  },
+  {
+   "n": "2",
+   "label": "Washer, camlock"
+  },
+  {
+   "n": "3",
+   "label": "Rotor, disc brake"
+  },
+  {
+   "n": "4",
+   "label": "Adapter, caliper, dis"
+  },
+  {
+   "n": "5",
+   "label": "Pin clip"
+  },
+  {
+   "n": "6",
+   "label": "Caliper, disc brake"
+  },
+  {
+   "n": "7",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "8",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "9",
+   "label": "Plate, wear, brake sh"
+  },
+  {
+   "n": "10",
+   "label": "Brass adapter"
+  },
+  {
+   "n": "11",
+   "label": "Valve, bleeder, screw"
+  },
+  {
+   "n": "12",
+   "label": "Disc brake shoe set"
+  },
+  {
+   "n": "13",
+   "label": "Retention pin"
+  },
+  {
+   "n": "14",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "15",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "16",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "17",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "18",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "19",
+   "label": "Screw, cap, hexagon head"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 175.7,
+   "y": 313.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 602.2,
+   "y": 215.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 226.3,
+   "y": 411.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 863.7,
+   "y": 313.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1934.2,
+   "y": 909.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1338.1,
+   "y": 72.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1108.0,
+   "y": 32.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1869.9,
+   "y": 282.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1972.9,
+   "y": 277.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1906.2,
+   "y": 473.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1951.2,
+   "y": 559.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1404.7,
+   "y": 164.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1464.0,
+   "y": 212.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1414.0,
+   "y": 432.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1684.1,
+   "y": 218.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1755.8,
+   "y": 269.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1631.4,
+   "y": 673.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1188.5,
+   "y": 882.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 674.0,
+   "y": 905.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 614.0,
+   "y": 745.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1282.1,
+   "y": 997.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1650.4,
+   "y": 732.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1432.5,
+   "y": 608.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1537.9,
+   "y": 740.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1494.1,
+   "y": 642.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1856.8,
+   "y": 844.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1136.1,
+   "y": 474.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p558-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2126.0,
+  1458.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 161,
+ "svg_snapped": 0
+}

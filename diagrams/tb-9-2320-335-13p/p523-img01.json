@@ -1,0 +1,403 @@
+{
+ "id": "p523-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 523,
+ "printed_page": "E-29",
+ "kind": "exploded view",
+ "caption": "Figure 9. Transmission Oil Cooler Lines (Serial Number 300000 and Above) (Sheet 1 of 2).",
+ "alt": "Exploded view of the transmission oil cooler hoses, clamps, bent tubes and mounting hardware (sheet 1).",
+ "size_px": [
+  2128,
+  2002
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "2",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "3",
+   "label": "Elbow, tube to hose"
+  },
+  {
+   "n": "4",
+   "label": "Hose, nonmetallic"
+  },
+  {
+   "n": "5",
+   "label": "Hose, nonmetallic"
+  },
+  {
+   "n": "6",
+   "label": "Hose, nonmetallic"
+  },
+  {
+   "n": "7",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "8",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "9",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "10",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "11",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "12",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "13",
+   "label": "Screw, tapping"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13"
+ ],
+ "rings": [
+  {
+   "x": 1709.8,
+   "y": 1277.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1588.1,
+   "y": 1113.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 936.6,
+   "y": 1132.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1032.5,
+   "y": 1186.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1083.6,
+   "y": 1280.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1293.8,
+   "y": 1271.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1661.1,
+   "y": 1202.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1459.4,
+   "y": 984.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1740.7,
+   "y": 1334.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1858.4,
+   "y": 1480.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1610.9,
+   "y": 1587.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1616.8,
+   "y": 1676.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1351.2,
+   "y": 1552.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1578.1,
+   "y": 1733.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1395.0,
+   "y": 1453.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1385.5,
+   "y": 1764.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1302.0,
+   "y": 1739.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1177.6,
+   "y": 1683.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 942.8,
+   "y": 934.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1377.9,
+   "y": 972.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1065.9,
+   "y": 1360.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1250.3,
+   "y": 1230.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 916.8,
+   "y": 1418.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 488.4,
+   "y": 1357.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 832.6,
+   "y": 1458.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 968.6,
+   "y": 1385.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 441.4,
+   "y": 1388.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 541.7,
+   "y": 1333.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p523-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2128.0,
+  2002.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 191,
+ "svg_snapped": 0
+}

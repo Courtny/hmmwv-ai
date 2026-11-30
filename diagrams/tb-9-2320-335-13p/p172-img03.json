@@ -1,0 +1,44 @@
+{
+ "id": "p172-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 172,
+ "printed_page": "6-8",
+ "kind": "assembly view",
+ "caption": "6-7. HALFSHAFT MAINTENANCE (Cont’d)",
+ "alt": "Inner joint housing shown alone.",
+ "size_px": [
+  620,
+  479
+ ],
+ "key": [
+  {
+   "n": "10",
+   "label": "Inner joint"
+  }
+ ],
+ "expected": [
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 48.0,
+   "y": 48.5,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p172-img03.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  620.0,
+  479.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 11,
+ "svg_snapped": 0
+}

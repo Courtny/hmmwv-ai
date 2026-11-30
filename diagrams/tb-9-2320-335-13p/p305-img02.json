@@ -1,0 +1,72 @@
+{
+ "id": "p305-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 305,
+ "printed_page": "15-9",
+ "kind": "assembly view",
+ "caption": "15-4. LEFT CYLINDER HEAD REPAIR (Cont'd)",
+ "alt": "Left cylinder head top edge showing the damaged threaded hole and the broken bolt to extract.",
+ "size_px": [
+  1124,
+  703
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Cylinder head"
+  },
+  {
+   "n": "7",
+   "label": "Threaded hole"
+  },
+  {
+   "n": "8",
+   "label": "Broken portion of bolt"
+  }
+ ],
+ "expected": [
+  "1",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 262.5,
+   "y": 165.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 578.5,
+   "y": 111.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1075.5,
+   "y": 162.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p305-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1124.0,
+  703.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 47,
+ "svg_snapped": 0
+}

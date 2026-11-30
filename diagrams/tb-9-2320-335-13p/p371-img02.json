@@ -1,0 +1,226 @@
+{
+ "id": "p371-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 371,
+ "printed_page": "21-13",
+ "kind": "exploded view",
+ "caption": "21-4.2. REAR DIFFERENTIAL AND SUPPORT BRACKETS REPLACEMENT",
+ "alt": "Exploded view of the rear propeller shaft, mounting bracket and hardware above the rear differential.",
+ "size_px": [
+  1651,
+  1258
+ ],
+ "key": [
+  {
+   "n": "7",
+   "label": "Propeller shaft"
+  },
+  {
+   "n": "8",
+   "label": "Locknuts"
+  },
+  {
+   "n": "9",
+   "label": "Washers"
+  },
+  {
+   "n": "10",
+   "label": "Capscrews"
+  },
+  {
+   "n": "11",
+   "label": "Washers"
+  },
+  {
+   "n": "12",
+   "label": "Mounting bracket"
+  },
+  {
+   "n": "13",
+   "label": "Washers"
+  },
+  {
+   "n": "14",
+   "label": "Capscrews"
+  },
+  {
+   "n": "15",
+   "label": "Pinion flange"
+  },
+  {
+   "n": "16",
+   "label": "Differential"
+  },
+  {
+   "n": "17",
+   "label": "Drainplug"
+  },
+  {
+   "n": "18",
+   "label": "Crossmember"
+  },
+  {
+   "n": "19",
+   "label": "Straps"
+  },
+  {
+   "n": "20",
+   "label": "Capscrews"
+  }
+ ],
+ "expected": [
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20"
+ ],
+ "rings": [
+  {
+   "x": 399.5,
+   "y": 71.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 415.5,
+   "y": 205.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 492.0,
+   "y": 260.5,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 586.5,
+   "y": 269.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 640.0,
+   "y": 345.0,
+   "r": 35.0,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 744.5,
+   "y": 270.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 894.5,
+   "y": 299.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 964.5,
+   "y": 360.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1317.5,
+   "y": 731.5,
+   "r": 35.5,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1113.5,
+   "y": 1171.5,
+   "r": 35.5,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 978.5,
+   "y": 1209.0,
+   "r": 35.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 572.5,
+   "y": 1209.0,
+   "r": 35.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 124.0,
+   "y": 324.5,
+   "r": 35.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 48.5,
+   "y": 243.5,
+   "r": 35.5,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p371-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1651.0,
+  1258.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 159,
+ "svg_snapped": 0
+}

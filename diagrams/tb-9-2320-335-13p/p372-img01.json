@@ -1,0 +1,114 @@
+{
+ "id": "p372-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 372,
+ "printed_page": "21-14",
+ "kind": "assembly view",
+ "caption": "21-4.2. REAR DIFFERENTIAL AND SUPPORT BRACKETS REPLACEMENT",
+ "alt": "Underside view of the rear differential and differential mount showing capscrews, washers and locknuts.",
+ "size_px": [
+  1811,
+  1400
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Capscrews"
+  },
+  {
+   "n": "2",
+   "label": "Washers"
+  },
+  {
+   "n": "3",
+   "label": "Differential"
+  },
+  {
+   "n": "4",
+   "label": "Locknuts"
+  },
+  {
+   "n": "5",
+   "label": "Washers"
+  },
+  {
+   "n": "6",
+   "label": "Differential mount"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 658.0,
+   "y": 177.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 850.5,
+   "y": 170.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 549.5,
+   "y": 1107.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 364.0,
+   "y": 814.0,
+   "r": 35.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 344.0,
+   "y": 735.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 319.0,
+   "y": 611.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p372-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1811.0,
+  1400.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 183,
+ "svg_snapped": 0
+}

@@ -1,0 +1,118 @@
+{
+ "id": "p238-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 238,
+ "printed_page": "8-18",
+ "kind": "exploded view",
+ "caption": "8-20.1. STEERING GEAR, CENTER LINK, AND PITMAN ARM REPLACEMENT",
+ "alt": "Center link with slotted nuts, cotter pins, idler arm and pitman arm shown apart for installation.",
+ "size_px": [
+  1496,
+  1204
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Center link"
+  },
+  {
+   "n": "2",
+   "label": "Cotter pin"
+  },
+  {
+   "n": "3",
+   "label": "Slotted nuts"
+  },
+  {
+   "n": "4",
+   "label": "Pitman arm"
+  },
+  {
+   "n": "5",
+   "label": "Idler arm"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 976.5,
+   "y": 250.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1200.5,
+   "y": 49.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 706.5,
+   "y": 284.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1311.5,
+   "y": 174.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 597.5,
+   "y": 418.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1340.0,
+   "y": 911.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 857.0,
+   "y": 1053.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p238-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1496.0,
+  1204.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 61,
+ "svg_snapped": 0
+}

@@ -1,0 +1,86 @@
+{
+ "id": "p269-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 269,
+ "printed_page": "10-7",
+ "kind": "assembly view",
+ "caption": "10-23.1. ENGINE LEFT SPLASH SHIELD MAINTENANCE",
+ "alt": "Left splash shield with harness and clamp assembly, capscrew and nut and lockwasher assembly.",
+ "size_px": [
+  605,
+  720
+ ],
+ "key": [
+  {
+   "n": "3",
+   "label": "Splash shield"
+  },
+  {
+   "n": "4",
+   "label": "Harness and clamp assembly"
+  },
+  {
+   "n": "5",
+   "label": "Nut and lockwasher assembly"
+  },
+  {
+   "n": "6",
+   "label": "Capscrew"
+  }
+ ],
+ "expected": [
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 103.5,
+   "y": 86.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 530.0,
+   "y": 245.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 557.0,
+   "y": 652.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 60.5,
+   "y": 242.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p269-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  605.0,
+  720.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 35,
+ "svg_snapped": 0
+}

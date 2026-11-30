@@ -1,0 +1,99 @@
+{
+ "id": "p019-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 19,
+ "printed_page": "1-9",
+ "kind": "assembly view",
+ "caption": "1-26. SERVICE BRAKE SYSTEM OPERATION (Cont’d)",
+ "alt": "Frame rail view showing brake lines, calipers, rotors and pads on vehicles with S/N 300000 and above.",
+ "size_px": [
+  2054,
+  879
+ ],
+ "key": [
+  {
+   "n": "A",
+   "label": "Hydraulic brake lines"
+  },
+  {
+   "n": "B",
+   "label": "Brake caliper"
+  },
+  {
+   "n": "C",
+   "label": "Brake rotor"
+  },
+  {
+   "n": "D",
+   "label": "Brake pads"
+  }
+ ],
+ "expected": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "rings": [
+  {
+   "x": 751.5,
+   "y": 75.0,
+   "r": 37.2,
+   "text": "A",
+   "n": "A",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1787.5,
+   "y": 517.5,
+   "r": 37.5,
+   "text": "A",
+   "n": "A",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 257.5,
+   "y": 558.0,
+   "r": 37.2,
+   "text": "D",
+   "n": "D",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 556.5,
+   "y": 556.0,
+   "r": 37.2,
+   "text": null,
+   "n": "C",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 1793.5,
+   "y": 828.5,
+   "r": 37.5,
+   "text": "BR",
+   "n": "B",
+   "confidence": 1,
+   "notes": [
+    "OCR read 'BR', not in the key"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p019-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2054.0,
+  879.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 97,
+ "svg_snapped": 0
+}

@@ -1,0 +1,339 @@
+{
+ "id": "p626-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 626,
+ "printed_page": "E-132",
+ "kind": "exploded view",
+ "caption": "Figure 46. Speedometer, Speedometer Drive, and Related Parts (Serial Number 300000 and Above)",
+ "alt": "Exploded view of the speedometer, tachometer generator, cables, harness, clamps and mounting plate.",
+ "size_px": [
+  1744,
+  2139
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "2",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "3",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "4",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "5",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "6",
+   "label": "Strap, tiedown, elect"
+  },
+  {
+   "n": "7",
+   "label": "Generator, tachomete"
+  },
+  {
+   "n": "8",
+   "label": "Screw, machine"
+  },
+  {
+   "n": "9",
+   "label": "Cable assembly, spec"
+  },
+  {
+   "n": "10",
+   "label": "Plate, mounting"
+  },
+  {
+   "n": "11",
+   "label": "Cable assembly, spec"
+  },
+  {
+   "n": "12",
+   "label": "Wiring harness, bran"
+  },
+  {
+   "n": "13",
+   "label": "Speedometer"
+  },
+  {
+   "n": "*a",
+   "label": null
+  },
+  {
+   "n": "*b",
+   "label": null
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "*a",
+  "*b"
+ ],
+ "rings": [
+  {
+   "x": 882.3,
+   "y": 1523.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 654.5,
+   "y": 270.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 874.8,
+   "y": 305.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1516.7,
+   "y": 410.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1371.6,
+   "y": 789.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1067.8,
+   "y": 611.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 902.5,
+   "y": 653.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1337.1,
+   "y": 474.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1173.5,
+   "y": 464.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1006.4,
+   "y": 565.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1210.7,
+   "y": 336.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1315.8,
+   "y": 280.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1012.3,
+   "y": 812.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 547.0,
+   "y": 1348.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 500.6,
+   "y": 586.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 674.5,
+   "y": 769.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 792.5,
+   "y": 740.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 807.2,
+   "y": 689.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 154.3,
+   "y": 961.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 305.4,
+   "y": 1904.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 684.6,
+   "y": 1300.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p626-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1744.0,
+  2139.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 266,
+ "svg_snapped": 0,
+ "review_notes": [
+  "Items *a, *b have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+ ]
+}

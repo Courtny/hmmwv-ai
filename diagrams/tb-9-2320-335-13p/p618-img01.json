@@ -1,0 +1,413 @@
+{
+ "id": "p618-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 618,
+ "printed_page": "E-124",
+ "kind": "exploded view",
+ "caption": "Figure 43. Right-Hand Splash Shield (Serial Number 300000 and Above).",
+ "alt": "Exploded view of the right-hand splash shield with brackets, plates and mounting hardware.",
+ "size_px": [
+  2057,
+  1850
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "2",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "3",
+   "label": "Spacer, plate"
+  },
+  {
+   "n": "4",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "5",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "6",
+   "label": "Plate, mounting"
+  },
+  {
+   "n": "7",
+   "label": "Screw, machine"
+  },
+  {
+   "n": "8",
+   "label": "Bracket, angle"
+  },
+  {
+   "n": "9",
+   "label": "Screw, machine"
+  },
+  {
+   "n": "10",
+   "label": "Seal, nonmetallic sp"
+  },
+  {
+   "n": "11",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "12",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "13",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "14",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "15",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "16",
+   "label": "Bracket, mounting"
+  },
+  {
+   "n": "17",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "18",
+   "label": "Bolt, machine"
+  },
+  {
+   "n": "19",
+   "label": "Guard, splash, vehicl"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 297.6,
+   "y": 609.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 368.8,
+   "y": 577.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 470.7,
+   "y": 538.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 584.1,
+   "y": 481.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 674.4,
+   "y": 451.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1416.5,
+   "y": 394.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1752.0,
+   "y": 283.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1855.4,
+   "y": 346.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1913.7,
+   "y": 472.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1959.8,
+   "y": 676.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1958.5,
+   "y": 956.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1915.4,
+   "y": 1033.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1332.5,
+   "y": 998.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1267.3,
+   "y": 1037.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1211.8,
+   "y": 1060.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1288.0,
+   "y": 1119.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1313.6,
+   "y": 1185.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1662.8,
+   "y": 1299.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1809.5,
+   "y": 1583.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1180.8,
+   "y": 1779.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1024.0,
+   "y": 1742.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 284.9,
+   "y": 1521.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 194.1,
+   "y": 1551.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 286.0,
+   "y": 962.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p618-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2057.0,
+  1850.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 110,
+ "svg_snapped": 0
+}

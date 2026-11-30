@@ -1,0 +1,67 @@
+{
+ "id": "p287-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 287,
+ "printed_page": "11-3",
+ "kind": "assembly view",
+ "caption": "11-99. A/C AND FAN TOGGLE SWITCHES AND JUMPER WIRE REPLACEMENT (Cont’d)",
+ "alt": "Inset view of the jumper wiring harness routed through the A beam and P-clamp.",
+ "size_px": [
+  1051,
+  1309
+ ],
+ "key": [
+  {
+   "n": "13",
+   "label": "A/C toggle switch jumper wiring harness"
+  },
+  {
+   "n": "16",
+   "label": "\"A\" beam"
+  },
+  {
+   "n": "17",
+   "label": "P-clamp"
+  },
+  {
+   "n": "15",
+   "label": "A/C wiring harness"
+  }
+ ],
+ "expected": [
+  "13",
+  "16",
+  "17",
+  "15"
+ ],
+ "rings": [
+  {
+   "x": 137.0,
+   "y": 93.5,
+   "r": 35.2,
+   "n": "13",
+   "confidence": 1
+  },
+  {
+   "x": 658.5,
+   "y": 220.0,
+   "r": 35.2,
+   "n": "15",
+   "confidence": 1
+  }
+ ],
+ "missing": [
+  "16",
+  "17"
+ ],
+ "svg": "traced/p287-img03.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1051.0,
+  1309.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 38,
+ "svg_snapped": 0
+}

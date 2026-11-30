@@ -1,0 +1,89 @@
+{
+ "id": "p187-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 187,
+ "printed_page": "7-7",
+ "kind": "exploded view",
+ "caption": "7-3.1. SERVICE BRAKE PAD MAINTENANCE",
+ "alt": "Exploded view of a service brake caliper with guide pin, spring clip and two brake pads.",
+ "size_px": [
+  1798,
+  1797
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Guide pin"
+  },
+  {
+   "n": "2",
+   "label": "Brake caliper"
+  },
+  {
+   "n": "3",
+   "label": "Spring clip"
+  },
+  {
+   "n": "4",
+   "label": "Brake pads"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "rings": [
+  {
+   "x": 272.5,
+   "y": 462.0,
+   "r": 35.2,
+   "text": null,
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading",
+    "only unmatched ring, paired with the only missing label"
+   ]
+  },
+  {
+   "x": 743.0,
+   "y": 135.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1296.0,
+   "y": 771.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1147.0,
+   "y": 1682.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p187-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1798.0,
+  1797.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 93,
+ "svg_snapped": 0
+}

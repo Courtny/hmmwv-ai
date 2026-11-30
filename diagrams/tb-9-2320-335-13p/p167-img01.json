@@ -1,0 +1,241 @@
+{
+ "id": "p167-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 167,
+ "printed_page": "6-3",
+ "kind": "exploded view",
+ "caption": "6-2. FRONT PROPELLER SHAFT ASSEMBLY MAINTENANCE (Cont’d)",
+ "alt": "Three panels of the front propeller shaft: transfer case end, center bearing mount, and the shaft assembly with joints.",
+ "size_px": [
+  2126,
+  1292
+ ],
+ "key": [
+  {
+   "n": "4",
+   "label": "Front propeller shaft assembly"
+  },
+  {
+   "n": "5",
+   "label": "Transfer case"
+  },
+  {
+   "n": "6",
+   "label": "Transfer case shift lever"
+  },
+  {
+   "n": "7",
+   "label": "Nut"
+  },
+  {
+   "n": "8",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "9",
+   "label": "Transfer case output yoke"
+  },
+  {
+   "n": "10",
+   "label": "Exhaust pipe"
+  },
+  {
+   "n": "11",
+   "label": "U-bolt"
+  },
+  {
+   "n": "12",
+   "label": "Transfer case shift rod"
+  },
+  {
+   "n": "13",
+   "label": "Washer"
+  },
+  {
+   "n": "14",
+   "label": "Cotter pin"
+  },
+  {
+   "n": "15",
+   "label": "Locknut"
+  },
+  {
+   "n": "16",
+   "label": "Washer"
+  },
+  {
+   "n": "17",
+   "label": "Center bearing"
+  },
+  {
+   "n": "18",
+   "label": "Capscrew"
+  },
+  {
+   "n": "19",
+   "label": "Engine mount"
+  },
+  {
+   "n": "20",
+   "label": "Universal joint"
+  },
+  {
+   "n": "21",
+   "label": "Driveshaft"
+  },
+  {
+   "n": "22",
+   "label": "Coupling shaft"
+  },
+  {
+   "n": "23",
+   "label": "Grease fitting"
+  }
+ ],
+ "expected": [
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "rings": [
+  {
+   "x": 233.5,
+   "y": 1060.0,
+   "r": 35.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 803.0,
+   "y": 71.5,
+   "r": 36.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1793.5,
+   "y": 210.0,
+   "r": 35.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1136.5,
+   "y": 75.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "6",
+   "confidence": 1,
+   "notes": []
+  },
+  {
+   "x": 1880.0,
+   "y": 523.5,
+   "r": 35.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1796.5,
+   "y": 941.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "readings 9×3, G×1"
+   ]
+  },
+  {
+   "x": 1662.0,
+   "y": 1073.0,
+   "r": 36.0,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1525.5,
+   "y": 1190.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 244.5,
+   "y": 868.5,
+   "r": 35.0,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 498.5,
+   "y": 810.5,
+   "r": 34.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 274.5,
+   "y": 617.0,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "svg": "traced/p167-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2126.0,
+  1292.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 111,
+ "svg_snapped": 0
+}

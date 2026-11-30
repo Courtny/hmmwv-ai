@@ -1,0 +1,264 @@
+{
+ "id": "p287-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 287,
+ "printed_page": "11-3",
+ "kind": "assembly view",
+ "caption": "11-99. A/C AND FAN TOGGLE SWITCHES AND JUMPER WIRE REPLACEMENT (Cont’d)",
+ "alt": "Closeup of the A/C and fan toggle switches behind the instrument panel with their leads, jumper harness and mounting hardware.",
+ "size_px": [
+  1635,
+  1153
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Wiring harness"
+  },
+  {
+   "n": "2",
+   "label": "Fan toggle switch leads"
+  },
+  {
+   "n": "3",
+   "label": "A/C toggle switch leads"
+  },
+  {
+   "n": "4",
+   "label": "Jumper harness leads"
+  },
+  {
+   "n": "5",
+   "label": "Instrument panel"
+  },
+  {
+   "n": "6",
+   "label": "A/C toggle switch"
+  },
+  {
+   "n": "7",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "8",
+   "label": "Nut"
+  },
+  {
+   "n": "9",
+   "label": "Nut"
+  },
+  {
+   "n": "10",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "11",
+   "label": "Fan toggle switch"
+  },
+  {
+   "n": "12",
+   "label": "Resistor leads"
+  },
+  {
+   "n": "13",
+   "label": "A/C toggle switch jumper wiring harness"
+  },
+  {
+   "n": "14",
+   "label": "A/C switch jumper wire"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 99.5,
+   "y": 457.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 631.5,
+   "y": 345.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 222.5,
+   "y": 423.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 331.0,
+   "y": 377.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 769.5,
+   "y": 1094.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 467.0,
+   "y": 362.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 855.0,
+   "y": 976.0,
+   "r": 35.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 600.0,
+   "y": 1104.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 507.5,
+   "y": 47.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 829.5,
+   "y": 367.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1510.5,
+   "y": 587.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1586.5,
+   "y": 645.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1370.0,
+   "y": 936.5,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1235.0,
+   "y": 938.5,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 947.5,
+   "y": 950.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 11×3, 1×2"
+   ]
+  },
+  {
+   "x": 450.5,
+   "y": 1092.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 52.5,
+   "y": 770.0,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 48.5,
+   "y": 642.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p287-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1635.0,
+  1153.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 117,
+ "svg_snapped": 0
+}

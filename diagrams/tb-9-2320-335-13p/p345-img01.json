@@ -1,0 +1,86 @@
+{
+ "id": "p345-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 345,
+ "printed_page": "19-13",
+ "kind": "exploded view",
+ "caption": "19-4.1. TRANSMISSION/TRANSFER CASE ASSEMBLY INSTALLATION",
+ "alt": "Cotter pin, washer, transfer case shift lever and transfer case shift rod at the transfer case.",
+ "size_px": [
+  1743,
+  1244
+ ],
+ "key": [
+  {
+   "n": "17",
+   "label": "Cotter pin"
+  },
+  {
+   "n": "18",
+   "label": "Washer"
+  },
+  {
+   "n": "19",
+   "label": "Transfer case shift lever"
+  },
+  {
+   "n": "20",
+   "label": "Transfer case shift rod"
+  }
+ ],
+ "expected": [
+  "17",
+  "18",
+  "19",
+  "20"
+ ],
+ "rings": [
+  {
+   "x": 382.5,
+   "y": 117.5,
+   "r": 35.5,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 802.0,
+   "y": 77.5,
+   "r": 35.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 939.5,
+   "y": 98.5,
+   "r": 35.5,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1165.5,
+   "y": 1158.5,
+   "r": 35.5,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p345-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1743.0,
+  1244.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 143,
+ "svg_snapped": 0
+}

@@ -1,0 +1,47 @@
+{
+ "id": "p576-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 576,
+ "printed_page": "E-82",
+ "kind": "assembly view",
+ "caption": "Figure 29. Tires (Serial Number 246890 and Above).",
+ "alt": "Drawing of a single pneumatic tire.",
+ "size_px": [
+  1124,
+  1286
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Tire, pneumatic, vehi"
+  }
+ ],
+ "expected": [
+  "1"
+ ],
+ "rings": [
+  {
+   "x": 332.0,
+   "y": 68.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p576-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1124.0,
+  1286.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 79,
+ "svg_snapped": 0
+}

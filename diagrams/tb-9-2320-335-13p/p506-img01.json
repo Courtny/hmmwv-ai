@@ -1,0 +1,340 @@
+{
+ "id": "p506-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 506,
+ "printed_page": "E-12",
+ "kind": "exploded view",
+ "caption": "Figure 4. Radiator Hoses and Related Parts (Serial Number 300000 and Above).",
+ "alt": "Exploded view of the lower and upper radiator hoses, clamps, guard, drain cock and hardware.",
+ "size_px": [
+  1949,
+  1708
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Clamp, hose"
+  },
+  {
+   "n": "2",
+   "label": "Strap, tiedown, electrical"
+  },
+  {
+   "n": "3",
+   "label": "Pad, cushioning"
+  },
+  {
+   "n": "4",
+   "label": "Guard, hose-tubing"
+  },
+  {
+   "n": "5",
+   "label": "Clamp, hose"
+  },
+  {
+   "n": "6",
+   "label": "Hose, performed"
+  },
+  {
+   "n": "7",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "8",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "9",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "10",
+   "label": "Cock, drain"
+  },
+  {
+   "n": "11",
+   "label": "Tube, bent metallic"
+  },
+  {
+   "n": "12",
+   "label": "Clamp, hose"
+  },
+  {
+   "n": "13",
+   "label": "Hose, preformed"
+  },
+  {
+   "n": "14",
+   "label": "Hose, preformed"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 1656.4,
+   "y": 1150.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1494.9,
+   "y": 1111.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1598.6,
+   "y": 848.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 428.2,
+   "y": 870.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 453.2,
+   "y": 1047.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 448.8,
+   "y": 967.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 408.4,
+   "y": 581.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 261.9,
+   "y": 628.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 775.1,
+   "y": 1433.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 496.3,
+   "y": 1354.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 294.8,
+   "y": 1163.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 939.4,
+   "y": 947.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 872.5,
+   "y": 979.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1581.8,
+   "y": 1334.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1188.3,
+   "y": 954.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1401.2,
+   "y": 32.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1482.6,
+   "y": 482.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1579.9,
+   "y": 215.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 454.0,
+   "y": 325.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1282.2,
+   "y": 191.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p506-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1949.0,
+  1708.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 395,
+ "svg_snapped": 0
+}

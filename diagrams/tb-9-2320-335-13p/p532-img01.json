@@ -1,0 +1,382 @@
+{
+ "id": "p532-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 532,
+ "printed_page": "E-38",
+ "kind": "exploded view",
+ "caption": "Figure 12. Differential and Transfer Case Cooler Lines (Serial Number 300000 and Above).",
+ "alt": "Exploded view of differential and transfer case cooler hoses, bent tubes, clamps and hardware.",
+ "size_px": [
+  1966,
+  1707
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "2",
+   "label": "Hose, nonmetallic"
+  },
+  {
+   "n": "3",
+   "label": "Hose, nonmetallic"
+  },
+  {
+   "n": "4",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "5",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "6",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "7",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "8",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "9",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "10",
+   "label": "Nut, plain, hexagon"
+  },
+  {
+   "n": "11",
+   "label": "Hose, preformed"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 1741.4,
+   "y": 545.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1502.7,
+   "y": 387.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1527.9,
+   "y": 698.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1870.3,
+   "y": 685.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1911.2,
+   "y": 1017.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1748.6,
+   "y": 1161.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1563.3,
+   "y": 1240.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1329.1,
+   "y": 1002.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1550.8,
+   "y": 1323.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1381.4,
+   "y": 1300.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1054.7,
+   "y": 1455.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1075.5,
+   "y": 1566.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 888.6,
+   "y": 1550.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 959.5,
+   "y": 1177.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 955.3,
+   "y": 1104.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 986.1,
+   "y": 1024.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1172.0,
+   "y": 953.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 667.6,
+   "y": 941.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 702.6,
+   "y": 818.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1067.8,
+   "y": 998.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 849.2,
+   "y": 779.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 826.6,
+   "y": 1306.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 839.1,
+   "y": 1427.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1359.8,
+   "y": 964.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1383.1,
+   "y": 915.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1399.5,
+   "y": 847.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1649.6,
+   "y": 844.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p532-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1966.0,
+  1707.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 137,
+ "svg_snapped": 0
+}

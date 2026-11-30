@@ -1,0 +1,184 @@
+{
+ "id": "p193-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 193,
+ "printed_page": "7-13",
+ "kind": "assembly view",
+ "caption": "7-7.1. BRAKE LINES REPLACEMENT (SERIAL NUMBERS 300000 AND ABOVE) (Cont’d)",
+ "alt": "Front axle with both front calipers, the two front brake lines, tee fitting and crossmember bracket.",
+ "size_px": [
+  2006,
+  1736
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Brake line"
+  },
+  {
+   "n": "2",
+   "label": "Clamp"
+  },
+  {
+   "n": "3",
+   "label": "Front crossmember bracket"
+  },
+  {
+   "n": "4",
+   "label": "Tee fitting"
+  },
+  {
+   "n": "5",
+   "label": "Washer"
+  },
+  {
+   "n": "6",
+   "label": "Capscrew"
+  },
+  {
+   "n": "7",
+   "label": "Brake line"
+  },
+  {
+   "n": "8",
+   "label": "Left caliper"
+  },
+  {
+   "n": "9",
+   "label": "Caliper fitting"
+  },
+  {
+   "n": "10",
+   "label": "Caliper fitting"
+  },
+  {
+   "n": "11",
+   "label": "Right caliper"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 674.0,
+   "y": 294.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 893.5,
+   "y": 230.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 952.5,
+   "y": 49.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1308.5,
+   "y": 226.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1148.5,
+   "y": 460.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1142.5,
+   "y": 549.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1540.0,
+   "y": 508.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1578.0,
+   "y": 1419.0,
+   "r": 35.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1115.0,
+   "y": 1472.5,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 849.0,
+   "y": 1483.5,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 126.0,
+   "y": 1371.5,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p193-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2006.0,
+  1736.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 211,
+ "svg_snapped": 0
+}
