@@ -1,0 +1,1281 @@
+{
+ "23": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Engine lifting sling (Appendix E, Item 3)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Eight lockwashers (Appendix D, Item 26.1)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Direct personnel to stand clear during hoisting operation."
+     ]
+    }
+   ]
+  ]
+ },
+ "25": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Engine repair stand (Appendix E, Item 2)",
+      "Engine lifting sling (Appendix E, Item 3)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Direct personnel to stand clear during hoisting operation."
+     ]
+    }
+   ]
+  ]
+ },
+ "27": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)",
+      "Puller (Appendix E, Item 19)",
+      "Cylinder ridge reamer (Appendix E, Item 11)",
+      "Dial indicator (Appendix E, Item 10)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Hydraulic valve lifter remover (Appendix E, Item 4)",
+      "Injection nozzle socket (Appendix E, Item 5)",
+      "Glow plug socket (Appendix E, Item 6)",
+      "Hex-head driver, 6 mm (Appendix E, Item 7)",
+      "Hex-head driver, 8 mm (Appendix E, Item 8)",
+      "Hex-head driver, 5/16-in. (Appendix E, Item 9)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine mounted on repair stand (para. 2-14)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "• Do not perform this procedure near fire, flame, or sparks.",
+      "• Gaskets installed on some 6.2L engines assembled prior to 1991 may contain asbestos. Gaskets should be disposed of IAW current directives."
+     ]
+    }
+   ]
+  ]
+ },
+ "71": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)",
+      "Micrometer (Appendix E, Item 16)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Abrasive crocus cloth (Appendix B, Item 5)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "73": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)",
+      "Feeler gauge (Appendix E, Item 13)",
+      "Micrometer (Appendix E, Item 16)",
+      "Piston ring expander (Appendix E, Item 20)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Sixteen snaprings (Appendix D, Item 49)",
+      "Eight piston ring sets (Appendix D, Item 37 or 48)",
+      "Lubricating oil OE/HDO (Appendix B, Item 13)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "77": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)",
+      "Micrometer (Appendix E, Item 16)",
+      "“V” blocks (Appendix E, Item 21)",
+      "Dial indicator (Appendix E, Item 10)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "79": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "81": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)",
+      "Valve spring compressor (Appendix E, Item 22)",
+      "Bench grinder (Appendix E, Item 23)",
+      "Rotary wheel wire brush (Appendix E, Item 24)",
+      "Electric drill (Appendix E, Item 25)",
+      "Rotary end wire brush (Appendix E, Item 26)",
+      "Valve spring tester (Appendix E, Item 27)",
+      "Straightedge (Appendix E, Item 15)",
+      "Feeler gauge (Appendix E, Item 13)",
+      "Dial indicator (Appendix E, Item 10)",
+      "Valve face grinding machine (Appendix E, Item 28)",
+      "Valve seat grinding kit (Appendix E, Item 29)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Sixteen valve seals (Appendix D, Item 47)",
+      "Water jacket cover gasket (Appendix D, Item 20)",
+      "Lubricating oil OE/HDO (Appendix B, Item 13)",
+      "Pipe sealing compound (Appendix B, Item 17)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "91": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: autmotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Four retainers (Appendix D, Item 36)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "93": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "94": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "95": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "96": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "97": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)",
+      "Hammer, soft head (Appendix E, Item 30)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Lubricating oil, OE/HDO (Appendix B, Item 13)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "101": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "102": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "103": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Sealing compound (Appendix B, Item 18)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "105": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Hex head driver, 5/32-in. (Appendix E, Item 54)",
+      "Hex head driver, 1/8-in. (Appendix E, Item 55)",
+      "Hex head driver, 5/16-in. (Appendix E, Item 9)",
+      "Hex head driver, 1/4-in. (Appendix E, Item 56)",
+      "Torx drive (Appendix E, Item 42)",
+      "End cap wrench (Appendix E, Item 44)",
+      "Holding fixture (Appendix E, Item 46)",
+      "Governor weight support (Appendix E, Item 43)",
+      "Drive shaft bearing installer (Appendix E, Item 39)",
+      "Drive shaft seal installer (Appendix E, Item 40)",
+      "Roller-to-roller setting tool (Appendix E, Item 45)",
+      "Throttle and shutoff shaft bushing (Appendix E, Item 41)",
+      "Pilot tube mandrel (Appendix E, Item 47)",
+      "Delivery valve extractor (Appendix E, Item 48)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Material/Parts",
+     "items": [
+      "Overhaul kit (Appendix D, Item 27)",
+      "Seven lockwashers (Appendix D, Item 25)",
+      "Two locknuts (Appendix D, Item 24)",
+      "Adjusting plug (Appendix D, Item 35)",
+      "Valve stop (Appendix D, Item 53)",
+      "Cap (Appendix D, Item 4)",
+      "Calibrating fluid (Appendix B, Item 4)",
+      "Seal lubricant (Appendix, B Item 12)",
+      "Sealing compound (Appendix B, Item 18)",
+      "Lacquer thinner (Appendix B, Item 20) or Acetone (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P",
+      "TM 9-2320-280-20"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Remove fuel injector pump (para. 2-15)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "•Wear eyeshields when using compressed air.",
+      "•Do not allow solvents to get on skin or clothing.",
+      "•Compressed air for cleaning purpose will not exceed 30 psi (207 kPa)."
+     ]
+    }
+   ]
+  ]
+ },
+ "147": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Roller-to-roller setting tool (Appendix E, Item 45)",
+      "Linkage gap tool (Appendix E, Item 49)",
+      "Automatic advance indicator (Appendix E, Item 50)",
+      "Throttle lever gauge (Appendix E, Item 51)",
+      "Protractor (Appendix E, Item 52)",
+      "Air timing gauge (Appendix E, Item 53)",
+      "Holding fixture (Appendix E, Item 46)",
+      "Torx drive (Appendix E, Item 42)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Calibrating fluid (Appendix B, Item 4)",
+      "Sealing compound (Appendix B, Item 19)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Test Equipment",
+     "items": [
+      "Digital tachometer",
+      "Voltage source (variable)",
+      "Pressure gauge (0-160 psi, 1 psi increments)",
+      "Pressure gauge (0-30 psi)",
+      "Vacuum gauge (0-30 in. Hg)",
+      "Flowmeter with three-way valve",
+      "Temperature gauge (0°-250°F)",
+      "Zero-backlash coupling device",
+      "Calibrating nozzles and lines",
+      "Orifice 13211",
+      "Calibration stand"
+     ]
+    }
+   ]
+  ]
+ },
+ "152": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Roller-to-roller setting tool (Appendix E, Item 45)",
+      "Linkage gap tool (Appendix E, Item 49)",
+      "Automatic advance indicator (Appendix E, Item 50)",
+      "Throttle lever gauge (Appendix E, Item 51)",
+      "Protractor (Appendix E, Item 52)",
+      "Air timing gauge (Appendix E, Item 53)",
+      "Holding fixture (Appendix E, Item 46)",
+      "Torx drive (Appendix E, Item 42)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Calibrating fluid (Appendix B, Item 4)",
+      "Sealing compound (Appendix B, Item 19)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Test Equipment",
+     "items": [
+      "Digital tachometer",
+      "Voltage source (variable)",
+      "Pressure gauge (0-160 psi, 1 psi increments)",
+      "Pressure gauge (0-30 psi)",
+      "Vacuum gauge (0-30-in. Hg)",
+      "Flowmeter with three-way valve",
+      "Temperature gauge (0°-250¯F)",
+      "Zero-backlash coupling device",
+      "Calibrating nozzles and lines",
+      "Orifice 13211",
+      "Calibration stand"
+     ]
+    }
+   ]
+  ]
+ },
+ "157": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Roller-to-roller setting tool (Appendix E, Item 45)",
+      "Linkage gap tool (Appendix E, Item 49)",
+      "Automatic advance indicator (Appendix E, Item 50)",
+      "Throttle lever gauge (Appendix E, Item 51)",
+      "Protractor (Appendix E, Item 52)",
+      "Air timing gauge (Appendix E, Item 53)",
+      "Holding fixture (Appendix E, Item 46)",
+      "Torx drive (Appendix E, Item 42)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Calibrating fluid (Appendix B, Item 4)",
+      "Sealing compound (Appendix B, Item 19)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Test Equipment",
+     "items": [
+      "Digital tachometer",
+      "Voltage source (variable)",
+      "Pressure gauge (0-160 psi, 1 psi increments)",
+      "Pressure gauge (0-30 psi)",
+      "Vacuum gauge (0-30 in. Hg)",
+      "Flowmeter with three-way valve",
+      "Temperature gauge (0°-250°F)",
+      "Zero-backlash coupling device",
+      "Calibrating nozzles and lines",
+      "Orifice 13211",
+      "Calibration stand"
+     ]
+    }
+   ]
+  ]
+ },
+ "162": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Roller-to-roller setting tool (Appendix E, Item 45)",
+      "Linkage gap tool (Appendix E, Item 49)",
+      "Automatic advance indicator (Appendix E, Item 50)",
+      "Vacuum valve block gauge (Appendix E, Item 51)",
+      "Protractor (Appendix E, Item 52)",
+      "Air timing gauge (Appendix E, Item 53)",
+      "Holding fixture (Appendix E, Item 46)",
+      "Torx drive (Appendix E, Item 42)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Test Equipment",
+     "items": [
+      "Digital tachometer",
+      "Voltage source (variable)",
+      "Pressure gauge (0-160 psi, 1 psi increments)",
+      "Pressure gauge (0-30 psi)",
+      "Vacuum gauge (0-30 in. Hg)",
+      "Flowmeter with three-way valve",
+      "Temperature gauge (0-250°F (-17.8-121.1°C))",
+      "Zero-backlash coupling device",
+      "Calibrating nozzles and lines",
+      "Orifice 13211",
+      "Calibration stand"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Calibrating fluid (Appendix B, Item 4)",
+      "Sealing compound (Appendix B, Item 19)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ]
+  ]
+ },
+ "167": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Roller-to-roller setting tool (Appendix E, Item 45)",
+      "Linkage gap tool (Appendix E, Item 49)",
+      "Automatic advance indicator (Appendix E, Item 50)",
+      "Vacuum valve block gauge (Appendix E, Item 51)",
+      "Protractor (Appendix E, Item 52)",
+      "Air timing gauge (Appendix E, Item 53)",
+      "Holding fixture (Appendix E, Item 46)",
+      "Torx drive (Appendix E, Item 42)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Test Equipment",
+     "items": [
+      "Digital tachometer",
+      "Voltage source (variable)",
+      "Pressure gauge (0-160 psi, 1 psi increments)",
+      "Pressure gauge (0-30 psi)",
+      "Vacuum gauge (0-30 in. Hg)",
+      "Flowmeter with three-way valve",
+      "Temperature gauge (0°-250°F)",
+      "Zero-backlash coupling device",
+      "Calibrating nozzles and lines",
+      "Orifice 13211",
+      "Calibration stand"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Calibrating fluid (Appendix B, Item 4)",
+      "Sealing compound (Appendix B, Item 19)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ]
+  ]
+ },
+ "173": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Adapter Kit 74-8033 consisting of:",
+      " Adapter plate (Appendix E, Item 57)",
+      " Advance indicator (Appendix E, Item 58)",
+      " Alignment gauge (Appendix E, Item 59)",
+      " Barring tool (Appendix E, Item 60)",
+      " Connector (Appendix E, Item 61)",
+      " High-pressure lines (Appendix E, Item 62)",
+      " Hose assembly (Appendix E, Item 63)",
+      " Hose assembly (Appendix E, Item 64)",
+      " Male pipe fitting (Appendix E, Item 65)",
+      " Quick-connect plug (Appendix E, Item 66)",
+      " Test adapter (Appendix E, Item 67)",
+      " Test lead, black (Appendix E, Item 68)",
+      " Test lead, red (Appendix E, Item 69)",
+      " Throttle arm positioner assembly (Appendix E, Item 70)",
+      " Tubing (Appendix E, Item 71)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Test Equipment",
+     "items": [
+      "Test stand, model A8022"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Three 5/16-18x1 hex-head capscrews (Appendix D, Item 55)",
+      "Three 3/8-16x1 hex-head capscrews (Appendix D, Item 56)",
+      "Calibration fluid (Appendix B, Item 4)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P",
+      "Instruction manual 74-9225"
+     ]
+    }
+   ]
+  ]
+ },
+ "187": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Test Equipment",
+     "items": [
+      "Multimeter (Appendix E, Item 32)"
+     ]
+    },
+    {
+     "title": "Mamual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "188": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Test Equipment",
+     "items": [
+      "Nozzle tester (Appendix E, Item 31)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ],
+   [
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "G Do not place hands or arms near nozzle during testing.",
+      "G Compressed air for cleaning purposes will not exceed 30 psi (207 kPa).",
+      "G Wear eyeshields when using compressed air."
+     ]
+    }
+   ]
+  ]
+ },
+ "190": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Pipe sealing compound (Appendix B, Item 17)",
+      "Sealing compound (Appendix B, Item 18)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Equipment Conndition",
+     "items": [
+      "Engine disassembIed into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "192": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Water crossover gasket (Appendix D, Item 19)",
+      "Pipe sealing compound (Appendix B, Item 17)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    }
+   ]
+  ]
+ },
+ "194": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Locknut (Appendix D, Item 24)",
+      "Spring (Appendix D, Item 50)",
+      "Two shaft O-rings (Appendix D, Items 32 or 33)",
+      "Friction lining (Appendix D, Item 23)",
+      "Cylinder O-ring (Appendix D, Item 30)",
+      "Dust seal (Appendix D, Item 42)",
+      "Lithium grease (Appendix B, Item 11)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine disassembled into subassemblies (para. 2-15)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "G Use eyeshields when cleaning with compressed air.",
+      "G Do not use compressed air to spin bearings."
+     ]
+    }
+   ]
+  ]
+ },
+ "199": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix E, Item 1)",
+      "Feeler gauge (Appendix E, Item 13)",
+      "Piston ring compressor (Appendix E, Item 35)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Rear main seal installer (Appendix E, Items 33 or 34)",
+      "Injector nozzle socket (Appendix E, Item 5)",
+      "Glow plug socket (Appendix E, Item 6)",
+      "Hex-head driver, 6 mm (Appendix E, Item 7)",
+      "Hex-head driver, 8 mm (Appendix E, Item 8)",
+      "Hex-head driver, 5/16-in. (Appendix E, Item 9)",
+      "Crowfoot, 16 mm (Appendix E, Item 36)",
+      "Crowfoot, 19 mm (Appendix E, Item 37)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2815-237-34P"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Turbocharger oil gasket (Appendix D, Item 19)",
+      "Intake manifold gasket kit (Appendix D, Item 8)",
+      "Two center intake manifold gaskets, turbocharged engine (Appendix D, Item 8.1)",
+      "Two O-rings (Appendix D, Item 31)",
+      "Fuel pump gasket (Appendix D, Item 13)",
+      "Adapter plate gasket (Appendix D, Item 10)",
+      "Oil pump drive gasket (Appendix D, Item 17)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Materials/Parts (Cont’d)",
+     "items": [
+      "Water pump gasket (Appendix D, Item 22)",
+      "Injection pump gasket (Appendix D, Item 15)",
+      "Two cylinder head gaskets (Appendix D, Item 11)",
+      "Two water crossover gaskets (Appendix D, Item 20)",
+      "Eight injector nozzle gaskets (Appendix D, Item 16)",
+      "Two exhaust manifold gaskets (Appendix D, Item 12)",
+      "Front cover oil seal (Appendix D, Item 43)",
+      "Rear oil pan seal (Appendix D, Item 46)",
+      "Oil filter (Appendix D, Item 6)",
+      "Eight rod bearings (Appendix D, Item 1)",
+      "Oil filter adapter bolt gasket (Appendix D, Item 7)",
+      "Three woodruff keys (Appendix D, Item 54)",
+      "Oil pan gasket set (Appendix D, Item 9)",
+      "Two rocker arm cover gaskets (Appendix D, Item 18)",
+      "Rear main oil seal (Appendix D, Items 44 or 45)",
+      "O-ring (Appendix D, Item 28)",
+      "Adhesive (Appendix B, Item 1)",
+      "Bearing clearance gauge (Appendix B, Item 9)",
+      "Sealer, anaerobic gasket (Appendix B, Item 10)",
+      "Lubricating oil OE/HDO (Appendix B, Item 13)",
+      "Silicone sealant (Appendix B, Item 16)",
+      "Pipe sealing compound (Appendix B, Item 17)",
+      "Sealing compound (Appendix B, Item 18)"
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "• Crankshaft must be supported during removal and installation.",
+      "• Do not perform this procedure near fire, flame, or sparks."
+     ]
+    }
+   ]
+  ]
+ },
+ "236": {
+  "heading": "INITIAL SETUP",
+  "columns": [
+   [
+    {
+     "title": "Test Equipment",
+     "items": [
+      "Dynamometer"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-280-34"
+     ]
+    }
+   ]
+  ]
+ }
+}

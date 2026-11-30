@@ -56,6 +56,10 @@ function sectionText(m: Manual, s: Section): string[] {
       case "p": out.push(show(b.text)); break;
       case "step": out.push(`${b.n}. ${show(b.text)}`); break;
       case "note": out.push(`${b.kind}: ${show(b.text)}`); break;
+      case "setup":
+        out.push(show(b.heading));
+        for (const g of b.columns.flat()) { if (g.title) out.push(show(g.title)); g.items.forEach((x) => out.push(`${x.startsWith("\u2003") ? "  " : ""}- ${show(x.replace(/^[•\u2003]\s*/, ""))}`)); }
+        break;
       case "rows": b.rows.forEach((r) => out.push(r.map(show).join(" | "))); break;
       case "fig": {
         const f = m.data.figures[b.id];

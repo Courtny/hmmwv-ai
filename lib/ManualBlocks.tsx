@@ -61,6 +61,22 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
                 </table>
               </div>
             );
+          case "setup":
+            return (
+              <section key={i} className="tm-setup">
+                <p className="tm-setup-head">{show(b.heading)}</p>
+                {b.columns.map((col, c) => (
+                  <div key={c}>
+                    {col.map((g, j) => (
+                      <div key={j}>
+                        {g.title && <h4>{show(g.title)}</h4>}
+                        <ul>{g.items.map((x, k) => <li key={k} className={x.startsWith("•") ? "dot" : x.startsWith("\u2003") ? "sub" : undefined}>{show(x.replace(/^•\s*/, ""))}</li>)}</ul>
+                      </div>
+                    ))}
+                  </div>
+                ))}
+              </section>
+            );
           case "fig":
             return plated && plateFor(m.id, b.id) ? null : <FigureBlock key={i} m={m} id={b.id} />;
           case "tbl":

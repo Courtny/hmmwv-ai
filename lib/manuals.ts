@@ -1,6 +1,10 @@
 import tm9281523734 from "@/data/manuals/tm-9-2815-237-34.json";
 import tm9281523734p from "@/data/manuals/tm-9-2815-237-34p.json";
 import tb9232033513p from "@/data/manuals/tb-9-2320-335-13p.json";
+import setup9281523734 from "@/data/manuals/tm-9-2815-237-34-setup.json";
+import setup9281523734p from "@/data/manuals/tm-9-2815-237-34p-setup.json";
+import setup232033513p from "@/data/manuals/tb-9-2320-335-13p-setup.json";
+import { repairSections } from "./manualRepairs";
 
 /**
  * Technical manuals. Content (sections, figures, tables) is generated into
@@ -15,7 +19,11 @@ export type Block =
   | { t: "note"; kind: string; text: string }
   | { t: "rows"; rows: string[][] }
   | { t: "fig"; id: string }
-  | { t: "tbl"; id: string; key: string | null };
+  | { t: "tbl"; id: string; key: string | null }
+  | ({ t: "setup" } & SetupBox);
+
+/** An "INITIAL SETUP" box, column by column (scripts/build_setup.py). */
+export type SetupBox = { heading: string; columns: { title: string | null; items: string[] }[][] };
 
 export type Section = {
   slug: string;
@@ -71,7 +79,7 @@ export type Manual = {
   data: Data;
 };
 
-export const manuals: Manual[] = [
+const captured: Manual[] = [
   {
     id: "tm-9-2815-237-34",
     number: "TM 9-2815-237-34",
@@ -123,6 +131,18 @@ export const manuals: Manual[] = [
     data: tb9232033513p as unknown as Data,
   },
 ];
+
+const setupBoxes: Record<string, Record<string, SetupBox>> = {
+  "tm-9-2815-237-34": setup9281523734,
+  "tm-9-2815-237-34p": setup9281523734p,
+  "tb-9-2320-335-13p": setup232033513p,
+};
+
+/** The manuals as the site shows them: captured text with its display repairs applied. */
+export const manuals: Manual[] = captured.map((m) => ({
+  ...m,
+  data: { ...m.data, sections: repairSections(m.data.sections, m.data.figures, setupBoxes[m.id] ?? {}) },
+}));
 
 export const manualById = (id: string) => manuals.find((m) => m.id === id);
 export const sectionBySlug = (m: Manual, slug: string) => m.data.sections.find((s) => s.slug === slug);
