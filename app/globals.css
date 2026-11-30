@@ -112,6 +112,8 @@ th[scope=row]{font:400 11px/1.6 var(--mono);text-transform:uppercase;color:var(-
 .callout{border-left:4px solid var(--olive);background:var(--card);padding:12px 16px;margin:0 0 12px}
 .callout strong{font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}
 .callout p{margin:4px 0 0}
+.callout ul{margin:4px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.callout li::marker{color:var(--olive)}
 .callout.caution{border-color:var(--rust)}.callout.caution strong{color:var(--rust)}
 .proc-body h2{font-size:28px;margin:24px 0 8px}
 .steps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:12px}

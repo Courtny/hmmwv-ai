@@ -46,7 +46,9 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
             return (
               <aside key={i} className={`callout ${/WARN|CAUTION/.test(b.kind) ? "caution" : ""}`}>
                 <strong>{b.kind}</strong>
-                <p>{show(b.text)}</p>
+                {b.text.startsWith("•")
+                  ? <ul>{b.text.split("•").map((x) => x.trim()).filter(Boolean).map((x, j) => <li key={j}>{show(x)}</li>)}</ul>
+                  : <p>{show(b.text)}</p>}
               </aside>
             );
           case "rows":
