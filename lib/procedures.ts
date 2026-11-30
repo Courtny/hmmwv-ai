@@ -254,7 +254,7 @@ export const stepLines = (p: Procedure) => p.steps.map((s) => `${s.n}. ${s.text}
  * become the card colour. Coordinates are rounded to 0.1 to trim size. The source in
  * assets/diagrams stays untouched.
  */
-export function diagramSvg(file: string, colors = { ink: "#1C201B", bg: "#FBF9F4" }) {
+export function diagramSvg(file: string, colors = { ink: "#222220", bg: "#FAFAF6" }) {
   const svg = readFileSync(join(process.cwd(), "assets/diagrams", file), "utf8");
   const inner = svg.slice(svg.indexOf(">", svg.indexOf("<svg")) + 1, svg.lastIndexOf("</svg>"));
   const vb = svg.match(/viewBox="([^"]+)"/)![1];
