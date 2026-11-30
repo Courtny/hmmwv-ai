@@ -3,6 +3,7 @@ import { variants, photos, tables } from "@/lib/data";
 import { procedures, procedurePath } from "@/lib/procedures";
 import { manuals, manualPath, sectionPath } from "@/lib/manuals";
 import { abs } from "@/lib/seo";
+import { glossary, entryPath } from "@/lib/glossary";
 
 export const dynamic = "force-static";
 
@@ -13,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: abs("/tables/"), priority: 0.8 },
     { url: abs("/photos/"), priority: 0.7 },
     ...variants.map((v) => ({ url: abs(`/variants/${v.slug}/`), priority: 0.8 })),
+    { url: abs("/glossary/"), priority: 0.7 },
+    ...Object.keys(glossary).map((id) => ({ url: abs(entryPath(id)), priority: 0.7 })),
     ...tables.map((t) => ({ url: abs(`/tables/${t.key}/`), priority: 0.7 })),
     { url: abs("/manuals/"), priority: 0.8 },
     ...manuals.map((m) => ({ url: abs(manualPath(m)), priority: 0.8, images: [abs(`/${m.data.cover.image}`)] })),

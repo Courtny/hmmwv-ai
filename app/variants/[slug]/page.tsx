@@ -1,8 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { variants, photosFor, dimensionsFor, seriesFor, engineFor, performanceFor, repairBrackets, tables } from "@/lib/data";
+import { variants, photoById, byDesignation, photosFor, dimensionsFor, seriesFor, engineFor, performanceFor, repairBrackets, tables } from "@/lib/data";
 import type { SpecBlock, Variant } from "@/lib/data";
 import { PhotoFigure } from "@/lib/ui";
+import { about } from "@/lib/about";
+import type { About } from "@/lib/about";
+import { termsIn } from "@/lib/glossary";
+import { Chapters, Sources, EntryDrawer } from "@/lib/Entry";
 import { pageMeta, clip, variantSummary, JsonLd, imageLd, breadcrumbLd, abs } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -46,6 +50,7 @@ export default async function VariantPage({ params }: { params: Promise<{ slug: 
   const dimMark = dims?.cells[0].match(/\*+$/)?.[0];
   const dimNotes = dimMark ? (t8.footnotes ?? []).filter((f) => f.startsWith(dimMark + " ")) : [];
   const siblings = variants.filter((x) => x.group === v.group && x.slug !== v.slug);
+  const extra = about[v.designation];
   return (
     <article className="wrap">
       <JsonLd data={[vehicleLd(v, dims, pics), breadcrumbLd([["Home", "/"], ["Variants", "/variants/"], [v.designation, `/variants/${v.slug}/`]])]} />
@@ -61,6 +66,8 @@ export default async function VariantPage({ params }: { params: Promise<{ slug: 
           <div className="card"><span className="mono">Source</span><strong>Table 1, page {v.page}</strong></div>
         </div>
       </section>
+      {extra && <AboutSection title={`About the ${v.designation}`} about={extra} />}
+      {extra?.compare && <CompareSection current={v.designation} designations={extra.compare} />}
       {dims && <section className="sec"><h2>{v.designation} dimensions and weight</h2>
         <div className="tw"><table><caption className="sr">{v.designation} dimensions and weight, Table 8</caption><tbody>{dims.columns.slice(1).map((c, i) => <tr key={c}><th scope="row">{c}</th><td>{repairBrackets(dims.cells[i + 1])}</td></tr>)}</tbody></table></div>
         {dimNotes.map((f) => <p key={f} className="mono">{f}</p>)}
@@ -69,10 +76,45 @@ export default async function VariantPage({ params }: { params: Promise<{ slug: 
         note={[series?.t3Note, "Swept volume is left out because Table 1 and Table 3 give different figures."].filter(Boolean).join(" ")} />}
       {perf && <SpecSection title={`${v.designation} automotive performance`} table="Table 9" block={perf} />}
       {!series && <section className="sec"><p className="mono">Tables 3 and 9 have no series column for {v.group} vehicles.</p></section>}
+      {extra?.field && <section className="sec"><h2>{extra.field.title}</h2><p className="lede">{extra.field.note}</p>
+        <div className="grid">{extra.field.photos.map((id) => <PhotoFigure key={id} p={photoById(id)!} thumb />)}</div></section>}
       {pics.length > 0 && <section className="sec"><h2>{v.designation} photos ({pics.length})</h2><div className="grid">{pics.map((p) => <PhotoFigure key={p.id} p={p} thumb />)}</div></section>}
-      {siblings.length > 0 && <section className="sec"><h2 className="kicker">Also in this series</h2>
+      {extra?.family && <section className="sec"><h2>{v.designation} family</h2>
+        <div className="grid">{extra.family.map((f) => <Link key={f.designation} href={`/variants/${byDesignation(f.designation).slug}/`} className="card"><strong>{f.designation}</strong><span className="mono">{f.note}</span></Link>)}</div></section>}
+      {!extra?.family && siblings.length > 0 && <section className="sec"><h2 className="kicker">Also in this series</h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>{siblings.map((s) => <Link key={s.slug} href={`/variants/${s.slug}/`} className="card" style={{ padding: "8px 14px" }}>{s.designation}</Link>)}</div></section>}
     </article>
+  );
+}
+
+function AboutSection({ title, about }: { title: string; about: About }) {
+  return (
+    <section className="sec about"><h2>{title}</h2>
+      <p className="lede">{about.intro}</p>
+      <Chapters chapters={about.chapters} />
+      <Sources sources={about.sources} />
+      {termsIn(about.chapters).map((id) => <EntryDrawer key={id} id={id} />)}
+    </section>
+  );
+}
+
+function CompareSection({ current, designations }: { current: string; designations: string[] }) {
+  const cols = designations.map((d) => {
+    const x = byDesignation(d); const dims = dimensionsFor(d);
+    const dim = (name: string) => dims?.cells[dims.columns.indexOf(name)];
+    const towed = performanceFor(x)?.sections.flatMap((s) => s.rows).find((r) => r.label === "Maximum towed load")?.value;
+    return { d, slug: x.slug, values: [x.year, x.engine, x.transmission, dim("Weight: Kerb weight"), dim("Weight: Gross vehicle weight (GVW)"), towed] };
+  });
+  const labels = ["Date", "Engine", "Transmission", "Kerb weight", "Gross vehicle weight", "Maximum towed load"];
+  const title = `${current} compared`;
+  return (
+    <section className="sec"><h2>{title}</h2>
+      <div className="tw"><table><caption className="sr">{title}: {designations.join(", ")}</caption>
+        <thead><tr><td />{cols.map((c) => <th key={c.d} scope="col">{c.d === current ? c.d : <Link href={`/variants/${c.slug}/`}>{c.d}</Link>}</th>)}</tr></thead>
+        <tbody>{labels.map((l, i) => <tr key={l}><th scope="row">{l}</th>{cols.map((c) => <td key={c.d} style={{ fontWeight: c.d === current ? 600 : 400 }}>{repairBrackets(c.values[i] ?? "n/a")}</td>)}</tr>)}</tbody>
+      </table></div>
+      <div className="mono">Tables 1, 8 and 9.</div>
+    </section>
   );
 }
 
