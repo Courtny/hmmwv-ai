@@ -21,6 +21,10 @@ Thanks for helping. Corrections from people who know these trucks and manuals ar
 
 Keep each pull request to one topic. For a large change, open an issue first.
 
+## Licensing your contribution
+
+By submitting a contribution, you agree that code and documentation are licensed under the [MIT License](LICENSE) and original background writing under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), as set out in [LICENSES.md](LICENSES.md). Submit only work that is yours to license that way.
+
 ## Content rules
 
 These keep the site faithful to its sources.

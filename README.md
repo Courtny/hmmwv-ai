@@ -56,7 +56,13 @@ Fixes to text, tables, captions and diagram callouts are the most useful help, a
 
 ## Content and rights
 
-The repository does not currently include a software or content license.
+| What | Terms |
+| --- | --- |
+| Code and documentation | [MIT](LICENSE), copyright (c) 2026 Courtny Cotten |
+| Original writing: glossary entries and variant background | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Photographs, manuals and material taken from them, fonts | Not covered by those licenses |
+
+[LICENSES.md](LICENSES.md) says which files fall where.
 
 - Photographs and captions belong to their rights holders, including AM General, the US Department of Defense and individual photographers. Keep each credit visible, and do not reuse the images elsewhere without permission.
 - The technical manuals carry the distribution statement "Approved for public release; distribution is unlimited."
