@@ -47,6 +47,12 @@
   ],
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "hmmwv-ai.vercel.app" }],
+      "destination": "https://hmmwv.ai/:path*",
+      "permanent": true
+    },
+    {
       "source": "/procedures",
       "destination": "/manuals/",
       "permanent": true

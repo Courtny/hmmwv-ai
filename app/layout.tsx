@@ -31,7 +31,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${sans.variable} ${mono.variable}`}>
       <body>
-        <JsonLd data={{ "@type": "WebSite", "@id": abs("/#website"), url: abs("/"), name: SITE_NAME, description: DESCRIPTION, inLanguage: "en" }} />
+        <JsonLd data={{ "@type": "WebSite", "@id": abs("/#website"), url: abs("/"), name: SITE_NAME, alternateName: ["Humvee Reference", "HMMWV.ai"], description: DESCRIPTION, inLanguage: "en" }} />
         <a href="#main" className="skip">Skip to content</a>
         <div className="frame">
           <header className="top"><div className="bar">
