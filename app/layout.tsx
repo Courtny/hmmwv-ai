@@ -4,6 +4,8 @@ import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Geist_Mono, Inter_Tight } from "next/font/google";
 import { SITE_URL, SITE_NAME, JsonLd, abs } from "@/lib/seo";
+import { FooterWord } from "@/lib/FooterWord";
+import { photoById } from "@/lib/data";
 
 const sans = Inter_Tight({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--f-sans", display: "swap" });
 const mono = Geist_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--f-mono", display: "swap" });
@@ -21,6 +23,9 @@ export const metadata: Metadata = {
 };
 export const viewport: Viewport = { themeColor: "#F4F4EE" };
 
+/** The photograph that washes into the footer wordmark. */
+const wash = photoById("p009-img01")!;
+
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${sans.variable} ${mono.variable}`}>
@@ -34,9 +39,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </div></header>
           <main id="main">{children}</main>
           <footer className="foot">
-            <div className="word" aria-hidden="true">
-              <svg viewBox="0 0 1000 230"><text x="500" y="206" textAnchor="middle" textLength="970" lengthAdjust="spacingAndGlyphs">HMMWV</text></svg>
-            </div>
+            <FooterWord src={`/${wash.image}`} alt={wash.alt} credit={`Photo: ${wash.credit} · page ${wash.page} · ${wash.id}`} />
             <div className="legal"><span>This site compiled and maintained by Courtny Heavy Industries with credits printed under every image.</span><span>hmmwv.ai</span></div>
           </footer>
         </div>
