@@ -14,7 +14,8 @@ export type Plate = Diagram & {
 type Generated = { manual: string; plates: Plate[] };
 const all: Generated[] = [tm9281523734p as unknown as Generated];
 
-/** The traced plate for a figure, if it has one. */
-export const plateFor = (figure: string) => all.flatMap((g) => g.plates).find((p) => p.figure === figure);
+/** The traced plate for a manual's figure, if it has one. Figure ids repeat across manuals. */
+export const plateFor = (manualId: string, figure: string) =>
+  all.find((g) => g.manual === manualId)?.plates.find((p) => p.figure === figure);
 /** Every plate SVG, once (served by app/diagrams/[file]/route.ts). */
 export const plateFiles = () => all.flatMap((g) => g.plates.map((p) => p.file));

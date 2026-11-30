@@ -235,8 +235,9 @@ export const procedurePath = (p: Procedure) => `/manuals/${p.manualId}/procedure
 const byPara = (a: Procedure, b: Procedure) =>
   a.para.localeCompare(b.para, undefined, { numeric: true }) || a.section.localeCompare(b.section);
 export const proceduresFor = (manualId: string) => procedures.filter((p) => p.manualId === manualId).sort(byPara);
-/** Procedures with a diagram traced from this figure. */
-export const proceduresForFigure = (figure: string) => procedures.filter((p) => p.diagrams.some((d) => d.figure === figure));
+/** Procedures with a diagram traced from this figure. Figure ids repeat across manuals. */
+export const proceduresForFigure = (manualId: string, figure: string) =>
+  procedures.filter((p) => p.manualId === manualId && p.diagrams.some((d) => d.figure === figure));
 
 /** Public URL of a recoloured diagram (served by app/diagrams/[file]/route.ts). */
 export const diagramUrl = (d: Diagram) => `/diagrams/${d.file}`;

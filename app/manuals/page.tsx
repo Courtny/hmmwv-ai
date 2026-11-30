@@ -29,7 +29,7 @@ export default function Manuals() {
           {manuals.map((m) => {
             const procs = proceduresFor(m.id);
             const parts = m.data.layout === "parts";
-            const plates = Object.keys(m.data.figures).filter((id) => plateFor(id)).length;
+            const plates = Object.keys(m.data.figures).filter((id) => plateFor(m.id, id)).length;
             const units = m.data.sections.filter((s) => s.kind === (parts ? "wp" : "para")).length;
             return (
               <article key={m.id} className="card tm-card">
