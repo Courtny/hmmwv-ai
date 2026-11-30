@@ -1,0 +1,143 @@
+{
+ "id": "p131-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 131,
+ "printed_page": "3-49",
+ "kind": "exploded view",
+ "caption": "3-80.3. GEARED FAN DRIVESHAFT MAINTENANCE (SERIAL NUMBERS 300000 AND ABOVE)",
+ "alt": "Geared fan driveshaft, coupler plate, capscrews and grease fittings above the geared fan drive and crankshaft pulley.",
+ "size_px": [
+  2123,
+  2142
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Capscrew"
+  },
+  {
+   "n": "2",
+   "label": "Grease fitting"
+  },
+  {
+   "n": "3",
+   "label": "Coupler plate"
+  },
+  {
+   "n": "4",
+   "label": "Capscrew"
+  },
+  {
+   "n": "5",
+   "label": "Lower crankshaft pulley assembly"
+  },
+  {
+   "n": "6",
+   "label": "Geared fan drive"
+  },
+  {
+   "n": "7",
+   "label": "Capscrew"
+  },
+  {
+   "n": "8",
+   "label": "Geared fan driveshaft"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 408.5,
+   "y": 86.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 621.0,
+   "y": 270.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1040.0,
+   "y": 49.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 956.5,
+   "y": 708.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1392.5,
+   "y": 672.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 719.5,
+   "y": 1936.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 648.5,
+   "y": 866.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 553.5,
+   "y": 728.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p131-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1062.0,
+  1071.0
+ ],
+ "scale": 0.5002355157795573,
+ "svg_problems": [],
+ "svg_kb": 733,
+ "svg_snapped": 2
+}
+

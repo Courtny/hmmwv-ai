@@ -1,0 +1,185 @@
+{
+ "id": "p102-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 102,
+ "printed_page": "3-20",
+ "kind": "assembly view",
+ "caption": "3-62.1. RADIATOR AND FAN SHROUD ASSEMBLY MAINTENANCE",
+ "alt": "Left radiator stud, support bracket, bracket, airlift bracket and mounting hardware.",
+ "size_px": [
+  1734,
+  1671
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Nut"
+  },
+  {
+   "n": "2",
+   "label": "Washer"
+  },
+  {
+   "n": "3",
+   "label": "Bracket"
+  },
+  {
+   "n": "4",
+   "label": "Left support bracket"
+  },
+  {
+   "n": "5",
+   "label": "Left radiator stud"
+  },
+  {
+   "n": "6",
+   "label": "Locknut"
+  },
+  {
+   "n": "7",
+   "label": "Washer"
+  },
+  {
+   "n": "8",
+   "label": "Washer"
+  },
+  {
+   "n": "9",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "10",
+   "label": "Capscrew"
+  },
+  {
+   "n": "11",
+   "label": "Left airlift bracket"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 337.5,
+   "y": 70.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 541.5,
+   "y": 52.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 674.5,
+   "y": 46.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1066.5,
+   "y": 398.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1185.5,
+   "y": 392.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1235.0,
+   "y": 1192.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1148.0,
+   "y": 1204.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 892.0,
+   "y": 1415.0,
+   "r": 35.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 779.5,
+   "y": 1439.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 570.5,
+   "y": 1487.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 520.0,
+   "y": 683.5,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p102-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  867.0,
+  836.0
+ ],
+ "scale": 0.5,
+ "svg_problems": [],
+ "svg_kb": 286,
+ "svg_snapped": 2
+}
+

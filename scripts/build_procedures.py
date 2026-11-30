@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from tmdiagrams.capture import slugify  # noqa: E402
+from tmdiagrams.capture import manual_number, slugify  # noqa: E402
 from tmdiagrams.callouts import natural  # noqa: E402
 
 REF = re.compile(r"\((\d{1,2}(?:\.\d)?|[A-Z])\)")
@@ -29,7 +29,7 @@ CONT = re.compile(r"\s*\(Cont.?d\)$", re.I)
 # Capture artifacts after a heading: a note label or the setup table that follows it.
 TAIL = re.compile(r"\s+(NOT ?E|NOTE|CAUTION|WARNING|INITIAL SETUP)\b.*$")
 # Subsections that already have a hand-written procedure in lib/procedures.ts.
-HAND_WRITTEN = {("2-39", "d. Assembly"), ("2-40", "a. Disassembly"), ("2-40", "d. Assembly")}
+HAND_WRITTEN = {("tm-9-2815-237-34", p, s) for p, s in (("2-39", "d. Assembly"), ("2-40", "a. Disassembly"), ("2-40", "d. Assembly"))}
 
 
 def words(s: str) -> set[str]:
@@ -110,15 +110,14 @@ def short_slug(title: str, name: str, limit: int = 60, para: str = "") -> str:
 def build(tm: str) -> dict:
     manual = json.loads((ROOT / "data" / "manuals" / f"{tm}.json").read_text())
     reviewed = {p.stem: json.loads(p.read_text()) for p in (ROOT / "diagrams" / tm).glob("*.json")}
-    number = tm.upper().replace("TM-", "TM ", 1)
-    credit = f"US Army technical manual {number}"
+    credit = f"US Army technical manual {manual_number(tm)}"
     out, seen = [], set()
     for sec in manual["sections"]:
         if sec["kind"] != "para":
             continue
         subs = subsections(sec)
         for si, sub in enumerate(subs):
-            if not sub["steps"] or (sec["id"], sub["name"]) in HAND_WRITTEN:
+            if not sub["steps"] or (tm, sec["id"], sub["name"]) in HAND_WRITTEN:
                 continue
             # Figures often land under the next heading (or the one before), so look there too.
             pool = [(f, k == si) for k in (si - 1, si, si + 1) if 0 <= k < len(subs) for f in subs[k]["figs"]]

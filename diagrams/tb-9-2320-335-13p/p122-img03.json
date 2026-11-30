@@ -1,0 +1,28 @@
+{
+ "id": "p122-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 122,
+ "printed_page": "3-40",
+ "kind": "diagram/chart",
+ "caption": "Sealant diagram",
+ "alt": "Outline of the adapter plate showing where to apply anaerobic gasket sealer.",
+ "size_px": [
+  576,
+  1292
+ ],
+ "key": [],
+ "expected": [],
+ "rings": [],
+ "missing": [],
+ "svg": "clean/p122-img03.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  576.0,
+  1292.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 45,
+ "svg_snapped": 2
+}
+

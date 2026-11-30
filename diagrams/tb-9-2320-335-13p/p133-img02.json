@@ -1,0 +1,28 @@
+{
+ "id": "p133-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 133,
+ "printed_page": "3-51",
+ "kind": "diagram/chart",
+ "caption": "3-81.2. SERPENTINE DRIVEBELT MAINTENANCE (SERIAL NUMBERS 300000 AND ABOVE) (Cont'd)",
+ "alt": "Circular diagram of the serpentine drivebelt path with arrows to each pulley and the tensioner.",
+ "size_px": [
+  1084,
+  755
+ ],
+ "key": [],
+ "expected": [],
+ "rings": [],
+ "missing": [],
+ "svg": "clean/p133-img02.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1084.0,
+  755.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 53,
+ "svg_snapped": 2
+}
+

@@ -22,6 +22,15 @@ class Figure:
     notes: list[str] = field(default_factory=list)
 
 
+def manual_number(tm: str) -> str:
+    """The number as printed: "tm-9-2815-237-34" -> "TM 9-2815-237-34", "tb-...-13p" -> "TB ...-13&P"."""
+    kind, _, rest = tm.partition("-")
+    rest = rest.upper()
+    if kind == "tb" and rest.endswith("-13P"):
+        rest = rest[:-1] + "&P"
+    return f"{kind.upper()} {rest}"
+
+
 class Capture:
     def __init__(self, root: str | Path):
         root = Path(root).expanduser().resolve()

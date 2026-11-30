@@ -1,0 +1,260 @@
+{
+ "id": "p123-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 123,
+ "printed_page": "3-41",
+ "kind": "exploded view",
+ "caption": "3-78. WATER PUMP AND ADAPTER PLATE MAINTENANCE (Cont'd)",
+ "alt": "Exploded view of the water pump and adapter plate with studs and capscrews at the timing gear cover, with an inset of the water crossover bypass nipple.",
+ "size_px": [
+  2131,
+  1627
+ ],
+ "key": [
+  {
+   "n": "5",
+   "label": "Water pump"
+  },
+  {
+   "n": "7",
+   "label": "Adapter plate"
+  },
+  {
+   "n": "9",
+   "label": "Studs"
+  },
+  {
+   "n": "10",
+   "label": "Timing gear cover"
+  },
+  {
+   "n": "11",
+   "label": "Water crossover"
+  },
+  {
+   "n": "12",
+   "label": "Bypass nipple"
+  },
+  {
+   "n": "13",
+   "label": "Stud with thick hex"
+  },
+  {
+   "n": "14",
+   "label": "Stud"
+  },
+  {
+   "n": "15",
+   "label": "Capscrews"
+  },
+  {
+   "n": "16",
+   "label": "Capscrew"
+  },
+  {
+   "n": "17",
+   "label": "Capscrews"
+  },
+  {
+   "n": "18",
+   "label": "Washers"
+  },
+  {
+   "n": "19",
+   "label": "Long studs"
+  }
+ ],
+ "expected": [
+  "5",
+  "7",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 961.0,
+   "y": 1029.0,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1143.5,
+   "y": 1045.5,
+   "r": 36.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 643.0,
+   "y": 139.0,
+   "r": 36.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "readings 9×4, G×1"
+   ]
+  },
+  {
+   "x": 1025.0,
+   "y": 159.0,
+   "r": 36.0,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1784.5,
+   "y": 127.0,
+   "r": 35.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1950.0,
+   "y": 515.0,
+   "r": 36.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 847.5,
+   "y": 1084.0,
+   "r": 35.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 753.0,
+   "y": 1161.5,
+   "r": 35.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 115.0,
+   "y": 773.5,
+   "r": 35.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 253.0,
+   "y": 1142.5,
+   "r": 35.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 87.5,
+   "y": 922.0,
+   "r": 35.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 326.5,
+   "y": 178.0,
+   "r": 35.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 231.5,
+   "y": 672.5,
+   "r": 35.5,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 604.0,
+   "y": 300.0,
+   "r": 36.5,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 571.5,
+   "y": 440.5,
+   "r": 35.5,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 508.0,
+   "y": 510.5,
+   "r": 35.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 306.0,
+   "y": 661.5,
+   "r": 35.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 397.0,
+   "y": 537.5,
+   "r": 34.8,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p123-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1066.0,
+  814.0
+ ],
+ "scale": 0.5002346316283435,
+ "svg_problems": [],
+ "svg_kb": 335,
+ "svg_snapped": 2
+}
+

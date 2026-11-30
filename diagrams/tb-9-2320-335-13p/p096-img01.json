@@ -1,0 +1,171 @@
+{
+ "id": "p096-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 96,
+ "printed_page": "3-14",
+ "kind": "assembly view",
+ "caption": "3-25. FUEL TANK AND SHIELD MAINTENANCE (Cont’d)",
+ "alt": "Side view of the jumper harness routed along the fuel tank and body wiring harness, with clamp and vent line hardware.",
+ "size_px": [
+  1073,
+  484
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Locknut"
+  },
+  {
+   "n": "2",
+   "label": "Washer"
+  },
+  {
+   "n": "3",
+   "label": "Clamp"
+  },
+  {
+   "n": "4",
+   "label": "Vent line"
+  },
+  {
+   "n": "5",
+   "label": "Fuel tank"
+  },
+  {
+   "n": "6",
+   "label": "Jumper harness"
+  },
+  {
+   "n": "7",
+   "label": "Clamp"
+  },
+  {
+   "n": "8",
+   "label": "Jumper harness lead 58J"
+  },
+  {
+   "n": "9",
+   "label": "Body wiring harness"
+  },
+  {
+   "n": "10",
+   "label": "Jumper harness lead 28B"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 48.0,
+   "y": 64.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 244.0,
+   "y": 49.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 324.0,
+   "y": 55.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 425.5,
+   "y": 54.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 578.0,
+   "y": 52.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 688.0,
+   "y": 71.0,
+   "r": 35.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 786.5,
+   "y": 75.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 896.0,
+   "y": 92.5,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1024.5,
+   "y": 150.0,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 659.0,
+   "y": 354.0,
+   "r": 35.0,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p096-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1073.0,
+  484.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 164,
+ "svg_snapped": 2
+}
+

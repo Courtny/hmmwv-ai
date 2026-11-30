@@ -1,0 +1,235 @@
+{
+ "id": "p097-img04",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 97,
+ "printed_page": "3-15",
+ "kind": "assembly view",
+ "caption": "3-25. FUEL TANK AND SHIELD MAINTENANCE (Cont’d)",
+ "alt": "Filler spout, vent line, hose and clamp hardware for the original vent line routing.",
+ "size_px": [
+  1005,
+  1130
+ ],
+ "key": [
+  {
+   "n": "34",
+   "label": "Body"
+  },
+  {
+   "n": "35",
+   "label": "Clamp"
+  },
+  {
+   "n": "36",
+   "label": "Washer"
+  },
+  {
+   "n": "37",
+   "label": "Locknut"
+  },
+  {
+   "n": "38",
+   "label": "Vent line"
+  },
+  {
+   "n": "39",
+   "label": "Filler spout"
+  },
+  {
+   "n": "40",
+   "label": "Locknut"
+  },
+  {
+   "n": "41",
+   "label": "Washer"
+  },
+  {
+   "n": "42",
+   "label": "Clamp"
+  },
+  {
+   "n": "43",
+   "label": "Washer"
+  },
+  {
+   "n": "44",
+   "label": "Capscrew"
+  },
+  {
+   "n": "45",
+   "label": "Clamp"
+  },
+  {
+   "n": "46",
+   "label": "Hose"
+  },
+  {
+   "n": "47",
+   "label": "Capscrew"
+  }
+ ],
+ "expected": [
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47"
+ ],
+ "rings": [
+  {
+   "x": 436.5,
+   "y": 327.5,
+   "r": 35.5,
+   "text": "34",
+   "n": "34",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 195.5,
+   "y": 884.5,
+   "r": 35.5,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 246.5,
+   "y": 522.5,
+   "r": 35.5,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 268.5,
+   "y": 928.0,
+   "r": 35.2,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 425.0,
+   "y": 517.0,
+   "r": 35.0,
+   "text": "37",
+   "n": "37",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 573.5,
+   "y": 389.0,
+   "r": 35.2,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 790.5,
+   "y": 570.0,
+   "r": 35.2,
+   "text": "39",
+   "n": "39",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 783.5,
+   "y": 643.0,
+   "r": 35.2,
+   "text": "40",
+   "n": "40",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 877.0,
+   "y": 743.0,
+   "r": 35.0,
+   "text": "41",
+   "n": "41",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 803.5,
+   "y": 843.5,
+   "r": 35.5,
+   "text": "42",
+   "n": "42",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 664.5,
+   "y": 1031.5,
+   "r": 35.5,
+   "text": "44",
+   "n": "44",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 403.5,
+   "y": 958.5,
+   "r": 35.5,
+   "text": "46",
+   "n": "46",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 292.5,
+   "y": 1004.0,
+   "r": 35.2,
+   "text": "47",
+   "n": "47",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 744,
+   "y": 885,
+   "r": 35.2,
+   "text": "34",
+   "n": "43",
+   "confidence": 1,
+   "notes": []
+  },
+  {
+   "x": 526,
+   "y": 1034,
+   "r": 35.2,
+   "text": "34",
+   "n": "45",
+   "confidence": 1,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p097-img04.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1005.0,
+  1130.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 218,
+ "svg_snapped": 2
+}

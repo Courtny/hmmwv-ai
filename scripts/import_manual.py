@@ -202,6 +202,10 @@ class Builder:
             i += 1
             if not line or line.startswith("<a id=") or line.startswith("<!--"):
                 continue
+            # Text layer slips: a paragraph heading split into cells ("3-81.2. | SERPENTINE ...") and
+            # a stray bracket before a step number ("( 14. Remove ...").
+            line = re.sub(r"^(\d+-\d+(?:\.\d+)?\.) \| (?=[A-Z]{3})", r"## \1 ", line)
+            line = re.sub(r"^\(\s+(?=\d+\. [A-Z])", "", line)
             if line.startswith("# Section") and re.search(r"(,| AND)$", line, re.I):
                 # A section heading that wraps: the rest is the next upper-case line.
                 j = i

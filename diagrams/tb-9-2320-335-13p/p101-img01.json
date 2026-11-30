@@ -1,0 +1,143 @@
+{
+ "id": "p101-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 101,
+ "printed_page": "3-19",
+ "kind": "assembly view",
+ "caption": "3-62.1. RADIATOR AND FAN SHROUD ASSEMBLY MAINTENANCE",
+ "alt": "Radiator with inlet and lower hoses, clamps and surge tank vent hose and adapter.",
+ "size_px": [
+  1051,
+  1142
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Inlet hose"
+  },
+  {
+   "n": "2",
+   "label": "Hose clamp"
+  },
+  {
+   "n": "3",
+   "label": "Radiator"
+  },
+  {
+   "n": "4",
+   "label": "Hose clamp"
+  },
+  {
+   "n": "5",
+   "label": "Lower radiator hose"
+  },
+  {
+   "n": "6",
+   "label": "Adapter"
+  },
+  {
+   "n": "7",
+   "label": "Hose clamp"
+  },
+  {
+   "n": "8",
+   "label": "Surge tank-to-radiator vent hose"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 160.5,
+   "y": 122.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 393.5,
+   "y": 84.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 541.0,
+   "y": 61.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 939.5,
+   "y": 974.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 792.5,
+   "y": 1060.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 241.0,
+   "y": 514.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 150.5,
+   "y": 555.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 77.0,
+   "y": 494.5,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p101-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1051.0,
+  1142.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 322,
+ "svg_snapped": 1
+}
+

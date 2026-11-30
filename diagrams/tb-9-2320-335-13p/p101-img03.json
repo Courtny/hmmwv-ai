@@ -1,0 +1,124 @@
+{
+ "id": "p101-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 101,
+ "printed_page": "3-19",
+ "kind": "assembly view",
+ "caption": "3-62.1. RADIATOR AND FAN SHROUD ASSEMBLY MAINTENANCE",
+ "alt": "Crossbrace with capscrews and lockwashers, outboard nut and locknut, and the two airlift brackets above the radiator.",
+ "size_px": [
+  1497,
+  1246
+ ],
+ "key": [
+  {
+   "n": "14",
+   "label": "Crossbrace"
+  },
+  {
+   "n": "15",
+   "label": "Capscrew"
+  },
+  {
+   "n": "16",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "17",
+   "label": "Airlift bracket"
+  },
+  {
+   "n": "18",
+   "label": "Outboard nut"
+  },
+  {
+   "n": "19",
+   "label": "Locknut"
+  }
+ ],
+ "expected": [
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 352.5,
+   "y": 262.0,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 542.5,
+   "y": 100.5,
+   "r": 35.5,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 649.0,
+   "y": 49.0,
+   "r": 35.0,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1395.0,
+   "y": 238.0,
+   "r": 35.0,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 402.5,
+   "y": 792.5,
+   "r": 35.5,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 966.5,
+   "y": 265.0,
+   "r": 35.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 887.0,
+   "y": 284.5,
+   "r": 35.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p101-img03.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  749.0,
+  623.0
+ ],
+ "scale": 0.5003340013360054,
+ "svg_problems": [],
+ "svg_kb": 119,
+ "svg_snapped": 2
+}
+

@@ -1,0 +1,157 @@
+{
+ "id": "p127-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 127,
+ "printed_page": "3-45",
+ "kind": "assembly view",
+ "caption": "3-80.1. FAN BLADE AND FAN CLUTCH MAINTENANCE",
+ "alt": "Fan blade seen from the hub side with an arrow pointing to the ring of balance holes.",
+ "size_px": [
+  2128,
+  2513
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Fan clutch"
+  },
+  {
+   "n": "2",
+   "label": "Capscrew"
+  },
+  {
+   "n": "3",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "4",
+   "label": "Washer"
+  },
+  {
+   "n": "5",
+   "label": "Fan blade"
+  },
+  {
+   "n": "6",
+   "label": "Geared fan drive hub"
+  },
+  {
+   "n": "7",
+   "label": "Capscrew"
+  },
+  {
+   "n": "8",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "9",
+   "label": "Washer"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 463.0,
+   "y": 65.0,
+   "r": 35.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 941.5,
+   "y": 129.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1036.0,
+   "y": 319.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1020.5,
+   "y": 423.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 889.5,
+   "y": 525.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 643.5,
+   "y": 1825.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 83.0,
+   "y": 977.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 103.5,
+   "y": 883.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 152.0,
+   "y": 807.0,
+   "r": 35.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p127-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1064.0,
+  1257.0
+ ],
+ "scale": 0.5,
+ "svg_problems": [],
+ "svg_kb": 271,
+ "svg_snapped": 2
+}
+

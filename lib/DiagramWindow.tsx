@@ -13,7 +13,7 @@ export function DiagramWindow({ proc, srcs, path }: { proc: Procedure; srcs: str
   const [view, setView] = useState(0);
   const [active, setActive] = useState<string | null>(null);
   const [pinned, setPinned] = useState<string | null>(null);
-  useDiagramSync(proc.slug, { view, pinned, active }, (s) => { setView(s.view); setPinned(s.pinned); setActive(s.active); });
+  useDiagramSync(`${proc.manualId}/${proc.slug}`, { view, pinned, active }, (s) => { setView(s.view); setPinned(s.pinned); setActive(s.active); });
 
   const current = active ?? pinned;
   const diagram = proc.diagrams[view];

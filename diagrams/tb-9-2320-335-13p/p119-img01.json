@@ -1,0 +1,229 @@
+{
+ "id": "p119-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 119,
+ "printed_page": "3-37",
+ "kind": "exploded view",
+ "caption": "3-76.1. THERMOSTAT REPLACEMENT (SERIAL NUMBERS 300000 AND ABOVE) (Cont’d)",
+ "alt": "Thermostat, gasket, housing, stud, bracket and wiring harness clamp at the water crossover.",
+ "size_px": [
+  2117,
+  2065
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Clamp"
+  },
+  {
+   "n": "2",
+   "label": "Capscrew"
+  },
+  {
+   "n": "3",
+   "label": "Washer"
+  },
+  {
+   "n": "4",
+   "label": "Wiring harness"
+  },
+  {
+   "n": "5",
+   "label": "Bracket"
+  },
+  {
+   "n": "6",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "7",
+   "label": "Nut"
+  },
+  {
+   "n": "8",
+   "label": "Stud"
+  },
+  {
+   "n": "9",
+   "label": "Capscrew"
+  },
+  {
+   "n": "10",
+   "label": "Thermostat housing"
+  },
+  {
+   "n": "11",
+   "label": "Gasket"
+  },
+  {
+   "n": "12",
+   "label": "Thermostat"
+  },
+  {
+   "n": "13",
+   "label": "Valve sensor"
+  },
+  {
+   "n": "14",
+   "label": "Water crossover"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 962.5,
+   "y": 171.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1229.0,
+   "y": 49.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1294.5,
+   "y": 173.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1515.5,
+   "y": 250.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1919.5,
+   "y": 744.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1983.5,
+   "y": 876.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 2068.5,
+   "y": 932.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1809.5,
+   "y": 1175.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1623.5,
+   "y": 1467.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1370.0,
+   "y": 1567.0,
+   "r": 35.0,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1208.5,
+   "y": 1531.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 11×5, 17×1"
+   ]
+  },
+  {
+   "x": 1068.5,
+   "y": 1541.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 821.0,
+   "y": 1485.0,
+   "r": 35.0,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 639.5,
+   "y": 1491.0,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p119-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1059.0,
+  1033.0
+ ],
+ "scale": 0.500236183278224,
+ "svg_problems": [],
+ "svg_kb": 298,
+ "svg_snapped": 2
+}
+

@@ -10,8 +10,7 @@ export function generateStaticParams() { return procedures.map((p) => ({ manual:
 
 const lookup = async (params: Promise<{ manual: string; slug: string }>) => {
   const { manual, slug } = await params;
-  const p = procedureBySlug(slug);
-  return p && p.manualId === manual ? p : undefined;
+  return procedureBySlug(manual, slug);
 };
 const what = (section: string) => section.replace(/^\w\. /, "").toLowerCase();
 /** Title without bracketed model lists, for the page title and description. */

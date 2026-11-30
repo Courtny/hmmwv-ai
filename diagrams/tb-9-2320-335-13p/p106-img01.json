@@ -1,0 +1,229 @@
+{
+ "id": "p106-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 106,
+ "printed_page": "3-24",
+ "kind": "symbol/icon",
+ "caption": "3-62.1. RADIATOR AND FAN SHROUD ASSEMBLY MAINTENANCE",
+ "alt": "Black arrow pointing right marking the front of the vehicle.",
+ "size_px": [
+  1351,
+  1334
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Upper fan shroud"
+  },
+  {
+   "n": "2",
+   "label": "Washer"
+  },
+  {
+   "n": "3",
+   "label": "Locknut"
+  },
+  {
+   "n": "4",
+   "label": "Radiator"
+  },
+  {
+   "n": "5",
+   "label": "Locknut"
+  },
+  {
+   "n": "6",
+   "label": "Washer"
+  },
+  {
+   "n": "7",
+   "label": "Lower fan shroud"
+  },
+  {
+   "n": "8",
+   "label": "Washer"
+  },
+  {
+   "n": "9",
+   "label": "Capscrew"
+  },
+  {
+   "n": "10",
+   "label": "Rubber shield"
+  },
+  {
+   "n": "11",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "12",
+   "label": "Capscrew"
+  },
+  {
+   "n": "13",
+   "label": "Capscrew"
+  },
+  {
+   "n": "14",
+   "label": "Washer"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 204.5,
+   "y": 64.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 669.0,
+   "y": 365.5,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 748.0,
+   "y": 337.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 936.5,
+   "y": 242.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1296.0,
+   "y": 1037.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1095.0,
+   "y": 1248.0,
+   "r": 35.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 899.0,
+   "y": 1266.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 608.5,
+   "y": 572.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 539.5,
+   "y": 490.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 372.0,
+   "y": 710.5,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 248.0,
+   "y": 603.0,
+   "r": 35.0,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 140.0,
+   "y": 636.5,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "readings 12×4, 212×1"
+   ]
+  },
+  {
+   "x": 78.5,
+   "y": 357.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 58.5,
+   "y": 193.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p106-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  676.0,
+  667.0
+ ],
+ "scale": 0.5003700962250185,
+ "svg_problems": [],
+ "svg_kb": 296,
+ "svg_snapped": 2
+}
+

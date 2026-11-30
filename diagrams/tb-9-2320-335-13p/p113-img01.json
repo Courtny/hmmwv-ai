@@ -1,0 +1,206 @@
+{
+ "id": "p113-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 113,
+ "printed_page": "3-31",
+ "kind": "assembly view",
+ "caption": "3-64.1. RADIATOR SUPPORTS REPLACEMENT (SERIAL NUMBERS 300000 AND ABOVE) (Cont’d)",
+ "alt": "Left radiator support, support bracket, airlift bracket and mounting hardware.",
+ "size_px": [
+  2084,
+  1937
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Nut"
+  },
+  {
+   "n": "2",
+   "label": "Washer"
+  },
+  {
+   "n": "3",
+   "label": "Bracket"
+  },
+  {
+   "n": "4",
+   "label": "Support bracket"
+  },
+  {
+   "n": "5",
+   "label": "Radiator support"
+  },
+  {
+   "n": "6",
+   "label": "Locknut"
+  },
+  {
+   "n": "7",
+   "label": "Washer"
+  },
+  {
+   "n": "8",
+   "label": "Washer"
+  },
+  {
+   "n": "9",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "10",
+   "label": "Capscrew"
+  },
+  {
+   "n": "11",
+   "label": "Airlift bracket"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 214.5,
+   "y": 61.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 448.5,
+   "y": 48.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 754.0,
+   "y": 64.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1178.5,
+   "y": 502.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1328.5,
+   "y": 457.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1415.5,
+   "y": 1232.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1213.0,
+   "y": 1472.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 830.5,
+   "y": 1827.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 732.5,
+   "y": 1849.0,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 405.0,
+   "y": 1876.5,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 537.0,
+   "y": 584.5,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1901.5,
+   "y": 1638.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "OCR read '12', not in the key"
+   ]
+  },
+  {
+   "x": 1982.5,
+   "y": 1699.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "OCR read '13', not in the key"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p113-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1042.0,
+  969.0
+ ],
+ "scale": 0.5,
+ "svg_problems": [],
+ "svg_kb": 274,
+ "svg_snapped": 2
+}
