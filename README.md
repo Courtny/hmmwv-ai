@@ -14,7 +14,7 @@ Project rules are in CLAUDE.md. Next steps: the TODO list below.
 
 ## TODO
 
-- TB 9-2320-335-13&P: 178 figures are flagged in the capture's review.md (~/Documents/hmmwv-captures/tb-9-2320-335-13p/out/review.md), mostly callout circles clipped at a crop edge and a few whole-page rasters (pages 37, 39, 77). Fix with resize actions in adj/figure_actions.json and rebuild. Its 46 Appendix E plates are not traced yet (no interactive plates, no procedures).
+- TB 9-2320-335-13&P: 43 figures are still flagged in the capture's review.md (~/Documents/hmmwv-captures/tb-9-2320-335-13p/out/review.md): unnamed or low-confidence callouts, and a few crops with a stray rule or a corner of the next panel (p026-img03, p033-img01, p113-img01, p329-img02). Its 46 Appendix E plates are not traced yet (no interactive plates, no procedures).
 
 ### Follow-ups
 - Check the four draft procedures (noindex) and decide whether to publish them: fuel injection pump repair cleaning (2-32 b), fan drive repair cleaning (2-40 b), 2-20 b and 2-31 b inspection. Their steps name parts the matched figures only partly show.

@@ -37,6 +37,8 @@ if stage == "build":
     # the copy prep saved. This makes build safe to run again after editing agent outputs.
     if os.path.exists(f"{work}/figv/manifest_v1.json"):
         shutil.copy(f"{work}/figv/manifest_v1.json", f"{work}/out/manifest.json")
+    if os.path.isdir(f"{work}/figv/images_v1"):
+        shutil.rmtree(f"{work}/out/images", ignore_errors=True); shutil.copytree(f"{work}/figv/images_v1", f"{work}/out/images")
     for s in ("merge_fig.py", "apply_actions.py", "build_tables.py", "finalize.py"): run(s)
     print("DONE: web package in", work + "/out/web")
 if stage == "vectorize":

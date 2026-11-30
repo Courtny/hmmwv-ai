@@ -4,6 +4,11 @@ from PIL import Image
 OUT = "out"; CFG = json.load(open("config.json")) if os.path.exists("config.json") else {}
 M = json.load(open(f"{OUT}/manifest.json")); S = json.load(open(f"{OUT}/structure.json"))
 figs = [m for m in M if m["type"] == "figure"] if all("type" in m for m in M) else M
+for m in M:   # crops a person (or agent) has looked at since the verifier flagged them
+    if m["id"] in CFG.get("reviewed_crops", []):
+        m["notes"] = [n for n in m["notes"] if not n.startswith("crop:") and "edge fragments" not in n]
+        m["needs_review"] = bool((m.get("callout_confidence") or 1) < 0.8 or any(c["label"] is None for c in m["callouts"]))
+json.dump(M, open(f"{OUT}/manifest.json", "w"), indent=1)
 figs = [m for m in M if m.get("type") == "figure"]; tabs = [m for m in M if m.get("type") == "table"]
 by_f = collections.defaultdict(list); by_t = collections.defaultdict(list)
 for m in figs: by_f[m["pdf_page"]].append(m)
@@ -12,7 +17,8 @@ for m in tabs: by_t[m["pdf_page"]].append(m)
 # 1. page md: append figure/table references, rebuild manual.md
 full = []
 for s in S:
-    p = s["pdf_page"]; f = f"{OUT}/pages/page-{p:03d}.md"; txt = open(f).read().rstrip() + "\n"
+    p = s["pdf_page"]; f = f"{OUT}/pages/page-{p:03d}.md"; txt = open(f).read()
+    txt = re.sub(r"\n---\n\s*\*\*p\d{3}-.*\Z", "", txt, flags=re.S).rstrip() + "\n"   # drop references a previous build added
     if by_f[p] or by_t[p]:
         txt += "\n---\n"
         for m in by_f[p]:

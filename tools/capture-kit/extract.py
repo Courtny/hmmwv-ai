@@ -283,7 +283,7 @@ for pno in range(n_pages):
                 continue                           # bracket box "10 thru 28" (an assembly and its parts): keep whole
             if re.search(r"PART OF ITEM|USED ON|\bITEM\b", " ".join(line)):
                 sp.add_redact_annot(wr, fill=(1, 1, 1)); continue   # plate legend: its digits are not callouts
-            if inside and re.fullmatch(r"\(?(\d{1,2}|[A-Z])\)?", t):
+            if inside and re.fullmatch(r"\(?(\d{1,3}(\.\d{1,2})?|[A-Z])\)?", t):
                 continue                           # callout digits/letters drawn as text: keep
             sp.add_redact_annot(wr, fill=(1, 1, 1))
         sp.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_NONE)
