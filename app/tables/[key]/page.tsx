@@ -36,12 +36,12 @@ export default async function TablePage({ params }: { params: Promise<{ key: str
     <article className="wrap">
       <JsonLd data={[dataset, breadcrumbLd([["Home", "/"], ["Tables", "/tables/"], [name, `/tables/${t.key}/`]])]} />
       <nav aria-label="Breadcrumb" className="crumb mono"><Link href="/tables/">Tables</Link> › {t.title}</nav>
-      <section className="sec"><h1 style={{ fontSize: 56 }}>{t.title}</h1>
+      <section className="sec"><h1 style={{ fontSize: "clamp(30px, 4.2vw, 52px)" }}>{t.title}</h1>
         {t.intro && <p style={{ maxWidth: "70ch" }}>{t.intro}</p>}
         <DataTable t={t} />
         {t.footnotes && t.footnotes.length > 0 && <ul className="mono">{t.footnotes.map((f, i) => <li key={i}>{f}</li>)}</ul>}
         <div className="mono">Transcribed from pages {t.pages.join(", ")}. Typos printed in the book are kept as printed.</div>
-        <h2 style={{ fontSize: 28 }}>Original scan</h2>
+        <h2 style={{ fontSize: 26 }}>Original scan</h2>
         {scans.map((s) => <img key={s.id} src={`/${s.image}`} alt={`Scan of ${t.title}, page ${s.page}`} loading="lazy" style={{ width: "100%", maxWidth: 1100, height: "auto" }} />)}
       </section>
     </article>

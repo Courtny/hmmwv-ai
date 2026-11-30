@@ -50,7 +50,7 @@ export default async function ProcedurePage({ params }: { params: Promise<{ manu
       </nav>
       <section className="sec">
         <div className="kicker">{p.manual} · para. {p.para} · page {p.page}</div>
-        <h1>{p.title}</h1>
+        <h1 className="tm-h1">{p.title}</h1>
         <p className="lede">{p.section}</p>
         <ProcedureView proc={p} srcs={p.diagrams.map(diagramUrl)} path={procedurePath(p)} />
         <p className="mono">

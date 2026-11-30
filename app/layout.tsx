@@ -2,12 +2,11 @@ import "./globals.css";
 import Link from "next/link";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Barlow_Condensed, IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import { Geist_Mono, Inter_Tight } from "next/font/google";
 import { SITE_URL, SITE_NAME, JsonLd, abs } from "@/lib/seo";
 
-const barlow = Barlow_Condensed({ subsets: ["latin"], weight: ["600", "700"], variable: "--f-head", display: "swap" });
-const plexSans = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--f-body", display: "swap" });
-const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--f-mono", display: "swap" });
+const sans = Inter_Tight({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--f-sans", display: "swap" });
+const mono = Geist_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--f-mono", display: "swap" });
 
 const DESCRIPTION = "Humvee (HMMWV) reference: every factory variant with engine, dimensions and performance data, plus credited photos and spec tables from the book.";
 
@@ -20,20 +19,27 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
 };
-export const viewport: Viewport = { themeColor: "#1C201B" };
+export const viewport: Viewport = { themeColor: "#F4F4EE" };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={`${barlow.variable} ${plexSans.variable} ${plexMono.variable}`}>
+    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
       <body>
         <JsonLd data={{ "@type": "WebSite", "@id": abs("/#website"), url: abs("/"), name: SITE_NAME, description: DESCRIPTION, inLanguage: "en" }} />
         <a href="#main" className="skip">Skip to content</a>
-        <header className="top"><div className="wrap bar">
-          <Link href="/" className="brand">Humvee Reference</Link>
-          <nav aria-label="Main"><Link href="/variants/">Variants</Link><Link href="/photos/">Photos</Link><Link href="/tables/">Tables</Link><Link href="/manuals/">Technical Manuals</Link></nav>
-        </div></header>
-        <main id="main">{children}</main>
-        <footer className="foot"><div className="wrap">Content from the book, with credits printed under every image. hmmwv.ai</div></footer>
+        <div className="frame">
+          <header className="top"><div className="bar">
+            <Link href="/" className="brand"><i className="mark" aria-hidden="true" />Humvee Reference</Link>
+            <nav aria-label="Main"><Link href="/variants/">Variants</Link><Link href="/photos/">Photos</Link><Link href="/tables/">Tables</Link><Link href="/manuals/">Technical Manuals</Link></nav>
+          </div></header>
+          <main id="main">{children}</main>
+          <footer className="foot">
+            <div className="word" aria-hidden="true">
+              <svg viewBox="0 0 1000 230"><text x="500" y="206" textAnchor="middle" textLength="970" lengthAdjust="spacingAndGlyphs">HMMWV</text></svg>
+            </div>
+            <div className="legal"><span>Content from the book, with credits printed under every image.</span><span>hmmwv.ai</span></div>
+          </footer>
+        </div>
       </body>
     </html>
   );

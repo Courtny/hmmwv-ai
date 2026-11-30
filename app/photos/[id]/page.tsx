@@ -37,7 +37,7 @@ export default async function PhotoPage({ params }: { params: Promise<{ id: stri
       <JsonLd data={[imageLd(p), breadcrumbLd([["Home", "/"], ["Photos", "/photos/"], [p.id, `/photos/${p.id}/`]])]} />
       <nav aria-label="Breadcrumb" className="crumb mono"><Link href="/photos/">Photos</Link> › {p.id}</nav>
       <section className="sec">
-        <h1 style={{ fontSize: 40 }}>{heading(c.alt)}</h1>
+        <h1 style={{ fontSize: "clamp(24px, 3vw, 34px)" }}>{heading(c.alt)}</h1>
         <figure>
           <img src={`/${p.image}`} alt={c.alt} width={p.width} height={p.height} style={{ width: "100%", height: "auto", maxWidth: Math.min(1100, p.width) }} />
           <figcaption style={{ fontSize: 18, maxWidth: "70ch", color: "inherit" }}>{c.caption ?? <em>No caption in the book.</em>}{c.from && <> <em>(Caption and credit printed with <Link href={`/photos/${c.from}/`}>{c.from}</Link>, the other half of this spread.)</em></>}</figcaption>
