@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { procedures, procedureBySlug, procedurePath, diagramUrl } from "@/lib/procedures";
-import { manualById, manualPath, sectionPath } from "@/lib/manuals";
+import { manualById, manualPath, sectionPath, credit } from "@/lib/manuals";
+import { OriginalDrawings } from "@/lib/OriginalDrawings";
 import { ProcedureView } from "@/lib/ProcedureView";
 import { pageMeta, JsonLd, breadcrumbLd, abs } from "@/lib/seo";
 
@@ -32,6 +33,11 @@ export default async function ProcedurePage({ params }: { params: Promise<{ manu
   const p = await lookup(params); if (!p) notFound();
   const m = manualById(p.manualId)!;
   const para = m.data.sections.find((s) => s.kind === "para" && s.id === p.para);
+  // The scans the diagrams were traced from, once each, in diagram order.
+  const originals = [...new Set(p.diagrams.map((d) => d.figure))].flatMap((id) => {
+    const f = m.data.figures[id];
+    return f ? [{ ...f, credit: credit(m, f.printed_page) }] : [];
+  });
   const howTo = {
     "@type": "HowTo",
     name: `${p.title}: ${p.section}`,
@@ -51,12 +57,14 @@ export default async function ProcedurePage({ params }: { params: Promise<{ manu
         <div className="kicker">{p.manual} · para. {p.para} · page {p.page}</div>
         <h1 className="tm-h1">{p.title}</h1>
         <p className="lede">{p.section}</p>
+        {originals.length > 0 && <p className="mono"><a href="#original-drawings">Original drawings ({originals.length}) ↓</a></p>}
         <ProcedureView proc={p} srcs={p.diagrams.map(diagramUrl)} path={procedurePath(p)} />
         <p className="mono">
           Text transcribed as printed in {p.manual}, from page {p.page}. Torque values and part numbers are the manual&rsquo;s.
           {para && <> The full paragraph, with every figure, is in <Link href={sectionPath(m, para)}>para. {p.para} of the manual</Link>.</>}
         </p>
       </section>
+      <OriginalDrawings figures={originals} />
     </article>
   );
 }

@@ -235,6 +235,10 @@ h1.tm-h1{font-size:clamp(32px,5vw,64px)}
 .tm-setup li.dot{position:relative;padding-left:14px}
 .tm-setup li.dot::before{content:"";position:absolute;left:0;top:.5em;width:6px;height:6px;background:var(--olive)}
 @media(max-width:600px){.tm-setup{grid-template-columns:minmax(0,1fr)}.tm-setup>div+div{border-left:0;padding-top:0}}
+/* Original scans under a procedure: line art stays as printed, on white. */
+.grid.originals>figure{justify-content:space-between}
+.grid.originals img{background:#fff;aspect-ratio:4/3;height:auto;object-fit:contain;filter:none}
+#original-drawings{scroll-margin-top:16px}
 .tm-fig{background:var(--card);border:1px solid var(--line);padding:12px;margin:8px 0}
 .tm-fig img{background:#fff;max-height:80vh;object-fit:contain}
 .tm-fig figcaption{display:flex;flex-direction:column;gap:6px;color:var(--ink)}
