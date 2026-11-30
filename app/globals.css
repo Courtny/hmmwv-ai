@@ -9,12 +9,13 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
 a{color:inherit}a:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 /* Frame and header: every item is a cell */
 .frame{max-width:1440px;margin:4px max(4px,calc((100% - 1440px)/2));border:1px solid var(--line)}
+/* Whole-pixel centering, so odd window widths do not blur the header glyph and hairlines */
+@supports(width:round(down,1.5px,1px)){.frame{margin-inline:max(4px,round(down,(100% - 1440px)/2,1px))}}
 .wrap{max-width:1280px;margin:0 auto;padding:0 48px}
 .top{border-bottom:1px solid var(--line)}.top a{text-decoration:none}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto}
-.brand{display:flex;align-items:center;gap:14px;padding:14px 16px;font-weight:600;font-size:19px;letter-spacing:-.02em;text-transform:uppercase}
-.mark{position:relative;width:22px;height:14px;border:1.5px solid var(--ink)}
-.mark::after{content:"";position:absolute;width:13px;height:11px;clip-path:var(--tri);background:var(--hot);right:-8px;top:-8px}
+.brand{display:flex;align-items:center;gap:14px;padding:14px 16px;font-weight:600;font-size:19px;line-height:26px;letter-spacing:-.02em;text-transform:uppercase}
+.mark{display:block;flex:none}
 .top nav{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(130px,auto)}
 .top nav a{border-left:1px solid var(--line);padding:10px 12px 22px;font:400 11px/1.5 var(--mono);text-transform:uppercase}
 .top nav a:hover{background:var(--olive);color:var(--paper)}
