@@ -1,0 +1,4246 @@
+{
+ "84": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two lockwashers (Appendix A, Item 144)",
+      "Two locknuts (Appendix A, Item 77)",
+      "Three tiedown straps (Appendix A, Item 323)",
+      "Lockwasher (Appendix A, Item 145)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "•Engine left splash shield removed (para. 10-23.1).",
+      "•Oil filter removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Do not drain oil when engine is hot."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "86": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Eight anti-rotation washers (Appendix A, Item 318.2)",
+      "Four lockwashers (Appendix A, Item 146)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "•Engine left splash shield removed (para. 10-23.1).",
+      "•Engine right splash shield removed (para. 10-24.1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Do not drain oil when engine is hot."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "88": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Gasket (Appendix A, Item 37)",
+      "Fourteen locknuts (Appendix A, Item 77)",
+      "Three lockwashers (Appendix A, Item 144)",
+      "Drycleaning solvent (Appendix C, Item 26)",
+      "Adhesive (Appendix C, Item 2)",
+      "Sealing compound (Appendix C, Item 62)",
+      "Tiedown strap (Appendix A, Item 322)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "•Battery ground cables disconnected (TM 9-2320-387-24-1).",
+      "•Rear propeller shaft removed (TM 9-2320-387-24-1).",
+      "•Right rear upper underbody armor (integrated) removed (TM 9-2320-387-24-2)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "•Do not perform this procedure near fire, flames, or sparks.",
+      "•Drycleaning solvent is flammable and will not be used near an open flame."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "98": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two locknuts (Appendix A, Item 77)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine right splash shield removed (para. 10-24.1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Do not perform this procedure near fire, flames, or sparks."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "100": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic's tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Ten lockwashers (Appendix A, Item 146)",
+      "Four locknuts (Appendix A, Item 106)",
+      "Four lockwashers (Appendix A, Item 144)",
+      "Five locknuts (Appendix A, Item 77)",
+      "Locknut (Appendix A, Item 262.2)",
+      "Six lockwashers (Appendix A, Item 145)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Cooling system drained (TM 9-2320-387-24-1).",
+      "• Oil cooler removed (para. 3-8.1).",
+      "• Airlift bracket-to-hood seal removed (para. 10-55).",
+      "• Hood removed (TM 9-2320-387-24-2)"
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Compressed air used for cleaning purposes must not exceed 30 psi (207 kPa)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "110": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Five locknuts (Appendix A, Item 77)",
+      "Two lockwashers (Appendix A, Item 146)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Right splash shield removed (para. 10-24.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "112": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two lockwashers (Appendix A, Item 144)",
+      "Two locknuts (Appendix A, Item 106)",
+      "Two lockwashers (Appendix A, Item 146)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Engine left splash shield removed (para. 10-23.1).",
+      "• Engine right splash shield removed (para. 10-24.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "114": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Cooling system drained, as required (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "116": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two locknuts (Appendix A, Item 77)",
+      "Sealing compound (Appendix C, Item 62)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Cooling system drained (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "118": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Gasket (Appendix A, Item 41)",
+      "Sealing compound (Appendix C, Item 61)",
+      "Lockwasher (Appendix A, Item 185)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Cooling system drained, as required (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "120": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Gasket (Appendix A, Item 49)",
+      "Pipe sealing compound (Appendix C, Item 62)",
+      "Sealing compound (Appendix C, Item 63)",
+      "Anaerobic gasket sealer (Appendix C, Item 58)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "•Engine oil filler tube removed (TM 9-2320-387-24-1).",
+      "•Water pump inlet hose removed (TM 9-2320-387-24-1).",
+      "•Water pump pulley removed (para. 3-77.1).",
+      "•Thermostat bypass hose removed (para. 3-68.1).",
+      "•Tensioner, idler pulleys, and mounting hardware removed (TM 9-2320-387-24-1).",
+      "•Power steering pump removed (para. 8-23.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "124": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two gaskets (Appendix A, Item 44)",
+      "Lockwasher (Appendix A, Item 185)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Glow plug controller removed (TM 9-2320-387-24-1).",
+      "• Thermostat removed (para. 3-76.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "126": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Four lockwashers (Appendix A, Item 144)",
+      "Sealing compound (Appendix C, Item 71)",
+      "Six lockwashers (Appendix A, Item 145)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Radiator and fan shroud assembly removed (para. 3-62.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "128": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Five lockwashers (Appendix A, Item 144)",
+      "Four locknuts (Appendix A, Item 106)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Fan blade and fan clutch removed (para. 3-80.1).",
+      "• Front differential vent line removed (para. 6-14.1)."
+     ]
+    }
+   ]
+  ]
+ },
+ "130": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Sealing compound (Appendix C, Item 71)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Hood raised and secured (TM 9-2320-387-10).",
+      "• Upper fan shroud removed (para. 3-62.2)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "132": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)",
+      "Pulley alignment tool (Appendix D, Fig. D-107)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Geared fan driveshaft removed (para. 3-80.3)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "136": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two lockwashers (Appendix A, Item 144)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Cooling system drained (as necessary) (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "140": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Speedometer/odometer (electronic) removed (para. 4-17.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "142": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Battery cables disconnected (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "144": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two tiedown straps (Appendix A, Item 324)",
+      "Two locknuts (Appendix A, Item 73.1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-2",
+      "TM 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Hood raised and secured (TM 9-2320-387-10).",
+      "• Instrument cluster (electronic) removed (para. 4-14.1).",
+      "• Sender generator (electronic) removed (para. 5-17.1).",
+      "• Engine access cover removed (TM 9-2320-387-24-2)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "150": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two lockwashers (Appendix A, Item 146)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Battery cables disconnected (para. 4-68)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "152": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Lockwasher (Appendix A, Item 144)",
+      "Locknut (Appendix A, Item 106)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine right splash shield removed (front lines) (para. 10-24.1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Allow transmission to cool before performing this task."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "156": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Three cable ties (Appendix A, Item 329.5)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "158": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two tiedown straps (Appendix A, Item 324)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Battery cables disconnected (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "160": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipmentL automotive (Appendix B, item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "O-ring (Appendix G, Item 219)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Sender generator (electronic) removed (para. 5-17.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "162": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Front seal installer (Appendix B, Item 96)",
+      "Rear seal installer (Appendix B, Item 95)",
+      "Drive handle (Appendix B, Item 60)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Four lockwashers (Appendix A, Item 145)",
+      "Seal, lockwasher (Appendix A, Item 298)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Rear propeller shaft removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "164": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "166": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Cotter pin (Appendix A, Item 21)",
+      "Two locknuts (Appendix A, Item 128)",
+      "Four lockwashers (Appendix A, Item 145) (Serial numbers 300000 and above)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "176": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Lockwasher (Appendix A, Item 144)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "178": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Parking brake pads removed (para. 7-22)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "179": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Stabilizer bar link removed (TM 9-2320-387-24-1)"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "182": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Brake fluid (Appendix C, Item 18)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant (task b. only)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Hood raised and secured (TM 9-2320-387-10).",
+      "• Master cylinder filled to proper level (Table 2-1, Item 2)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Always wear eye protection when bleeding brakes."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "186": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Clamp (Appendix B, Item 153)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Ensure brake pads are installed with linings facing rotor."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "188": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair equipment: automotive (Appendix B, Item 2)",
+      "Clamp (Appendix B, Item 153)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Sealing compound (Appendix C, Item 62)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Brake pads removed (para. 7-3.1).",
+      "• Brake protection guards removed (front only) (para. 7-11.1).",
+      "• Horn removed (front only) (para. 4-26.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "190": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "O-ring (Appendix A, Item 228.6)",
+      "Lockwasher (Appendix A, Item 144)",
+      "Two locknuts (Appendix A, Item 106)",
+      "Two locknuts (Appendix A, Item 132.1)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Battery ground cables disconnected (TM 9-2320-387-24-1).",
+      "• Left splash shield removed (para. 10-23.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "192": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "•Radiator removed (para. 3-62.1).",
+      "•Parking brake access cover removed (para. 10-58.4)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "202": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two lockwashers (Appendix A, Item 185)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Hood raised and secured (TM 9-2320-387-10).",
+      "• Battery ground cables disconnected (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "204": {
+  "heading": "INITIAL SETUP:)",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Locknut (Appendix A, Item 78)",
+      "Locknut (Appendix A, Item 106)",
+      "Lubricating oil (Appendix C, Item 46)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Battery ground cables disconnected (TM 9-2320-387-24-1).",
+      "• Hood raised and secured (TM 9-2320-387-10)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "206": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Ten locknuts (Appendix A, Item 82)",
+      "Fourteen locknuts (Appendix A, Item 106)",
+      "Locknut (Appendix A, Item 128)",
+      "Three lockwashers (Appendix A, Item 145)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "210": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Sealing compound (Appendix C, Item 62)",
+      "Six two-piece lockwashers (Appendix A, Item 191)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "•Service brake caliper removed (para. 7-4.1).",
+      "•Parking brake pad removed (rear only) (para. 7-22)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "212": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials and Parts",
+     "items": [
+      "Two cotter pins (Appendix A, item 25.2)",
+      "Four cotter pins (Appendix A, item 25.1)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Access cover removed (para. 10-58.4)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "214": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Wheels chocked and parking brake released (TM 9-2320-387-10).",
+      "• Access cover removed (para. 10-58.4).",
+      "• Muffler and catalytic converter removed (TM 9-2320-387-24-1).",
+      "• Rear propeller shaft removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "216": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Cotter pin (Appendix A, Item 19)",
+      "Locknut (Appendix A, Item 82)",
+      "Locknut (Appendix A, Item 87)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Wheels chocked and parking brake released (TM 9-2320-387-10).",
+      "• Muffler and catalytic converter removed (TM 9-2320-387-24-1).",
+      "• Rear propeller shaft removed (TM 9-2320-387-24-1).",
+      "• Access cover removed (para. 10-58.4)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "218": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Wheels chocked and parking brake released (TM 9-2320-387-10).",
+      "• Parking brake access cover removed (para. 10-58.4)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "222": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Runflat compressor (Appendix B, Item 115)",
+      "Torque adapter, 9/16-in. (Appendix B, Item 133)",
+      "Socket adapter (Appendix B, Item 135)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Twenty-four locknuts (Appendix A, Item 84)",
+      "O-ring seal (Appendix A, Item 280.3)",
+      "Locknut (Appendix A, Item 86)",
+      "O-ring (Appendix A, Item 232)",
+      "Lubricant (Appendix A, Item 192)",
+      "Detergent (Appendix C, Item 25)",
+      "Sealing compound, if required (Appendix C, Item 61)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TM 9-2610-200-14",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Wheel removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "• Do not use tire machine.",
+      "• Ensure tire is totally deflated before removing wheel locknuts.",
+      "• Never use tubes in wheel assemblies.",
+      "• Rim surfaces must be kept clean and free of rust and dirt.",
+      "• Never use wheel assemblies with damaged studs.",
+      "• Never inflate a wheel assembly with the wheel locknuts removed.",
+      "• Never inflate a wheel assembly without first checking wheel locknut torques.",
+      "• Do not exceed recommended tire inflation pressure.",
+      "• Always use an OSHA approved tire inflation cage and a clip-on air chuck for tire inflation.",
+      "• Ensure runflat compressor strap is centered around runflat.",
+      "• Never install radial tire on eight-bolt wheel."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "232": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Twenty-four locknuts (Appendix A, Item 84)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Wheel removed (TM 9-2320-387-24-1)."
+     ]
+    }
+   ],
+   [
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "• Always wear eye protection when replacing wheel studs.",
+      "• Ensure tire is totally deflated before removing wheel locknuts.",
+      "• Never use wheel assemblies with damaged studs.",
+      "• Never inflate a wheel assembly without first checking wheel locknut torques.",
+      "• Always use an OSHA approved tire inflation cage and a clip-on air chuck for tire inflation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "236": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Four cotter pins (Appendix A, Item 22)",
+      "Two locknuts (Appendix A, Item 114.4)",
+      "Locknut (Appendix A, Item 133.17)",
+      "Three lockwashers (Appendix A, Item 190.8)",
+      "Two O-rings (Appendix A, Item 220)",
+      "Sealing compound (Appendix C, Item 63)",
+      "Anti-seize compound (Appendix C, Item 16)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Hood raised and secured (TM 9-2320-387-10).",
+      "• Left splash shield removed (para. 10-23.1).",
+      "• Left front wheel removed (TM 9-2320-387-24-1).",
+      "• Stabilizer bar removed (para. 6-20.1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "• Do not use hammer or apply heat to the pitman arm.",
+      "•Proper pitman arm installation is critical to safe operation of vehicle.",
+      "• Do not back off torque value to align locking tabs."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "242": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Four O-rings (Appendix A, Item 220)",
+      "Two lockwashers (Appendix A, Item 145)",
+      "Nut and washer assembly (Appendix A, Item 194)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine left splash shield removed (para. 10-23.1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Do not drain fluid when engine is hot."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "255": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two locknuts (Appendix A, Item 114.4)",
+      "Locknut (Appendix A, Item 114.3)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Horn removed (para. 4-26.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "256": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Sixteen locknuts (Appendix A, Item 85)",
+      "Six assembled locknuts (Appendix A, Item 134)",
+      "Two cotter pins (Appendix A, Item 22)",
+      "Two cotter pins (Appendix A, Item 24)",
+      "Two spring washers (Appendix A, Item 318.1)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Spare tire carrier removed (para. 10-96).",
+      "• Towing pintle removed (para. 9-9.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "258": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two locknuts (Appendix A, Item 86)",
+      "Two cotter pins (Appendix A, Item 25)",
+      "Drivescrew (Appendix A, Item 30)",
+      "Eight locknuts (Appendix A, Item 114.4)",
+      "Drycleaning solvent (Appendix C, Item 26)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Drycleaning solvent is flammable and will not be used near an open flame."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "264": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Eight locknuts (Appendix A, Item 76)",
+      "Nut and lockwasher assembly (Appendix A, Item 134)",
+      "Four rivets (Appendix A, Item 262.1)",
+      "Locknut (Appendix A, Item 106)",
+      "Three locknuts (Appendix A, Item 82)",
+      "Four lockwashers (Appendix A, Item 172)",
+      "Lockwasher (Appendix A, Item 145)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Battery ground cables disconnected (TM 9-2320-387-24-1).",
+      "• Hood prop rod and bracket removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Hood must be supported during removal and installation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "270": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Eight locknuts (Appendix A, Item 76)",
+      "Locknut (Appendix A, Item 77)",
+      "Two locknuts (Appendix A, Item 82)",
+      "Two lockwashers (Appendix A, Item 145)",
+      "Four lockwashers (Appendix A, Item 172)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Hood raised and secured (TM 9-2320-387-10).",
+      "• Battery ground cables disconnected (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "276": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Four lockwashers (Appendix G, Item 146)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Shelter removed (if applicable) (TM 9-2320-387-24-2)"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "278": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Instrument cluster (electronic) removed (para. 4-14.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "280": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Lockwasher (Appendix A, Item 174)",
+      "Six locknuts (Appendix A, Item 114.4)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "282": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Six locknuts (Appendix A, Item 85)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 9-2320-335-13&P, Appendix E"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "286": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Applicable Models",
+     "items": [
+      "All models except M1113, M1114"
+     ]
+    },
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Instrument cluster removed (para. 4-14.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "288": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "292": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Applicable Models",
+     "items": [
+      "All except M1114"
+     ]
+    },
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Locknut (Appendix A, Item 77)",
+      "Nut and lockwasher assembly (Appendix A, Item 197)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine left splash shield removed (para. 10-23 or para. 10-23.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Unit"
+     ]
+    }
+   ]
+  ]
+ },
+ "298": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Crowfoot, 5/8-in. (Appendix B, Item 138)",
+      "Torque adapter, 9/16-in. (Appendix B, Item 133)",
+      "Torque adapter, 3/4-in. (Appendix B, Item 134)",
+      "Adapter, 3/8-1/2-in. (Appendix B, Item 135)",
+      "Engine lifting sling (Appendix B, Item 24)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Three lockwashers (Appendix A, Item 144)",
+      "Eight locknuts (Appendix A, Item 106)",
+      "Two locknuts (Appendix A, Item 85)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "•Fuel pump removed (right engine mount only) (TM 9-2320-387-24-1).",
+      "•Engine right splash shield removed (para. 10-24.1).",
+      "•Engine access cover removed (TM 9-2320-387-24-1).",
+      "•Front propeller shaft removed (left engine mount only) (para. 6-2).",
+      "•Glow plug controller removed (TM 9-2320-387-24-1).",
+      "•Air horn support and engine lift bracket removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Direct all personnel to stand clear during hoisting operation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "304": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Gasket (Appendix A, Item 53)",
+      "Antiseize compound (Appendix C, Item 16)",
+      "Pipe sealing compound (Appendix C, Item 62)",
+      "Cylinder head lifting device (Appendix D, Fig D-111) (Optional)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24P",
+      "TM 9-2815-237-34"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "•Fuel drain-back tube removed (TM 9-2320-387-24-1)",
+      "•Alternator/power steering mounting bracket removed (TM 9-2320-387-24-1)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition (Contd)",
+     "items": [
+      "• Left exhaust manifold removed (TM 9-2320-387-24-1).",
+      "• Left intake manifold removed (TM 9-2320-387-24-2).",
+      "• Water crossover removed (para. 3-79.1).",
+      "• Rocker arm shafts and pushrods removed (TM 9-2320-387-24-2).",
+      "• Fuel injection return hoses removed (TM 9-2320-387-24-1).",
+      "• Fuel injection nozzles removed (TM 9-2320-387-24-2).",
+      "• Glow plugs removed (TM 9-2320-387-24-1).",
+      "• Oil pressure sending unit removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Cylinder head must be supported during removal and installation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "308": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Gasket (Appendix a, Item 53)",
+      "Pipe sealing compound (Appendix C, Item 62)",
+      "Cylinder head lifting device (Appendix D, Fig. D-111) (Optional)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24-2",
+      "TM 9-2350-387-24P",
+      "TM 9-2815-237-34"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Right exhaust manifold removed (TM 9-2320-387-24-1).",
+      "• Water crossover removed (para. 3-79.1).",
+      "• Right intake manifold removed (TM 9-2320-387-24-2).",
+      "• Rocker arm shafts and pushrods removed (TM 9-2320-387-24-2).",
+      "• Fuel injection return hoses removed (TM 9-2320-387-24-1).",
+      "• Fuel injection nozzles removed (TM 9-2320-387-24-2).",
+      "• Glow plugs removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Cylinder head must be supported during removal and installation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "310": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Sealing compound (Appendix C, Item 69)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Hood raised and secured (TM 9-2320-387-10).",
+      "• Geared fan drive shaft removed (para. 3-80.3)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "312": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Needlenose pliers (Appendix B, Item 31)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Socket, 3/8-in. (Appendix B, Item 144)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "•Fuel injector nozzle removed (TM 9-2320-387-24-2).",
+      "•Geared fan driveshaft removed (para. 3-80.3)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Compressed air used for cleaning purposes will not exceed 30 psi (207 kPa)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "318": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Right underbody extension armor (integrated) removed (TM 9-2320-387-24-2).",
+      "• Fuel tank removed (TM 9-2320-387-24-1).",
+      "• Right front underbody armor (integrated) removed (TM 9-2320-387-24-2).",
+      "• Right side body mounts loosened (TM 9-2320-387-24-2)."
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24-2",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "324": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Cooling system drained (TM 9-2320-387-24-1).",
+      "• Right underbody extension armor (integrated) removed (TM 9-2320-387-24-2)."
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition (cont’d)",
+     "items": [
+      "• Fuel tank removed (TM 9-2320-387-24-1).",
+      "• Right front underbody armor (integrated) removed (TM 9-2320-387-24-2).",
+      "• Right side body mounts loosened (TM 9-2320-387-24-2)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "334": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Engine/transmission support sling (TM 9-2320-387-24-2, Appendix D, Figs. 81-97) (Optional)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24-2",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Engine access cover removed (TM 9-2320-387-24-2).",
+      "• Muffler support bracket removed (TM 9-2320-387-24-1).",
+      "• Rear propeller shaft removed (TM 9-2320-387-24-1)."
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition (Cont’d)",
+     "items": [
+      "• Sealed converter housing covers removed (TM 9-2320-387-24-1).",
+      "• Cooling system drained (TM 9-2320-387-24-1).",
+      "• Transmission oil dipstick removed (TM 9-2320-387-24-1).",
+      "• Front propeller shaft removed (TM 9-2320-387-24-1).",
+      "• Transfer case guide cable removed (TM 9-2320-387-24-2)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "• Allow transmission/transfer case to cool before performing this task.",
+      "• Torque converter and transmission must be removed as an assembly and transmission must be level.",
+      "• Do not use hands to free transmission/transfer case assembly of hangups or snags."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "342": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Material/Parts",
+     "items": [
+      "Two lockwashers (Appendix A, Item 174)",
+      "Two cotter pins (Appendix A, Item 19)",
+      "Two locknuts (Appendix A, Item 102)",
+      "Tiedown strap (Appendix A, Item 324)",
+      "Silicon compound (Appendix A, Item 74)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24-2",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Transmission/transfer case assembly prepared for installation (TM 9-2320-387-24-2)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "• Do not use hands to free transmission/transfer case assembly of hang-ups or snags.",
+      "• Torque converter and transmission must be removed as an assembly and transmission must be level."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "350": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Torque adapter, 9/16-in. (Appendix B, Item 133)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Six locknuts (Appendix A, Item 114.2)",
+      "Four lockwashers (Appendix A, Item 145)",
+      "Cotter pin (Appendix A, Item 21)",
+      "Tiedown strap (Appendix A, Item 324)",
+      "Anaerobic gasket sealer (Appendix C, Item 58)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Muffler and catalytic converter removed (TM 9-2320-387-24-1).",
+      "• Muffler support bracket removed (TM 9-2320-387-24-1).",
+      "• Transfer case guide cable removed (TM 9-2320-387-24-2)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "• Allow transfer case to cool before performing this task.",
+      "• Transfer case must be supported during removal and installation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "356": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Lockwasher (Appendix A, Item 174)",
+      "Locknut (Appendix A, Item 128)",
+      "Locknut (Appendix A, Item 102)",
+      "Locknut (Appendix A, Item 106)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "360": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Axle shaft and seal installer (Appendix B, Item 99)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "O-ring (Appendix A, Item 215)",
+      "Locknut (Appendix A, Item 108)",
+      "Sealing compound (Appendix C, Item 63)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Service brake rotors removed (para. 7-12.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "362": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Axle shaft and seal installer (Appendix B, Item 99)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "O-ring (Appendix A, Item 215)",
+      "Locknut (Appendix A, Item 108)",
+      "Locknut (Appendix A, Item 114.4)",
+      "Sealing compound (Appendix C, Item 63)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Service brake rotors removed (para. 7-12.1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Differential is extremely heavy and must be supported during removal and installation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "364": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Yoke seal installer (Appendix B, Item 82)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Service brake rotors removed (para. 7-12.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "366": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Special Tools",
+     "items": [
+      "Two locknuts (Appendix A, Item 108)",
+      "Four locknuts (Appendix A, Item 114.4)",
+      "Two O-rings (Appendix A, Item 215)",
+      "Sealing compound (Appendix C, Item 63)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Service brake rotors removed (para. 7-12.1).",
+      "• Front differential vent line removed (para. 6-14.2)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Differential must be supported during removal and installation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "370": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two locknuts (Appendix G, Item 108)",
+      "Two locknuts (Appendix G, Item 114.5)",
+      "Four lockwashers (Appendix G, Item 174)",
+      "Two locknuts (Appendix G, Item 114.4)",
+      "Two O-rings (Appendix G, Item 215)",
+      "Sealing compound (Appendix C, Item 63)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Parking brake pads removed (para. 7-22).",
+      "Service brake rotors removed (para. 7-12.1).",
+      "Rear differential vent line removed (para. 6-14.2)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Differential must be supported during removal and installation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct Support"
+     ]
+    }
+   ]
+  ]
+ },
+ "376": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "RTV silicone compound (Appendix C, Item 74)",
+      "Drycleaning solvent (Appendix C, Item 26)"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Front differential removed (para. 21-4.1)."
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Drycleaning solvent is flammable and will not be used near an open flame."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "378": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "RTV silicone compound (Appendix C, Item 74)",
+      "Drycleaning solvent (Appendix C, Item 26)"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Rear differential removed (para. 21-4.2)."
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Drycleaning solvent is flammable and will not be used near an open flame."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "387": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Three locknuts (Serial numbers 299999 and below) (Appendix A, Item 85)",
+      "Three locknuts (Serial numbers 300000 and above) (Appendix A, Item 114.4)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Hood raised and secured (TM 9-2320-387-10)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "388": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two lockwashers (Appendix G, Item 144)",
+      "Two locknuts (Appendix G, Item 88)",
+      "Ten locknuts (Appendix G, Item 114.4)",
+      "Two locknuts (Appendix G, Item 106)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24-2",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Airlift crossbrace removed (TM 9-2320-387-24-1).",
+      "• Engine left splash shield removed (para. 10-23.1).",
+      "• Hood prop rod removed (TM 9-2320-387-24-2)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "390": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two lockwashers (Appendix A, Item 144)",
+      "Ten locknuts (Appendix A, Item 114.4)",
+      "Two locknuts (Appendix A, Item 88)",
+      "Two locknuts (Appendix A, Item 106)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24-2",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Airlift crossbrace removed (TM 9-2320-387-24-1).",
+      "• Engine right splash shield removed (para. 10-24.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "392": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Five locknuts (Serial numbers 299999 and below) (Appendix A, Item 85)",
+      "Five locknuts (Serial numbers 300000 and above) (Appendix A, Item 114.4)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Engine right mount and insulator removed (para. 15-3)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "394": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Six locknuts (Appendix A, Item 85) (Serial numbers 299999 and below)",
+      "Six locknuts (Appendix A, Item 114.4) (Serial numbers 300000 and above)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "396": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Four locknuts (Appendix A, Item 88) (Serial numbers 299999 and below)",
+      "Two locknuts (Appendix A, Item 85) (Serial numbers 299999 and below)",
+      "Four locknuts (Appendix A, Item 114.4) (Serial numbers 300000 and above)",
+      "Two locknuts (Appendix A, Item 88) (Serial numbers 300000 and above)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Wheel removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "398": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Four locknuts (Appendix A, Item 88)",
+      "Two locknuts (Appendix A, Item 85) (Serial numbers 299999 and below)",
+      "Two locknuts (Appendix A, Item 114.4) (Serial numbers 300000 and above)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Wheel removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "400": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "O-ring (Appendix A, Item 215)",
+      "Locknut (Appendix A, Item 85)",
+      "Locknut (Appendix A, Item 114.4)",
+      "Sealing compound (Appendix C, Item 63)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Service brake rotors removed (para. 7-12.1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Differential is extremely heavy and must be supported during removal and installation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "402": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Two locknuts (Appendix A, Item 114.4)"
+     ]
+    },
+    {
+     "title": "Personnel Required",
+     "items": [
+      "One mechanic",
+      "One assistant"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "Rear differential removed (para. 21-4.2)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "404": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Fifteen locknuts (Appendix A, Item 114.4)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Radiator removed (para. 3-62.1).",
+      "• Front lower control arms removed (TM 9-2320-387-24-1).",
+      "• Horn removed (para. 4-26.1).",
+      "• Front differential removed (para. 21-4.1)",
+      "• Differential support brackets and side mounting brackets removed (para. 24-15.1).",
+      "• Front brake lines removed (para. 7-7.1)."
+     ]
+    }
+   ]
+  ]
+ },
+ "406": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Three lockwashers (Appendix A, Item 190.8)",
+      "Fourteen locknuts (Appendix A, Item 114.4)",
+      "Sealing compound (Appendix C, Item 69)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Geared fan drive and upper front rear crossmember removed (para. 3-80.2).",
+      "• Right front upper control arm removed (TM 9-2320-387-24-1).",
+      "• Lower radiator tube removed (para. 3-71.1).",
+      "• Right front caliper-to-tee brake line removed (para. 7-7.1).",
+      "• Lower control arms removed (TM 9-2320-387-24-1).",
+      "• Front differential removed (para. 21-4.1).",
+      "• Differential support brackets and side mounting brackets removed (para. 24-15.1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "410": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Seven locknuts (Appendix A, Item 88)",
+      "Three locknuts (Appendix A, Item 114.4)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Rear differential removed (para. 21-4.2).",
+      "• Rear differential support brackets and side mounting brackets removed (para. 24-15.2)."
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition (Cont’d)",
+     "items": [
+      "•Rear upper control arms removed (TM 9-2320-387-24-1).",
+      "•Rear lower control arms removed (TM 9-2320-387-24-1).",
+      "•Rear-front tiedown brackets installed (para. 24-14).",
+      "•Rear brake protection guards removed (para. 7-11.1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Crossmember must be supported during removal and installation."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "414": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Eight locknuts (Appendix A, Item 88)",
+      "Six locknuts (Appendix A, Item 114.4)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24-2",
+      "TM 9-2320-387-24P"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "•Rear brake adapter mounting plate removed (para. 24-15.1).",
+      "•Rear-rear tiedown brackets removed (TM 9-2320-387-24-2).",
+      "•Rear lower control arms removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "Crossmember must be supported during removal."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "416": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)",
+      "Maintenance and repair shop equipment: automotive (Appendix B, Item 2)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Four locknuts (Appendix A, Item 83)",
+      "Four locknuts (Appendix A, Item 114.4)"
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Manual References",
+     "items": [
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24-2",
+      "TM 9-2320-387-24P"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Rear body mount removed (TM 9-2320-387-24-2).",
+      "• Tiedown ring removed (TM 9-2320-387-24-1)."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "Direct support"
+     ]
+    }
+   ]
+  ]
+ },
+ "432": {
+  "heading": "INITIAL SETUP:",
+  "columns": [
+   [
+    {
+     "title": "Tools",
+     "items": [
+      "General mechanic’s tool kit: automotive (Appendix B, Item 1)"
+     ]
+    },
+    {
+     "title": "Materials/Parts",
+     "items": [
+      "Cotter pin (Appendix A, Item 16)",
+      "Powertrain lift sling (TM 9-2320-387-24-2, Appendix D, Figs. 72, 73)"
+     ]
+    },
+    {
+     "title": "Manual References",
+     "items": [
+      "TB 750-98-23",
+      "TM 9-2320-387-10",
+      "TM 9-2320-387-24-1",
+      "TM 9-2320-387-24-2",
+      "TM 9-2320-387-24P",
+      "TC 9-237",
+      "TM 43-0139"
+     ]
+    },
+    {
+     "title": "Equipment Condition",
+     "items": [
+      "• Vehicle mission equipment removed and stowed (TM 9-2320-387-10).",
+      "• Vehicle undercarriage clean and free of mud and debris (TM 9-2320-387-10).",
+      "• Battery ground cables disconnected (TM 9-2320-387-24-1).",
+      "• Transmission control module removed (TM 9-2320-387-24-1)."
+     ]
+    }
+   ],
+   [
+    {
+     "title": "Equipment Condition (Cont’d)",
+     "items": [
+      "• Engine left splash shield removed (para. 10-23.1).",
+      "• Stabilizer bar removed (para. 6-20.1).",
+      "• Pitman arm disconnected from center link (TM 9-2320-387-24-1).",
+      "• Steering shaft disconnected from steering gear (TM 9-2320-387-24-1).",
+      "• Oil cooler/brake line bracket removed (para. 3-7.1).",
+      "• Steering gear removed (para. 8-20.1)."
+     ]
+    },
+    {
+     "title": "General Safety Instructions",
+     "items": [
+      "• When using power-driven equipment to straighten frames, all personnel must stand clear.",
+      "• Shim material must be under jackstands.",
+      "• Ensure shoulder bolts have a raised metal 10.9 material strength indicator on the head of the bolts.",
+      "• Do not bulk heat frame rails to remove bends and/or buckles."
+     ]
+    },
+    {
+     "title": "Maintenance Level",
+     "items": [
+      "General support"
+     ]
+    }
+   ]
+  ]
+ }
+}
