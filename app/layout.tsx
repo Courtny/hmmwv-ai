@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { Geist_Mono, Inter_Tight } from "next/font/google";
 import { SITE_URL, SITE_NAME, JsonLd, abs } from "@/lib/seo";
 import { FooterWord } from "@/lib/FooterWord";
+import { Logo } from "@/lib/Logo";
 import { photoById } from "@/lib/data";
 
 const sans = Inter_Tight({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--f-sans", display: "swap" });
@@ -34,7 +35,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <a href="#main" className="skip">Skip to content</a>
         <div className="frame">
           <header className="top"><div className="bar">
-            <Link href="/" className="brand"><i className="mark" aria-hidden="true" />Humvee Reference</Link>
+            <Link href="/" className="brand"><Logo className="mark" />Humvee Reference</Link>
             <nav aria-label="Main"><Link href="/variants/">Variants</Link><Link href="/photos/">Photos</Link><Link href="/tables/">Tables</Link><Link href="/manuals/">Technical Manuals</Link><Link href="/glossary/">Glossary</Link></nav>
           </div></header>
           <main id="main">{children}</main>
