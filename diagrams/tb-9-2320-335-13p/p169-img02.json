@@ -1,0 +1,170 @@
+{
+ "id": "p169-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 169,
+ "printed_page": "6-5",
+ "kind": "exploded view",
+ "caption": "6-7. HALFSHAFT MAINTENANCE",
+ "alt": "Halfshaft with rotor, geared hub, capscrews, lockwashers, washer and access plug at the steering knuckle.",
+ "size_px": [
+  1175,
+  850
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Rotor"
+  },
+  {
+   "n": "2",
+   "label": "Two-piece lockwasher"
+  },
+  {
+   "n": "3",
+   "label": "Capscrew"
+  },
+  {
+   "n": "4",
+   "label": "Geared hub"
+  },
+  {
+   "n": "5",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "6",
+   "label": "Halfshaft retaining capscrew"
+  },
+  {
+   "n": "7",
+   "label": "Washer"
+  },
+  {
+   "n": "8",
+   "label": "Access plug"
+  },
+  {
+   "n": "9",
+   "label": "Halfshaft"
+  },
+  {
+   "n": "10",
+   "label": "Output flange"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 78.5,
+   "y": 96.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 342.5,
+   "y": 48.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 434.0,
+   "y": 49.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 856.5,
+   "y": 310.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 973.0,
+   "y": 409.0,
+   "r": 35.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1000.5,
+   "y": 496.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1099.5,
+   "y": 474.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1126.5,
+   "y": 567.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 349.0,
+   "y": 763.0,
+   "r": 35.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 124.5,
+   "y": 346.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p169-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1175.0,
+  850.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 79,
+ "svg_snapped": 0
+}

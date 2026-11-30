@@ -1,0 +1,107 @@
+{
+ "id": "p227-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 227,
+ "printed_page": "8-7",
+ "kind": "assembly view",
+ "caption": "8-4.1. RADIAL TIRE, WHEEL, AND RUBBER RUNFLAT MAINTENANCE (24-STUD) (Cont’d)",
+ "alt": "Two views of a runflat being compressed, one with the hex-drive runflat compressor and one with the handle-type compressor.",
+ "size_px": [
+  1039,
+  867
+ ],
+ "key": [
+  {
+   "n": "7",
+   "label": "Runflat"
+  },
+  {
+   "n": "8",
+   "label": "Runflat compressor"
+  },
+  {
+   "n": "9",
+   "label": "Hex-drive"
+  },
+  {
+   "n": "10",
+   "label": "Strap"
+  },
+  {
+   "n": "11",
+   "label": "Runflat compressor"
+  },
+  {
+   "n": "12",
+   "label": "Handle assembly"
+  },
+  {
+   "n": "13",
+   "label": "Strap"
+  }
+ ],
+ "expected": [
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13"
+ ],
+ "rings": [
+  {
+   "x": 149.5,
+   "y": 94.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 354.0,
+   "y": 57.0,
+   "r": 36.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 814.0,
+   "y": 87.5,
+   "r": 36.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "readings 9×2, 6×1, G×1"
+   ]
+  },
+  {
+   "x": 258.0,
+   "y": 783.0,
+   "r": 36.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [
+  "11",
+  "12",
+  "13"
+ ],
+ "svg": "traced/p227-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1039.0,
+  867.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 54,
+ "svg_snapped": 0
+}

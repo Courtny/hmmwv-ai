@@ -1,0 +1,665 @@
+{
+ "id": "p606-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 606,
+ "printed_page": "E-112",
+ "kind": "exploded view",
+ "caption": "Figure 39. Drop Down Spare Tire Carrier Accessory Kit (Serial Number 300000 and Above)",
+ "alt": "Exploded view of the drop down spare tire carrier accessory kit with jack, brackets, pins and hardware.",
+ "size_px": [
+  1800,
+  2058
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "2",
+   "label": "Jack, ratchet, drivin"
+  },
+  {
+   "n": "3",
+   "label": "Wire, rope assembly"
+  },
+  {
+   "n": "4",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "5",
+   "label": "Coupling, shaft, flex"
+  },
+  {
+   "n": "6",
+   "label": "Wrench, open end"
+  },
+  {
+   "n": "7",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "8",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "9",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "10",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "11",
+   "label": "Bracket, lever"
+  },
+  {
+   "n": "12",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "13",
+   "label": "Fitting, lubrication"
+  },
+  {
+   "n": "14",
+   "label": "Spacer, ring"
+  },
+  {
+   "n": "15",
+   "label": "Bracket, mounting"
+  },
+  {
+   "n": "16",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "17",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "18",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "19",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "20",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "21",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "22",
+   "label": "Bracket, mounting"
+  },
+  {
+   "n": "23",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "24",
+   "label": "Pin, lock"
+  },
+  {
+   "n": "25",
+   "label": "Nut, plain, hexagon h"
+  },
+  {
+   "n": "26",
+   "label": "Retainer, spare tire"
+  },
+  {
+   "n": "27",
+   "label": "Bolt, machine"
+  },
+  {
+   "n": "28",
+   "label": "Pin, lock"
+  },
+  {
+   "n": "29",
+   "label": "Pin, spring"
+  },
+  {
+   "n": "30",
+   "label": "Pin, sraight, hx, head"
+  },
+  {
+   "n": "31",
+   "label": "Nut, self-locking, co"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31"
+ ],
+ "rings": [
+  {
+   "x": 292.8,
+   "y": 78.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 605.6,
+   "y": 86.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 774.9,
+   "y": 260.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 915.4,
+   "y": 254.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1069.3,
+   "y": 303.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1382.1,
+   "y": 224.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1282.5,
+   "y": 460.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1337.4,
+   "y": 498.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1373.9,
+   "y": 628.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1424.0,
+   "y": 653.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1606.3,
+   "y": 761.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1677.0,
+   "y": 812.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1181.5,
+   "y": 955.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1217.6,
+   "y": 1439.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1207.9,
+   "y": 1526.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1199.7,
+   "y": 1616.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1194.9,
+   "y": 1702.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1189.1,
+   "y": 1772.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "20",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 934.2,
+   "y": 1770.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 853.5,
+   "y": 1423.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "24",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 798.5,
+   "y": 1711.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "21",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 716.7,
+   "y": 1681.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 558.9,
+   "y": 1591.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 503.1,
+   "y": 1561.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "23",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 642.2,
+   "y": 1672.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "22",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 664.7,
+   "y": 1057.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 541.6,
+   "y": 965.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "25",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 327.0,
+   "y": 1048.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "26",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 48.9,
+   "y": 686.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "27",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 456.9,
+   "y": 409.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 518.5,
+   "y": 439.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "31",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 787.0,
+   "y": 573.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "30",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 933.2,
+   "y": 682.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "29",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 961.1,
+   "y": 859.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "28",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1217.6,
+   "y": 751.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 626.2,
+   "y": 1022.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "23",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1282.5,
+   "y": 1056.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1357.6,
+   "y": 1196.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1432.6,
+   "y": 1251.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1502.9,
+   "y": 682.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p606-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1800.0,
+  2058.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 123,
+ "svg_snapped": 0
+}

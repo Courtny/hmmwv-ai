@@ -1,0 +1,128 @@
+{
+ "id": "p185-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 185,
+ "printed_page": "7-5",
+ "kind": "assembly view",
+ "caption": "7-2.1. SERVICE BRAKE SYSTEM BLEEDING INSTRUCTIONS",
+ "alt": "Master cylinder clamped in a vise with threaded plugs and a bleeder hose looped into the reservoir.",
+ "size_px": [
+  1200,
+  1191
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Master cylinder reservoir"
+  },
+  {
+   "n": "2",
+   "label": "Bleeder hose"
+  },
+  {
+   "n": "3",
+   "label": "Threaded plug"
+  },
+  {
+   "n": "4",
+   "label": "Threaded plug"
+  },
+  {
+   "n": "5",
+   "label": "Vise"
+  },
+  {
+   "n": "6",
+   "label": "Piston"
+  },
+  {
+   "n": "7",
+   "label": "Master cylinder flange"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 544.5,
+   "y": 124.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1091.0,
+   "y": 55.5,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 982.5,
+   "y": 396.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1097.5,
+   "y": 695.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 592.0,
+   "y": 1079.0,
+   "r": 35.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 376.5,
+   "y": 430.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 492.5,
+   "y": 375.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p185-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1200.0,
+  1191.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 63,
+ "svg_snapped": 0
+}

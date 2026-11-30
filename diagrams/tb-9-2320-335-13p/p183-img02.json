@@ -1,0 +1,100 @@
+{
+ "id": "p183-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 183,
+ "printed_page": "7-3",
+ "kind": "assembly view",
+ "caption": "7-2.1. SERVICE BRAKE SYSTEM BLEEDING INSTRUCTIONS",
+ "alt": "Front brake calipers with a bleed hose from the bleeder screw into a container of brake fluid.",
+ "size_px": [
+  1034,
+  1596
+ ],
+ "key": [
+  {
+   "n": "6",
+   "label": "Opposite side"
+  },
+  {
+   "n": "7",
+   "label": "Bleeder screw"
+  },
+  {
+   "n": "8",
+   "label": "Hose"
+  },
+  {
+   "n": "9",
+   "label": "Container"
+  },
+  {
+   "n": "10",
+   "label": "Brake caliper"
+  }
+ ],
+ "expected": [
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 330.0,
+   "y": 66.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 426.0,
+   "y": 48.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 925.5,
+   "y": 778.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 935.5,
+   "y": 925.0,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 627.0,
+   "y": 855.0,
+   "r": 35.0,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p183-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1034.0,
+  1596.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 199,
+ "svg_snapped": 0
+}

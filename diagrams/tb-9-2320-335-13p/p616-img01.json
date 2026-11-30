@@ -1,0 +1,142 @@
+{
+ "id": "p616-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 616,
+ "printed_page": "E-122",
+ "kind": "exploded view",
+ "caption": "Figure 42. Parking Brake Access Cover and Related Hardware (Serial Number 300000 and Above).",
+ "alt": "Exploded view of the parking brake access cover, seals, insert and hardware over the floor opening.",
+ "size_px": [
+  1393,
+  1539
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "2",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "3",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "4",
+   "label": "Cover, access"
+  },
+  {
+   "n": "5",
+   "label": "Seal, nonmetallic"
+  },
+  {
+   "n": "6",
+   "label": "Seal, nonmetallic"
+  },
+  {
+   "n": "7",
+   "label": "Insert, screw thread"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 165.6,
+   "y": 84.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 332.9,
+   "y": 115.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 357.2,
+   "y": 188.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 330.6,
+   "y": 554.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 171.9,
+   "y": 565.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 963.8,
+   "y": 117.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1156.9,
+   "y": 254.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p616-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1393.0,
+  1539.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 119,
+ "svg_snapped": 0
+}

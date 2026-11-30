@@ -1,0 +1,100 @@
+{
+ "id": "p409-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 409,
+ "printed_page": "24-25",
+ "kind": "assembly view",
+ "caption": "24-17.1. FRONT SUSPENSION REAR CROSSMEMBER REPLACEMENT",
+ "alt": "View of the steering gear installed on the frame rail with a detail of washer, lockwasher and capscrew.",
+ "size_px": [
+  2321,
+  1285
+ ],
+ "key": [
+  {
+   "n": "18",
+   "label": "Steering gear"
+  },
+  {
+   "n": "19",
+   "label": "Washers"
+  },
+  {
+   "n": "20",
+   "label": "Lockwashers"
+  },
+  {
+   "n": "21",
+   "label": "Capscrews"
+  },
+  {
+   "n": "2",
+   "label": "Frame rail"
+  }
+ ],
+ "expected": [
+  "18",
+  "19",
+  "20",
+  "21",
+  "2"
+ ],
+ "rings": [
+  {
+   "x": 1804.5,
+   "y": 583.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 495.0,
+   "y": 585.5,
+   "r": 35.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1385.0,
+   "y": 195.5,
+   "r": 35.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1562.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1872.0,
+   "y": 169.5,
+   "r": 35.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p409-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2321.0,
+  1285.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 75,
+ "svg_snapped": 0
+}

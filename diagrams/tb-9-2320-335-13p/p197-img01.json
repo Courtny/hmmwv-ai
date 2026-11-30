@@ -1,0 +1,281 @@
+{
+ "id": "p197-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 197,
+ "printed_page": "7-17",
+ "kind": "assembly view",
+ "caption": "7-7.1. BRAKE LINES REPLACEMENT (SERIAL NUMBERS 300000 AND ABOVE) (Cont’d)",
+ "alt": "Overview of the left side of the frame with the master cylinder and brake line routing.",
+ "size_px": [
+  2134,
+  2592
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Proportioning valve"
+  },
+  {
+   "n": "2",
+   "label": "Brake line"
+  },
+  {
+   "n": "3",
+   "label": "Brake line"
+  },
+  {
+   "n": "5",
+   "label": "Washer"
+  },
+  {
+   "n": "6",
+   "label": "Clamp"
+  },
+  {
+   "n": "7",
+   "label": "Front union"
+  },
+  {
+   "n": "8",
+   "label": "Brake line"
+  },
+  {
+   "n": "9",
+   "label": "Capscrew"
+  },
+  {
+   "n": "10",
+   "label": "Washer"
+  },
+  {
+   "n": "11",
+   "label": "Clamp"
+  },
+  {
+   "n": "12",
+   "label": "Left-hand frame rail"
+  },
+  {
+   "n": "13",
+   "label": "Left-hand frame rail support bracket"
+  },
+  {
+   "n": "14",
+   "label": "Front tee union"
+  },
+  {
+   "n": "17",
+   "label": "Frame rail"
+  },
+  {
+   "n": "18",
+   "label": "Clamp"
+  },
+  {
+   "n": "19",
+   "label": "Front union"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 248.0,
+   "y": 269.0,
+   "r": 35.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1388.0,
+   "y": 259.5,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 983.5,
+   "y": 791.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 273.5,
+   "y": 924.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 822.5,
+   "y": 1977.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1532.0,
+   "y": 279.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1631.5,
+   "y": 288.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1600.0,
+   "y": 367.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1737.0,
+   "y": 333.5,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1840.5,
+   "y": 392.0,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1896.0,
+   "y": 521.5,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1928.0,
+   "y": 612.5,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 2003.5,
+   "y": 675.0,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 2020.5,
+   "y": 798.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1423.0,
+   "y": 853.0,
+   "r": 35.0,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1626.5,
+   "y": 972.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 885.0,
+   "y": 2119.0,
+   "r": 35.0,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 758.5,
+   "y": 2095.5,
+   "r": 35.5,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 719.0,
+   "y": 2441.0,
+   "r": 35.0,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p197-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2134.0,
+  2592.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 450,
+ "svg_snapped": 0
+}

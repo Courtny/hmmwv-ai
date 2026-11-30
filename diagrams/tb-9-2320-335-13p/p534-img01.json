@@ -1,0 +1,78 @@
+{
+ "id": "p534-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 534,
+ "printed_page": "E-40",
+ "kind": "exploded view",
+ "caption": "Figure 13. Front Knuckle and Geared Hub Assembly (Serial Number 300000 and Above).",
+ "alt": "Front steering knuckle and geared hub assembly with its nut and cap screw.",
+ "size_px": [
+  1249,
+  883
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Hub body assembly, f"
+  },
+  {
+   "n": "2",
+   "label": "Nut, plain, hexagon"
+  },
+  {
+   "n": "3",
+   "label": "Screw, cap, hexagon head"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3"
+ ],
+ "rings": [
+  {
+   "x": 531.7,
+   "y": 110.8,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 851.9,
+   "y": 433.9,
+   "r": 35.5,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 910.8,
+   "y": 600.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p534-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1249.0,
+  883.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 40,
+ "svg_snapped": 0
+}

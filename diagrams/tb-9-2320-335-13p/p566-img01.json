@@ -1,0 +1,550 @@
+{
+ "id": "p566-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 566,
+ "printed_page": "E-72",
+ "kind": "exploded view",
+ "caption": "Figure 25. Rear Brake Lines and Fittings (Serial Number 300000 and Above)",
+ "alt": "Layout of rear brake tubes in three sections with clamps, coupling, regulating valve, tee and fittings.",
+ "size_px": [
+  2036,
+  2279
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Tube, assembly, metal"
+  },
+  {
+   "n": "2",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "3",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "4",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "5",
+   "label": "Coupling, hose"
+  },
+  {
+   "n": "6",
+   "label": "Tube assembly, metal"
+  },
+  {
+   "n": "7",
+   "label": "Valve, regulating, fl"
+  },
+  {
+   "n": "8",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "9",
+   "label": "Tube assembly, metal"
+  },
+  {
+   "n": "10",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "11",
+   "label": "Tube assembly, metal"
+  },
+  {
+   "n": "12",
+   "label": "Elbow, pipe"
+  },
+  {
+   "n": "13",
+   "label": "Tube assembly, metal"
+  },
+  {
+   "n": "14",
+   "label": "Bracket, vehicular c"
+  },
+  {
+   "n": "15",
+   "label": "Tee, tube"
+  },
+  {
+   "n": "16",
+   "label": "Washer, flat"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16"
+ ],
+ "rings": [
+  {
+   "x": 1262.4,
+   "y": 412.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1668.4,
+   "y": 174.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1856.9,
+   "y": 384.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1628.0,
+   "y": 255.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1677.0,
+   "y": 232.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1816.5,
+   "y": 123.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1939.7,
+   "y": 32.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1395.2,
+   "y": 609.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 404.8,
+   "y": 800.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 695.3,
+   "y": 371.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 945.4,
+   "y": 1131.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 478.9,
+   "y": 156.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 663.5,
+   "y": 198.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 757.3,
+   "y": 1219.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 549.4,
+   "y": 800.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1419.3,
+   "y": 454.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 918.0,
+   "y": 1294.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 507.7,
+   "y": 843.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 748.7,
+   "y": 1889.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 617.9,
+   "y": 1872.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 752.5,
+   "y": 1662.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 611.1,
+   "y": 1634.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 338.2,
+   "y": 1758.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 390.5,
+   "y": 1861.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 452.1,
+   "y": 2070.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 114.4,
+   "y": 2126.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 249.7,
+   "y": 2015.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 50.9,
+   "y": 2061.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 319.1,
+   "y": 2035.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 170.0,
+   "y": 1996.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 68.2,
+   "y": 1834.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 120.0,
+   "y": 1777.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 470.7,
+   "y": 1550.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 329.2,
+   "y": 1521.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 658.8,
+   "y": 896.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1631.8,
+   "y": 1345.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1444.6,
+   "y": 1455.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1205.6,
+   "y": 1409.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1606.8,
+   "y": 1529.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 645.3,
+   "y": 438.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p566-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2036.0,
+  2279.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 74,
+ "svg_snapped": 0
+}

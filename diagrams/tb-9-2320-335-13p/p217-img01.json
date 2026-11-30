@@ -1,0 +1,142 @@
+{
+ "id": "p217-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 217,
+ "printed_page": "7-37",
+ "kind": "exploded view",
+ "caption": "7-24. PARKING BRAKE ROD REPLACEMENT (Cont’d)",
+ "alt": "Parking brake caliper lever with clevis, clevis bolt, washers, clevis pin and cable bracket.",
+ "size_px": [
+  1529,
+  1198
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Clevis"
+  },
+  {
+   "n": "2",
+   "label": "Clevis bolt"
+  },
+  {
+   "n": "3",
+   "label": "Washers"
+  },
+  {
+   "n": "4",
+   "label": "Parking brake cable"
+  },
+  {
+   "n": "5",
+   "label": "Cable bracket"
+  },
+  {
+   "n": "6",
+   "label": "Clevis pin"
+  },
+  {
+   "n": "7",
+   "label": "Washers"
+  },
+  {
+   "n": "8",
+   "label": "Caliper lever"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 759.5,
+   "y": 64.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 759.5,
+   "y": 548.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 670.0,
+   "y": 568.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1191.0,
+   "y": 500.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1163.5,
+   "y": 1047.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 352.0,
+   "y": 924.0,
+   "r": 35.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 270.5,
+   "y": 342.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 353.5,
+   "y": 307.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p217-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1529.0,
+  1198.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 40,
+ "svg_snapped": 0
+}

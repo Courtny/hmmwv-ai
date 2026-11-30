@@ -1,0 +1,44 @@
+{
+ "id": "p172-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 172,
+ "printed_page": "6-8",
+ "kind": "assembly view",
+ "caption": "6-7. HALFSHAFT MAINTENANCE (Cont’d)",
+ "alt": "Vehicle corner showing the halfshaft, rotor and brake parts with the output flange threaded holes called out.",
+ "size_px": [
+  895,
+  798
+ ],
+ "key": [
+  {
+   "n": "11",
+   "label": "Output flange threaded holes"
+  }
+ ],
+ "expected": [
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 131.0,
+   "y": 47.5,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p172-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  895.0,
+  798.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 106,
+ "svg_snapped": 0
+}

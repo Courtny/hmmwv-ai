@@ -1,0 +1,114 @@
+{
+ "id": "p179-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 179,
+ "printed_page": "6-15",
+ "kind": "exploded view",
+ "caption": "6-20.1. STABILIZER BAR REPLACEMENT (SERIAL NUMBERS 3000000 AND ABOVE)",
+ "alt": "Stabilizer bar, bushing, clamp, washer and capscrew at the frame bracket.",
+ "size_px": [
+  2105,
+  1313
+ ],
+ "key": [
+  {
+   "n": "2",
+   "label": "Stabilizer bar bushing"
+  },
+  {
+   "n": "3",
+   "label": "Clamp"
+  },
+  {
+   "n": "4",
+   "label": "Washer"
+  },
+  {
+   "n": "5",
+   "label": "Capscrew"
+  },
+  {
+   "n": "6",
+   "label": "Stabilizer bar"
+  },
+  {
+   "n": "1",
+   "label": "Frame bracket"
+  }
+ ],
+ "expected": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "1"
+ ],
+ "rings": [
+  {
+   "x": 1772.5,
+   "y": 251.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1080.5,
+   "y": 437.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1131.5,
+   "y": 1075.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1108.0,
+   "y": 1182.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1062.0,
+   "y": 1265.0,
+   "r": 35.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 665.0,
+   "y": 1093.0,
+   "r": 35.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p179-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2105.0,
+  1313.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 73,
+ "svg_snapped": 0
+}

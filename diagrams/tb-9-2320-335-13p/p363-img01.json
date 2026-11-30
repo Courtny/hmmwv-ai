@@ -1,0 +1,226 @@
+{
+ "id": "p363-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 363,
+ "printed_page": "21-5",
+ "kind": "exploded view",
+ "caption": "21-3.2. FRONT DIFFERENTIAL OUTPUT SHAFT SEAL REPLACEMENT",
+ "alt": "Exploded view of the front differential output shaft, brake adapter, flange, O-ring, locknut and seal installer, with the suspension crossmember mounting hardware.",
+ "size_px": [
+  2015,
+  2148
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Output shaft seal"
+  },
+  {
+   "n": "2",
+   "label": "Axle shaft and seal installer"
+  },
+  {
+   "n": "3",
+   "label": "Brake adapter"
+  },
+  {
+   "n": "4",
+   "label": "Output flange"
+  },
+  {
+   "n": "5",
+   "label": "O-ring"
+  },
+  {
+   "n": "6",
+   "label": "Locknut"
+  },
+  {
+   "n": "7",
+   "label": "Capscrews"
+  },
+  {
+   "n": "8",
+   "label": "Washer"
+  },
+  {
+   "n": "9",
+   "label": "Capscrew"
+  },
+  {
+   "n": "10",
+   "label": "Suspension crossmember"
+  },
+  {
+   "n": "11",
+   "label": "Washer"
+  },
+  {
+   "n": "12",
+   "label": "Locknut"
+  },
+  {
+   "n": "13",
+   "label": "Differential"
+  },
+  {
+   "n": "14",
+   "label": "Output shaft"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 612.0,
+   "y": 585.0,
+   "r": 35.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 926.5,
+   "y": 560.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1366.5,
+   "y": 274.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1641.5,
+   "y": 240.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1781.5,
+   "y": 206.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1966.5,
+   "y": 559.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1733.0,
+   "y": 753.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1322.5,
+   "y": 922.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1337.0,
+   "y": 1165.5,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 48.5,
+   "y": 1657.0,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 120.5,
+   "y": 813.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 145.5,
+   "y": 706.0,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 366.5,
+   "y": 714.0,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 595.0,
+   "y": 790.5,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p363-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2015.0,
+  2148.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 133,
+ "svg_snapped": 0
+}

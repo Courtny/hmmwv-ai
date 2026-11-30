@@ -1,0 +1,10540 @@
+{
+ "manual": "tb-9-2320-335-13p",
+ "plates": [
+  {
+   "figure": "p496-img01",
+   "file": "tb-9-2320-335-13p-p496-img01-figure-1-engine-power-steering-and-transmission-oil-cooler-e.svg",
+   "viewBox": [
+    2034,
+    2270
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "9",
+     "x": 22,
+     "y": 68
+    },
+    {
+     "n": "12",
+     "x": 1140,
+     "y": 1037
+    },
+    {
+     "n": "13",
+     "x": 1256,
+     "y": 1082
+    },
+    {
+     "n": "14",
+     "x": 1323,
+     "y": 1158
+    },
+    {
+     "n": "6",
+     "x": 232,
+     "y": 394
+    },
+    {
+     "n": "6",
+     "x": 1264,
+     "y": 460
+    },
+    {
+     "n": "4",
+     "x": 1203,
+     "y": 677
+    },
+    {
+     "n": "15",
+     "x": 1651,
+     "y": 1552
+    },
+    {
+     "n": "19",
+     "x": 1826,
+     "y": 1903
+    },
+    {
+     "n": "20",
+     "x": 1765,
+     "y": 1940
+    },
+    {
+     "n": "21",
+     "x": 1818,
+     "y": 1997
+    },
+    {
+     "n": "22",
+     "x": 1863,
+     "y": 2040
+    },
+    {
+     "n": "23",
+     "x": 1782,
+     "y": 2227
+    },
+    {
+     "n": "15",
+     "x": 1432,
+     "y": 1703
+    },
+    {
+     "n": "10",
+     "x": 1276,
+     "y": 1772
+    },
+    {
+     "n": "11",
+     "x": 1018,
+     "y": 2200
+    },
+    {
+     "n": "4",
+     "x": 1525,
+     "y": 2053
+    },
+    {
+     "n": "18",
+     "x": 2001,
+     "y": 1680
+    },
+    {
+     "n": "16",
+     "x": 1660,
+     "y": 1438
+    },
+    {
+     "n": "4",
+     "x": 1479,
+     "y": 1611
+    },
+    {
+     "n": "5",
+     "x": 1489,
+     "y": 1526
+    },
+    {
+     "n": "24",
+     "x": 1605,
+     "y": 2143
+    },
+    {
+     "n": "19",
+     "x": 1397,
+     "y": 2046
+    },
+    {
+     "n": "7",
+     "x": 1507,
+     "y": 550
+    },
+    {
+     "n": "8",
+     "x": 1508,
+     "y": 636
+    },
+    {
+     "n": "17",
+     "x": 1992,
+     "y": 1335
+    },
+    {
+     "n": "27",
+     "x": 276,
+     "y": 612
+    },
+    {
+     "n": "4",
+     "x": 319,
+     "y": 460
+    },
+    {
+     "n": "3",
+     "x": 694,
+     "y": 389
+    },
+    {
+     "n": "4",
+     "x": 739,
+     "y": 475
+    },
+    {
+     "n": "2",
+     "x": 658,
+     "y": 274
+    },
+    {
+     "n": "1",
+     "x": 478,
+     "y": 178
+    },
+    {
+     "n": "25",
+     "x": 670,
+     "y": 840
+    },
+    {
+     "n": "26",
+     "x": 333,
+     "y": 698
+    },
+    {
+     "n": "5",
+     "x": 774,
+     "y": 555
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Protector, edge"
+    },
+    {
+     "n": "2",
+     "name": "Screw, machine"
+    },
+    {
+     "n": "3",
+     "name": "Bracket, engine acce"
+    },
+    {
+     "n": "4",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "5",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "6",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "7",
+     "name": "Rod, support, vehicular"
+    },
+    {
+     "n": "8",
+     "name": "Clip, spring tension"
+    },
+    {
+     "n": "9",
+     "name": "Cooler, lubricating"
+    },
+    {
+     "n": "10",
+     "name": "Elbow, pipe to hose"
+    },
+    {
+     "n": "11",
+     "name": "Adapter, straight pi"
+    },
+    {
+     "n": "12",
+     "name": "Screw, shoulder"
+    },
+    {
+     "n": "13",
+     "name": "Washer, spring tension"
+    },
+    {
+     "n": "14",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "15",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "16",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "17",
+     "name": "Hose assy, nonmetallic"
+    },
+    {
+     "n": "18",
+     "name": "Hose assembly, nonmetallic"
+    },
+    {
+     "n": "19",
+     "name": "Strap, tiedown, electrical"
+    },
+    {
+     "n": "20",
+     "name": "Bracket, oil cooler"
+    },
+    {
+     "n": "21",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "22",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "23",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "24",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "25",
+     "name": "Screw, shoulder"
+    },
+    {
+     "n": "26",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "27",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    }
+   ],
+   "alt": "Exploded view of the engine, power steering and transmission oil cooler with its brackets, hoses, clamps and hardware.",
+   "page": "E-2",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-2",
+   "notes": [
+    "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p500-img01",
+   "file": "tb-9-2320-335-13p-p500-img01-figure-2-muffler-exhaust-pipes-and-related-parts-serial-numb.svg",
+   "viewBox": [
+    1944,
+    2345
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 406,
+     "y": 236
+    },
+    {
+     "n": "2",
+     "x": 670,
+     "y": 314
+    },
+    {
+     "n": "3",
+     "x": 926,
+     "y": 467
+    },
+    {
+     "n": "4",
+     "x": 1091,
+     "y": 581
+    },
+    {
+     "n": "6",
+     "x": 1116,
+     "y": 536
+    },
+    {
+     "n": "7",
+     "x": 1120,
+     "y": 480
+    },
+    {
+     "n": "8",
+     "x": 1111,
+     "y": 406
+    },
+    {
+     "n": "9",
+     "x": 1149,
+     "y": 172
+    },
+    {
+     "n": "10",
+     "x": 1442,
+     "y": 56
+    },
+    {
+     "n": "10",
+     "x": 1550,
+     "y": 303
+    },
+    {
+     "n": "7",
+     "x": 1436,
+     "y": 147
+    },
+    {
+     "n": "7",
+     "x": 1565,
+     "y": 370
+    },
+    {
+     "n": "8",
+     "x": 1580,
+     "y": 433
+    },
+    {
+     "n": "5",
+     "x": 1392,
+     "y": 425
+    },
+    {
+     "n": "11",
+     "x": 1603,
+     "y": 564
+    },
+    {
+     "n": "11",
+     "x": 1784,
+     "y": 782
+    },
+    {
+     "n": "12",
+     "x": 1632,
+     "y": 621
+    },
+    {
+     "n": "13",
+     "x": 1636,
+     "y": 674
+    },
+    {
+     "n": "13",
+     "x": 1723,
+     "y": 828
+    },
+    {
+     "n": "16",
+     "x": 1561,
+     "y": 1166
+    },
+    {
+     "n": "7",
+     "x": 1552,
+     "y": 1240
+    },
+    {
+     "n": "7",
+     "x": 1340,
+     "y": 1446
+    },
+    {
+     "n": "10",
+     "x": 1406,
+     "y": 1425
+    },
+    {
+     "n": "6",
+     "x": 1533,
+     "y": 1302
+    },
+    {
+     "n": "18",
+     "x": 1097,
+     "y": 1252
+    },
+    {
+     "n": "19",
+     "x": 994,
+     "y": 1148
+    },
+    {
+     "n": "21",
+     "x": 1056,
+     "y": 969
+    },
+    {
+     "n": "17",
+     "x": 1240,
+     "y": 964
+    },
+    {
+     "n": "7",
+     "x": 1180,
+     "y": 938
+    },
+    {
+     "n": "20",
+     "x": 830,
+     "y": 1124
+    },
+    {
+     "n": "14",
+     "x": 1911,
+     "y": 924
+    },
+    {
+     "n": "15",
+     "x": 1850,
+     "y": 970
+    },
+    {
+     "n": "22",
+     "x": 994,
+     "y": 636
+    },
+    {
+     "n": "23",
+     "x": 773,
+     "y": 700
+    },
+    {
+     "n": "17",
+     "x": 635,
+     "y": 700
+    },
+    {
+     "n": "34",
+     "x": 309,
+     "y": 830
+    },
+    {
+     "n": "35",
+     "x": 252,
+     "y": 786
+    },
+    {
+     "n": "33",
+     "x": 154,
+     "y": 891
+    },
+    {
+     "n": "19",
+     "x": 448,
+     "y": 1043
+    },
+    {
+     "n": "7",
+     "x": 921,
+     "y": 694
+    },
+    {
+     "n": "7",
+     "x": 835,
+     "y": 724
+    },
+    {
+     "n": "7",
+     "x": 508,
+     "y": 726
+    },
+    {
+     "n": "7",
+     "x": 278,
+     "y": 1120
+    },
+    {
+     "n": "7",
+     "x": 553,
+     "y": 2233
+    },
+    {
+     "n": "24",
+     "x": 465,
+     "y": 2260
+    },
+    {
+     "n": "25",
+     "x": 140,
+     "y": 1970
+    },
+    {
+     "n": "26",
+     "x": 222,
+     "y": 1894
+    },
+    {
+     "n": "5",
+     "x": 181,
+     "y": 1756
+    },
+    {
+     "n": "8",
+     "x": 185,
+     "y": 1693
+    },
+    {
+     "n": "27",
+     "x": 156,
+     "y": 1622
+    },
+    {
+     "n": "28",
+     "x": 150,
+     "y": 1567
+    },
+    {
+     "n": "19",
+     "x": 418,
+     "y": 1876
+    },
+    {
+     "n": "6",
+     "x": 553,
+     "y": 1912
+    },
+    {
+     "n": "7",
+     "x": 561,
+     "y": 1858
+    },
+    {
+     "n": "7",
+     "x": 678,
+     "y": 1647
+    },
+    {
+     "n": "7",
+     "x": 509,
+     "y": 1656
+    },
+    {
+     "n": "7",
+     "x": 375,
+     "y": 1438
+    },
+    {
+     "n": "29",
+     "x": 435,
+     "y": 1434
+    },
+    {
+     "n": "7",
+     "x": 86,
+     "y": 1542
+    },
+    {
+     "n": "10",
+     "x": 33,
+     "y": 1496
+    },
+    {
+     "n": "10",
+     "x": 211,
+     "y": 1469
+    },
+    {
+     "n": "6",
+     "x": 594,
+     "y": 1539
+    },
+    {
+     "n": "8",
+     "x": 616,
+     "y": 1780
+    },
+    {
+     "n": "10",
+     "x": 735,
+     "y": 1669
+    },
+    {
+     "n": "3",
+     "x": 339,
+     "y": 1123
+    },
+    {
+     "n": "31",
+     "x": 321,
+     "y": 1211
+    },
+    {
+     "n": "31",
+     "x": 567,
+     "y": 1296
+    },
+    {
+     "n": "32",
+     "x": 474,
+     "y": 1175
+    },
+    {
+     "n": "30",
+     "x": 634,
+     "y": 1331
+    },
+    {
+     "n": "36",
+     "x": 784,
+     "y": 1231
+    },
+    {
+     "n": "7",
+     "x": 644,
+     "y": 1233
+    },
+    {
+     "n": "10",
+     "x": 192,
+     "y": 1117
+    },
+    {
+     "n": "24",
+     "x": 201,
+     "y": 1230
+    },
+    {
+     "n": "10",
+     "x": 525,
+     "y": 1082
+    },
+    {
+     "n": "10",
+     "x": 754,
+     "y": 582
+    },
+    {
+     "n": "2",
+     "x": 172,
+     "y": 518
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Guard, muffler-exhau"
+    },
+    {
+     "n": "2",
+     "name": "Clamp, hose"
+    },
+    {
+     "n": "3",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "4",
+     "name": "Heat shield, exhaust"
+    },
+    {
+     "n": "5",
+     "name": "Insulation, thermal"
+    },
+    {
+     "n": "6",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "7",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "8",
+     "name": "Strap, retaining"
+    },
+    {
+     "n": "9",
+     "name": "Hanger, engine exhaust"
+    },
+    {
+     "n": "10",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "11",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "12",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "13",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "14",
+     "name": "Nut, plain, extended"
+    },
+    {
+     "n": "15",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "16",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "17",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "18",
+     "name": "Muffler, exhaust"
+    },
+    {
+     "n": "19",
+     "name": "Gasket"
+    },
+    {
+     "n": "20",
+     "name": "Converter, catalytic"
+    },
+    {
+     "n": "21",
+     "name": "Nut, sheet spring"
+    },
+    {
+     "n": "22",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "23",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "24",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "25",
+     "name": "Pipe, exhaust"
+    },
+    {
+     "n": "26",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "27",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "28",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "29",
+     "name": "Hanger, engine exhaust"
+    },
+    {
+     "n": "30",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "31",
+     "name": "Grommet, nonmetallic"
+    },
+    {
+     "n": "32",
+     "name": "Bracket, angle"
+    },
+    {
+     "n": "33",
+     "name": "Pipe, exhaust"
+    },
+    {
+     "n": "34",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "35",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "36",
+     "name": "Strap, retaining"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    },
+    {
+     "n": "*b",
+     "name": "Item *b"
+    }
+   ],
+   "alt": "Exploded view of the muffler, catalytic converter, exhaust pipes, hangers, brackets and heat shield.",
+   "page": "E-6",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-6",
+   "notes": [
+    "Items *a, *b have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p504-img01",
+   "file": "tb-9-2320-335-13p-p504-img01-figure-3-radiator-shroud-and-related-parts-serial-number-300.svg",
+   "viewBox": [
+    2094,
+    1782
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "18",
+     "x": 1491,
+     "y": 1342
+    },
+    {
+     "n": "10",
+     "x": 1419,
+     "y": 1345
+    },
+    {
+     "n": "17",
+     "x": 1561,
+     "y": 1309
+    },
+    {
+     "n": "16",
+     "x": 1194,
+     "y": 1028
+    },
+    {
+     "n": "7",
+     "x": 977,
+     "y": 563
+    },
+    {
+     "n": "6",
+     "x": 925,
+     "y": 587
+    },
+    {
+     "n": "23",
+     "x": 540,
+     "y": 687
+    },
+    {
+     "n": "22",
+     "x": 615,
+     "y": 1078
+    },
+    {
+     "n": "15",
+     "x": 1001,
+     "y": 1048
+    },
+    {
+     "n": "8",
+     "x": 1063,
+     "y": 1126
+    },
+    {
+     "n": "21",
+     "x": 601,
+     "y": 962
+    },
+    {
+     "n": "19",
+     "x": 861,
+     "y": 1173
+    },
+    {
+     "n": "20",
+     "x": 814,
+     "y": 1682
+    },
+    {
+     "n": "2",
+     "x": 774,
+     "y": 1432
+    },
+    {
+     "n": "21",
+     "x": 474,
+     "y": 1267
+    },
+    {
+     "n": "22",
+     "x": 654,
+     "y": 1219
+    },
+    {
+     "n": "15",
+     "x": 1586,
+     "y": 767
+    },
+    {
+     "n": "15",
+     "x": 1334,
+     "y": 973
+    },
+    {
+     "n": "7",
+     "x": 1419,
+     "y": 703
+    },
+    {
+     "n": "24",
+     "x": 846,
+     "y": 551
+    },
+    {
+     "n": "6",
+     "x": 1361,
+     "y": 743
+    },
+    {
+     "n": "8",
+     "x": 1168,
+     "y": 332
+    },
+    {
+     "n": "14",
+     "x": 1538,
+     "y": 640
+    },
+    {
+     "n": "7",
+     "x": 1490,
+     "y": 586
+    },
+    {
+     "n": "8",
+     "x": 1566,
+     "y": 523
+    },
+    {
+     "n": "8",
+     "x": 1515,
+     "y": 1015
+    },
+    {
+     "n": "13",
+     "x": 1458,
+     "y": 396
+    },
+    {
+     "n": "1",
+     "x": 1763,
+     "y": 42
+    },
+    {
+     "n": "11",
+     "x": 1540,
+     "y": 40
+    },
+    {
+     "n": "9",
+     "x": 1423,
+     "y": 248
+    },
+    {
+     "n": "10",
+     "x": 1500,
+     "y": 238
+    },
+    {
+     "n": "12",
+     "x": 1662,
+     "y": 32
+    },
+    {
+     "n": "1",
+     "x": 92,
+     "y": 163
+    },
+    {
+     "n": "2",
+     "x": 168,
+     "y": 156
+    },
+    {
+     "n": "3",
+     "x": 232,
+     "y": 147
+    },
+    {
+     "n": "5",
+     "x": 738,
+     "y": 73
+    },
+    {
+     "n": "4",
+     "x": 354,
+     "y": 134
+    },
+    {
+     "n": "7",
+     "x": 1077,
+     "y": 346
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Standoff, threaded s"
+    },
+    {
+     "n": "2",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "3",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "4",
+     "name": "Retainer, radiator"
+    },
+    {
+     "n": "5",
+     "name": "Radiator, engine coo"
+    },
+    {
+     "n": "6",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "7",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "8",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "9",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "10",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "11",
+     "name": "Retainer, radiator"
+    },
+    {
+     "n": "12",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "13",
+     "name": "Shroud, fan, radiator"
+    },
+    {
+     "n": "14",
+     "name": "Baffle, radiator r.h."
+    },
+    {
+     "n": "15",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "16",
+     "name": "Baffle, radiator r.h., lower"
+    },
+    {
+     "n": "17",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "18",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "19",
+     "name": "Baffle, radiator"
+    },
+    {
+     "n": "20",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "21",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "22",
+     "name": "Mount, resilient, wea"
+    },
+    {
+     "n": "23",
+     "name": "Shroud, fan, radiator"
+    },
+    {
+     "n": "24",
+     "name": "Nut, plain extended"
+    }
+   ],
+   "alt": "Exploded view of the radiator, upper and lower fan shrouds, baffles, retainers and mounting hardware.",
+   "page": "E-10",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-10",
+   "notes": []
+  },
+  {
+   "figure": "p506-img01",
+   "file": "tb-9-2320-335-13p-p506-img01-figure-4-radiator-hoses-and-related-parts-serial-number-3000.svg",
+   "viewBox": [
+    1949,
+    1708
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "7",
+     "x": 1656,
+     "y": 1151
+    },
+    {
+     "n": "6",
+     "x": 1495,
+     "y": 1112
+    },
+    {
+     "n": "5",
+     "x": 1599,
+     "y": 848
+    },
+    {
+     "n": "5",
+     "x": 428,
+     "y": 871
+    },
+    {
+     "n": "5",
+     "x": 453,
+     "y": 1048
+    },
+    {
+     "n": "13",
+     "x": 449,
+     "y": 968
+    },
+    {
+     "n": "14",
+     "x": 408,
+     "y": 582
+    },
+    {
+     "n": "1",
+     "x": 262,
+     "y": 628
+    },
+    {
+     "n": "10",
+     "x": 775,
+     "y": 1434
+    },
+    {
+     "n": "11",
+     "x": 496,
+     "y": 1354
+    },
+    {
+     "n": "12",
+     "x": 295,
+     "y": 1164
+    },
+    {
+     "n": "8",
+     "x": 939,
+     "y": 948
+    },
+    {
+     "n": "9",
+     "x": 872,
+     "y": 980
+    },
+    {
+     "n": "8",
+     "x": 1582,
+     "y": 1335
+    },
+    {
+     "n": "5",
+     "x": 1188,
+     "y": 954
+    },
+    {
+     "n": "3",
+     "x": 1401,
+     "y": 32
+    },
+    {
+     "n": "4",
+     "x": 1483,
+     "y": 482
+    },
+    {
+     "n": "2",
+     "x": 1580,
+     "y": 215
+    },
+    {
+     "n": "1",
+     "x": 454,
+     "y": 326
+    },
+    {
+     "n": "2",
+     "x": 1282,
+     "y": 192
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Clamp, hose"
+    },
+    {
+     "n": "2",
+     "name": "Strap, tiedown, electrical"
+    },
+    {
+     "n": "3",
+     "name": "Pad, cushioning"
+    },
+    {
+     "n": "4",
+     "name": "Guard, hose-tubing"
+    },
+    {
+     "n": "5",
+     "name": "Clamp, hose"
+    },
+    {
+     "n": "6",
+     "name": "Hose, performed"
+    },
+    {
+     "n": "7",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "8",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "9",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "10",
+     "name": "Cock, drain"
+    },
+    {
+     "n": "11",
+     "name": "Tube, bent metallic"
+    },
+    {
+     "n": "12",
+     "name": "Clamp, hose"
+    },
+    {
+     "n": "13",
+     "name": "Hose, preformed"
+    },
+    {
+     "n": "14",
+     "name": "Hose, preformed"
+    }
+   ],
+   "alt": "Exploded view of the lower and upper radiator hoses, clamps, guard, drain cock and hardware.",
+   "page": "E-12",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-12",
+   "notes": []
+  },
+  {
+   "figure": "p508-img01",
+   "file": "tb-9-2320-335-13p-p508-img01-figure-5-thermostat-water-crossover-and-attaching-hardware-s.svg",
+   "viewBox": [
+    1582,
+    1967
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 326,
+     "y": 190
+    },
+    {
+     "n": "2",
+     "x": 774,
+     "y": 176
+    },
+    {
+     "n": "3",
+     "x": 970,
+     "y": 256
+    },
+    {
+     "n": "4",
+     "x": 1211,
+     "y": 47
+    },
+    {
+     "n": "5",
+     "x": 1235,
+     "y": 100
+    },
+    {
+     "n": "6",
+     "x": 1266,
+     "y": 217
+    },
+    {
+     "n": "8",
+     "x": 1294,
+     "y": 336
+    },
+    {
+     "n": "9",
+     "x": 1349,
+     "y": 410
+    },
+    {
+     "n": "10",
+     "x": 1427,
+     "y": 437
+    },
+    {
+     "n": "10",
+     "x": 1288,
+     "y": 818
+    },
+    {
+     "n": "9",
+     "x": 1327,
+     "y": 884
+    },
+    {
+     "n": "12",
+     "x": 1345,
+     "y": 944
+    },
+    {
+     "n": "12",
+     "x": 1411,
+     "y": 1118
+    },
+    {
+     "n": "15",
+     "x": 1294,
+     "y": 1386
+    },
+    {
+     "n": "16",
+     "x": 830,
+     "y": 1832
+    },
+    {
+     "n": "17",
+     "x": 627,
+     "y": 1657
+    },
+    {
+     "n": "16",
+     "x": 652,
+     "y": 1481
+    },
+    {
+     "n": "18",
+     "x": 663,
+     "y": 1362
+    },
+    {
+     "n": "19",
+     "x": 531,
+     "y": 1367
+    },
+    {
+     "n": "15",
+     "x": 191,
+     "y": 1601
+    },
+    {
+     "n": "20",
+     "x": 125,
+     "y": 1221
+    },
+    {
+     "n": "14",
+     "x": 1101,
+     "y": 953
+    },
+    {
+     "n": "22",
+     "x": 805,
+     "y": 847
+    },
+    {
+     "n": "21",
+     "x": 464,
+     "y": 962
+    },
+    {
+     "n": "13",
+     "x": 1376,
+     "y": 1018
+    },
+    {
+     "n": "11",
+     "x": 1096,
+     "y": 611
+    },
+    {
+     "n": "7",
+     "x": 1124,
+     "y": 546
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Thermostat, flow con"
+    },
+    {
+     "n": "2",
+     "name": "Gasket"
+    },
+    {
+     "n": "3",
+     "name": "Water outlet, engine"
+    },
+    {
+     "n": "4",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "5",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "6",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "7",
+     "name": "Stud, shouldered"
+    },
+    {
+     "n": "8",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "9",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "10",
+     "name": "Nut, plain, hexagon"
+    },
+    {
+     "n": "11",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "12",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "13",
+     "name": "Stud, shouldered"
+    },
+    {
+     "n": "14",
+     "name": "Elbow, pipe to hose"
+    },
+    {
+     "n": "15",
+     "name": "Gasket"
+    },
+    {
+     "n": "16",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "17",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "18",
+     "name": "Adapter, straight, pi"
+    },
+    {
+     "n": "19",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "20",
+     "name": "Adapter, straight, pi"
+    },
+    {
+     "n": "21",
+     "name": "Water outlet, engine"
+    },
+    {
+     "n": "22",
+     "name": "Elbow, pipe to hose"
+    }
+   ],
+   "alt": "Exploded view of the thermostat, gaskets, water outlet, crossover pipe, fittings and hardware.",
+   "page": "E-14",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-14",
+   "notes": []
+  },
+  {
+   "figure": "p511-img01",
+   "file": "tb-9-2320-335-13p-p511-img01-figure-6-geared-fan-drive-serial-number-300000-and-above-she.svg",
+   "viewBox": [
+    2082,
+    2272
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "3",
+     "x": 1454,
+     "y": 393
+    },
+    {
+     "n": "5",
+     "x": 1364,
+     "y": 411
+    },
+    {
+     "n": "6",
+     "x": 1693,
+     "y": 387
+    },
+    {
+     "n": "9",
+     "x": 1255,
+     "y": 917
+    },
+    {
+     "n": "10",
+     "x": 951,
+     "y": 1074
+    },
+    {
+     "n": "11",
+     "x": 1040,
+     "y": 261
+    },
+    {
+     "n": "12",
+     "x": 1139,
+     "y": 1137
+    },
+    {
+     "n": "13",
+     "x": 1147,
+     "y": 1195
+    },
+    {
+     "n": "14",
+     "x": 1128,
+     "y": 1249
+    },
+    {
+     "n": "15",
+     "x": 1364,
+     "y": 1658
+    },
+    {
+     "n": "16",
+     "x": 1016,
+     "y": 2056
+    },
+    {
+     "n": "17",
+     "x": 645,
+     "y": 2050
+    },
+    {
+     "n": "18",
+     "x": 483,
+     "y": 1997
+    },
+    {
+     "n": "19",
+     "x": 475,
+     "y": 1851
+    },
+    {
+     "n": "3",
+     "x": 1057,
+     "y": 466
+    },
+    {
+     "n": "4",
+     "x": 1170,
+     "y": 432
+    },
+    {
+     "n": "2",
+     "x": 1048,
+     "y": 409
+    },
+    {
+     "n": "8",
+     "x": 1306,
+     "y": 803
+    },
+    {
+     "n": "7",
+     "x": 1595,
+     "y": 743
+    }
+   ],
+   "parts": [
+    {
+     "n": "2",
+     "name": "Adapter, straight, pi"
+    },
+    {
+     "n": "3",
+     "name": "Gear, drive assembly"
+    },
+    {
+     "n": "4",
+     "name": "Screw, cap, socket he"
+    },
+    {
+     "n": "5",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "6",
+     "name": "Adapter, gear drive"
+    },
+    {
+     "n": "7",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "8",
+     "name": "Screw, cap, socket he"
+    },
+    {
+     "n": "9",
+     "name": "Tube, metallic"
+    },
+    {
+     "n": "10",
+     "name": "Adapter, straight, tu"
+    },
+    {
+     "n": "11",
+     "name": "Tubing, nonmetallic"
+    },
+    {
+     "n": "12",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "13",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "14",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "15",
+     "name": "Impeller, fan, axial"
+    },
+    {
+     "n": "16",
+     "name": "Clutch, fan, engine"
+    },
+    {
+     "n": "17",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "18",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "19",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    },
+    {
+     "n": "*b",
+     "name": "Item *b"
+    }
+   ],
+   "alt": "Exploded view of the geared fan drive: gear drive housing, adapters, fan clutch, fan impeller and mounting hardware (sheet 1).",
+   "page": "E-17",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-17",
+   "notes": [
+    "Items *a, *b have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p512-img01",
+   "file": "tb-9-2320-335-13p-p512-img01-figure-6-geared-fan-drive-serial-number-300000-and-above-she.svg",
+   "viewBox": [
+    2128,
+    2177
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "23",
+     "x": 586,
+     "y": 561
+    },
+    {
+     "n": "20",
+     "x": 382,
+     "y": 502
+    },
+    {
+     "n": "21",
+     "x": 346,
+     "y": 412
+    },
+    {
+     "n": "19",
+     "x": 678,
+     "y": 512
+    },
+    {
+     "n": "29",
+     "x": 776,
+     "y": 484
+    },
+    {
+     "n": "24",
+     "x": 650,
+     "y": 261
+    },
+    {
+     "n": "22",
+     "x": 442,
+     "y": 198
+    },
+    {
+     "n": "25",
+     "x": 971,
+     "y": 126
+    },
+    {
+     "n": "18",
+     "x": 1155,
+     "y": 161
+    },
+    {
+     "n": "18",
+     "x": 1403,
+     "y": 416
+    },
+    {
+     "n": "26",
+     "x": 1177,
+     "y": 236
+    },
+    {
+     "n": "26",
+     "x": 1343,
+     "y": 470
+    },
+    {
+     "n": "27",
+     "x": 1339,
+     "y": 246
+    },
+    {
+     "n": "28",
+     "x": 1330,
+     "y": 760
+    }
+   ],
+   "parts": [
+    {
+     "n": "18",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "19",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "20",
+     "name": "Clamp, hose"
+    },
+    {
+     "n": "21",
+     "name": "Adapter, straight, pi"
+    },
+    {
+     "n": "22",
+     "name": "Tee, pipe to hose"
+    },
+    {
+     "n": "23",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "24",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "25",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "26",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "27",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "28",
+     "name": "Tee, hose"
+    },
+    {
+     "n": "29",
+     "name": "Tubing, nonmetallic"
+    }
+   ],
+   "alt": "Exploded view of the fan drive lubrication and vent tubing, tees, clamps and bracket bolts (sheet 2).",
+   "page": "E-18",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-18",
+   "notes": []
+  },
+  {
+   "figure": "p516-img01",
+   "file": "tb-9-2320-335-13p-p516-img01-figure-7-horn-assembly-and-mounting-hardware.svg",
+   "viewBox": [
+    1720,
+    1770
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 1159,
+     "y": 555
+    },
+    {
+     "n": "2",
+     "x": 1264,
+     "y": 604
+    },
+    {
+     "n": "3",
+     "x": 1268,
+     "y": 665
+    },
+    {
+     "n": "4",
+     "x": 610,
+     "y": 1307
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "2",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "3",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "4",
+     "name": "Horn, electrical"
+    }
+   ],
+   "alt": "View of the horn and its mounting washer, lock washer and screw on the vehicle frame.",
+   "page": "E-22",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-22",
+   "notes": []
+  },
+  {
+   "figure": "p520-img01",
+   "file": "tb-9-2320-335-13p-p520-img01-figure-8-body-harness-serial-number-300000-and-above-sheet-2.svg",
+   "viewBox": [
+    1688,
+    2002
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "4",
+     "x": 1065,
+     "y": 1537
+    },
+    {
+     "n": "3",
+     "x": 898,
+     "y": 1459
+    },
+    {
+     "n": "2",
+     "x": 790,
+     "y": 1412
+    }
+   ],
+   "parts": [
+    {
+     "n": "2",
+     "name": "Nut, bushing retaine"
+    },
+    {
+     "n": "3",
+     "name": "Bushing, nonmetallic"
+    },
+    {
+     "n": "4",
+     "name": "Connector, receptacle"
+    },
+    {
+     "n": "A",
+     "name": "Item A"
+    }
+   ],
+   "alt": "Harness branch with a connector at A and an exploded detail, view A, of a connector nut, bushing and receptacle.",
+   "page": "E-26",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-26",
+   "notes": [
+    "Items A have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p523-img01",
+   "file": "tb-9-2320-335-13p-p523-img01-figure-9-transmission-oil-cooler-lines-serial-number-300000-.svg",
+   "viewBox": [
+    2128,
+    2002
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "3",
+     "x": 1710,
+     "y": 1277
+    },
+    {
+     "n": "6",
+     "x": 1588,
+     "y": 1114
+    },
+    {
+     "n": "2",
+     "x": 937,
+     "y": 1132
+    },
+    {
+     "n": "3",
+     "x": 1032,
+     "y": 1186
+    },
+    {
+     "n": "2",
+     "x": 1084,
+     "y": 1281
+    },
+    {
+     "n": "2",
+     "x": 1294,
+     "y": 1271
+    },
+    {
+     "n": "2",
+     "x": 1661,
+     "y": 1203
+    },
+    {
+     "n": "2",
+     "x": 1459,
+     "y": 984
+    },
+    {
+     "n": "2",
+     "x": 1741,
+     "y": 1335
+    },
+    {
+     "n": "4",
+     "x": 1858,
+     "y": 1481
+    },
+    {
+     "n": "8",
+     "x": 1611,
+     "y": 1588
+    },
+    {
+     "n": "9",
+     "x": 1617,
+     "y": 1676
+    },
+    {
+     "n": "9",
+     "x": 1351,
+     "y": 1553
+    },
+    {
+     "n": "7",
+     "x": 1578,
+     "y": 1734
+    },
+    {
+     "n": "7",
+     "x": 1395,
+     "y": 1454
+    },
+    {
+     "n": "10",
+     "x": 1386,
+     "y": 1765
+    },
+    {
+     "n": "11",
+     "x": 1302,
+     "y": 1739
+    },
+    {
+     "n": "12",
+     "x": 1178,
+     "y": 1683
+    },
+    {
+     "n": "1",
+     "x": 943,
+     "y": 934
+    },
+    {
+     "n": "1",
+     "x": 1378,
+     "y": 972
+    },
+    {
+     "n": "4",
+     "x": 1066,
+     "y": 1361
+    },
+    {
+     "n": "5",
+     "x": 1250,
+     "y": 1231
+    },
+    {
+     "n": "7",
+     "x": 917,
+     "y": 1418
+    },
+    {
+     "n": "7",
+     "x": 488,
+     "y": 1358
+    },
+    {
+     "n": "9",
+     "x": 833,
+     "y": 1458
+    },
+    {
+     "n": "13",
+     "x": 969,
+     "y": 1386
+    },
+    {
+     "n": "9",
+     "x": 441,
+     "y": 1389
+    },
+    {
+     "n": "13",
+     "x": 542,
+     "y": 1333
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "2",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "3",
+     "name": "Elbow, tube to hose"
+    },
+    {
+     "n": "4",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "5",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "6",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "7",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "8",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "9",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "10",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "11",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "12",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "13",
+     "name": "Screw, tapping"
+    }
+   ],
+   "alt": "Exploded view of the transmission oil cooler hoses, clamps, bent tubes and mounting hardware (sheet 1).",
+   "page": "E-29",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-29",
+   "notes": []
+  },
+  {
+   "figure": "p524-img01",
+   "file": "tb-9-2320-335-13p-p524-img01-figure-9-transmission-oil-cooler-lines-serial-number-300000-.svg",
+   "viewBox": [
+    2128,
+    2352
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "14",
+     "x": 690,
+     "y": 734
+    },
+    {
+     "n": "14",
+     "x": 1161,
+     "y": 1065
+    },
+    {
+     "n": "2",
+     "x": 587,
+     "y": 1523
+    },
+    {
+     "n": "19",
+     "x": 629,
+     "y": 1650
+    },
+    {
+     "n": "21",
+     "x": 902,
+     "y": 1822
+    },
+    {
+     "n": "22",
+     "x": 835,
+     "y": 1874
+    },
+    {
+     "n": "23",
+     "x": 752,
+     "y": 1960
+    },
+    {
+     "n": "24",
+     "x": 719,
+     "y": 2084
+    },
+    {
+     "n": "20",
+     "x": 645,
+     "y": 2220
+    },
+    {
+     "n": "20",
+     "x": 444,
+     "y": 1765
+    },
+    {
+     "n": "16",
+     "x": 1096,
+     "y": 861
+    },
+    {
+     "n": "16",
+     "x": 894,
+     "y": 623
+    },
+    {
+     "n": "17",
+     "x": 896,
+     "y": 937
+    },
+    {
+     "n": "25",
+     "x": 634,
+     "y": 2320
+    },
+    {
+     "n": "26",
+     "x": 446,
+     "y": 2291
+    },
+    {
+     "n": "27",
+     "x": 407,
+     "y": 2117
+    },
+    {
+     "n": "2",
+     "x": 321,
+     "y": 1469
+    },
+    {
+     "n": "2",
+     "x": 114,
+     "y": 1107
+    },
+    {
+     "n": "2",
+     "x": 450,
+     "y": 1000
+    },
+    {
+     "n": "2",
+     "x": 630,
+     "y": 853
+    },
+    {
+     "n": "2",
+     "x": 894,
+     "y": 1038
+    },
+    {
+     "n": "18",
+     "x": 933,
+     "y": 1334
+    },
+    {
+     "n": "18",
+     "x": 712,
+     "y": 1064
+    },
+    {
+     "n": "2",
+     "x": 898,
+     "y": 1410
+    },
+    {
+     "n": "15",
+     "x": 1262,
+     "y": 1020
+    },
+    {
+     "n": "2",
+     "x": 982,
+     "y": 1283
+    },
+    {
+     "n": "2",
+     "x": 1084,
+     "y": 1140
+    },
+    {
+     "n": "2",
+     "x": 357,
+     "y": 1286
+    },
+    {
+     "n": "2",
+     "x": 581,
+     "y": 1278
+    },
+    {
+     "n": "28",
+     "x": 244,
+     "y": 984
+    },
+    {
+     "n": "28",
+     "x": 492,
+     "y": 1317
+    },
+    {
+     "n": "17",
+     "x": 630,
+     "y": 1365
+    },
+    {
+     "n": "17",
+     "x": 816,
+     "y": 1494
+    },
+    {
+     "n": "15",
+     "x": 865,
+     "y": 747
+    },
+    {
+     "n": "17",
+     "x": 1025,
+     "y": 1199
+    },
+    {
+     "n": "29",
+     "x": 76,
+     "y": 1378
+    }
+   ],
+   "parts": [
+    {
+     "n": "2",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "14",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "15",
+     "name": "Cover, access"
+    },
+    {
+     "n": "16",
+     "name": "Clip, retaining"
+    },
+    {
+     "n": "17",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "18",
+     "name": "Tee, hose"
+    },
+    {
+     "n": "19",
+     "name": "Screw, machine"
+    },
+    {
+     "n": "20",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "21",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "22",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "23",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "24",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "25",
+     "name": "Nut, plain, hexagon"
+    },
+    {
+     "n": "26",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "27",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "28",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "29",
+     "name": "Valve, regulating, fl"
+    }
+   ],
+   "alt": "Exploded view of transmission cooler vent fittings, hoses, tees, clamps and a bracket with hardware (sheet 2).",
+   "page": "E-30",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-30",
+   "notes": []
+  },
+  {
+   "figure": "p528-img01",
+   "file": "tb-9-2320-335-13p-p528-img01-figure-10-transmission-vent-lines-and-attaching-hardware-ser.svg",
+   "viewBox": [
+    1756,
+    1762
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 199,
+     "y": 454
+    },
+    {
+     "n": "5",
+     "x": 963,
+     "y": 440
+    },
+    {
+     "n": "4",
+     "x": 887,
+     "y": 506
+    },
+    {
+     "n": "6",
+     "x": 1271,
+     "y": 329
+    },
+    {
+     "n": "7",
+     "x": 1481,
+     "y": 81
+    },
+    {
+     "n": "8",
+     "x": 1376,
+     "y": 690
+    },
+    {
+     "n": "8",
+     "x": 1410,
+     "y": 1096
+    },
+    {
+     "n": "9",
+     "x": 958,
+     "y": 977
+    },
+    {
+     "n": "2",
+     "x": 690,
+     "y": 1005
+    },
+    {
+     "n": "10",
+     "x": 474,
+     "y": 858
+    },
+    {
+     "n": "5",
+     "x": 1643,
+     "y": 1028
+    },
+    {
+     "n": "2",
+     "x": 526,
+     "y": 480
+    },
+    {
+     "n": "3",
+     "x": 667,
+     "y": 552
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Strap, tiedown electrical"
+    },
+    {
+     "n": "2",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "3",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "4",
+     "name": "Tube"
+    },
+    {
+     "n": "5",
+     "name": "Tee, hose"
+    },
+    {
+     "n": "6",
+     "name": "Tube"
+    },
+    {
+     "n": "7",
+     "name": "Strap, tiedown, electrical"
+    },
+    {
+     "n": "8",
+     "name": "Tubing, nonmetallic"
+    },
+    {
+     "n": "9",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "10",
+     "name": "Insulation sleeving"
+    }
+   ],
+   "alt": "Exploded view of transmission vent tubing, tees, tiedown straps, clamp, bracket and sleeving.",
+   "page": "E-34",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-34",
+   "notes": []
+  },
+  {
+   "figure": "p530-img01",
+   "file": "tb-9-2320-335-13p-p530-img01-figure-11-transfer-assembly-serial-number-300000-and-above.svg",
+   "viewBox": [
+    1647,
+    2121
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 691,
+     "y": 32
+    },
+    {
+     "n": "17",
+     "x": 847,
+     "y": 611
+    },
+    {
+     "n": "16",
+     "x": 614,
+     "y": 665
+    },
+    {
+     "n": "2",
+     "x": 975,
+     "y": 35
+    },
+    {
+     "n": "3",
+     "x": 1490,
+     "y": 468
+    },
+    {
+     "n": "4",
+     "x": 1624,
+     "y": 582
+    },
+    {
+     "n": "5",
+     "x": 710,
+     "y": 928
+    },
+    {
+     "n": "6",
+     "x": 878,
+     "y": 1026
+    },
+    {
+     "n": "6",
+     "x": 864,
+     "y": 1270
+    },
+    {
+     "n": "9",
+     "x": 564,
+     "y": 1132
+    },
+    {
+     "n": "10",
+     "x": 459,
+     "y": 2067
+    },
+    {
+     "n": "11",
+     "x": 298,
+     "y": 1998
+    },
+    {
+     "n": "12",
+     "x": 289,
+     "y": 1108
+    },
+    {
+     "n": "13",
+     "x": 278,
+     "y": 956
+    },
+    {
+     "n": "14",
+     "x": 281,
+     "y": 881
+    },
+    {
+     "n": "15",
+     "x": 367,
+     "y": 746
+    },
+    {
+     "n": "7",
+     "x": 952,
+     "y": 996
+    },
+    {
+     "n": "8",
+     "x": 1029,
+     "y": 959
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Nut, self-locking, extended"
+    },
+    {
+     "n": "2",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "3",
+     "name": "Transfer transmission"
+    },
+    {
+     "n": "4",
+     "name": "Seal, plain rear out"
+    },
+    {
+     "n": "5",
+     "name": "Wire rope assembly"
+    },
+    {
+     "n": "6",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "7",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "8",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "9",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "10",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "11",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "12",
+     "name": "Stud, shouldered"
+    },
+    {
+     "n": "13",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "14",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "15",
+     "name": "Seal, plain encased"
+    },
+    {
+     "n": "16",
+     "name": "Tubing, nonmetallic"
+    },
+    {
+     "n": "17",
+     "name": "Adapter, straight, pi"
+    }
+   ],
+   "alt": "Exploded view of the transfer case with its mounting bracket, wire rope, seals, hardware and vent hose.",
+   "page": "E-36",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-36",
+   "notes": []
+  },
+  {
+   "figure": "p532-img01",
+   "file": "tb-9-2320-335-13p-p532-img01-figure-12-differential-and-transfer-case-cooler-lines-serial.svg",
+   "viewBox": [
+    1966,
+    1707
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "2",
+     "x": 1741,
+     "y": 546
+    },
+    {
+     "n": "1",
+     "x": 1503,
+     "y": 387
+    },
+    {
+     "n": "3",
+     "x": 1528,
+     "y": 698
+    },
+    {
+     "n": "1",
+     "x": 1870,
+     "y": 686
+    },
+    {
+     "n": "4",
+     "x": 1911,
+     "y": 1017
+    },
+    {
+     "n": "5",
+     "x": 1749,
+     "y": 1162
+    },
+    {
+     "n": "7",
+     "x": 1563,
+     "y": 1241
+    },
+    {
+     "n": "7",
+     "x": 1329,
+     "y": 1002
+    },
+    {
+     "n": "6",
+     "x": 1551,
+     "y": 1324
+    },
+    {
+     "n": "8",
+     "x": 1381,
+     "y": 1300
+    },
+    {
+     "n": "7",
+     "x": 1055,
+     "y": 1455
+    },
+    {
+     "n": "6",
+     "x": 1076,
+     "y": 1566
+    },
+    {
+     "n": "8",
+     "x": 889,
+     "y": 1550
+    },
+    {
+     "n": "8",
+     "x": 960,
+     "y": 1178
+    },
+    {
+     "n": "10",
+     "x": 955,
+     "y": 1104
+    },
+    {
+     "n": "1",
+     "x": 986,
+     "y": 1024
+    },
+    {
+     "n": "1",
+     "x": 1172,
+     "y": 953
+    },
+    {
+     "n": "1",
+     "x": 668,
+     "y": 942
+    },
+    {
+     "n": "11",
+     "x": 703,
+     "y": 819
+    },
+    {
+     "n": "11",
+     "x": 1068,
+     "y": 998
+    },
+    {
+     "n": "1",
+     "x": 849,
+     "y": 780
+    },
+    {
+     "n": "9",
+     "x": 827,
+     "y": 1307
+    },
+    {
+     "n": "7",
+     "x": 839,
+     "y": 1428
+    },
+    {
+     "n": "8",
+     "x": 1360,
+     "y": 965
+    },
+    {
+     "n": "9",
+     "x": 1383,
+     "y": 916
+    },
+    {
+     "n": "10",
+     "x": 1400,
+     "y": 847
+    },
+    {
+     "n": "1",
+     "x": 1650,
+     "y": 845
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "2",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "3",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "4",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "5",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "6",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "7",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "8",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "9",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "10",
+     "name": "Nut, plain, hexagon"
+    },
+    {
+     "n": "11",
+     "name": "Hose, preformed"
+    }
+   ],
+   "alt": "Exploded view of differential and transfer case cooler hoses, bent tubes, clamps and hardware.",
+   "page": "E-38",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-38",
+   "notes": []
+  },
+  {
+   "figure": "p534-img01",
+   "file": "tb-9-2320-335-13p-p534-img01-figure-13-front-knuckle-and-geared-hub-assembly-serial-numbe.svg",
+   "viewBox": [
+    1249,
+    883
+   ],
+   "ring": 36,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 532,
+     "y": 111
+    },
+    {
+     "n": "2",
+     "x": 852,
+     "y": 434
+    },
+    {
+     "n": "3",
+     "x": 911,
+     "y": 600
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Hub body assembly, f"
+    },
+    {
+     "n": "2",
+     "name": "Nut, plain, hexagon"
+    },
+    {
+     "n": "3",
+     "name": "Screw, cap, hexagon head"
+    }
+   ],
+   "alt": "Front steering knuckle and geared hub assembly with its nut and cap screw.",
+   "page": "E-40",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-40",
+   "notes": []
+  },
+  {
+   "figure": "p536-img01",
+   "file": "tb-9-2320-335-13p-p536-img01-figure-14-front-control-arms-ball-joints-and-mounting-hardwa.svg",
+   "viewBox": [
+    2128,
+    2092
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "10",
+     "x": 1532,
+     "y": 962
+    },
+    {
+     "n": "12",
+     "x": 1566,
+     "y": 1224
+    },
+    {
+     "n": "13",
+     "x": 1346,
+     "y": 1332
+    },
+    {
+     "n": "21",
+     "x": 1098,
+     "y": 1009
+    },
+    {
+     "n": "14",
+     "x": 1315,
+     "y": 1441
+    },
+    {
+     "n": "3",
+     "x": 626,
+     "y": 1307
+    },
+    {
+     "n": "2",
+     "x": 538,
+     "y": 1330
+    },
+    {
+     "n": "12",
+     "x": 848,
+     "y": 1919
+    },
+    {
+     "n": "20",
+     "x": 464,
+     "y": 1560
+    },
+    {
+     "n": "2",
+     "x": 360,
+     "y": 1573
+    },
+    {
+     "n": "1",
+     "x": 216,
+     "y": 1575
+    },
+    {
+     "n": "18",
+     "x": 845,
+     "y": 1774
+    },
+    {
+     "n": "5",
+     "x": 1884,
+     "y": 1113
+    },
+    {
+     "n": "11",
+     "x": 1881,
+     "y": 1293
+    },
+    {
+     "n": "3",
+     "x": 452,
+     "y": 1175
+    },
+    {
+     "n": "2",
+     "x": 994,
+     "y": 1022
+    },
+    {
+     "n": "20",
+     "x": 968,
+     "y": 1209
+    },
+    {
+     "n": "14",
+     "x": 1395,
+     "y": 1928
+    },
+    {
+     "n": "15",
+     "x": 1382,
+     "y": 2028
+    },
+    {
+     "n": "17",
+     "x": 1085,
+     "y": 1982
+    },
+    {
+     "n": "2",
+     "x": 546,
+     "y": 1138
+    },
+    {
+     "n": "3",
+     "x": 1275,
+     "y": 374
+    },
+    {
+     "n": "4",
+     "x": 1746,
+     "y": 242
+    },
+    {
+     "n": "1",
+     "x": 576,
+     "y": 518
+    },
+    {
+     "n": "5",
+     "x": 1764,
+     "y": 314
+    },
+    {
+     "n": "2",
+     "x": 695,
+     "y": 471
+    },
+    {
+     "n": "9",
+     "x": 1545,
+     "y": 318
+    },
+    {
+     "n": "7",
+     "x": 1140,
+     "y": 822
+    },
+    {
+     "n": "2",
+     "x": 1172,
+     "y": 382
+    },
+    {
+     "n": "7",
+     "x": 214,
+     "y": 68
+    },
+    {
+     "n": "20",
+     "x": 1177,
+     "y": 68
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "2",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "3",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "4",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "5",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "7",
+     "name": "Bushing, sleeve"
+    },
+    {
+     "n": "9",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "10",
+     "name": "Nut, plain, slotted, h"
+    },
+    {
+     "n": "11",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "12",
+     "name": "Pin, cotter"
+    },
+    {
+     "n": "13",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "14",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "15",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "17",
+     "name": "Nut, plain, slotted, h"
+    },
+    {
+     "n": "18",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "20",
+     "name": "Bushing, sleeve"
+    },
+    {
+     "n": "21",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    },
+    {
+     "n": "*b",
+     "name": "Item *b"
+    },
+    {
+     "n": "*c",
+     "name": "Item *c"
+    },
+    {
+     "n": "*d",
+     "name": "Item *d"
+    }
+   ],
+   "alt": "Exploded view of the upper and lower front control arms, ball joints, bushings and mounting hardware.",
+   "page": "E-42",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-42",
+   "notes": [
+    "Items *a, *b, *c, *d have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p540-img01",
+   "file": "tb-9-2320-335-13p-p540-img01-figure-15-rear-differential-cooler-hoses-and-related-parts-s.svg",
+   "viewBox": [
+    1970,
+    2333
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "10",
+     "x": 450,
+     "y": 1598
+    },
+    {
+     "n": "9",
+     "x": 96,
+     "y": 1687
+    },
+    {
+     "n": "7",
+     "x": 185,
+     "y": 1549
+    },
+    {
+     "n": "8",
+     "x": 234,
+     "y": 1599
+    },
+    {
+     "n": "9",
+     "x": 304,
+     "y": 1585
+    },
+    {
+     "n": "13",
+     "x": 1233,
+     "y": 1590
+    },
+    {
+     "n": "13",
+     "x": 1235,
+     "y": 1714
+    },
+    {
+     "n": "13",
+     "x": 896,
+     "y": 1515
+    },
+    {
+     "n": "16",
+     "x": 1232,
+     "y": 1652
+    },
+    {
+     "n": "11",
+     "x": 715,
+     "y": 1698
+    },
+    {
+     "n": "9",
+     "x": 1376,
+     "y": 1627
+    },
+    {
+     "n": "8",
+     "x": 1505,
+     "y": 1574
+    },
+    {
+     "n": "9",
+     "x": 1580,
+     "y": 1576
+    },
+    {
+     "n": "18",
+     "x": 1548,
+     "y": 1809
+    },
+    {
+     "n": "13",
+     "x": 1868,
+     "y": 1944
+    },
+    {
+     "n": "17",
+     "x": 1458,
+     "y": 1531
+    },
+    {
+     "n": "17",
+     "x": 1339,
+     "y": 1753
+    },
+    {
+     "n": "12",
+     "x": 1225,
+     "y": 1537
+    },
+    {
+     "n": "12",
+     "x": 1268,
+     "y": 1756
+    },
+    {
+     "n": "15",
+     "x": 1019,
+     "y": 1512
+    },
+    {
+     "n": "12",
+     "x": 704,
+     "y": 1507
+    },
+    {
+     "n": "13",
+     "x": 908,
+     "y": 1676
+    },
+    {
+     "n": "12",
+     "x": 955,
+     "y": 1713
+    },
+    {
+     "n": "14",
+     "x": 877,
+     "y": 1586
+    },
+    {
+     "n": "8",
+     "x": 1384,
+     "y": 1803
+    },
+    {
+     "n": "19",
+     "x": 1693,
+     "y": 1598
+    },
+    {
+     "n": "11",
+     "x": 1686,
+     "y": 1998
+    },
+    {
+     "n": "12",
+     "x": 1697,
+     "y": 1934
+    },
+    {
+     "n": "6",
+     "x": 150,
+     "y": 487
+    },
+    {
+     "n": "6",
+     "x": 391,
+     "y": 477
+    },
+    {
+     "n": "5",
+     "x": 483,
+     "y": 501
+    },
+    {
+     "n": "1",
+     "x": 532,
+     "y": 282
+    },
+    {
+     "n": "2",
+     "x": 739,
+     "y": 265
+    },
+    {
+     "n": "3",
+     "x": 882,
+     "y": 237
+    },
+    {
+     "n": "2",
+     "x": 749,
+     "y": 499
+    },
+    {
+     "n": "4",
+     "x": 894,
+     "y": 406
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "2",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "3",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "4",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "5",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "6",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "7",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "8",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "9",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "10",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "11",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "12",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "13",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "14",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "15",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "16",
+     "name": "Bracket, angle"
+    },
+    {
+     "n": "17",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "18",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "19",
+     "name": "Clamp, loop"
+    }
+   ],
+   "alt": "Rear differential cooler tubes, hoses, clamps and brackets, with seven detail views A to G.",
+   "page": "E-46",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-46",
+   "notes": []
+  },
+  {
+   "figure": "p542-img01",
+   "file": "tb-9-2320-335-13p-p542-img01-figure-16-rear-differential-assembly-and-related-parts-seria.svg",
+   "viewBox": [
+    1980,
+    2406
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 767,
+     "y": 704
+    },
+    {
+     "n": "19",
+     "x": 1113,
+     "y": 1223
+    },
+    {
+     "n": "17",
+     "x": 460,
+     "y": 1280
+    },
+    {
+     "n": "15",
+     "x": 321,
+     "y": 1502
+    },
+    {
+     "n": "16",
+     "x": 313,
+     "y": 1397
+    },
+    {
+     "n": "18",
+     "x": 401,
+     "y": 1234
+    },
+    {
+     "n": "2",
+     "x": 1043,
+     "y": 535
+    },
+    {
+     "n": "3",
+     "x": 1423,
+     "y": 563
+    },
+    {
+     "n": "4",
+     "x": 1540,
+     "y": 310
+    },
+    {
+     "n": "5",
+     "x": 1558,
+     "y": 224
+    },
+    {
+     "n": "6",
+     "x": 1724,
+     "y": 154
+    },
+    {
+     "n": "7",
+     "x": 1827,
+     "y": 335
+    },
+    {
+     "n": "10",
+     "x": 1603,
+     "y": 1447
+    },
+    {
+     "n": "11",
+     "x": 1606,
+     "y": 1723
+    },
+    {
+     "n": "13",
+     "x": 619,
+     "y": 2137
+    },
+    {
+     "n": "14",
+     "x": 508,
+     "y": 2217
+    },
+    {
+     "n": "15",
+     "x": 319,
+     "y": 2176
+    },
+    {
+     "n": "4",
+     "x": 1838,
+     "y": 405
+    },
+    {
+     "n": "4",
+     "x": 1872,
+     "y": 812
+    },
+    {
+     "n": "8",
+     "x": 1830,
+     "y": 932
+    },
+    {
+     "n": "12",
+     "x": 1196,
+     "y": 1948
+    },
+    {
+     "n": "9",
+     "x": 68,
+     "y": 68
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Tee, hose"
+    },
+    {
+     "n": "2",
+     "name": "Tubing, nonmetallic"
+    },
+    {
+     "n": "3",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "4",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "5",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "6",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "7",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "8",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "9",
+     "name": "Differential, drivin"
+    },
+    {
+     "n": "10",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "11",
+     "name": "Plug, pipe"
+    },
+    {
+     "n": "12",
+     "name": "Cover, access"
+    },
+    {
+     "n": "13",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "14",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "15",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "16",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "17",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "18",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "19",
+     "name": "Adapter, straight, pi"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    }
+   ],
+   "alt": "Exploded view of a rear differential with its mounting brackets, bolts, washers, vent hose and fittings.",
+   "page": "E-48",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-48",
+   "notes": [
+    "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p544-img01",
+   "file": "tb-9-2320-335-13p-p544-img01-figure-17-front-rear-differential-cooler-hoses-and-related-p.svg",
+   "viewBox": [
+    2128,
+    2252
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "4",
+     "x": 1263,
+     "y": 1334
+    },
+    {
+     "n": "1",
+     "x": 253,
+     "y": 394
+    },
+    {
+     "n": "2",
+     "x": 839,
+     "y": 820
+    },
+    {
+     "n": "3",
+     "x": 1128,
+     "y": 824
+    },
+    {
+     "n": "7",
+     "x": 1038,
+     "y": 1827
+    },
+    {
+     "n": "7",
+     "x": 425,
+     "y": 2071
+    },
+    {
+     "n": "13",
+     "x": 1489,
+     "y": 1804
+    },
+    {
+     "n": "8",
+     "x": 908,
+     "y": 1866
+    },
+    {
+     "n": "8",
+     "x": 512,
+     "y": 2044
+    },
+    {
+     "n": "12",
+     "x": 836,
+     "y": 1324
+    },
+    {
+     "n": "6",
+     "x": 899,
+     "y": 1616
+    },
+    {
+     "n": "5",
+     "x": 964,
+     "y": 1296
+    },
+    {
+     "n": "6",
+     "x": 1067,
+     "y": 1673
+    },
+    {
+     "n": "6",
+     "x": 616,
+     "y": 1839
+    },
+    {
+     "n": "6",
+     "x": 278,
+     "y": 2063
+    },
+    {
+     "n": "6",
+     "x": 349,
+     "y": 1691
+    },
+    {
+     "n": "11",
+     "x": 584,
+     "y": 1895
+    },
+    {
+     "n": "12",
+     "x": 245,
+     "y": 1787
+    },
+    {
+     "n": "10",
+     "x": 721,
+     "y": 1978
+    },
+    {
+     "n": "9",
+     "x": 697,
+     "y": 1770
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Elbow, pipe to tube"
+    },
+    {
+     "n": "2",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "3",
+     "name": "Elbow, pipe"
+    },
+    {
+     "n": "4",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "5",
+     "name": "Hose, nonmetallic"
+    },
+    {
+     "n": "6",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "7",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "8",
+     "name": "Nut, plain, hexagon"
+    },
+    {
+     "n": "9",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "10",
+     "name": "Tube, bent, metallic"
+    },
+    {
+     "n": "11",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "12",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "13",
+     "name": "Clamp, loop"
+    }
+   ],
+   "alt": "Exploded view of front-to-rear differential cooler tubes, hoses, clamps and fittings with an inset view of a hose clamp.",
+   "page": "E-50",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-50",
+   "notes": []
+  },
+  {
+   "figure": "p546-img01",
+   "file": "tb-9-2320-335-13p-p546-img01-figure-18-rear-knuckle-and-geared-hub-assembly-serial-number.svg",
+   "viewBox": [
+    1406,
+    1152
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 624,
+     "y": 183
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Hub body assembly, f"
+    }
+   ],
+   "alt": "Assembly view of a rear steering knuckle with geared hub and wheel studs.",
+   "page": "E-52",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-52",
+   "notes": []
+  },
+  {
+   "figure": "p548-img01",
+   "file": "tb-9-2320-335-13p-p548-img01-figure-19-rear-control-arms-ball-joints-and-mounting-hardwar.svg",
+   "viewBox": [
+    1980,
+    2276
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "8",
+     "x": 394,
+     "y": 68
+    },
+    {
+     "n": "6",
+     "x": 68,
+     "y": 68
+    },
+    {
+     "n": "7",
+     "x": 214,
+     "y": 68
+    },
+    {
+     "n": "19",
+     "x": 1034,
+     "y": 68
+    },
+    {
+     "n": "20",
+     "x": 1190,
+     "y": 68
+    },
+    {
+     "n": "16",
+     "x": 709,
+     "y": 68
+    },
+    {
+     "n": "2",
+     "x": 516,
+     "y": 440
+    },
+    {
+     "n": "1",
+     "x": 410,
+     "y": 474
+    },
+    {
+     "n": "2",
+     "x": 851,
+     "y": 1058
+    },
+    {
+     "n": "2",
+     "x": 390,
+     "y": 1169
+    },
+    {
+     "n": "3",
+     "x": 252,
+     "y": 1208
+    },
+    {
+     "n": "20",
+     "x": 831,
+     "y": 1256
+    },
+    {
+     "n": "13",
+     "x": 1294,
+     "y": 1400
+    },
+    {
+     "n": "14",
+     "x": 1267,
+     "y": 1477
+    },
+    {
+     "n": "21",
+     "x": 962,
+     "y": 1040
+    },
+    {
+     "n": "2",
+     "x": 1037,
+     "y": 334
+    },
+    {
+     "n": "3",
+     "x": 1102,
+     "y": 325
+    },
+    {
+     "n": "9",
+     "x": 1455,
+     "y": 280
+    },
+    {
+     "n": "4",
+     "x": 1726,
+     "y": 289
+    },
+    {
+     "n": "5",
+     "x": 1698,
+     "y": 379
+    },
+    {
+     "n": "14",
+     "x": 1292,
+     "y": 2042
+    },
+    {
+     "n": "15",
+     "x": 1274,
+     "y": 2127
+    },
+    {
+     "n": "17",
+     "x": 935,
+     "y": 2126
+    },
+    {
+     "n": "18",
+     "x": 682,
+     "y": 1872
+    },
+    {
+     "n": "12",
+     "x": 775,
+     "y": 2244
+    },
+    {
+     "n": "5",
+     "x": 1861,
+     "y": 1256
+    },
+    {
+     "n": "11",
+     "x": 1858,
+     "y": 1346
+    },
+    {
+     "n": "12",
+     "x": 1494,
+     "y": 1260
+    },
+    {
+     "n": "10",
+     "x": 1448,
+     "y": 1003
+    },
+    {
+     "n": "7",
+     "x": 1008,
+     "y": 806
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "2",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "3",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "4",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "5",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "6",
+     "name": "Arm, control, vehicul"
+    },
+    {
+     "n": "7",
+     "name": "Bushing, sleeve"
+    },
+    {
+     "n": "8",
+     "name": "Parts kit, ball join"
+    },
+    {
+     "n": "9",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "10",
+     "name": "Nut, plain, slotted, hexagon"
+    },
+    {
+     "n": "11",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "12",
+     "name": "Pin, cotter"
+    },
+    {
+     "n": "13",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "14",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "15",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "16",
+     "name": "Parts kit, ball join"
+    },
+    {
+     "n": "17",
+     "name": "Nut, plain, slotted, hexagon"
+    },
+    {
+     "n": "18",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "19",
+     "name": "Arm, control, vehicul"
+    },
+    {
+     "n": "20",
+     "name": "Bushing, sleeve"
+    },
+    {
+     "n": "21",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    },
+    {
+     "n": "*b",
+     "name": "Item *b"
+    },
+    {
+     "n": "*c",
+     "name": "Item *c"
+    },
+    {
+     "n": "*d",
+     "name": "Item *d"
+    }
+   ],
+   "alt": "Exploded view of rear upper and lower control arms with ball joints, bushings, bolts, nuts and cotter pins.",
+   "page": "E-54",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-54",
+   "notes": [
+    "Items *a, *b, *c, *d have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p552-img01",
+   "file": "tb-9-2320-335-13p-p552-img01-figure-20-parking-brake-cables-rod-and-hand-lever-serial-num.svg",
+   "viewBox": [
+    1675,
+    2340
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "2",
+     "x": 1051,
+     "y": 305
+    },
+    {
+     "n": "1",
+     "x": 1086,
+     "y": 32
+    },
+    {
+     "n": "21",
+     "x": 566,
+     "y": 1320
+    },
+    {
+     "n": "20",
+     "x": 682,
+     "y": 1292
+    },
+    {
+     "n": "24",
+     "x": 732,
+     "y": 1818
+    },
+    {
+     "n": "22",
+     "x": 566,
+     "y": 1559
+    },
+    {
+     "n": "22",
+     "x": 486,
+     "y": 1402
+    },
+    {
+     "n": "23",
+     "x": 770,
+     "y": 1382
+    },
+    {
+     "n": "16",
+     "x": 1067,
+     "y": 1070
+    },
+    {
+     "n": "17",
+     "x": 1009,
+     "y": 1091
+    },
+    {
+     "n": "16",
+     "x": 958,
+     "y": 1139
+    },
+    {
+     "n": "18",
+     "x": 927,
+     "y": 1186
+    },
+    {
+     "n": "2",
+     "x": 1047,
+     "y": 446
+    },
+    {
+     "n": "3",
+     "x": 1110,
+     "y": 363
+    },
+    {
+     "n": "3",
+     "x": 1066,
+     "y": 508
+    },
+    {
+     "n": "3",
+     "x": 967,
+     "y": 692
+    },
+    {
+     "n": "11",
+     "x": 1314,
+     "y": 686
+    },
+    {
+     "n": "2",
+     "x": 1322,
+     "y": 85
+    },
+    {
+     "n": "4",
+     "x": 1367,
+     "y": 190
+    },
+    {
+     "n": "5",
+     "x": 1343,
+     "y": 279
+    },
+    {
+     "n": "6",
+     "x": 1347,
+     "y": 376
+    },
+    {
+     "n": "7",
+     "x": 1344,
+     "y": 451
+    },
+    {
+     "n": "8",
+     "x": 1418,
+     "y": 495
+    },
+    {
+     "n": "9",
+     "x": 1423,
+     "y": 598
+    },
+    {
+     "n": "10",
+     "x": 1345,
+     "y": 625
+    },
+    {
+     "n": "26",
+     "x": 451,
+     "y": 2308
+    },
+    {
+     "n": "7",
+     "x": 695,
+     "y": 2142
+    },
+    {
+     "n": "25",
+     "x": 486,
+     "y": 2042
+    },
+    {
+     "n": "27",
+     "x": 379,
+     "y": 1860
+    },
+    {
+     "n": "8",
+     "x": 545,
+     "y": 2256
+    },
+    {
+     "n": "8",
+     "x": 440,
+     "y": 2164
+    },
+    {
+     "n": "26",
+     "x": 60,
+     "y": 2011
+    },
+    {
+     "n": "7",
+     "x": 173,
+     "y": 1749
+    },
+    {
+     "n": "25",
+     "x": 265,
+     "y": 1939
+    },
+    {
+     "n": "8",
+     "x": 148,
+     "y": 1963
+    },
+    {
+     "n": "8",
+     "x": 42,
+     "y": 1874
+    },
+    {
+     "n": "14",
+     "x": 1221,
+     "y": 1052
+    },
+    {
+     "n": "15",
+     "x": 1144,
+     "y": 1065
+    },
+    {
+     "n": "19",
+     "x": 1347,
+     "y": 1196
+    },
+    {
+     "n": "12",
+     "x": 1268,
+     "y": 786
+    },
+    {
+     "n": "13",
+     "x": 1093,
+     "y": 864
+    },
+    {
+     "n": "5",
+     "x": 996,
+     "y": 744
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Lever, lock-release"
+    },
+    {
+     "n": "2",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "3",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "4",
+     "name": "Nut, self-locking, as"
+    },
+    {
+     "n": "5",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "6",
+     "name": "Boot, vehicular comp"
+    },
+    {
+     "n": "7",
+     "name": "Pin, straight, headed"
+    },
+    {
+     "n": "8",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "9",
+     "name": "Pin, cotter"
+    },
+    {
+     "n": "10",
+     "name": "Clevis, rod end"
+    },
+    {
+     "n": "11",
+     "name": "Nut, plain, hexagon"
+    },
+    {
+     "n": "12",
+     "name": "Boot, vehicular comp"
+    },
+    {
+     "n": "13",
+     "name": "Spacer, sleeve"
+    },
+    {
+     "n": "14",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "15",
+     "name": "Spring, helical, exte"
+    },
+    {
+     "n": "16",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "17",
+     "name": "Spacer, sleeve"
+    },
+    {
+     "n": "18",
+     "name": "Nut, self-locking, co"
+    },
+    {
+     "n": "19",
+     "name": "Rod, threaded end"
+    },
+    {
+     "n": "20",
+     "name": "Washer, convex"
+    },
+    {
+     "n": "21",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "22",
+     "name": "Ring, retaining"
+    },
+    {
+     "n": "23",
+     "name": "Bar, brake cable"
+    },
+    {
+     "n": "24",
+     "name": "Cable and conduit a"
+    },
+    {
+     "n": "25",
+     "name": "Pin, cotter"
+    },
+    {
+     "n": "26",
+     "name": "Spring, helical, exte"
+    },
+    {
+     "n": "27",
+     "name": "Cable and conduit, a"
+    }
+   ],
+   "alt": "Exploded view of parking brake hand lever, threaded rod, equalizer bar and left and right cables with hardware.",
+   "page": "E-58",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-58",
+   "notes": []
+  },
+  {
+   "figure": "p556-img01",
+   "file": "tb-9-2320-335-13p-p556-img01-figure-21-parking-brake-assembly-serial-number-300000-and-ab.svg",
+   "viewBox": [
+    1783,
+    2179
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "9",
+     "x": 22,
+     "y": 34
+    },
+    {
+     "n": "10",
+     "x": 180,
+     "y": 31
+    },
+    {
+     "n": "2",
+     "x": 910,
+     "y": 545
+    },
+    {
+     "n": "1",
+     "x": 642,
+     "y": 905
+    },
+    {
+     "n": "3",
+     "x": 1434,
+     "y": 207
+    },
+    {
+     "n": "4",
+     "x": 1492,
+     "y": 519
+    },
+    {
+     "n": "5",
+     "x": 1422,
+     "y": 889
+    },
+    {
+     "n": "7",
+     "x": 1465,
+     "y": 1324
+    },
+    {
+     "n": "8",
+     "x": 1414,
+     "y": 1534
+    },
+    {
+     "n": "6",
+     "x": 1027,
+     "y": 1202
+    },
+    {
+     "n": "10",
+     "x": 863,
+     "y": 2147
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Bolt, hex head"
+    },
+    {
+     "n": "2",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "3",
+     "name": "Pin, cotter"
+    },
+    {
+     "n": "4",
+     "name": "Pin, straight, headed"
+    },
+    {
+     "n": "5",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "6",
+     "name": "Spring, helical, comp"
+    },
+    {
+     "n": "7",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "8",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "9",
+     "name": "Caliper assembly, di"
+    },
+    {
+     "n": "10",
+     "name": "Disc brake shoe set"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    }
+   ],
+   "alt": "Exploded view of a parking brake caliper with mounting brackets, pins, spring, bolts and brake shoes.",
+   "page": "E-62",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-62",
+   "notes": [
+    "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p558-img01",
+   "file": "tb-9-2320-335-13p-p558-img01-figure-22-front-service-brake-caliper-assembly-and-rotor-ser.svg",
+   "viewBox": [
+    2126,
+    1458
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 176,
+     "y": 313
+    },
+    {
+     "n": "3",
+     "x": 602,
+     "y": 215
+    },
+    {
+     "n": "2",
+     "x": 226,
+     "y": 411
+    },
+    {
+     "n": "4",
+     "x": 864,
+     "y": 314
+    },
+    {
+     "n": "1",
+     "x": 1934,
+     "y": 909
+    },
+    {
+     "n": "6",
+     "x": 1338,
+     "y": 72
+    },
+    {
+     "n": "5",
+     "x": 1108,
+     "y": 32
+    },
+    {
+     "n": "6",
+     "x": 1870,
+     "y": 282
+    },
+    {
+     "n": "9",
+     "x": 1973,
+     "y": 277
+    },
+    {
+     "n": "10",
+     "x": 1906,
+     "y": 473
+    },
+    {
+     "n": "11",
+     "x": 1951,
+     "y": 559
+    },
+    {
+     "n": "7",
+     "x": 1405,
+     "y": 164
+    },
+    {
+     "n": "8",
+     "x": 1464,
+     "y": 212
+    },
+    {
+     "n": "13",
+     "x": 1414,
+     "y": 432
+    },
+    {
+     "n": "8",
+     "x": 1684,
+     "y": 219
+    },
+    {
+     "n": "7",
+     "x": 1756,
+     "y": 269
+    },
+    {
+     "n": "12",
+     "x": 1631,
+     "y": 673
+    },
+    {
+     "n": "4",
+     "x": 1188,
+     "y": 883
+    },
+    {
+     "n": "18",
+     "x": 674,
+     "y": 905
+    },
+    {
+     "n": "19",
+     "x": 614,
+     "y": 745
+    },
+    {
+     "n": "17",
+     "x": 1282,
+     "y": 998
+    },
+    {
+     "n": "3",
+     "x": 1650,
+     "y": 732
+    },
+    {
+     "n": "14",
+     "x": 1432,
+     "y": 608
+    },
+    {
+     "n": "16",
+     "x": 1538,
+     "y": 741
+    },
+    {
+     "n": "15",
+     "x": 1494,
+     "y": 643
+    },
+    {
+     "n": "2",
+     "x": 1857,
+     "y": 844
+    },
+    {
+     "n": "12",
+     "x": 1136,
+     "y": 474
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "2",
+     "name": "Washer, camlock"
+    },
+    {
+     "n": "3",
+     "name": "Rotor, disc brake"
+    },
+    {
+     "n": "4",
+     "name": "Adapter, caliper, dis"
+    },
+    {
+     "n": "5",
+     "name": "Pin clip"
+    },
+    {
+     "n": "6",
+     "name": "Caliper, disc brake"
+    },
+    {
+     "n": "7",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "8",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "9",
+     "name": "Plate, wear, brake sh"
+    },
+    {
+     "n": "10",
+     "name": "Brass adapter"
+    },
+    {
+     "n": "11",
+     "name": "Valve, bleeder, screw"
+    },
+    {
+     "n": "12",
+     "name": "Disc brake shoe set"
+    },
+    {
+     "n": "13",
+     "name": "Retention pin"
+    },
+    {
+     "n": "14",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "15",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "16",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "17",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "18",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "19",
+     "name": "Screw, cap, hexagon head"
+    }
+   ],
+   "alt": "Exploded view of front axle brake rotors, calipers, pads, adapters and mounting hardware on both sides of a differential.",
+   "page": "E-64",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-64",
+   "notes": []
+  },
+  {
+   "figure": "p560-img01",
+   "file": "tb-9-2320-335-13p-p560-img01-figure-23-rear-service-brake-caliper-assembly-serial-number-.svg",
+   "viewBox": [
+    2128,
+    1407
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 155,
+     "y": 254
+    },
+    {
+     "n": "3",
+     "x": 606,
+     "y": 244
+    },
+    {
+     "n": "4",
+     "x": 469,
+     "y": 407
+    },
+    {
+     "n": "14",
+     "x": 116,
+     "y": 583
+    },
+    {
+     "n": "2",
+     "x": 255,
+     "y": 425
+    },
+    {
+     "n": "8",
+     "x": 952,
+     "y": 1270
+    },
+    {
+     "n": "6",
+     "x": 1129,
+     "y": 1285
+    },
+    {
+     "n": "7",
+     "x": 1065,
+     "y": 1375
+    },
+    {
+     "n": "1",
+     "x": 1878,
+     "y": 918
+    },
+    {
+     "n": "11",
+     "x": 884,
+     "y": 1048
+    },
+    {
+     "n": "10",
+     "x": 891,
+     "y": 1140
+    },
+    {
+     "n": "12",
+     "x": 836,
+     "y": 1008
+    },
+    {
+     "n": "8",
+     "x": 132,
+     "y": 781
+    },
+    {
+     "n": "11",
+     "x": 315,
+     "y": 719
+    },
+    {
+     "n": "12",
+     "x": 389,
+     "y": 761
+    },
+    {
+     "n": "4",
+     "x": 1196,
+     "y": 905
+    },
+    {
+     "n": "5",
+     "x": 1204,
+     "y": 1114
+    },
+    {
+     "n": "13",
+     "x": 1013,
+     "y": 857
+    },
+    {
+     "n": "14",
+     "x": 716,
+     "y": 888
+    },
+    {
+     "n": "9",
+     "x": 846,
+     "y": 1306
+    },
+    {
+     "n": "3",
+     "x": 1566,
+     "y": 719
+    },
+    {
+     "n": "2",
+     "x": 1803,
+     "y": 850
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "2",
+     "name": "Washer, camlock"
+    },
+    {
+     "n": "3",
+     "name": "Rotor, disc brake"
+    },
+    {
+     "n": "4",
+     "name": "Disc brake shoe set"
+    },
+    {
+     "n": "5",
+     "name": "Retention pin"
+    },
+    {
+     "n": "6",
+     "name": "Brass adapter"
+    },
+    {
+     "n": "7",
+     "name": "Valve, bleeder, screw"
+    },
+    {
+     "n": "8",
+     "name": "Caliper, disc brake"
+    },
+    {
+     "n": "9",
+     "name": "Plate, wear, brake sh"
+    },
+    {
+     "n": "10",
+     "name": "Pin clip"
+    },
+    {
+     "n": "11",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "12",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "13",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "14",
+     "name": "Adapter, caliper, dis"
+    }
+   ],
+   "alt": "Exploded view of rear axle brake rotors, calipers, pads and adapters on both sides of a differential.",
+   "page": "E-66",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-66",
+   "notes": []
+  },
+  {
+   "figure": "p562-img01",
+   "file": "tb-9-2320-335-13p-p562-img01-figure-24-front-brake-lines-and-fittings-serial-number-30000.svg",
+   "viewBox": [
+    1949,
+    2463
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 455,
+     "y": 513
+    },
+    {
+     "n": "4",
+     "x": 1236,
+     "y": 96
+    },
+    {
+     "n": "33",
+     "x": 585,
+     "y": 1303
+    },
+    {
+     "n": "18",
+     "x": 614,
+     "y": 1255
+    },
+    {
+     "n": "21",
+     "x": 746,
+     "y": 1666
+    },
+    {
+     "n": "19",
+     "x": 797,
+     "y": 1530
+    },
+    {
+     "n": "18",
+     "x": 715,
+     "y": 1502
+    },
+    {
+     "n": "17",
+     "x": 880,
+     "y": 1373
+    },
+    {
+     "n": "11",
+     "x": 1084,
+     "y": 1149
+    },
+    {
+     "n": "13",
+     "x": 1035,
+     "y": 1231
+    },
+    {
+     "n": "14",
+     "x": 1026,
+     "y": 1288
+    },
+    {
+     "n": "15",
+     "x": 974,
+     "y": 1336
+    },
+    {
+     "n": "2",
+     "x": 760,
+     "y": 472
+    },
+    {
+     "n": "3",
+     "x": 940,
+     "y": 422
+    },
+    {
+     "n": "8",
+     "x": 936,
+     "y": 829
+    },
+    {
+     "n": "2",
+     "x": 836,
+     "y": 775
+    },
+    {
+     "n": "2",
+     "x": 651,
+     "y": 711
+    },
+    {
+     "n": "35",
+     "x": 658,
+     "y": 786
+    },
+    {
+     "n": "10",
+     "x": 889,
+     "y": 908
+    },
+    {
+     "n": "18",
+     "x": 250,
+     "y": 1306
+    },
+    {
+     "n": "30",
+     "x": 285,
+     "y": 1151
+    },
+    {
+     "n": "31",
+     "x": 333,
+     "y": 1088
+    },
+    {
+     "n": "32",
+     "x": 572,
+     "y": 1163
+    },
+    {
+     "n": "5",
+     "x": 1577,
+     "y": 221
+    },
+    {
+     "n": "6",
+     "x": 1529,
+     "y": 455
+    },
+    {
+     "n": "7",
+     "x": 1312,
+     "y": 514
+    },
+    {
+     "n": "14",
+     "x": 571,
+     "y": 1118
+    },
+    {
+     "n": "13",
+     "x": 591,
+     "y": 1068
+    },
+    {
+     "n": "16",
+     "x": 724,
+     "y": 1100
+    },
+    {
+     "n": "16",
+     "x": 846,
+     "y": 1273
+    },
+    {
+     "n": "3",
+     "x": 1308,
+     "y": 696
+    },
+    {
+     "n": "34",
+     "x": 842,
+     "y": 942
+    },
+    {
+     "n": "20",
+     "x": 525,
+     "y": 2389
+    },
+    {
+     "n": "22",
+     "x": 739,
+     "y": 1730
+    },
+    {
+     "n": "28",
+     "x": 368,
+     "y": 1895
+    },
+    {
+     "n": "20",
+     "x": 756,
+     "y": 1603
+    },
+    {
+     "n": "21",
+     "x": 549,
+     "y": 2327
+    },
+    {
+     "n": "27",
+     "x": 264,
+     "y": 2139
+    },
+    {
+     "n": "22",
+     "x": 565,
+     "y": 2196
+    },
+    {
+     "n": "26",
+     "x": 373,
+     "y": 2310
+    },
+    {
+     "n": "27",
+     "x": 360,
+     "y": 2431
+    },
+    {
+     "n": "25",
+     "x": 641,
+     "y": 2058
+    },
+    {
+     "n": "29",
+     "x": 33,
+     "y": 1437
+    },
+    {
+     "n": "22",
+     "x": 382,
+     "y": 1523
+    },
+    {
+     "n": "24",
+     "x": 532,
+     "y": 1632
+    },
+    {
+     "n": "23",
+     "x": 438,
+     "y": 1572
+    },
+    {
+     "n": "21",
+     "x": 376,
+     "y": 1463
+    },
+    {
+     "n": "20",
+     "x": 349,
+     "y": 1407
+    },
+    {
+     "n": "2",
+     "x": 1358,
+     "y": 1003
+    },
+    {
+     "n": "18",
+     "x": 806,
+     "y": 984
+    },
+    {
+     "n": "12",
+     "x": 1169,
+     "y": 1504
+    },
+    {
+     "n": "9",
+     "x": 912,
+     "y": 867
+    },
+    {
+     "n": "8",
+     "x": 1050,
+     "y": 890
+    },
+    {
+     "n": "9",
+     "x": 1091,
+     "y": 1038
+    },
+    {
+     "n": "10",
+     "x": 1083,
+     "y": 1091
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "2",
+     "name": "Adapter, straight, pi"
+    },
+    {
+     "n": "3",
+     "name": "Valve, linear, direct"
+    },
+    {
+     "n": "4",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "5",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "6",
+     "name": "Cylinder, hydraulic"
+    },
+    {
+     "n": "7",
+     "name": "Hose assembly, nonme"
+    },
+    {
+     "n": "8",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "9",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "10",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "11",
+     "name": "Plate, mounting"
+    },
+    {
+     "n": "12",
+     "name": "Hose assembly, nonme"
+    },
+    {
+     "n": "13",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "14",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "15",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "16",
+     "name": "Spacer, ring"
+    },
+    {
+     "n": "17",
+     "name": "Bracket, angle"
+    },
+    {
+     "n": "18",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "19",
+     "name": "Nut, self-locking, co"
+    },
+    {
+     "n": "20",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "21",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "22",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "23",
+     "name": "Coupling, hose"
+    },
+    {
+     "n": "24",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "25",
+     "name": "Tee, tube"
+    },
+    {
+     "n": "26",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "27",
+     "name": "Elbow, pipe"
+    },
+    {
+     "n": "28",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "29",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "30",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "31",
+     "name": "Valve, regulating, fl"
+    },
+    {
+     "n": "32",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "33",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "34",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "35",
+     "name": "Tube assembly, metal"
+    }
+   ],
+   "alt": "Layout of front brake tubes, hoses, valves, fittings, mounting plate, clamps and hardware.",
+   "page": "E-68",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-68",
+   "notes": []
+  },
+  {
+   "figure": "p566-img01",
+   "file": "tb-9-2320-335-13p-p566-img01-figure-25-rear-brake-lines-and-fittings-serial-number-300000.svg",
+   "viewBox": [
+    2036,
+    2279
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "4",
+     "x": 1262,
+     "y": 412
+    },
+    {
+     "n": "4",
+     "x": 1668,
+     "y": 175
+    },
+    {
+     "n": "2",
+     "x": 1857,
+     "y": 385
+    },
+    {
+     "n": "5",
+     "x": 1628,
+     "y": 255
+    },
+    {
+     "n": "3",
+     "x": 1677,
+     "y": 232
+    },
+    {
+     "n": "6",
+     "x": 1816,
+     "y": 124
+    },
+    {
+     "n": "7",
+     "x": 1940,
+     "y": 32
+    },
+    {
+     "n": "2",
+     "x": 1395,
+     "y": 609
+    },
+    {
+     "n": "5",
+     "x": 405,
+     "y": 801
+    },
+    {
+     "n": "3",
+     "x": 695,
+     "y": 372
+    },
+    {
+     "n": "2",
+     "x": 945,
+     "y": 1132
+    },
+    {
+     "n": "1",
+     "x": 479,
+     "y": 156
+    },
+    {
+     "n": "2",
+     "x": 664,
+     "y": 198
+    },
+    {
+     "n": "4",
+     "x": 757,
+     "y": 1220
+    },
+    {
+     "n": "4",
+     "x": 549,
+     "y": 800
+    },
+    {
+     "n": "3",
+     "x": 1419,
+     "y": 455
+    },
+    {
+     "n": "3",
+     "x": 918,
+     "y": 1294
+    },
+    {
+     "n": "3",
+     "x": 508,
+     "y": 843
+    },
+    {
+     "n": "9",
+     "x": 749,
+     "y": 1890
+    },
+    {
+     "n": "10",
+     "x": 618,
+     "y": 1873
+    },
+    {
+     "n": "8",
+     "x": 752,
+     "y": 1663
+    },
+    {
+     "n": "16",
+     "x": 611,
+     "y": 1634
+    },
+    {
+     "n": "10",
+     "x": 338,
+     "y": 1758
+    },
+    {
+     "n": "11",
+     "x": 390,
+     "y": 1861
+    },
+    {
+     "n": "12",
+     "x": 452,
+     "y": 2071
+    },
+    {
+     "n": "12",
+     "x": 114,
+     "y": 2126
+    },
+    {
+     "n": "3",
+     "x": 250,
+     "y": 2016
+    },
+    {
+     "n": "13",
+     "x": 51,
+     "y": 2061
+    },
+    {
+     "n": "4",
+     "x": 319,
+     "y": 2035
+    },
+    {
+     "n": "2",
+     "x": 170,
+     "y": 1996
+    },
+    {
+     "n": "14",
+     "x": 68,
+     "y": 1834
+    },
+    {
+     "n": "15",
+     "x": 120,
+     "y": 1777
+    },
+    {
+     "n": "8",
+     "x": 471,
+     "y": 1550
+    },
+    {
+     "n": "16",
+     "x": 329,
+     "y": 1522
+    },
+    {
+     "n": "2",
+     "x": 659,
+     "y": 896
+    },
+    {
+     "n": "2",
+     "x": 1632,
+     "y": 1346
+    },
+    {
+     "n": "4",
+     "x": 1445,
+     "y": 1456
+    },
+    {
+     "n": "1",
+     "x": 1206,
+     "y": 1410
+    },
+    {
+     "n": "3",
+     "x": 1607,
+     "y": 1530
+    },
+    {
+     "n": "4",
+     "x": 645,
+     "y": 439
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Tube, assembly, metal"
+    },
+    {
+     "n": "2",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "3",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "4",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "5",
+     "name": "Coupling, hose"
+    },
+    {
+     "n": "6",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "7",
+     "name": "Valve, regulating, fl"
+    },
+    {
+     "n": "8",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "9",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "10",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "11",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "12",
+     "name": "Elbow, pipe"
+    },
+    {
+     "n": "13",
+     "name": "Tube assembly, metal"
+    },
+    {
+     "n": "14",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "15",
+     "name": "Tee, tube"
+    },
+    {
+     "n": "16",
+     "name": "Washer, flat"
+    }
+   ],
+   "alt": "Layout of rear brake tubes in three sections with clamps, coupling, regulating valve, tee and fittings.",
+   "page": "E-72",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-72",
+   "notes": []
+  },
+  {
+   "figure": "p568-img01",
+   "file": "tb-9-2320-335-13p-p568-img01-figure-26-hydroboost-master-cylinder-serial-number-300000-an.svg",
+   "viewBox": [
+    1570,
+    1899
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "11",
+     "x": 1250,
+     "y": 1833
+    },
+    {
+     "n": "10",
+     "x": 771,
+     "y": 1711
+    },
+    {
+     "n": "10",
+     "x": 1331,
+     "y": 1857
+    },
+    {
+     "n": "12",
+     "x": 852,
+     "y": 1754
+    },
+    {
+     "n": "13",
+     "x": 660,
+     "y": 1702
+    },
+    {
+     "n": "3",
+     "x": 1333,
+     "y": 442
+    },
+    {
+     "n": "4",
+     "x": 1345,
+     "y": 604
+    },
+    {
+     "n": "5",
+     "x": 1411,
+     "y": 712
+    },
+    {
+     "n": "2",
+     "x": 1178,
+     "y": 348
+    },
+    {
+     "n": "1",
+     "x": 822,
+     "y": 351
+    },
+    {
+     "n": "7",
+     "x": 968,
+     "y": 1214
+    },
+    {
+     "n": "8",
+     "x": 508,
+     "y": 1604
+    },
+    {
+     "n": "9",
+     "x": 1518,
+     "y": 1700
+    },
+    {
+     "n": "6",
+     "x": 22,
+     "y": 68
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Tee, hose"
+    },
+    {
+     "n": "2",
+     "name": "Tube make from tubing, nonmetallic"
+    },
+    {
+     "n": "3",
+     "name": "Elbow, hose"
+    },
+    {
+     "n": "4",
+     "name": "Tubing, nonmetallic"
+    },
+    {
+     "n": "5",
+     "name": "Cap, filler opening"
+    },
+    {
+     "n": "6",
+     "name": "Cylinder assembly,  hydraulic"
+    },
+    {
+     "n": "7",
+     "name": "O-ring"
+    },
+    {
+     "n": "8",
+     "name": "Nut, flanged"
+    },
+    {
+     "n": "9",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "10",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "11",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "12",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "13",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    }
+   ],
+   "alt": "Exploded view of a hydroboost master cylinder with reservoir cap, hose fittings, mounting bracket and hardware.",
+   "page": "E-74",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-74",
+   "notes": [
+    "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p570-img01",
+   "file": "tb-9-2320-335-13p-p570-img01-figure-27-hydroboost-serial-number-300000-and-above.svg",
+   "viewBox": [
+    2074,
+    1498
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 302,
+     "y": 325
+    },
+    {
+     "n": "3",
+     "x": 1583,
+     "y": 617
+    },
+    {
+     "n": "4",
+     "x": 1706,
+     "y": 1125
+    },
+    {
+     "n": "6",
+     "x": 810,
+     "y": 1168
+    },
+    {
+     "n": "7",
+     "x": 554,
+     "y": 1304
+    },
+    {
+     "n": "5",
+     "x": 1794,
+     "y": 1163
+    },
+    {
+     "n": "2",
+     "x": 1448,
+     "y": 343
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Brake booster assem"
+    },
+    {
+     "n": "2",
+     "name": "Boot, dust and moist"
+    },
+    {
+     "n": "3",
+     "name": "Gasket"
+    },
+    {
+     "n": "4",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "5",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "6",
+     "name": "Tubing, nonmetallic"
+    },
+    {
+     "n": "7",
+     "name": "Elbow, pipe to hose"
+    }
+   ],
+   "alt": "Exploded view of a hydroboost brake booster with dust boot, gasket, hose, elbow and mounting nuts and washers.",
+   "page": "E-76",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-76",
+   "notes": []
+  },
+  {
+   "figure": "p572-img01",
+   "file": "tb-9-2320-335-13p-p572-img01-figure-28-wheel-and-runflat-assembly-24-bolt-wheel-serial-nu.svg",
+   "viewBox": [
+    1990,
+    1785
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "5",
+     "x": 1069,
+     "y": 647
+    },
+    {
+     "n": "6",
+     "x": 1805,
+     "y": 1020
+    },
+    {
+     "n": "7",
+     "x": 1916,
+     "y": 1130
+    },
+    {
+     "n": "8",
+     "x": 1956,
+     "y": 1331
+    },
+    {
+     "n": "9",
+     "x": 1923,
+     "y": 1430
+    },
+    {
+     "n": "10",
+     "x": 1833,
+     "y": 1474
+    },
+    {
+     "n": "11",
+     "x": 1762,
+     "y": 1510
+    },
+    {
+     "n": "12",
+     "x": 1648,
+     "y": 1547
+    },
+    {
+     "n": "13",
+     "x": 1579,
+     "y": 1566
+    },
+    {
+     "n": "14",
+     "x": 1518,
+     "y": 1411
+    },
+    {
+     "n": "15",
+     "x": 435,
+     "y": 1307
+    },
+    {
+     "n": "16",
+     "x": 259,
+     "y": 963
+    },
+    {
+     "n": "3",
+     "x": 456,
+     "y": 411
+    },
+    {
+     "n": "4",
+     "x": 770,
+     "y": 603
+    },
+    {
+     "n": "1",
+     "x": 22,
+     "y": 68
+    },
+    {
+     "n": "2",
+     "x": 347,
+     "y": 68
+    },
+    {
+     "n": "3",
+     "x": 493,
+     "y": 68
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Wheel, pneumatic tir"
+    },
+    {
+     "n": "2",
+     "name": "Rim, wheel, pneumatic tire, inner"
+    },
+    {
+     "n": "3",
+     "name": "Bolt, ribbed neck"
+    },
+    {
+     "n": "4",
+     "name": "O-ring"
+    },
+    {
+     "n": "5",
+     "name": "Run-flat kit, insert"
+    },
+    {
+     "n": "6",
+     "name": "Rim, wheel, pneumatic tire, outer"
+    },
+    {
+     "n": "7",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "8",
+     "name": "Nut, plain, cone seat"
+    },
+    {
+     "n": "9",
+     "name": "Cap, pneumatic valve"
+    },
+    {
+     "n": "10",
+     "name": "Valve core"
+    },
+    {
+     "n": "11",
+     "name": "Valve, pneumatic tir"
+    },
+    {
+     "n": "12",
+     "name": "Adapter, straight, pi"
+    },
+    {
+     "n": "13",
+     "name": "O-ring"
+    },
+    {
+     "n": "14",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "15",
+     "name": "Lubricant, runflat"
+    },
+    {
+     "n": "16",
+     "name": "Weight, wheel balanc"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    }
+   ],
+   "alt": "Exploded view of a 24-bolt wheel with inner and outer rims, run-flat insert, valve parts, nuts, lubricant tube and balance weight.",
+   "page": "E-78",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-78",
+   "notes": [
+    "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p576-img01",
+   "file": "tb-9-2320-335-13p-p576-img01-figure-29-tires-serial-number-246890-and-above.svg",
+   "viewBox": [
+    1124,
+    1286
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 332,
+     "y": 69
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Tire, pneumatic, vehi"
+    }
+   ],
+   "alt": "Drawing of a single pneumatic tire.",
+   "page": "E-82",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-82",
+   "notes": []
+  },
+  {
+   "figure": "p578-img01",
+   "file": "tb-9-2320-335-13p-p578-img01-figure-30-steering-column-wheel-and-intermediate-shaft-seria.svg",
+   "viewBox": [
+    1628,
+    2184
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "7",
+     "x": 1314,
+     "y": 121
+    },
+    {
+     "n": "11",
+     "x": 1086,
+     "y": 916
+    },
+    {
+     "n": "10",
+     "x": 1062,
+     "y": 785
+    },
+    {
+     "n": "9",
+     "x": 1086,
+     "y": 685
+    },
+    {
+     "n": "33",
+     "x": 979,
+     "y": 703
+    },
+    {
+     "n": "21",
+     "x": 991,
+     "y": 1156
+    },
+    {
+     "n": "28",
+     "x": 784,
+     "y": 1544
+    },
+    {
+     "n": "19",
+     "x": 746,
+     "y": 1320
+    },
+    {
+     "n": "20",
+     "x": 838,
+     "y": 1256
+    },
+    {
+     "n": "11",
+     "x": 680,
+     "y": 1504
+    },
+    {
+     "n": "17",
+     "x": 597,
+     "y": 1185
+    },
+    {
+     "n": "29",
+     "x": 565,
+     "y": 1787
+    },
+    {
+     "n": "16",
+     "x": 293,
+     "y": 1749
+    },
+    {
+     "n": "15",
+     "x": 460,
+     "y": 1696
+    },
+    {
+     "n": "14",
+     "x": 703,
+     "y": 906
+    },
+    {
+     "n": "22",
+     "x": 1221,
+     "y": 1280
+    },
+    {
+     "n": "20",
+     "x": 1141,
+     "y": 1344
+    },
+    {
+     "n": "23",
+     "x": 1144,
+     "y": 1414
+    },
+    {
+     "n": "26",
+     "x": 157,
+     "y": 1180
+    },
+    {
+     "n": "28",
+     "x": 1052,
+     "y": 1805
+    },
+    {
+     "n": "24",
+     "x": 1223,
+     "y": 1494
+    },
+    {
+     "n": "18",
+     "x": 860,
+     "y": 1777
+    },
+    {
+     "n": "18",
+     "x": 342,
+     "y": 1260
+    },
+    {
+     "n": "30",
+     "x": 391,
+     "y": 785
+    },
+    {
+     "n": "27",
+     "x": 116,
+     "y": 514
+    },
+    {
+     "n": "32",
+     "x": 268,
+     "y": 566
+    },
+    {
+     "n": "25",
+     "x": 767,
+     "y": 2049
+    },
+    {
+     "n": "26",
+     "x": 195,
+     "y": 2022
+    },
+    {
+     "n": "16",
+     "x": 212,
+     "y": 1945
+    },
+    {
+     "n": "27",
+     "x": 1116,
+     "y": 1820
+    },
+    {
+     "n": "16",
+     "x": 250,
+     "y": 1148
+    },
+    {
+     "n": "25",
+     "x": 104,
+     "y": 923
+    },
+    {
+     "n": "31",
+     "x": 520,
+     "y": 594
+    },
+    {
+     "n": "3",
+     "x": 363,
+     "y": 80
+    },
+    {
+     "n": "1",
+     "x": 178,
+     "y": 79
+    },
+    {
+     "n": "12",
+     "x": 894,
+     "y": 1048
+    },
+    {
+     "n": "13",
+     "x": 785,
+     "y": 1057
+    },
+    {
+     "n": "15",
+     "x": 698,
+     "y": 1053
+    },
+    {
+     "n": "16",
+     "x": 644,
+     "y": 1091
+    },
+    {
+     "n": "12",
+     "x": 1021,
+     "y": 888
+    },
+    {
+     "n": "2",
+     "x": 278,
+     "y": 82
+    },
+    {
+     "n": "4",
+     "x": 921,
+     "y": 53
+    },
+    {
+     "n": "6",
+     "x": 974,
+     "y": 264
+    },
+    {
+     "n": "8",
+     "x": 1502,
+     "y": 207
+    },
+    {
+     "n": "5",
+     "x": 849,
+     "y": 210
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "2",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "3",
+     "name": "Washer, key"
+    },
+    {
+     "n": "4",
+     "name": "Grommet, nonmetallic"
+    },
+    {
+     "n": "5",
+     "name": "Washer, recessed"
+    },
+    {
+     "n": "6",
+     "name": "Pin, straight, thread"
+    },
+    {
+     "n": "7",
+     "name": "Steering wheel"
+    },
+    {
+     "n": "8",
+     "name": "Nut, plain, hexagon"
+    },
+    {
+     "n": "9",
+     "name": "Housing, steering co"
+    },
+    {
+     "n": "10",
+     "name": "Support, steering co"
+    },
+    {
+     "n": "11",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "12",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "13",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "14",
+     "name": "Support, steering co"
+    },
+    {
+     "n": "15",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "16",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "17",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "18",
+     "name": "Shaft, steering colu"
+    },
+    {
+     "n": "19",
+     "name": "Nut, plain, hexagon"
+    },
+    {
+     "n": "20",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "21",
+     "name": "Nyliner"
+    },
+    {
+     "n": "22",
+     "name": "Screw, machine"
+    },
+    {
+     "n": "23",
+     "name": "Boot, vehicular comp"
+    },
+    {
+     "n": "24",
+     "name": "Seal, plain"
+    },
+    {
+     "n": "25",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "26",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "27",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "28",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "29",
+     "name": "Spider, universal jo"
+    },
+    {
+     "n": "30",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "31",
+     "name": "Screw, cap, socket he"
+    },
+    {
+     "n": "32",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "33",
+     "name": "Nut, plain, assembled"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    },
+    {
+     "n": "*b",
+     "name": "Item *b"
+    }
+   ],
+   "alt": "Exploded view of a steering wheel, column housing, supports, intermediate shaft with universal joint and mounting hardware.",
+   "page": "E-84",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-84",
+   "notes": [
+    "Items *a, *b have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p582-img01",
+   "file": "tb-9-2320-335-13p-p582-img01-figure-31-steering-linkage-serial-number-246890-and-above.svg",
+   "viewBox": [
+    1662,
+    2312
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "11",
+     "x": 1629,
+     "y": 1212
+    },
+    {
+     "n": "13",
+     "x": 1266,
+     "y": 1354
+    },
+    {
+     "n": "13",
+     "x": 930,
+     "y": 1631
+    },
+    {
+     "n": "18",
+     "x": 539,
+     "y": 1665
+    },
+    {
+     "n": "4",
+     "x": 862,
+     "y": 1562
+    },
+    {
+     "n": "14",
+     "x": 1571,
+     "y": 1496
+    },
+    {
+     "n": "15",
+     "x": 985,
+     "y": 1887
+    },
+    {
+     "n": "20",
+     "x": 373,
+     "y": 1176
+    },
+    {
+     "n": "19",
+     "x": 629,
+     "y": 1721
+    },
+    {
+     "n": "14",
+     "x": 1124,
+     "y": 1762
+    },
+    {
+     "n": "17",
+     "x": 758,
+     "y": 1688
+    },
+    {
+     "n": "15",
+     "x": 1441,
+     "y": 1625
+    },
+    {
+     "n": "1",
+     "x": 423,
+     "y": 1558
+    },
+    {
+     "n": "21",
+     "x": 517,
+     "y": 1115
+    },
+    {
+     "n": "21",
+     "x": 560,
+     "y": 972
+    },
+    {
+     "n": "22",
+     "x": 629,
+     "y": 955
+    },
+    {
+     "n": "12",
+     "x": 544,
+     "y": 694
+    },
+    {
+     "n": "1",
+     "x": 698,
+     "y": 436
+    },
+    {
+     "n": "1",
+     "x": 496,
+     "y": 569
+    },
+    {
+     "n": "1",
+     "x": 1290,
+     "y": 236
+    },
+    {
+     "n": "8",
+     "x": 1472,
+     "y": 402
+    },
+    {
+     "n": "5",
+     "x": 1149,
+     "y": 610
+    },
+    {
+     "n": "3",
+     "x": 863,
+     "y": 580
+    },
+    {
+     "n": "7",
+     "x": 1468,
+     "y": 1091
+    },
+    {
+     "n": "2",
+     "x": 22,
+     "y": 68
+    },
+    {
+     "n": "6",
+     "x": 347,
+     "y": 68
+    },
+    {
+     "n": "9",
+     "x": 672,
+     "y": 68
+    },
+    {
+     "n": "10",
+     "x": 988,
+     "y": 68
+    },
+    {
+     "n": "16",
+     "x": 1313,
+     "y": 68
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Pin, cotter"
+    },
+    {
+     "n": "2",
+     "name": "Idler arm, steering"
+    },
+    {
+     "n": "3",
+     "name": "Nut, plain, slotted, hexagon"
+    },
+    {
+     "n": "4",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "5",
+     "name": "Drag link, steering"
+    },
+    {
+     "n": "6",
+     "name": "Pitman arm, steering"
+    },
+    {
+     "n": "7",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "8",
+     "name": "Nut, plain, slotted, hexagon"
+    },
+    {
+     "n": "9",
+     "name": "Tie rod, steering"
+    },
+    {
+     "n": "10",
+     "name": "Tie rod end, steerin"
+    },
+    {
+     "n": "11",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "12",
+     "name": "Nut, plain, slotted, hexagon"
+    },
+    {
+     "n": "13",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "14",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "15",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "16",
+     "name": "Tie rod end, steerin"
+    },
+    {
+     "n": "17",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "18",
+     "name": "Nut, plain, slotted, hexagon"
+    },
+    {
+     "n": "19",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "20",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "21",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "22",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    },
+    {
+     "n": "*b",
+     "name": "Item *b"
+    },
+    {
+     "n": "*c",
+     "name": "Item *c"
+    },
+    {
+     "n": "*d",
+     "name": "Item *d"
+    },
+    {
+     "n": "*e",
+     "name": "Item *e"
+    }
+   ],
+   "alt": "Exploded view of steering linkage: drag link, idler and pitman arms, tie rod with ends and clamps, and hardware.",
+   "page": "E-88",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-88",
+   "notes": [
+    "Items *a, *b, *c, *d, *e have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p584-img01",
+   "file": "tb-9-2320-335-13p-p584-img01-figure-32-power-steering-gear-and-mounting-hardware-serial-n.svg",
+   "viewBox": [
+    1665,
+    1235
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "3",
+     "x": 1196,
+     "y": 1100
+    },
+    {
+     "n": "1",
+     "x": 479,
+     "y": 32
+    },
+    {
+     "n": "2",
+     "x": 1096,
+     "y": 1051
+    },
+    {
+     "n": "4",
+     "x": 1350,
+     "y": 1179
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Steering gear"
+    },
+    {
+     "n": "2",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "3",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "4",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    }
+   ],
+   "alt": "Exploded view of a power steering gear and its mounting bolt, washers and frame bracket.",
+   "page": "E-90",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-90",
+   "notes": [
+    "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  },
+  {
+   "figure": "p586-img01",
+   "file": "tb-9-2320-335-13p-p586-img01-figure-33-power-steering-hoses-serial-number-300000-and-abov.svg",
+   "viewBox": [
+    1959,
+    2272
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "5",
+     "x": 804,
+     "y": 532
+    },
+    {
+     "n": "11",
+     "x": 1926,
+     "y": 1582
+    },
+    {
+     "n": "10",
+     "x": 1603,
+     "y": 1449
+    },
+    {
+     "n": "12",
+     "x": 1855,
+     "y": 1934
+    },
+    {
+     "n": "1",
+     "x": 383,
+     "y": 953
+    },
+    {
+     "n": "14",
+     "x": 1150,
+     "y": 1700
+    },
+    {
+     "n": "15",
+     "x": 1112,
+     "y": 1601
+    },
+    {
+     "n": "8",
+     "x": 1304,
+     "y": 1162
+    },
+    {
+     "n": "2",
+     "x": 550,
+     "y": 1431
+    },
+    {
+     "n": "4",
+     "x": 661,
+     "y": 565
+    },
+    {
+     "n": "6",
+     "x": 943,
+     "y": 545
+    },
+    {
+     "n": "5",
+     "x": 1305,
+     "y": 473
+    },
+    {
+     "n": "13",
+     "x": 1373,
+     "y": 1943
+    },
+    {
+     "n": "8",
+     "x": 830,
+     "y": 1892
+    },
+    {
+     "n": "8",
+     "x": 827,
+     "y": 1660
+    },
+    {
+     "n": "8",
+     "x": 343,
+     "y": 1608
+    },
+    {
+     "n": "18",
+     "x": 832,
+     "y": 1590
+    },
+    {
+     "n": "8",
+     "x": 1234,
+     "y": 1441
+    },
+    {
+     "n": "19",
+     "x": 941,
+     "y": 1322
+    },
+    {
+     "n": "20",
+     "x": 1055,
+     "y": 1116
+    },
+    {
+     "n": "3",
+     "x": 810,
+     "y": 951
+    },
+    {
+     "n": "8",
+     "x": 1720,
+     "y": 1170
+    },
+    {
+     "n": "9",
+     "x": 1544,
+     "y": 1182
+    },
+    {
+     "n": "7",
+     "x": 1396,
+     "y": 483
+    },
+    {
+     "n": "17",
+     "x": 495,
+     "y": 1860
+    },
+    {
+     "n": "16",
+     "x": 692,
+     "y": 1835
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Elbow, tube to boss"
+    },
+    {
+     "n": "2",
+     "name": "Hose assembly, nonme"
+    },
+    {
+     "n": "3",
+     "name": "Pump assembly, power"
+    },
+    {
+     "n": "4",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "5",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "6",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "7",
+     "name": "Nut, plain, hexagon"
+    },
+    {
+     "n": "8",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "9",
+     "name": "Hose assembly, nonme"
+    },
+    {
+     "n": "10",
+     "name": "Tubing, plastic spir"
+    },
+    {
+     "n": "11",
+     "name": "Hose assembly, nonme"
+    },
+    {
+     "n": "12",
+     "name": "Strap, tiedown, elect"
+    },
+    {
+     "n": "13",
+     "name": "Tubing, plastic spir"
+    },
+    {
+     "n": "14",
+     "name": "Adapter, straight, tu"
+    },
+    {
+     "n": "15",
+     "name": "Elbow, tube to hose"
+    },
+    {
+     "n": "16",
+     "name": "Hose assembly, nonme"
+    },
+    {
+     "n": "17",
+     "name": "Tubing, plastic spir"
+    },
+    {
+     "n": "18",
+     "name": "Adapter, straight, pi"
+    },
+    {
+     "n": "19",
+     "name": "Hose assembly, nonme"
+    },
+    {
+     "n": "20",
+     "name": "Adapter, straight, tu"
+    }
+   ],
+   "alt": "Exploded view of the power steering pump, gear, hoses, tubing, clamps and fittings.",
+   "page": "E-92",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-92",
+   "notes": []
+  },
+  {
+   "figure": "p590-img01",
+   "file": "tb-9-2320-335-13p-p590-img01-figure-34-frame-assembly-body-mount-brackets-and-transmissio.svg",
+   "viewBox": [
+    2115,
+    2217
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "2",
+     "x": 306,
+     "y": 349
+    },
+    {
+     "n": "3",
+     "x": 442,
+     "y": 318
+    },
+    {
+     "n": "4",
+     "x": 570,
+     "y": 263
+    },
+    {
+     "n": "5",
+     "x": 647,
+     "y": 247
+    },
+    {
+     "n": "6",
+     "x": 733,
+     "y": 234
+    },
+    {
+     "n": "7",
+     "x": 860,
+     "y": 308
+    },
+    {
+     "n": "10",
+     "x": 910,
+     "y": 584
+    },
+    {
+     "n": "7",
+     "x": 657,
+     "y": 578
+    },
+    {
+     "n": "8",
+     "x": 952,
+     "y": 448
+    },
+    {
+     "n": "9",
+     "x": 710,
+     "y": 564
+    },
+    {
+     "n": "6",
+     "x": 829,
+     "y": 496
+    },
+    {
+     "n": "5",
+     "x": 753,
+     "y": 525
+    },
+    {
+     "n": "13",
+     "x": 1432,
+     "y": 914
+    },
+    {
+     "n": "14",
+     "x": 1536,
+     "y": 892
+    },
+    {
+     "n": "17",
+     "x": 1210,
+     "y": 1030
+    },
+    {
+     "n": "16",
+     "x": 1113,
+     "y": 1065
+    },
+    {
+     "n": "25",
+     "x": 808,
+     "y": 990
+    },
+    {
+     "n": "26",
+     "x": 795,
+     "y": 915
+    },
+    {
+     "n": "9",
+     "x": 764,
+     "y": 814
+    },
+    {
+     "n": "9",
+     "x": 522,
+     "y": 742
+    },
+    {
+     "n": "13",
+     "x": 822,
+     "y": 784
+    },
+    {
+     "n": "13",
+     "x": 606,
+     "y": 885
+    },
+    {
+     "n": "18",
+     "x": 1426,
+     "y": 1893
+    },
+    {
+     "n": "7",
+     "x": 1315,
+     "y": 1735
+    },
+    {
+     "n": "9",
+     "x": 1231,
+     "y": 1737
+    },
+    {
+     "n": "23",
+     "x": 1113,
+     "y": 1815
+    },
+    {
+     "n": "22",
+     "x": 931,
+     "y": 1845
+    },
+    {
+     "n": "19",
+     "x": 906,
+     "y": 1976
+    },
+    {
+     "n": "11",
+     "x": 359,
+     "y": 1471
+    },
+    {
+     "n": "19",
+     "x": 1120,
+     "y": 1877
+    },
+    {
+     "n": "19",
+     "x": 1384,
+     "y": 2007
+    },
+    {
+     "n": "20",
+     "x": 1238,
+     "y": 2073
+    },
+    {
+     "n": "21",
+     "x": 1154,
+     "y": 2044
+    },
+    {
+     "n": "20",
+     "x": 956,
+     "y": 2117
+    },
+    {
+     "n": "16",
+     "x": 296,
+     "y": 1971
+    },
+    {
+     "n": "12",
+     "x": 345,
+     "y": 1740
+    },
+    {
+     "n": "26",
+     "x": 210,
+     "y": 1698
+    },
+    {
+     "n": "7",
+     "x": 133,
+     "y": 1699
+    },
+    {
+     "n": "14",
+     "x": 55,
+     "y": 1709
+    },
+    {
+     "n": "11",
+     "x": 269,
+     "y": 1185
+    },
+    {
+     "n": "12",
+     "x": 264,
+     "y": 1444
+    },
+    {
+     "n": "7",
+     "x": 106,
+     "y": 1454
+    },
+    {
+     "n": "8",
+     "x": 33,
+     "y": 1462
+    },
+    {
+     "n": "5",
+     "x": 124,
+     "y": 1114
+    },
+    {
+     "n": "27",
+     "x": 198,
+     "y": 1116
+    },
+    {
+     "n": "28",
+     "x": 33,
+     "y": 999
+    },
+    {
+     "n": "9",
+     "x": 37,
+     "y": 1268
+    },
+    {
+     "n": "5",
+     "x": 69,
+     "y": 864
+    },
+    {
+     "n": "7",
+     "x": 173,
+     "y": 1233
+    },
+    {
+     "n": "17",
+     "x": 268,
+     "y": 1820
+    },
+    {
+     "n": "15",
+     "x": 512,
+     "y": 1940
+    },
+    {
+     "n": "24",
+     "x": 1131,
+     "y": 1423
+    },
+    {
+     "n": "16",
+     "x": 999,
+     "y": 1453
+    },
+    {
+     "n": "25",
+     "x": 883,
+     "y": 1456
+    },
+    {
+     "n": "33",
+     "x": 867,
+     "y": 1364
+    },
+    {
+     "n": "31",
+     "x": 748,
+     "y": 1241
+    },
+    {
+     "n": "30",
+     "x": 686,
+     "y": 1266
+    },
+    {
+     "n": "29",
+     "x": 536,
+     "y": 1338
+    },
+    {
+     "n": "32",
+     "x": 721,
+     "y": 1419
+    },
+    {
+     "n": "14",
+     "x": 1320,
+     "y": 576
+    },
+    {
+     "n": "7",
+     "x": 1219,
+     "y": 586
+    },
+    {
+     "n": "12",
+     "x": 1146,
+     "y": 593
+    },
+    {
+     "n": "11",
+     "x": 1064,
+     "y": 568
+    },
+    {
+     "n": "15",
+     "x": 1358,
+     "y": 652
+    },
+    {
+     "n": "16",
+     "x": 1395,
+     "y": 708
+    },
+    {
+     "n": "17",
+     "x": 1457,
+     "y": 706
+    },
+    {
+     "n": "1",
+     "x": 55,
+     "y": 68
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Frame, structural, ve"
+    },
+    {
+     "n": "2",
+     "name": "Plate, mounting"
+    },
+    {
+     "n": "3",
+     "name": "Plate, mounting"
+    },
+    {
+     "n": "4",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "5",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "6",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "7",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "8",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "9",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "10",
+     "name": "Frame section, struc"
+    },
+    {
+     "n": "11",
+     "name": "Spacer, plate"
+    },
+    {
+     "n": "12",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "13",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "14",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "15",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "16",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "17",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "18",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "19",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "20",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "21",
+     "name": "Frame section, struc"
+    },
+    {
+     "n": "22",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "23",
+     "name": "Stud, shouldered"
+    },
+    {
+     "n": "24",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "25",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "26",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "27",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "28",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "29",
+     "name": "Band, retaining"
+    },
+    {
+     "n": "30",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "31",
+     "name": "Frame, structural, ve"
+    },
+    {
+     "n": "32",
+     "name": "Band, retaining"
+    },
+    {
+     "n": "33",
+     "name": "Bracket, mounting"
+    }
+   ],
+   "alt": "Exploded view of the vehicle frame rails with body mount brackets, plates, crossmember brackets and hardware.",
+   "page": "E-96",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-96",
+   "notes": []
+  },
+  {
+   "figure": "p594-img01",
+   "file": "tb-9-2320-335-13p-p594-img01-figure-35-air-lift-brackets-front-upper-control-arm-brackets.svg",
+   "viewBox": [
+    1958,
+    2252
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "11",
+     "x": 734,
+     "y": 814
+    },
+    {
+     "n": "15",
+     "x": 956,
+     "y": 989
+    },
+    {
+     "n": "25",
+     "x": 1097,
+     "y": 312
+    },
+    {
+     "n": "11",
+     "x": 961,
+     "y": 319
+    },
+    {
+     "n": "24",
+     "x": 890,
+     "y": 334
+    },
+    {
+     "n": "11",
+     "x": 1259,
+     "y": 988
+    },
+    {
+     "n": "11",
+     "x": 1101,
+     "y": 998
+    },
+    {
+     "n": "12",
+     "x": 1343,
+     "y": 1148
+    },
+    {
+     "n": "11",
+     "x": 1255,
+     "y": 824
+    },
+    {
+     "n": "14",
+     "x": 1572,
+     "y": 784
+    },
+    {
+     "n": "20",
+     "x": 1136,
+     "y": 1605
+    },
+    {
+     "n": "17",
+     "x": 1295,
+     "y": 1570
+    },
+    {
+     "n": "8",
+     "x": 719,
+     "y": 1714
+    },
+    {
+     "n": "22",
+     "x": 463,
+     "y": 1651
+    },
+    {
+     "n": "19",
+     "x": 1293,
+     "y": 1764
+    },
+    {
+     "n": "16",
+     "x": 1659,
+     "y": 1457
+    },
+    {
+     "n": "17",
+     "x": 1707,
+     "y": 1511
+    },
+    {
+     "n": "18",
+     "x": 1794,
+     "y": 1685
+    },
+    {
+     "n": "14",
+     "x": 817,
+     "y": 2151
+    },
+    {
+     "n": "11",
+     "x": 727,
+     "y": 2181
+    },
+    {
+     "n": "13",
+     "x": 614,
+     "y": 2183
+    },
+    {
+     "n": "9",
+     "x": 508,
+     "y": 2186
+    },
+    {
+     "n": "10",
+     "x": 406,
+     "y": 2220
+    },
+    {
+     "n": "21",
+     "x": 318,
+     "y": 2198
+    },
+    {
+     "n": "12",
+     "x": 1149,
+     "y": 863
+    },
+    {
+     "n": "12",
+     "x": 1017,
+     "y": 983
+    },
+    {
+     "n": "14",
+     "x": 1160,
+     "y": 998
+    },
+    {
+     "n": "11",
+     "x": 568,
+     "y": 844
+    },
+    {
+     "n": "24",
+     "x": 807,
+     "y": 811
+    },
+    {
+     "n": "23",
+     "x": 659,
+     "y": 824
+    },
+    {
+     "n": "12",
+     "x": 275,
+     "y": 1951
+    },
+    {
+     "n": "11",
+     "x": 383,
+     "y": 1940
+    },
+    {
+     "n": "3",
+     "x": 1173,
+     "y": 96
+    },
+    {
+     "n": "4",
+     "x": 1280,
+     "y": 77
+    },
+    {
+     "n": "1",
+     "x": 782,
+     "y": 153
+    },
+    {
+     "n": "2",
+     "x": 1046,
+     "y": 108
+    },
+    {
+     "n": "7",
+     "x": 1314,
+     "y": 295
+    },
+    {
+     "n": "6",
+     "x": 1238,
+     "y": 279
+    },
+    {
+     "n": "8",
+     "x": 1623,
+     "y": 227
+    },
+    {
+     "n": "9",
+     "x": 1643,
+     "y": 355
+    },
+    {
+     "n": "10",
+     "x": 1710,
+     "y": 349
+    },
+    {
+     "n": "11",
+     "x": 1770,
+     "y": 339
+    },
+    {
+     "n": "12",
+     "x": 1838,
+     "y": 514
+    },
+    {
+     "n": "13",
+     "x": 1749,
+     "y": 737
+    },
+    {
+     "n": "11",
+     "x": 1691,
+     "y": 751
+    },
+    {
+     "n": "5",
+     "x": 1350,
+     "y": 59
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Crossbrace"
+    },
+    {
+     "n": "2",
+     "name": "Nut, plain, hexagon"
+    },
+    {
+     "n": "3",
+     "name": "Rod, threaded end"
+    },
+    {
+     "n": "4",
+     "name": "Nut, self, locking, hexagon"
+    },
+    {
+     "n": "5",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "6",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "7",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "8",
+     "name": "Bracket, lift, vehicu"
+    },
+    {
+     "n": "9",
+     "name": "Spacer, plate"
+    },
+    {
+     "n": "10",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "11",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "12",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "13",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "14",
+     "name": "Bracket, angle"
+    },
+    {
+     "n": "15",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "16",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "17",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "18",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "19",
+     "name": "Seat spring, vehicul"
+    },
+    {
+     "n": "20",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "21",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "22",
+     "name": "Seal, coated, airlift"
+    },
+    {
+     "n": "23",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "24",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "25",
+     "name": "Bracket, vehicular c"
+    }
+   ],
+   "alt": "Exploded view of air lift brackets, front upper control arm brackets, spring seats and crossbrace on the front frame.",
+   "page": "E-100",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-100",
+   "notes": []
+  },
+  {
+   "figure": "p598-img01",
+   "file": "tb-9-2320-335-13p-p598-img01-figure-36-front-suspension-crossmembers-related-parts-and-mo.svg",
+   "viewBox": [
+    2123,
+    2220
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "5",
+     "x": 841,
+     "y": 767
+    },
+    {
+     "n": "6",
+     "x": 971,
+     "y": 774
+    },
+    {
+     "n": "25",
+     "x": 988,
+     "y": 893
+    },
+    {
+     "n": "17",
+     "x": 1059,
+     "y": 1598
+    },
+    {
+     "n": "7",
+     "x": 1263,
+     "y": 1552
+    },
+    {
+     "n": "7",
+     "x": 604,
+     "y": 1564
+    },
+    {
+     "n": "22",
+     "x": 688,
+     "y": 1586
+    },
+    {
+     "n": "21",
+     "x": 535,
+     "y": 1538
+    },
+    {
+     "n": "8",
+     "x": 198,
+     "y": 1595
+    },
+    {
+     "n": "7",
+     "x": 279,
+     "y": 1629
+    },
+    {
+     "n": "7",
+     "x": 1215,
+     "y": 1821
+    },
+    {
+     "n": "12",
+     "x": 996,
+     "y": 1877
+    },
+    {
+     "n": "16",
+     "x": 1142,
+     "y": 1824
+    },
+    {
+     "n": "15",
+     "x": 1443,
+     "y": 1807
+    },
+    {
+     "n": "7",
+     "x": 1159,
+     "y": 1984
+    },
+    {
+     "n": "7",
+     "x": 900,
+     "y": 1881
+    },
+    {
+     "n": "12",
+     "x": 1160,
+     "y": 2142
+    },
+    {
+     "n": "18",
+     "x": 980,
+     "y": 2106
+    },
+    {
+     "n": "19",
+     "x": 693,
+     "y": 2118
+    },
+    {
+     "n": "20",
+     "x": 211,
+     "y": 1829
+    },
+    {
+     "n": "12",
+     "x": 919,
+     "y": 1010
+    },
+    {
+     "n": "12",
+     "x": 1038,
+     "y": 1108
+    },
+    {
+     "n": "7",
+     "x": 1069,
+     "y": 761
+    },
+    {
+     "n": "7",
+     "x": 982,
+     "y": 1008
+    },
+    {
+     "n": "7",
+     "x": 843,
+     "y": 1192
+    },
+    {
+     "n": "11",
+     "x": 1209,
+     "y": 1016
+    },
+    {
+     "n": "12",
+     "x": 46,
+     "y": 903
+    },
+    {
+     "n": "1",
+     "x": 242,
+     "y": 706
+    },
+    {
+     "n": "2",
+     "x": 347,
+     "y": 713
+    },
+    {
+     "n": "2",
+     "x": 524,
+     "y": 805
+    },
+    {
+     "n": "10",
+     "x": 589,
+     "y": 900
+    },
+    {
+     "n": "4",
+     "x": 474,
+     "y": 960
+    },
+    {
+     "n": "3",
+     "x": 672,
+     "y": 893
+    },
+    {
+     "n": "7",
+     "x": 46,
+     "y": 1105
+    },
+    {
+     "n": "24",
+     "x": 147,
+     "y": 1136
+    },
+    {
+     "n": "7",
+     "x": 634,
+     "y": 1096
+    },
+    {
+     "n": "7",
+     "x": 464,
+     "y": 1341
+    },
+    {
+     "n": "23",
+     "x": 548,
+     "y": 1381
+    },
+    {
+     "n": "8",
+     "x": 581,
+     "y": 1053
+    },
+    {
+     "n": "9",
+     "x": 570,
+     "y": 991
+    },
+    {
+     "n": "2",
+     "x": 782,
+     "y": 801
+    },
+    {
+     "n": "2",
+     "x": 896,
+     "y": 822
+    },
+    {
+     "n": "3",
+     "x": 902,
+     "y": 949
+    },
+    {
+     "n": "3",
+     "x": 694,
+     "y": 640
+    },
+    {
+     "n": "12",
+     "x": 1599,
+     "y": 202
+    },
+    {
+     "n": "7",
+     "x": 1518,
+     "y": 231
+    },
+    {
+     "n": "13",
+     "x": 1686,
+     "y": 268
+    },
+    {
+     "n": "7",
+     "x": 1792,
+     "y": 291
+    },
+    {
+     "n": "12",
+     "x": 1852,
+     "y": 288
+    },
+    {
+     "n": "14",
+     "x": 1966,
+     "y": 314
+    },
+    {
+     "n": "12",
+     "x": 2082,
+     "y": 515
+    },
+    {
+     "n": "7",
+     "x": 1988,
+     "y": 522
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "2",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "3",
+     "name": "Frame, section, struc"
+    },
+    {
+     "n": "4",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "5",
+     "name": "Frame, section, struc"
+    },
+    {
+     "n": "6",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "7",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "8",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "9",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "10",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "11",
+     "name": "Bracket, crossmember"
+    },
+    {
+     "n": "12",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "13",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "14",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "15",
+     "name": "Bracket, crossmember"
+    },
+    {
+     "n": "16",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "17",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "18",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "19",
+     "name": "Frame, structural, ve"
+    },
+    {
+     "n": "20",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "21",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "22",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "23",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "24",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "25",
+     "name": "Nut, plain, hexagon"
+    }
+   ],
+   "alt": "Exploded view of front suspension crossmember frame sections, brackets and mounting hardware.",
+   "page": "E-104",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-104",
+   "notes": []
+  },
+  {
+   "figure": "p602-img01",
+   "file": "tb-9-2320-335-13p-p602-img01-figure-37-rear-suspension-crossmembers-related-parts-and-mou.svg",
+   "viewBox": [
+    2007,
+    2206
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "19",
+     "x": 584,
+     "y": 546
+    },
+    {
+     "n": "6",
+     "x": 681,
+     "y": 521
+    },
+    {
+     "n": "20",
+     "x": 779,
+     "y": 456
+    },
+    {
+     "n": "3",
+     "x": 712,
+     "y": 1158
+    },
+    {
+     "n": "17",
+     "x": 661,
+     "y": 1230
+    },
+    {
+     "n": "5",
+     "x": 1487,
+     "y": 2009
+    },
+    {
+     "n": "6",
+     "x": 1370,
+     "y": 2061
+    },
+    {
+     "n": "5",
+     "x": 1220,
+     "y": 2096
+    },
+    {
+     "n": "6",
+     "x": 1163,
+     "y": 2072
+    },
+    {
+     "n": "11",
+     "x": 875,
+     "y": 2049
+    },
+    {
+     "n": "3",
+     "x": 1700,
+     "y": 1620
+    },
+    {
+     "n": "4",
+     "x": 1768,
+     "y": 1642
+    },
+    {
+     "n": "3",
+     "x": 1498,
+     "y": 1844
+    },
+    {
+     "n": "4",
+     "x": 1566,
+     "y": 1866
+    },
+    {
+     "n": "13",
+     "x": 904,
+     "y": 1396
+    },
+    {
+     "n": "6",
+     "x": 743,
+     "y": 1432
+    },
+    {
+     "n": "15",
+     "x": 1147,
+     "y": 1553
+    },
+    {
+     "n": "9",
+     "x": 786,
+     "y": 1610
+    },
+    {
+     "n": "10",
+     "x": 1629,
+     "y": 1808
+    },
+    {
+     "n": "3",
+     "x": 1226,
+     "y": 1595
+    },
+    {
+     "n": "3",
+     "x": 953,
+     "y": 1649
+    },
+    {
+     "n": "2",
+     "x": 877,
+     "y": 1612
+    },
+    {
+     "n": "6",
+     "x": 689,
+     "y": 1646
+    },
+    {
+     "n": "12",
+     "x": 712,
+     "y": 1720
+    },
+    {
+     "n": "6",
+     "x": 785,
+     "y": 1901
+    },
+    {
+     "n": "6",
+     "x": 775,
+     "y": 1811
+    },
+    {
+     "n": "12",
+     "x": 699,
+     "y": 1865
+    },
+    {
+     "n": "4",
+     "x": 478,
+     "y": 1919
+    },
+    {
+     "n": "3",
+     "x": 436,
+     "y": 1847
+    },
+    {
+     "n": "14",
+     "x": 384,
+     "y": 1746
+    },
+    {
+     "n": "18",
+     "x": 714,
+     "y": 1098
+    },
+    {
+     "n": "21",
+     "x": 33,
+     "y": 435
+    },
+    {
+     "n": "3",
+     "x": 120,
+     "y": 479
+    },
+    {
+     "n": "1",
+     "x": 260,
+     "y": 130
+    },
+    {
+     "n": "2",
+     "x": 443,
+     "y": 52
+    },
+    {
+     "n": "3",
+     "x": 373,
+     "y": 548
+    },
+    {
+     "n": "4",
+     "x": 454,
+     "y": 601
+    },
+    {
+     "n": "6",
+     "x": 421,
+     "y": 1154
+    },
+    {
+     "n": "5",
+     "x": 313,
+     "y": 1128
+    },
+    {
+     "n": "16",
+     "x": 471,
+     "y": 1260
+    },
+    {
+     "n": "3",
+     "x": 507,
+     "y": 70
+    },
+    {
+     "n": "5",
+     "x": 689,
+     "y": 66
+    },
+    {
+     "n": "6",
+     "x": 765,
+     "y": 47
+    },
+    {
+     "n": "7",
+     "x": 848,
+     "y": 32
+    },
+    {
+     "n": "4",
+     "x": 744,
+     "y": 332
+    },
+    {
+     "n": "3",
+     "x": 669,
+     "y": 330
+    },
+    {
+     "n": "6",
+     "x": 1746,
+     "y": 535
+    },
+    {
+     "n": "8",
+     "x": 1644,
+     "y": 559
+    },
+    {
+     "n": "9",
+     "x": 1893,
+     "y": 706
+    },
+    {
+     "n": "6",
+     "x": 1705,
+     "y": 816
+    },
+    {
+     "n": "5",
+     "x": 1755,
+     "y": 761
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Frame, structural, ve"
+    },
+    {
+     "n": "2",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "3",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "4",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "5",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "6",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "7",
+     "name": "Frame section, struc"
+    },
+    {
+     "n": "8",
+     "name": "Loop, strap fastener"
+    },
+    {
+     "n": "9",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "10",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "11",
+     "name": "Frame section, struc"
+    },
+    {
+     "n": "12",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "13",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "14",
+     "name": "Bracket, suspension"
+    },
+    {
+     "n": "15",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "16",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "17",
+     "name": "Plate, mending"
+    },
+    {
+     "n": "18",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "19",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "20",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "21",
+     "name": "Screw, cap, hexagon head"
+    }
+   ],
+   "alt": "Exploded view of rear suspension crossmember frame sections, brackets and mounting hardware.",
+   "page": "E-108",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-108",
+   "notes": []
+  },
+  {
+   "figure": "p604-img01",
+   "file": "tb-9-2320-335-13p-p604-img01-figure-38-rear-bumper-and-lifting-shackle-serial-number-3000.svg",
+   "viewBox": [
+    1951,
+    1280
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "21",
+     "x": 700,
+     "y": 666
+    },
+    {
+     "n": "5",
+     "x": 778,
+     "y": 346
+    },
+    {
+     "n": "20",
+     "x": 620,
+     "y": 686
+    },
+    {
+     "n": "2",
+     "x": 843,
+     "y": 388
+    },
+    {
+     "n": "2",
+     "x": 1185,
+     "y": 1124
+    },
+    {
+     "n": "9",
+     "x": 920,
+     "y": 1131
+    },
+    {
+     "n": "22",
+     "x": 1014,
+     "y": 576
+    },
+    {
+     "n": "2",
+     "x": 946,
+     "y": 617
+    },
+    {
+     "n": "11",
+     "x": 679,
+     "y": 1037
+    },
+    {
+     "n": "15",
+     "x": 318,
+     "y": 849
+    },
+    {
+     "n": "20",
+     "x": 331,
+     "y": 563
+    },
+    {
+     "n": "18",
+     "x": 221,
+     "y": 518
+    },
+    {
+     "n": "19",
+     "x": 158,
+     "y": 474
+    },
+    {
+     "n": "17",
+     "x": 33,
+     "y": 713
+    },
+    {
+     "n": "1",
+     "x": 456,
+     "y": 162
+    },
+    {
+     "n": "13",
+     "x": 262,
+     "y": 1134
+    },
+    {
+     "n": "12",
+     "x": 350,
+     "y": 1172
+    },
+    {
+     "n": "14",
+     "x": 257,
+     "y": 1032
+    },
+    {
+     "n": "10",
+     "x": 506,
+     "y": 1200
+    },
+    {
+     "n": "2",
+     "x": 231,
+     "y": 858
+    },
+    {
+     "n": "16",
+     "x": 87,
+     "y": 846
+    },
+    {
+     "n": "2",
+     "x": 524,
+     "y": 132
+    },
+    {
+     "n": "3",
+     "x": 712,
+     "y": 92
+    },
+    {
+     "n": "4",
+     "x": 1058,
+     "y": 78
+    },
+    {
+     "n": "2",
+     "x": 1143,
+     "y": 54
+    },
+    {
+     "n": "2",
+     "x": 1442,
+     "y": 107
+    },
+    {
+     "n": "5",
+     "x": 1294,
+     "y": 32
+    },
+    {
+     "n": "6",
+     "x": 1257,
+     "y": 1172
+    },
+    {
+     "n": "6",
+     "x": 1888,
+     "y": 545
+    },
+    {
+     "n": "2",
+     "x": 1807,
+     "y": 488
+    },
+    {
+     "n": "7",
+     "x": 1664,
+     "y": 687
+    },
+    {
+     "n": "8",
+     "x": 1484,
+     "y": 955
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "2",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "3",
+     "name": "Brace assembly, bump"
+    },
+    {
+     "n": "4",
+     "name": "Bracket, vehicular b"
+    },
+    {
+     "n": "5",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "6",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "7",
+     "name": "Bumper, vehicular"
+    },
+    {
+     "n": "8",
+     "name": "Plate, mounting"
+    },
+    {
+     "n": "9",
+     "name": "Connector, rod end"
+    },
+    {
+     "n": "10",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "11",
+     "name": "Washer, spring tensi"
+    },
+    {
+     "n": "12",
+     "name": "Shackle"
+    },
+    {
+     "n": "13",
+     "name": "Pin, cotter"
+    },
+    {
+     "n": "14",
+     "name": "Nut, plain, slotted, h"
+    },
+    {
+     "n": "15",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "16",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "17",
+     "name": "Pin, cotter"
+    },
+    {
+     "n": "18",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "19",
+     "name": "Nut, plain, slotted, h"
+    },
+    {
+     "n": "20",
+     "name": "Spacer, plate"
+    },
+    {
+     "n": "21",
+     "name": "Bracket, vehicular b"
+    },
+    {
+     "n": "22",
+     "name": "Screw, cap, hexagon head"
+    }
+   ],
+   "alt": "Exploded view of the rear bumper, brace assemblies, mounting brackets, lifting shackles and hardware.",
+   "page": "E-110",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-110",
+   "notes": []
+  },
+  {
+   "figure": "p606-img01",
+   "file": "tb-9-2320-335-13p-p606-img01-figure-39-drop-down-spare-tire-carrier-accessory-kit-serial-.svg",
+   "viewBox": [
+    1800,
+    2058
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 293,
+     "y": 78
+    },
+    {
+     "n": "2",
+     "x": 606,
+     "y": 87
+    },
+    {
+     "n": "3",
+     "x": 775,
+     "y": 261
+    },
+    {
+     "n": "4",
+     "x": 915,
+     "y": 255
+    },
+    {
+     "n": "5",
+     "x": 1069,
+     "y": 304
+    },
+    {
+     "n": "6",
+     "x": 1382,
+     "y": 224
+    },
+    {
+     "n": "7",
+     "x": 1282,
+     "y": 461
+    },
+    {
+     "n": "8",
+     "x": 1337,
+     "y": 498
+    },
+    {
+     "n": "9",
+     "x": 1374,
+     "y": 628
+    },
+    {
+     "n": "10",
+     "x": 1424,
+     "y": 653
+    },
+    {
+     "n": "10",
+     "x": 1606,
+     "y": 761
+    },
+    {
+     "n": "12",
+     "x": 1677,
+     "y": 812
+    },
+    {
+     "n": "14",
+     "x": 1182,
+     "y": 956
+    },
+    {
+     "n": "14",
+     "x": 1218,
+     "y": 1440
+    },
+    {
+     "n": "18",
+     "x": 1208,
+     "y": 1526
+    },
+    {
+     "n": "16",
+     "x": 1200,
+     "y": 1617
+    },
+    {
+     "n": "19",
+     "x": 1195,
+     "y": 1703
+    },
+    {
+     "n": "20",
+     "x": 1189,
+     "y": 1772
+    },
+    {
+     "n": "3",
+     "x": 934,
+     "y": 1770
+    },
+    {
+     "n": "24",
+     "x": 854,
+     "y": 1423
+    },
+    {
+     "n": "21",
+     "x": 798,
+     "y": 1712
+    },
+    {
+     "n": "16",
+     "x": 717,
+     "y": 1682
+    },
+    {
+     "n": "16",
+     "x": 559,
+     "y": 1592
+    },
+    {
+     "n": "23",
+     "x": 503,
+     "y": 1561
+    },
+    {
+     "n": "22",
+     "x": 642,
+     "y": 1672
+    },
+    {
+     "n": "16",
+     "x": 665,
+     "y": 1057
+    },
+    {
+     "n": "25",
+     "x": 542,
+     "y": 966
+    },
+    {
+     "n": "26",
+     "x": 327,
+     "y": 1049
+    },
+    {
+     "n": "27",
+     "x": 49,
+     "y": 687
+    },
+    {
+     "n": "7",
+     "x": 457,
+     "y": 410
+    },
+    {
+     "n": "31",
+     "x": 518,
+     "y": 439
+    },
+    {
+     "n": "30",
+     "x": 787,
+     "y": 574
+    },
+    {
+     "n": "29",
+     "x": 933,
+     "y": 683
+    },
+    {
+     "n": "28",
+     "x": 961,
+     "y": 859
+    },
+    {
+     "n": "13",
+     "x": 1218,
+     "y": 752
+    },
+    {
+     "n": "23",
+     "x": 626,
+     "y": 1023
+    },
+    {
+     "n": "15",
+     "x": 1282,
+     "y": 1057
+    },
+    {
+     "n": "16",
+     "x": 1358,
+     "y": 1196
+    },
+    {
+     "n": "17",
+     "x": 1433,
+     "y": 1252
+    },
+    {
+     "n": "11",
+     "x": 1503,
+     "y": 682
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "2",
+     "name": "Jack, ratchet, drivin"
+    },
+    {
+     "n": "3",
+     "name": "Wire, rope assembly"
+    },
+    {
+     "n": "4",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "5",
+     "name": "Coupling, shaft, flex"
+    },
+    {
+     "n": "6",
+     "name": "Wrench, open end"
+    },
+    {
+     "n": "7",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "8",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "9",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "10",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "11",
+     "name": "Bracket, lever"
+    },
+    {
+     "n": "12",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "13",
+     "name": "Fitting, lubrication"
+    },
+    {
+     "n": "14",
+     "name": "Spacer, ring"
+    },
+    {
+     "n": "15",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "16",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "17",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "18",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "19",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "20",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "21",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "22",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "23",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "24",
+     "name": "Pin, lock"
+    },
+    {
+     "n": "25",
+     "name": "Nut, plain, hexagon h"
+    },
+    {
+     "n": "26",
+     "name": "Retainer, spare tire"
+    },
+    {
+     "n": "27",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "28",
+     "name": "Pin, lock"
+    },
+    {
+     "n": "29",
+     "name": "Pin, spring"
+    },
+    {
+     "n": "30",
+     "name": "Pin, sraight, hx, head"
+    },
+    {
+     "n": "31",
+     "name": "Nut, self-locking, co"
+    }
+   ],
+   "alt": "Exploded view of the drop down spare tire carrier accessory kit with jack, brackets, pins and hardware.",
+   "page": "E-112",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-112",
+   "notes": []
+  },
+  {
+   "figure": "p610-img01",
+   "file": "tb-9-2320-335-13p-p610-img01-figure-40-stabilizer-bar-mounting-hardware-serial-number-300.svg",
+   "viewBox": [
+    2008,
+    1168
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 901,
+     "y": 96
+    },
+    {
+     "n": "2",
+     "x": 1187,
+     "y": 541
+    },
+    {
+     "n": "3",
+     "x": 1189,
+     "y": 631
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Plate, mounting"
+    },
+    {
+     "n": "2",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "3",
+     "name": "Screw, cap, hexagon head"
+    }
+   ],
+   "alt": "Exploded view of a stabilizer bar showing the mounting plate, washer and screw, with the rest of the bar in phantom lines.",
+   "page": "E-116",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-116",
+   "notes": []
+  },
+  {
+   "figure": "p612-img01",
+   "file": "tb-9-2320-335-13p-p612-img01-figure-41-left-hand-splash-shield-radiator-side-armor-and-ho.svg",
+   "viewBox": [
+    2128,
+    1974
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "28",
+     "x": 59,
+     "y": 68
+    },
+    {
+     "n": "1",
+     "x": 340,
+     "y": 1141
+    },
+    {
+     "n": "2",
+     "x": 315,
+     "y": 1034
+    },
+    {
+     "n": "4",
+     "x": 499,
+     "y": 824
+    },
+    {
+     "n": "3",
+     "x": 286,
+     "y": 930
+    },
+    {
+     "n": "5",
+     "x": 501,
+     "y": 650
+    },
+    {
+     "n": "6",
+     "x": 635,
+     "y": 546
+    },
+    {
+     "n": "7",
+     "x": 710,
+     "y": 602
+    },
+    {
+     "n": "8",
+     "x": 793,
+     "y": 644
+    },
+    {
+     "n": "12",
+     "x": 1509,
+     "y": 738
+    },
+    {
+     "n": "13",
+     "x": 1603,
+     "y": 818
+    },
+    {
+     "n": "14",
+     "x": 1908,
+     "y": 797
+    },
+    {
+     "n": "20",
+     "x": 1959,
+     "y": 1293
+    },
+    {
+     "n": "19",
+     "x": 1899,
+     "y": 1251
+    },
+    {
+     "n": "18",
+     "x": 1907,
+     "y": 1171
+    },
+    {
+     "n": "16",
+     "x": 1794,
+     "y": 1119
+    },
+    {
+     "n": "15",
+     "x": 1599,
+     "y": 1099
+    },
+    {
+     "n": "11",
+     "x": 1685,
+     "y": 1216
+    },
+    {
+     "n": "17",
+     "x": 1769,
+     "y": 1261
+    },
+    {
+     "n": "21",
+     "x": 1862,
+     "y": 1624
+    },
+    {
+     "n": "7",
+     "x": 1771,
+     "y": 1578
+    },
+    {
+     "n": "22",
+     "x": 1662,
+     "y": 1500
+    },
+    {
+     "n": "23",
+     "x": 1596,
+     "y": 1563
+    },
+    {
+     "n": "29",
+     "x": 1528,
+     "y": 1716
+    },
+    {
+     "n": "30",
+     "x": 1464,
+     "y": 1688
+    },
+    {
+     "n": "31",
+     "x": 1228,
+     "y": 1704
+    },
+    {
+     "n": "24",
+     "x": 1510,
+     "y": 1406
+    },
+    {
+     "n": "25",
+     "x": 1442,
+     "y": 1384
+    },
+    {
+     "n": "26",
+     "x": 1373,
+     "y": 1386
+    },
+    {
+     "n": "27",
+     "x": 1277,
+     "y": 1352
+    },
+    {
+     "n": "32",
+     "x": 1059,
+     "y": 1380
+    },
+    {
+     "n": "33",
+     "x": 978,
+     "y": 1400
+    },
+    {
+     "n": "34",
+     "x": 896,
+     "y": 1441
+    },
+    {
+     "n": "34",
+     "x": 800,
+     "y": 1691
+    },
+    {
+     "n": "33",
+     "x": 738,
+     "y": 1748
+    },
+    {
+     "n": "34",
+     "x": 474,
+     "y": 1387
+    },
+    {
+     "n": "33",
+     "x": 408,
+     "y": 1331
+    },
+    {
+     "n": "35",
+     "x": 312,
+     "y": 1802
+    },
+    {
+     "n": "5",
+     "x": 154,
+     "y": 1825
+    },
+    {
+     "n": "9",
+     "x": 1257,
+     "y": 566
+    },
+    {
+     "n": "10",
+     "x": 1283,
+     "y": 867
+    },
+    {
+     "n": "11",
+     "x": 1364,
+     "y": 843
+    },
+    {
+     "n": "11",
+     "x": 1990,
+     "y": 898
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Seal, nonmetallic sp"
+    },
+    {
+     "n": "2",
+     "name": "Plate, mounting"
+    },
+    {
+     "n": "3",
+     "name": "Screw, machine"
+    },
+    {
+     "n": "4",
+     "name": "Bracket, angle"
+    },
+    {
+     "n": "5",
+     "name": "Screw, machine"
+    },
+    {
+     "n": "6",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "7",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "8",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "9",
+     "name": "Nut, self-locking, ex"
+    },
+    {
+     "n": "10",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "11",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "12",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "13",
+     "name": "Spacer, plate"
+    },
+    {
+     "n": "14",
+     "name": "Pin, cotter"
+    },
+    {
+     "n": "15",
+     "name": "Support assembly, b"
+    },
+    {
+     "n": "16",
+     "name": "Rivet, blind di"
+    },
+    {
+     "n": "17",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "18",
+     "name": "Rod, hood, vehicular"
+    },
+    {
+     "n": "19",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "20",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "21",
+     "name": "Bolt, eye"
+    },
+    {
+     "n": "22",
+     "name": "Bushing, sleeve"
+    },
+    {
+     "n": "23",
+     "name": "Strap, retaining"
+    },
+    {
+     "n": "24",
+     "name": "Ring, retaining"
+    },
+    {
+     "n": "25",
+     "name": "Spring, helical, comp"
+    },
+    {
+     "n": "26",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "27",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "28",
+     "name": "Guard, splash, vehicu"
+    },
+    {
+     "n": "29",
+     "name": "Screw, machine"
+    },
+    {
+     "n": "30",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "31",
+     "name": "Cover, access"
+    },
+    {
+     "n": "32",
+     "name": "Nut, sheet spring"
+    },
+    {
+     "n": "33",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "34",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "35",
+     "name": "Bracket, mounting"
+    }
+   ],
+   "alt": "Exploded view of the left-hand splash shield, radiator side armor, hood prop rod and mounting hardware.",
+   "page": "E-118",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-118",
+   "notes": []
+  },
+  {
+   "figure": "p616-img01",
+   "file": "tb-9-2320-335-13p-p616-img01-figure-42-parking-brake-access-cover-and-related-hardware-se.svg",
+   "viewBox": [
+    1393,
+    1539
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 166,
+     "y": 84
+    },
+    {
+     "n": "2",
+     "x": 333,
+     "y": 116
+    },
+    {
+     "n": "3",
+     "x": 357,
+     "y": 188
+    },
+    {
+     "n": "6",
+     "x": 331,
+     "y": 554
+    },
+    {
+     "n": "7",
+     "x": 172,
+     "y": 566
+    },
+    {
+     "n": "4",
+     "x": 964,
+     "y": 117
+    },
+    {
+     "n": "5",
+     "x": 1157,
+     "y": 255
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "2",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "3",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "4",
+     "name": "Cover, access"
+    },
+    {
+     "n": "5",
+     "name": "Seal, nonmetallic"
+    },
+    {
+     "n": "6",
+     "name": "Seal, nonmetallic"
+    },
+    {
+     "n": "7",
+     "name": "Insert, screw thread"
+    }
+   ],
+   "alt": "Exploded view of the parking brake access cover, seals, insert and hardware over the floor opening.",
+   "page": "E-122",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-122",
+   "notes": []
+  },
+  {
+   "figure": "p618-img01",
+   "file": "tb-9-2320-335-13p-p618-img01-figure-43-right-hand-splash-shield-serial-number-300000-and-.svg",
+   "viewBox": [
+    2057,
+    1850
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 298,
+     "y": 610
+    },
+    {
+     "n": "2",
+     "x": 369,
+     "y": 578
+    },
+    {
+     "n": "3",
+     "x": 471,
+     "y": 538
+    },
+    {
+     "n": "4",
+     "x": 584,
+     "y": 482
+    },
+    {
+     "n": "5",
+     "x": 674,
+     "y": 451
+    },
+    {
+     "n": "6",
+     "x": 1416,
+     "y": 394
+    },
+    {
+     "n": "7",
+     "x": 1752,
+     "y": 284
+    },
+    {
+     "n": "8",
+     "x": 1855,
+     "y": 346
+    },
+    {
+     "n": "9",
+     "x": 1914,
+     "y": 472
+    },
+    {
+     "n": "10",
+     "x": 1960,
+     "y": 676
+    },
+    {
+     "n": "11",
+     "x": 1958,
+     "y": 957
+    },
+    {
+     "n": "12",
+     "x": 1915,
+     "y": 1033
+    },
+    {
+     "n": "13",
+     "x": 1332,
+     "y": 998
+    },
+    {
+     "n": "14",
+     "x": 1267,
+     "y": 1038
+    },
+    {
+     "n": "15",
+     "x": 1212,
+     "y": 1060
+    },
+    {
+     "n": "11",
+     "x": 1288,
+     "y": 1120
+    },
+    {
+     "n": "12",
+     "x": 1314,
+     "y": 1186
+    },
+    {
+     "n": "16",
+     "x": 1663,
+     "y": 1299
+    },
+    {
+     "n": "7",
+     "x": 1810,
+     "y": 1584
+    },
+    {
+     "n": "11",
+     "x": 1181,
+     "y": 1779
+    },
+    {
+     "n": "12",
+     "x": 1024,
+     "y": 1743
+    },
+    {
+     "n": "17",
+     "x": 285,
+     "y": 1522
+    },
+    {
+     "n": "18",
+     "x": 194,
+     "y": 1551
+    },
+    {
+     "n": "19",
+     "x": 286,
+     "y": 962
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "2",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "3",
+     "name": "Spacer, plate"
+    },
+    {
+     "n": "4",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "5",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "6",
+     "name": "Plate, mounting"
+    },
+    {
+     "n": "7",
+     "name": "Screw, machine"
+    },
+    {
+     "n": "8",
+     "name": "Bracket, angle"
+    },
+    {
+     "n": "9",
+     "name": "Screw, machine"
+    },
+    {
+     "n": "10",
+     "name": "Seal, nonmetallic sp"
+    },
+    {
+     "n": "11",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "12",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "13",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "14",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "15",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "16",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "17",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "18",
+     "name": "Bolt, machine"
+    },
+    {
+     "n": "19",
+     "name": "Guard, splash, vehicl"
+    }
+   ],
+   "alt": "Exploded view of the right-hand splash shield with brackets, plates and mounting hardware.",
+   "page": "E-124",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-124",
+   "notes": []
+  },
+  {
+   "figure": "p620-img01",
+   "file": "tb-9-2320-335-13p-p620-img01-figure-44-body-mounting-components-serial-number-300000-and-.svg",
+   "viewBox": [
+    1809,
+    2188
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 376,
+     "y": 34
+    },
+    {
+     "n": "2",
+     "x": 494,
+     "y": 60
+    },
+    {
+     "n": "6",
+     "x": 1361,
+     "y": 54
+    },
+    {
+     "n": "3",
+     "x": 1295,
+     "y": 462
+    },
+    {
+     "n": "2",
+     "x": 1528,
+     "y": 118
+    },
+    {
+     "n": "4",
+     "x": 1580,
+     "y": 677
+    },
+    {
+     "n": "4",
+     "x": 1576,
+     "y": 909
+    },
+    {
+     "n": "5",
+     "x": 1567,
+     "y": 1002
+    },
+    {
+     "n": "2",
+     "x": 1541,
+     "y": 1070
+    },
+    {
+     "n": "7",
+     "x": 1529,
+     "y": 1172
+    },
+    {
+     "n": "2",
+     "x": 1042,
+     "y": 1086
+    },
+    {
+     "n": "4",
+     "x": 1084,
+     "y": 1604
+    },
+    {
+     "n": "4",
+     "x": 1076,
+     "y": 1869
+    },
+    {
+     "n": "3",
+     "x": 1079,
+     "y": 1448
+    },
+    {
+     "n": "5",
+     "x": 1067,
+     "y": 1964
+    },
+    {
+     "n": "2",
+     "x": 1042,
+     "y": 2034
+    },
+    {
+     "n": "7",
+     "x": 1031,
+     "y": 2141
+    },
+    {
+     "n": "3",
+     "x": 582,
+     "y": 413
+    },
+    {
+     "n": "4",
+     "x": 584,
+     "y": 552
+    },
+    {
+     "n": "4",
+     "x": 581,
+     "y": 935
+    },
+    {
+     "n": "5",
+     "x": 588,
+     "y": 1027
+    },
+    {
+     "n": "6",
+     "x": 579,
+     "y": 1174
+    },
+    {
+     "n": "6",
+     "x": 1030,
+     "y": 1011
+    },
+    {
+     "n": "2",
+     "x": 580,
+     "y": 1107
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "2",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "3",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "4",
+     "name": "Mount, resilient"
+    },
+    {
+     "n": "5",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "6",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "7",
+     "name": "Screw, cap, hexagon head"
+    }
+   ],
+   "alt": "Exploded views of the front right hand, intermediate and rear body mounts with resilient mounts, washers and bolts.",
+   "page": "E-126",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-126",
+   "notes": []
+  },
+  {
+   "figure": "p622-img01",
+   "file": "tb-9-2320-335-13p-p622-img01-figure-45-mudflaps-serial-number-300000-and-above.svg",
+   "viewBox": [
+    1960,
+    2052
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "1",
+     "x": 146,
+     "y": 341
+    },
+    {
+     "n": "2",
+     "x": 202,
+     "y": 471
+    },
+    {
+     "n": "3",
+     "x": 249,
+     "y": 600
+    },
+    {
+     "n": "6",
+     "x": 1295,
+     "y": 209
+    },
+    {
+     "n": "3",
+     "x": 1163,
+     "y": 378
+    },
+    {
+     "n": "3",
+     "x": 1763,
+     "y": 179
+    },
+    {
+     "n": "7",
+     "x": 1836,
+     "y": 221
+    },
+    {
+     "n": "4",
+     "x": 721,
+     "y": 141
+    },
+    {
+     "n": "2",
+     "x": 1072,
+     "y": 340
+    },
+    {
+     "n": "3",
+     "x": 1692,
+     "y": 471
+    },
+    {
+     "n": "8",
+     "x": 1783,
+     "y": 483
+    },
+    {
+     "n": "9",
+     "x": 1491,
+     "y": 735
+    },
+    {
+     "n": "10",
+     "x": 1541,
+     "y": 1729
+    },
+    {
+     "n": "12",
+     "x": 236,
+     "y": 1629
+    },
+    {
+     "n": "11",
+     "x": 805,
+     "y": 1660
+    },
+    {
+     "n": "5",
+     "x": 807,
+     "y": 718
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Rivet, blind"
+    },
+    {
+     "n": "2",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "3",
+     "name": "Washer, flat"
+    },
+    {
+     "n": "4",
+     "name": "Bracket, vehicular c"
+    },
+    {
+     "n": "5",
+     "name": "Plate, mounting"
+    },
+    {
+     "n": "6",
+     "name": "Bracket, mounting"
+    },
+    {
+     "n": "7",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "8",
+     "name": "Screw, cap, hexagon head"
+    },
+    {
+     "n": "9",
+     "name": "Guard, splash, vehicu"
+    },
+    {
+     "n": "10",
+     "name": "Marker, identificati"
+    },
+    {
+     "n": "11",
+     "name": "Washer, lock"
+    },
+    {
+     "n": "12",
+     "name": "Nut, plain, assembled"
+    }
+   ],
+   "alt": "Exploded view of a mudflap with its brackets, plates and hardware, plus two small detail views of a marker and rivet.",
+   "page": "E-128",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-128",
+   "notes": []
+  },
+  {
+   "figure": "p626-img01",
+   "file": "tb-9-2320-335-13p-p626-img01-figure-46-speedometer-speedometer-drive-and-related-parts-se.svg",
+   "viewBox": [
+    1744,
+    2139
+   ],
+   "ring": 35,
+   "callouts": [
+    {
+     "n": "9",
+     "x": 882,
+     "y": 1524
+    },
+    {
+     "n": "1",
+     "x": 654,
+     "y": 270
+    },
+    {
+     "n": "2",
+     "x": 875,
+     "y": 306
+    },
+    {
+     "n": "2",
+     "x": 1517,
+     "y": 410
+    },
+    {
+     "n": "6",
+     "x": 1372,
+     "y": 790
+    },
+    {
+     "n": "7",
+     "x": 1068,
+     "y": 611
+    },
+    {
+     "n": "6",
+     "x": 902,
+     "y": 654
+    },
+    {
+     "n": "3",
+     "x": 1337,
+     "y": 474
+    },
+    {
+     "n": "5",
+     "x": 1174,
+     "y": 464
+    },
+    {
+     "n": "5",
+     "x": 1006,
+     "y": 565
+    },
+    {
+     "n": "3",
+     "x": 1211,
+     "y": 336
+    },
+    {
+     "n": "4",
+     "x": 1316,
+     "y": 281
+    },
+    {
+     "n": "7",
+     "x": 1012,
+     "y": 813
+    },
+    {
+     "n": "11",
+     "x": 547,
+     "y": 1348
+    },
+    {
+     "n": "2",
+     "x": 501,
+     "y": 586
+    },
+    {
+     "n": "5",
+     "x": 674,
+     "y": 770
+    },
+    {
+     "n": "8",
+     "x": 792,
+     "y": 741
+    },
+    {
+     "n": "4",
+     "x": 807,
+     "y": 689
+    },
+    {
+     "n": "13",
+     "x": 154,
+     "y": 961
+    },
+    {
+     "n": "10",
+     "x": 305,
+     "y": 1904
+    },
+    {
+     "n": "12",
+     "x": 685,
+     "y": 1301
+    }
+   ],
+   "parts": [
+    {
+     "n": "1",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "2",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "3",
+     "name": "Screw, tapping"
+    },
+    {
+     "n": "4",
+     "name": "Clamp, loop"
+    },
+    {
+     "n": "5",
+     "name": "Nut, self-locking, hexagon"
+    },
+    {
+     "n": "6",
+     "name": "Strap, tiedown, elect"
+    },
+    {
+     "n": "7",
+     "name": "Generator, tachomete"
+    },
+    {
+     "n": "8",
+     "name": "Screw, machine"
+    },
+    {
+     "n": "9",
+     "name": "Cable assembly, spec"
+    },
+    {
+     "n": "10",
+     "name": "Plate, mounting"
+    },
+    {
+     "n": "11",
+     "name": "Cable assembly, spec"
+    },
+    {
+     "n": "12",
+     "name": "Wiring harness, bran"
+    },
+    {
+     "n": "13",
+     "name": "Speedometer"
+    },
+    {
+     "n": "*a",
+     "name": "Item *a"
+    },
+    {
+     "n": "*b",
+     "name": "Item *b"
+    }
+   ],
+   "alt": "Exploded view of the speedometer, tachometer generator, cables, harness, clamps and mounting plate.",
+   "page": "E-132",
+   "credit": "US Army technical manual TB 9-2320-335-13&P, page E-132",
+   "notes": [
+    "Items *a, *b have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+   ]
+  }
+ ]
+}

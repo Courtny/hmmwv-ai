@@ -1,0 +1,54 @@
+{
+ "id": "p051-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 51,
+ "printed_page": "2-29",
+ "kind": "exploded view",
+ "caption": "Brake system reference: caliper, rotor and brake pads (S/N 300000 and above)",
+ "alt": "Brake caliper, rotor, brake pads and hard brake line, S/N 300000 and above.",
+ "size_px": [
+  860,
+  747
+ ],
+ "key": [
+  {
+   "n": "None",
+   "label": "Hard brake line"
+  },
+  {
+   "n": "None",
+   "label": "Brake pads"
+  },
+  {
+   "n": "None",
+   "label": "Rotor"
+  },
+  {
+   "n": "None",
+   "label": "Caliper"
+  }
+ ],
+ "expected": [
+  "None",
+  "None",
+  "None",
+  "None"
+ ],
+ "rings": [],
+ "missing": [
+  "None",
+  "None",
+  "None",
+  "None"
+ ],
+ "svg": "clean/p051-img02.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  860.0,
+  747.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 113,
+ "svg_snapped": 2
+}

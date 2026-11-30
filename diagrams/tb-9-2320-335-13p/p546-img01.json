@@ -1,0 +1,46 @@
+{
+ "id": "p546-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 546,
+ "printed_page": "E-52",
+ "kind": "assembly view",
+ "caption": "Figure 18. Rear Knuckle and Geared Hub Assembly (Serial Number 300000 and Above).",
+ "alt": "Assembly view of a rear steering knuckle with geared hub and wheel studs.",
+ "size_px": [
+  1406,
+  1152
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Hub body assembly, f"
+  }
+ ],
+ "expected": [
+  "1"
+ ],
+ "rings": [
+  {
+   "x": 623.5,
+   "y": 183.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p546-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1406.0,
+  1152.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 68,
+ "svg_snapped": 0
+}

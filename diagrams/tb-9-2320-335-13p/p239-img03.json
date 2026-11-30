@@ -1,0 +1,72 @@
+{
+ "id": "p239-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 239,
+ "printed_page": "8-19",
+ "kind": "assembly view",
+ "caption": "8-20.1. STEERING GEAR, CENTER LINK, AND PITMAN ARM REPLACEMENT",
+ "alt": "Steering gear with pitman arm showing the alignment marks.",
+ "size_px": [
+  1066,
+  1227
+ ],
+ "key": [
+  {
+   "n": "4",
+   "label": "Pitman arm"
+  },
+  {
+   "n": "13",
+   "label": "Steering gear"
+  },
+  {
+   "n": "14",
+   "label": "Alignment marks"
+  }
+ ],
+ "expected": [
+  "4",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 830.0,
+   "y": 772.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 565.0,
+   "y": 125.0,
+   "r": 35.0,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 585.5,
+   "y": 857.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p239-img03.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1066.0,
+  1227.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 55,
+ "svg_snapped": 0
+}

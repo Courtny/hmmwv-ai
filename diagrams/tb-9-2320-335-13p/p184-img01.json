@@ -1,0 +1,100 @@
+{
+ "id": "p184-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 184,
+ "printed_page": "7-4",
+ "kind": "assembly view",
+ "caption": "7-2.1. SERVICE BRAKE SYSTEM BLEEDING INSTRUCTIONS",
+ "alt": "Brake caliper with a bleeder hose running to a container of brake fluid for manual bleeding.",
+ "size_px": [
+  1247,
+  1338
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Opposite side"
+  },
+  {
+   "n": "2",
+   "label": "Bleeder screw"
+  },
+  {
+   "n": "3",
+   "label": "Hose"
+  },
+  {
+   "n": "4",
+   "label": "Container"
+  },
+  {
+   "n": "5",
+   "label": "Brake caliper"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 356.5,
+   "y": 67.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 454.5,
+   "y": 48.5,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 873.0,
+   "y": 608.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 891.0,
+   "y": 793.0,
+   "r": 35.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 575.5,
+   "y": 740.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p184-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1247.0,
+  1338.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 204,
+ "svg_snapped": 0
+}

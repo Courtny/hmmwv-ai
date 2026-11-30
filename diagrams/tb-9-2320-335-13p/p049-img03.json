@@ -1,0 +1,48 @@
+{
+ "id": "p049-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 49,
+ "printed_page": "2-27",
+ "kind": "exploded view",
+ "caption": "Brake system reference: caliper piston seal, piston and dust boot (S/N 299999 and below)",
+ "alt": "Brake caliper with piston seal, piston and dust boot pulled out along their axis, S/N 299999 and below.",
+ "size_px": [
+  995,
+  848
+ ],
+ "key": [
+  {
+   "n": "None",
+   "label": "Piston seal"
+  },
+  {
+   "n": "None",
+   "label": "Piston"
+  },
+  {
+   "n": "None",
+   "label": "Dust boot"
+  }
+ ],
+ "expected": [
+  "None",
+  "None",
+  "None"
+ ],
+ "rings": [],
+ "missing": [
+  "None",
+  "None",
+  "None"
+ ],
+ "svg": "clean/p049-img03.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  995.0,
+  848.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 57,
+ "svg_snapped": 2
+}

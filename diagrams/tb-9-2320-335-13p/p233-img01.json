@@ -1,0 +1,100 @@
+{
+ "id": "p233-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 233,
+ "printed_page": "8-13",
+ "kind": "exploded view",
+ "caption": "8-7.1. INNER RIM STUD MAINTENANCE (24-STUD) (Cont’d)",
+ "alt": "Wheel and tire with the valve core, a locknut and rim studs called out.",
+ "size_px": [
+  1727,
+  2430
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Tire"
+  },
+  {
+   "n": "2",
+   "label": "Wheel locknut"
+  },
+  {
+   "n": "3",
+   "label": "Valve core"
+  },
+  {
+   "n": "4",
+   "label": "Valve bore"
+  },
+  {
+   "n": "5",
+   "label": "Stud"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 596.5,
+   "y": 501.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 944.5,
+   "y": 434.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1210.0,
+   "y": 57.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1098.0,
+   "y": 634.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 375.5,
+   "y": 661.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p233-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1727.0,
+  2430.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 172,
+ "svg_snapped": 0
+}

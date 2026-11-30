@@ -1,0 +1,94 @@
+{
+ "id": "p516-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 516,
+ "printed_page": "E-22",
+ "kind": "assembly view",
+ "caption": "Figure 7. Horn Assembly and Mounting Hardware.",
+ "alt": "View of the horn and its mounting washer, lock washer and screw on the vehicle frame.",
+ "size_px": [
+  1720,
+  1770
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "2",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "3",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "4",
+   "label": "Horn, electrical"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "rings": [
+  {
+   "x": 1159.2,
+   "y": 554.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1264.5,
+   "y": 603.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1268.3,
+   "y": 665.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 610.4,
+   "y": 1307.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p516-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1720.0,
+  1770.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 252,
+ "svg_snapped": 0
+}

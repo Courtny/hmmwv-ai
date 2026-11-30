@@ -1,0 +1,313 @@
+{
+ "id": "p530-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 530,
+ "printed_page": "E-36",
+ "kind": "exploded view",
+ "caption": "Figure 11. Transfer Assembly (Serial Number 300000 and Above)",
+ "alt": "Exploded view of the transfer case with its mounting bracket, wire rope, seals, hardware and vent hose.",
+ "size_px": [
+  1647,
+  2121
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Nut, self-locking, extended"
+  },
+  {
+   "n": "2",
+   "label": "Bracket, mounting"
+  },
+  {
+   "n": "3",
+   "label": "Transfer transmission"
+  },
+  {
+   "n": "4",
+   "label": "Seal, plain rear out"
+  },
+  {
+   "n": "5",
+   "label": "Wire rope assembly"
+  },
+  {
+   "n": "6",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "7",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "8",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "9",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "10",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "11",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "12",
+   "label": "Stud, shouldered"
+  },
+  {
+   "n": "13",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "14",
+   "label": "Nut, self-locking, hexagon"
+  },
+  {
+   "n": "15",
+   "label": "Seal, plain encased"
+  },
+  {
+   "n": "16",
+   "label": "Tubing, nonmetallic"
+  },
+  {
+   "n": "17",
+   "label": "Adapter, straight, pi"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 691.0,
+   "y": 32.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 846.6,
+   "y": 611.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 613.7,
+   "y": 665.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 975.0,
+   "y": 35.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1489.9,
+   "y": 468.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1624.5,
+   "y": 582.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 710.5,
+   "y": 927.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 878.4,
+   "y": 1026.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 863.8,
+   "y": 1269.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 563.9,
+   "y": 1131.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 459.1,
+   "y": 2067.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 298.1,
+   "y": 1998.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 288.6,
+   "y": 1108.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 278.4,
+   "y": 956.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 280.8,
+   "y": 880.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 367.1,
+   "y": 745.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 952.5,
+   "y": 995.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1028.9,
+   "y": 959.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p530-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1647.0,
+  2121.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 213,
+ "svg_snapped": 0
+}

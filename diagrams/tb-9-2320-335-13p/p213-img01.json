@@ -1,0 +1,58 @@
+{
+ "id": "p213-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 213,
+ "printed_page": "7-33",
+ "kind": "assembly view",
+ "caption": "7-22. PARKING BRAKE PAD MAINTENANCE (Cont’d)",
+ "alt": "Parking brake return spring hooked to the caliper arm.",
+ "size_px": [
+  1044,
+  1133
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Return spring"
+  },
+  {
+   "n": "2",
+   "label": "Caliper arm"
+  }
+ ],
+ "expected": [
+  "1",
+  "2"
+ ],
+ "rings": [
+  {
+   "x": 291.0,
+   "y": 94.0,
+   "r": 35.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 948.5,
+   "y": 552.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p213-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1044.0,
+  1133.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 52,
+ "svg_snapped": 0
+}

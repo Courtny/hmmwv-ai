@@ -1,0 +1,106 @@
+{
+ "id": "p017-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 17,
+ "printed_page": "1-7",
+ "kind": "assembly view",
+ "caption": "1-20.1. COOLING SYSTEM OPERATION (SERIAL NUMBERS 300000 AND ABOVE) (Cont’d)",
+ "alt": "Side view of the engine with radiator, shroud, fan, geared fan drive, water pump and drain valve called out.",
+ "size_px": [
+  1631,
+  1171
+ ],
+ "key": [
+  {
+   "n": "I",
+   "label": "Water pump"
+  },
+  {
+   "n": "J",
+   "label": "Drain valve"
+  },
+  {
+   "n": "K",
+   "label": "Geared fan drive"
+  },
+  {
+   "n": "L",
+   "label": "Fan"
+  },
+  {
+   "n": "M",
+   "label": "Two-piece radiator shroud"
+  }
+ ],
+ "expected": [
+  "I",
+  "J",
+  "K",
+  "L",
+  "M"
+ ],
+ "rings": [
+  {
+   "x": 726.5,
+   "y": 1020.0,
+   "r": 35.2,
+   "text": "K",
+   "n": "K",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 467.0,
+   "y": 855.5,
+   "r": 35.2,
+   "text": "L",
+   "n": "L",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 764.0,
+   "y": 163.5,
+   "r": 35.2,
+   "text": null,
+   "n": "I",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 199.5,
+   "y": 885.5,
+   "r": 35.5,
+   "text": null,
+   "n": "M",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 909.5,
+   "y": 974.5,
+   "r": 35.5,
+   "text": null,
+   "n": "J",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p017-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1631.0,
+  1171.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 110,
+ "svg_snapped": 0
+}

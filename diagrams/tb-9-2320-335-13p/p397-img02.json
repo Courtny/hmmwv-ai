@@ -1,0 +1,249 @@
+{
+ "id": "p397-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 397,
+ "printed_page": "24-13",
+ "kind": "exploded view",
+ "caption": "24-11. REAR UPPER CONTROL ARM BRACKET REPLACEMENT (Cont'd)",
+ "alt": "Exploded view of the rear upper control arm bracket, vent line mounting bracket, spacer, shims and upper control arm, with an inset of the vent line and geared hub.",
+ "size_px": [
+  1871,
+  1334
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Clamp"
+  },
+  {
+   "n": "2",
+   "label": "Capscrew"
+  },
+  {
+   "n": "3",
+   "label": "Vent line"
+  },
+  {
+   "n": "4",
+   "label": "Geared hub"
+  },
+  {
+   "n": "5",
+   "label": "Bracket"
+  },
+  {
+   "n": "6",
+   "label": "Frame rail"
+  },
+  {
+   "n": "7",
+   "label": "Locknuts"
+  },
+  {
+   "n": "8",
+   "label": "Washers"
+  },
+  {
+   "n": "9",
+   "label": "Vent line mounting bracket"
+  },
+  {
+   "n": "10",
+   "label": "Spacer"
+  },
+  {
+   "n": "11",
+   "label": "Shim(s)"
+  },
+  {
+   "n": "12",
+   "label": "Capscrews"
+  },
+  {
+   "n": "13",
+   "label": "Washers"
+  },
+  {
+   "n": "14",
+   "label": "Capscrews"
+  },
+  {
+   "n": "15",
+   "label": "Upper control arm"
+  },
+  {
+   "n": "16",
+   "label": "Upper control arm brackets"
+  },
+  {
+   "n": "17",
+   "label": "Locknuts"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 107.0,
+   "y": 257.0,
+   "r": 36.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 485.0,
+   "y": 76.0,
+   "r": 37.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1614.5,
+   "y": 56.5,
+   "r": 35.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 876.0,
+   "y": 69.5,
+   "r": 36.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1109.0,
+   "y": 68.0,
+   "r": 36.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "readings 9×1, 7×1"
+   ]
+  },
+  {
+   "x": 1183.5,
+   "y": 318.0,
+   "r": 36.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1317.0,
+   "y": 441.5,
+   "r": 36.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1750.5,
+   "y": 173.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1735.5,
+   "y": 656.0,
+   "r": 36.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1106.0,
+   "y": 1036.0,
+   "r": 36.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1819.5,
+   "y": 920.0,
+   "r": 35.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1434.0,
+   "y": 1071.5,
+   "r": 35.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1268.5,
+   "y": 989.5,
+   "r": 36.0,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 902.0,
+   "y": 1036.0,
+   "r": 35.5,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "svg": "traced/p397-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1871.0,
+  1334.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 110,
+ "svg_snapped": 0
+}

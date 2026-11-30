@@ -1,0 +1,117 @@
+{
+ "id": "p146-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 146,
+ "printed_page": "4-8",
+ "kind": "assembly view",
+ "caption": "4-18.1. SPEEDOMETER HARNESS ASSEMBLY REPLACEMENT (Cont’d)",
+ "alt": "Speedometer harness, clamp and tiedown strap at the engine floor pan support.",
+ "size_px": [
+  2118,
+  1398
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Harness"
+  },
+  {
+   "n": "2",
+   "label": "Harness"
+  },
+  {
+   "n": "3",
+   "label": "Clamp"
+  },
+  {
+   "n": "4",
+   "label": "Capscrew"
+  },
+  {
+   "n": "5",
+   "label": "Engine floor pan support"
+  },
+  {
+   "n": "6",
+   "label": "Tiedown strap"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 430.5,
+   "y": 70.5,
+   "r": 35.5,
+   "text": null,
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading",
+    "only unmatched ring, paired with the only missing label"
+   ]
+  },
+  {
+   "x": 1007.0,
+   "y": 49.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1917.0,
+   "y": 268.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 2048.0,
+   "y": 1243.0,
+   "r": 35.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1747.5,
+   "y": 1222.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 132.0,
+   "y": 1063.0,
+   "r": 35.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p146-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2118.0,
+  1398.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 89,
+ "svg_snapped": 0
+}

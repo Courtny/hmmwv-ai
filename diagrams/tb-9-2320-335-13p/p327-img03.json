@@ -1,0 +1,156 @@
+{
+ "id": "p327-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 327,
+ "printed_page": "17-11",
+ "kind": "exploded view",
+ "caption": "17-5. DIFFERENTIAL/TRANSFER CASE COOLER LINES REPLACEMENT",
+ "alt": "Hoses, tubes, hose clamp, capscrew, washer and bracket near the differential.",
+ "size_px": [
+  1050,
+  1073
+ ],
+ "key": [
+  {
+   "n": "21",
+   "label": "Hose"
+  },
+  {
+   "n": "22",
+   "label": "Hose clamp"
+  },
+  {
+   "n": "23",
+   "label": "Tube"
+  },
+  {
+   "n": "24",
+   "label": "Capscrew"
+  },
+  {
+   "n": "25",
+   "label": "Washer"
+  },
+  {
+   "n": "26",
+   "label": "Bracket"
+  },
+  {
+   "n": "27",
+   "label": "Tube"
+  },
+  {
+   "n": "28",
+   "label": "Hose clamp"
+  },
+  {
+   "n": "29",
+   "label": "Hose"
+  }
+ ],
+ "expected": [
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29"
+ ],
+ "rings": [
+  {
+   "x": 324.0,
+   "y": 64.5,
+   "r": 35.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 433.5,
+   "y": 58.0,
+   "r": 35.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 577.5,
+   "y": 72.0,
+   "r": 35.2,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 690.0,
+   "y": 73.5,
+   "r": 35.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 762.5,
+   "y": 154.0,
+   "r": 35.2,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 922.5,
+   "y": 708.5,
+   "r": 35.5,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 775.5,
+   "y": 832.5,
+   "r": 35.5,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 600.0,
+   "y": 909.0,
+   "r": 35.0,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 210.5,
+   "y": 919.0,
+   "r": 35.2,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p327-img03.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1050.0,
+  1073.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 184,
+ "svg_snapped": 0
+}

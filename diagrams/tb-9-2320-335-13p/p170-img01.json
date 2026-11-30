@@ -1,0 +1,128 @@
+{
+ "id": "p170-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 170,
+ "printed_page": "6-6",
+ "kind": "exploded view",
+ "caption": "6-7. HALFSHAFT MAINTENANCE (Cont'd)",
+ "alt": "Exploded view of halfshaft inner joint, insert, spider assembly, shaft, inner boot and clamps.",
+ "size_px": [
+  2129,
+  941
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Inner joint"
+  },
+  {
+   "n": "2",
+   "label": "Insert"
+  },
+  {
+   "n": "3",
+   "label": "Spider assembly"
+  },
+  {
+   "n": "4",
+   "label": "Shaft"
+  },
+  {
+   "n": "5",
+   "label": "Inner boot"
+  },
+  {
+   "n": "6",
+   "label": "Clamp"
+  },
+  {
+   "n": "7",
+   "label": "Clamp"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 84.0,
+   "y": 48.0,
+   "r": 35.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 598.0,
+   "y": 201.5,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 805.5,
+   "y": 286.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1030.5,
+   "y": 375.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1185.5,
+   "y": 349.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1316.5,
+   "y": 416.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1522.5,
+   "y": 519.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p170-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2129.0,
+  941.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 53,
+ "svg_snapped": 0
+}

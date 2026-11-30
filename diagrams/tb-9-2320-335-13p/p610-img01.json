@@ -1,0 +1,78 @@
+{
+ "id": "p610-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 610,
+ "printed_page": "E-116",
+ "kind": "exploded view",
+ "caption": "Figure 40. Stabilizer Bar Mounting Hardware (Serial Number 300000 and Above).",
+ "alt": "Exploded view of a stabilizer bar showing the mounting plate, washer and screw, with the rest of the bar in phantom lines.",
+ "size_px": [
+  2008,
+  1168
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Plate, mounting"
+  },
+  {
+   "n": "2",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "3",
+   "label": "Screw, cap, hexagon head"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3"
+ ],
+ "rings": [
+  {
+   "x": 900.7,
+   "y": 96.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1187.2,
+   "y": 540.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1189.4,
+   "y": 630.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p610-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2008.0,
+  1168.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 67,
+ "svg_snapped": 0
+}

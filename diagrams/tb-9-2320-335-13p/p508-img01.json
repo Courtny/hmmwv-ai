@@ -1,0 +1,437 @@
+{
+ "id": "p508-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 508,
+ "printed_page": "E-14",
+ "kind": "exploded view",
+ "caption": "Figure 5. Thermostat, Water Crossover, and Attaching Hardware (Serial Number 300000 and Above)",
+ "alt": "Exploded view of the thermostat, gaskets, water outlet, crossover pipe, fittings and hardware.",
+ "size_px": [
+  1582,
+  1967
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Thermostat, flow con"
+  },
+  {
+   "n": "2",
+   "label": "Gasket"
+  },
+  {
+   "n": "3",
+   "label": "Water outlet, engine"
+  },
+  {
+   "n": "4",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "5",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "6",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "7",
+   "label": "Stud, shouldered"
+  },
+  {
+   "n": "8",
+   "label": "Bracket, mounting"
+  },
+  {
+   "n": "9",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "10",
+   "label": "Nut, plain, hexagon"
+  },
+  {
+   "n": "11",
+   "label": "Bolt, machine"
+  },
+  {
+   "n": "12",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "13",
+   "label": "Stud, shouldered"
+  },
+  {
+   "n": "14",
+   "label": "Elbow, pipe to hose"
+  },
+  {
+   "n": "15",
+   "label": "Gasket"
+  },
+  {
+   "n": "16",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "17",
+   "label": "Hose, nonmetallic"
+  },
+  {
+   "n": "18",
+   "label": "Adapter, straight, pi"
+  },
+  {
+   "n": "19",
+   "label": "Bolt, machine"
+  },
+  {
+   "n": "20",
+   "label": "Adapter, straight, pi"
+  },
+  {
+   "n": "21",
+   "label": "Water outlet, engine"
+  },
+  {
+   "n": "22",
+   "label": "Elbow, pipe to hose"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "rings": [
+  {
+   "x": 325.8,
+   "y": 190.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 774.4,
+   "y": 175.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 970.0,
+   "y": 256.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1211.1,
+   "y": 47.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1234.9,
+   "y": 99.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1265.6,
+   "y": 216.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1294.1,
+   "y": 336.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1348.7,
+   "y": 409.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1427.1,
+   "y": 437.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1288.4,
+   "y": 818.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1327.2,
+   "y": 884.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1345.2,
+   "y": 943.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1411.2,
+   "y": 1117.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1294.1,
+   "y": 1386.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 830.1,
+   "y": 1831.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 626.7,
+   "y": 1657.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 651.7,
+   "y": 1480.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 663.1,
+   "y": 1361.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 531.1,
+   "y": 1367.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 191.1,
+   "y": 1600.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 125.1,
+   "y": 1220.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "20",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1100.7,
+   "y": 953.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 805.1,
+   "y": 847.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "22",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 464.0,
+   "y": 962.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "21",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1376.0,
+   "y": 1017.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1096.2,
+   "y": 611.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1123.5,
+   "y": 546.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p508-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1582.0,
+  1967.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 87,
+ "svg_snapped": 0
+}

@@ -1,0 +1,102 @@
+{
+ "id": "p145-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 145,
+ "printed_page": "4-7",
+ "kind": "assembly view",
+ "caption": "4-18.1. SPEEDOMETER HARNESS ASSEMBLY REPLACEMENT (Cont’d)",
+ "alt": "Speedometer harness on three clamps along the vehicle with capscrews and tiedown strap.",
+ "size_px": [
+  2126,
+  2451
+ ],
+ "key": [
+  {
+   "n": "10",
+   "label": "Vehicle"
+  },
+  {
+   "n": "11",
+   "label": "Clamp"
+  },
+  {
+   "n": "12",
+   "label": "Capscrew"
+  },
+  {
+   "n": "13",
+   "label": "Tiedown strap"
+  },
+  {
+   "n": "14",
+   "label": "Harness"
+  }
+ ],
+ "expected": [
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 1067.5,
+   "y": 775.0,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1917.5,
+   "y": 798.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 11×5, 1×1"
+   ]
+  },
+  {
+   "x": 1881.5,
+   "y": 1691.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1459.0,
+   "y": 2120.5,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 331.0,
+   "y": 1271.5,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p145-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2126.0,
+  2451.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 149,
+ "svg_snapped": 0
+}

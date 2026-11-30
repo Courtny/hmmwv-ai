@@ -1,0 +1,114 @@
+{
+ "id": "p219-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 219,
+ "printed_page": "7-39",
+ "kind": "assembly view",
+ "caption": "7-25. PARKING BRAKE ADJUSTMENT (Cont’d)",
+ "alt": "Right parking brake clevis, clevis pin, washers and cotter pin on the caliper arm.",
+ "size_px": [
+  1046,
+  1238
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Clevis pin"
+  },
+  {
+   "n": "2",
+   "label": "Washer"
+  },
+  {
+   "n": "3",
+   "label": "Caliper arm"
+  },
+  {
+   "n": "4",
+   "label": "Washer"
+  },
+  {
+   "n": "5",
+   "label": "Cotter pin"
+  },
+  {
+   "n": "6",
+   "label": "Clevis"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 399.5,
+   "y": 49.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 823.5,
+   "y": 59.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 915.0,
+   "y": 129.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 997.5,
+   "y": 207.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 859.5,
+   "y": 649.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 134.0,
+   "y": 287.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p219-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1046.0,
+  1238.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 34,
+ "svg_snapped": 0
+}

@@ -1,0 +1,60 @@
+{
+ "id": "p219-img04",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 219,
+ "printed_page": "7-39",
+ "kind": "assembly view",
+ "caption": "7-25. PARKING BRAKE ADJUSTMENT (Cont’d)",
+ "alt": "Parking brake caliper arm and adjusting screw at the brake rotor.",
+ "size_px": [
+  1047,
+  1151
+ ],
+ "key": [
+  {
+   "n": "14",
+   "label": "Adjusting screw"
+  },
+  {
+   "n": "3",
+   "label": "Caliper arm"
+  }
+ ],
+ "expected": [
+  "14",
+  "3"
+ ],
+ "rings": [
+  {
+   "x": 606.5,
+   "y": 1087.0,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 733.0,
+   "y": 63.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "OCR read '3', not in the key"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p219-img04.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1047.0,
+  1151.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 85,
+ "svg_snapped": 0
+}

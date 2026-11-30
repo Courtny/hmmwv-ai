@@ -1,0 +1,123 @@
+{
+ "id": "p442-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 442,
+ "printed_page": "32-12",
+ "kind": "assembly view",
+ "caption": "32-4. FRAME INSPECTION AND REPAIR (Cont'd)",
+ "alt": "Powertrain lift sling bolted to the cylinder heads with a shackle, pin and cotter pin.",
+ "size_px": [
+  1751,
+  1868
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Cylinder heads"
+  },
+  {
+   "n": "2",
+   "label": "Cotter pin"
+  },
+  {
+   "n": "3",
+   "label": "Shackle"
+  },
+  {
+   "n": "4",
+   "label": "Pin"
+  },
+  {
+   "n": "5",
+   "label": "Powertrain lift sling"
+  },
+  {
+   "n": "6",
+   "label": "Shoulder bolts"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 1382.0,
+   "y": 261.0,
+   "r": 35.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 428.5,
+   "y": 379.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 708.5,
+   "y": 209.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1110.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1296.5,
+   "y": 133.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1562.0,
+   "y": 433.0,
+   "r": 35.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 926.0,
+   "y": 1064.0,
+   "r": 35.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p442-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1751.0,
+  1868.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 86,
+ "svg_snapped": 0
+}

@@ -1,0 +1,156 @@
+{
+ "id": "p149-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 149,
+ "printed_page": "4-11",
+ "kind": "symbol/icon",
+ "caption": "4-18.1. SPEEDOMETER HARNESS ASSEMBLY REPLACEMENT (Cont’d)",
+ "alt": "Black direction arrow marked front or rear of vehicle.",
+ "size_px": [
+  1825,
+  1751
+ ],
+ "key": [
+  {
+   "n": "6",
+   "label": "Clamp"
+  },
+  {
+   "n": "7",
+   "label": "Capscrew"
+  },
+  {
+   "n": "8",
+   "label": "Harness"
+  },
+  {
+   "n": "9",
+   "label": "Harness"
+  },
+  {
+   "n": "10",
+   "label": "Locknut"
+  },
+  {
+   "n": "11",
+   "label": "Clamp"
+  },
+  {
+   "n": "12",
+   "label": "Capscrew"
+  },
+  {
+   "n": "13",
+   "label": "Cowl"
+  },
+  {
+   "n": "14",
+   "label": "Locknut"
+  }
+ ],
+ "expected": [
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 826.0,
+   "y": 120.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1032.5,
+   "y": 260.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1130.0,
+   "y": 313.0,
+   "r": 35.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1313.5,
+   "y": 434.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1771.5,
+   "y": 606.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1556.0,
+   "y": 1101.5,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1217.5,
+   "y": 1454.0,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 998.0,
+   "y": 1445.5,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 530.0,
+   "y": 1206.5,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p149-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1825.0,
+  1751.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 76,
+ "svg_snapped": 0
+}

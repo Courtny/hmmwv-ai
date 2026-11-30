@@ -171,15 +171,14 @@
   }
  ],
  "missing": [],
- "svg": "clean/p102-img01.svg",
- "svg_source": "VectorMagic",
+ "svg": "traced/p102-img01.svg",
+ "svg_source": "potrace",
  "viewbox": [
-  867.0,
-  836.0
+  1734.0,
+  1671.0
  ],
- "scale": 0.5,
+ "scale": 1.0,
  "svg_problems": [],
- "svg_kb": 286,
- "svg_snapped": 2
+ "svg_kb": 71,
+ "svg_snapped": 0
 }
-

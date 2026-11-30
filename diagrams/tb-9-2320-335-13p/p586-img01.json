@@ -1,0 +1,442 @@
+{
+ "id": "p586-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 586,
+ "printed_page": "E-92",
+ "kind": "exploded view",
+ "caption": "Figure 33. Power Steering Hoses (Serial Number 300000 and Above)",
+ "alt": "Exploded view of the power steering pump, gear, hoses, tubing, clamps and fittings.",
+ "size_px": [
+  1959,
+  2272
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Elbow, tube to boss"
+  },
+  {
+   "n": "2",
+   "label": "Hose assembly, nonme"
+  },
+  {
+   "n": "3",
+   "label": "Pump assembly, power"
+  },
+  {
+   "n": "4",
+   "label": "Bolt, machine"
+  },
+  {
+   "n": "5",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "6",
+   "label": "Bracket, vehicular c"
+  },
+  {
+   "n": "7",
+   "label": "Nut, plain, hexagon"
+  },
+  {
+   "n": "8",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "9",
+   "label": "Hose assembly, nonme"
+  },
+  {
+   "n": "10",
+   "label": "Tubing, plastic spir"
+  },
+  {
+   "n": "11",
+   "label": "Hose assembly, nonme"
+  },
+  {
+   "n": "12",
+   "label": "Strap, tiedown, elect"
+  },
+  {
+   "n": "13",
+   "label": "Tubing, plastic spir"
+  },
+  {
+   "n": "14",
+   "label": "Adapter, straight, tu"
+  },
+  {
+   "n": "15",
+   "label": "Elbow, tube to hose"
+  },
+  {
+   "n": "16",
+   "label": "Hose assembly, nonme"
+  },
+  {
+   "n": "17",
+   "label": "Tubing, plastic spir"
+  },
+  {
+   "n": "18",
+   "label": "Adapter, straight, pi"
+  },
+  {
+   "n": "19",
+   "label": "Hose assembly, nonme"
+  },
+  {
+   "n": "20",
+   "label": "Adapter, straight, tu"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20"
+ ],
+ "rings": [
+  {
+   "x": 803.9,
+   "y": 531.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1925.9,
+   "y": 1581.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1603.2,
+   "y": 1448.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1855.2,
+   "y": 1933.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 382.8,
+   "y": 952.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1150.4,
+   "y": 1699.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1112.5,
+   "y": 1600.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1304.3,
+   "y": 1161.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 550.1,
+   "y": 1431.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 660.9,
+   "y": 564.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 942.7,
+   "y": 544.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1304.8,
+   "y": 472.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1373.1,
+   "y": 1943.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 829.5,
+   "y": 1891.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 826.9,
+   "y": 1660.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 343.3,
+   "y": 1608.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 831.9,
+   "y": 1590.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1233.7,
+   "y": 1441.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 940.9,
+   "y": 1322.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1054.6,
+   "y": 1116.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "20",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 810.2,
+   "y": 951.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1720.1,
+   "y": 1169.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1543.9,
+   "y": 1181.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1396.2,
+   "y": 482.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 495.1,
+   "y": 1859.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 691.5,
+   "y": 1834.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p586-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1959.0,
+  2272.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 136,
+ "svg_snapped": 0
+}

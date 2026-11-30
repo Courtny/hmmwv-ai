@@ -1,0 +1,145 @@
+{
+ "id": "p250-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 250,
+ "printed_page": "8-30",
+ "kind": "exploded view",
+ "caption": "8-24.2. POWER STEERING HYDRAULIC SYSTEM PRESSURE AND RETURN HOSES",
+ "alt": "Three hose clamps on a bracket with a nut and washer assembly, washers and capscrew shown apart.",
+ "size_px": [
+  1081,
+  1700
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Nut and washer assembly"
+  },
+  {
+   "n": "2",
+   "label": "Washer"
+  },
+  {
+   "n": "3",
+   "label": "Clamp"
+  },
+  {
+   "n": "4",
+   "label": "Clamp"
+  },
+  {
+   "n": "5",
+   "label": "Bracket"
+  },
+  {
+   "n": "6",
+   "label": "Clamp"
+  },
+  {
+   "n": "7",
+   "label": "Washer"
+  },
+  {
+   "n": "8",
+   "label": "Capscrew"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 727.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": null,
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading",
+    "only unmatched ring, paired with the only missing label"
+   ]
+  },
+  {
+   "x": 955.5,
+   "y": 212.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 936.0,
+   "y": 435.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 746.5,
+   "y": 574.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 761.0,
+   "y": 712.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 412.5,
+   "y": 929.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 322.0,
+   "y": 937.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 236.5,
+   "y": 1022.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p250-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1081.0,
+  1700.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 35,
+ "svg_snapped": 0
+}

@@ -1,0 +1,86 @@
+{
+ "id": "p345-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 345,
+ "printed_page": "19-13",
+ "kind": "exploded view",
+ "caption": "19-4.1. TRANSMISSION/TRANSFER CASE ASSEMBLY INSTALLATION",
+ "alt": "Cotter pin, washer, relay lever and shift rod with trunnion on the transmission.",
+ "size_px": [
+  2128,
+  1244
+ ],
+ "key": [
+  {
+   "n": "21",
+   "label": "Cotter pin"
+  },
+  {
+   "n": "22",
+   "label": "Washer"
+  },
+  {
+   "n": "23",
+   "label": "Relay lever"
+  },
+  {
+   "n": "24",
+   "label": "Shift rod and trunnion"
+  }
+ ],
+ "expected": [
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "rings": [
+  {
+   "x": 1085.5,
+   "y": 79.5,
+   "r": 35.5,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1787.0,
+   "y": 242.0,
+   "r": 35.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1169.0,
+   "y": 1163.0,
+   "r": 35.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 342.5,
+   "y": 1058.0,
+   "r": 35.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p345-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2128.0,
+  1244.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 139,
+ "svg_snapped": 0
+}

@@ -1,0 +1,226 @@
+{
+ "id": "p249-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 249,
+ "printed_page": "8-29",
+ "kind": "assembly view",
+ "caption": "8-24.2. POWER STEERING HYDRAULIC SYSTEM PRESSURE AND RETURN HOSES",
+ "alt": "Power steering reservoir with return hoses, return tubes, clamps, tie strap and wiring harness for installation.",
+ "size_px": [
+  1350,
+  1150
+ ],
+ "key": [
+  {
+   "n": "4",
+   "label": "Return hose"
+  },
+  {
+   "n": "12",
+   "label": "Reservoir"
+  },
+  {
+   "n": "13",
+   "label": "Clamp"
+  },
+  {
+   "n": "14",
+   "label": "Wiring harness"
+  },
+  {
+   "n": "15",
+   "label": "Tie strap"
+  },
+  {
+   "n": "16",
+   "label": "Clamp"
+  },
+  {
+   "n": "17",
+   "label": "Return hose"
+  },
+  {
+   "n": "18",
+   "label": "Clamp"
+  },
+  {
+   "n": "19",
+   "label": "Return hose"
+  },
+  {
+   "n": "20",
+   "label": "Clamp"
+  },
+  {
+   "n": "21",
+   "label": "Return tube"
+  },
+  {
+   "n": "22",
+   "label": "Return hose"
+  },
+  {
+   "n": "23",
+   "label": "Clamp"
+  },
+  {
+   "n": "24",
+   "label": "Clamp"
+  }
+ ],
+ "expected": [
+  "4",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "rings": [
+  {
+   "x": 1159.5,
+   "y": 264.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 887.5,
+   "y": 53.0,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 965.0,
+   "y": 213.0,
+   "r": 35.0,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1302.0,
+   "y": 438.0,
+   "r": 35.0,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1227.5,
+   "y": 820.5,
+   "r": 35.5,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 863.5,
+   "y": 583.5,
+   "r": 35.5,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 475.0,
+   "y": 946.5,
+   "r": 35.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 450.5,
+   "y": 648.5,
+   "r": 35.5,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 189.5,
+   "y": 808.5,
+   "r": 35.5,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 108.0,
+   "y": 738.0,
+   "r": 35.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 49.0,
+   "y": 632.5,
+   "r": 35.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 332.0,
+   "y": 386.5,
+   "r": 35.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 418.5,
+   "y": 363.5,
+   "r": 35.5,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 504.5,
+   "y": 344.5,
+   "r": 35.5,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p249-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1350.0,
+  1150.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 68,
+ "svg_snapped": 0
+}

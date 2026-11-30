@@ -1,0 +1,258 @@
+{
+ "id": "p217-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 217,
+ "printed_page": "7-37",
+ "kind": "exploded view",
+ "caption": "7-24. PARKING BRAKE ROD REPLACEMENT (Cont’d)",
+ "alt": "Exploded view of the parking brake rod with spring, spacer, bellcrank, clevis and equalizer bar.",
+ "size_px": [
+  1545,
+  1138
+ ],
+ "key": [
+  {
+   "n": "9",
+   "label": "Brake cable equalizer bar"
+  },
+  {
+   "n": "10",
+   "label": "Spring"
+  },
+  {
+   "n": "11",
+   "label": "Washer"
+  },
+  {
+   "n": "12",
+   "label": "Capscrew"
+  },
+  {
+   "n": "13",
+   "label": "Clip"
+  },
+  {
+   "n": "15",
+   "label": "Bellcrank"
+  },
+  {
+   "n": "16",
+   "label": "Clevis bolt"
+  },
+  {
+   "n": "17",
+   "label": "Clevis"
+  },
+  {
+   "n": "18",
+   "label": "Nut"
+  },
+  {
+   "n": "19",
+   "label": "Washer"
+  },
+  {
+   "n": "20",
+   "label": "Cotter pin"
+  },
+  {
+   "n": "21",
+   "label": "Body"
+  },
+  {
+   "n": "22",
+   "label": "Parking brake rod"
+  },
+  {
+   "n": "23",
+   "label": "Spacer"
+  },
+  {
+   "n": "24",
+   "label": "Washer"
+  },
+  {
+   "n": "25",
+   "label": "Locknut"
+  }
+ ],
+ "expected": [
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "rings": [
+  {
+   "x": 163.5,
+   "y": 322.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 677.5,
+   "y": 160.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 833.5,
+   "y": 190.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 927.0,
+   "y": 164.5,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1060.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1398.5,
+   "y": 405.0,
+   "r": 35.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1371.0,
+   "y": 642.5,
+   "r": 35.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1253.5,
+   "y": 599.0,
+   "r": 35.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1150.5,
+   "y": 638.0,
+   "r": 35.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1085.5,
+   "y": 466.5,
+   "r": 35.5,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1046.5,
+   "y": 374.5,
+   "r": 35.5,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "readings 20×5, 120×1"
+   ]
+  },
+  {
+   "x": 955.5,
+   "y": 483.5,
+   "r": 35.5,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "readings 21×5, 219×1"
+   ]
+  },
+  {
+   "x": 1054.5,
+   "y": 679.0,
+   "r": 35.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 926.5,
+   "y": 711.5,
+   "r": 35.5,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 761.5,
+   "y": 779.5,
+   "r": 35.5,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 664.5,
+   "y": 805.0,
+   "r": 35.2,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p217-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1545.0,
+  1138.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 75,
+ "svg_snapped": 0
+}

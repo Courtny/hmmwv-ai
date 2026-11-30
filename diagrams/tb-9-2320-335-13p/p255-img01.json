@@ -1,0 +1,240 @@
+{
+ "id": "p255-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 255,
+ "printed_page": "9-3",
+ "kind": "exploded view",
+ "caption": "9-5.1. RADIATOR FRONT MOUNT BRACKET REPLACEMENT",
+ "alt": "Radiator front mount bracket with insulators, washers, locknuts and capscrews shown apart, with a front-of-vehicle arrow.",
+ "size_px": [
+  1448,
+  950
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Radiator"
+  },
+  {
+   "n": "2",
+   "label": "Capscrews"
+  },
+  {
+   "n": "3",
+   "label": "Washers"
+  },
+  {
+   "n": "4",
+   "label": "Bracket"
+  },
+  {
+   "n": "5",
+   "label": "Front suspension crossmember"
+  },
+  {
+   "n": "6",
+   "label": "Front mount bracket"
+  },
+  {
+   "n": "7",
+   "label": "Capscrew"
+  },
+  {
+   "n": "8",
+   "label": "Washer"
+  },
+  {
+   "n": "9",
+   "label": "Washer"
+  },
+  {
+   "n": "10",
+   "label": "Insulator"
+  },
+  {
+   "n": "11",
+   "label": "Locknuts"
+  },
+  {
+   "n": "12",
+   "label": "Washers"
+  },
+  {
+   "n": "13",
+   "label": "Insulator"
+  },
+  {
+   "n": "14",
+   "label": "Washer"
+  },
+  {
+   "n": "15",
+   "label": "Locknut"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "rings": [
+  {
+   "x": 114.5,
+   "y": 49.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1114.0,
+   "y": 394.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1033.0,
+   "y": 477.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 946.5,
+   "y": 560.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 732.0,
+   "y": 703.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 603.0,
+   "y": 779.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 625.5,
+   "y": 901.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 280.0,
+   "y": 875.5,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 304.0,
+   "y": 800.0,
+   "r": 35.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 196.0,
+   "y": 757.0,
+   "r": 35.0,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 234.5,
+   "y": 605.0,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 349.5,
+   "y": 562.0,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 357.0,
+   "y": 460.5,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 347.5,
+   "y": 364.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 48.5,
+   "y": 241.0,
+   "r": 35.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p255-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1448.0,
+  950.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 99,
+ "svg_snapped": 0
+}

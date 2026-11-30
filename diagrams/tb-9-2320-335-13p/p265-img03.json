@@ -1,0 +1,72 @@
+{
+ "id": "p265-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 265,
+ "printed_page": "10-3",
+ "kind": "assembly view",
+ "caption": "10-23.1. ENGINE LEFT SPLASH SHIELD MAINTENANCE",
+ "alt": "Splash shield with valve and nut, shown partly cut away.",
+ "size_px": [
+  754,
+  769
+ ],
+ "key": [
+  {
+   "n": "3",
+   "label": "Splash shield"
+  },
+  {
+   "n": "7",
+   "label": "Nut"
+  },
+  {
+   "n": "8",
+   "label": "Valve"
+  }
+ ],
+ "expected": [
+  "3",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 249.0,
+   "y": 89.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 437.0,
+   "y": 48.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 77.5,
+   "y": 248.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p265-img03.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  754.0,
+  769.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 16,
+ "svg_snapped": 0
+}

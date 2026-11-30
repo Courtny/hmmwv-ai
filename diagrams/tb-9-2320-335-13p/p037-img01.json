@@ -1,0 +1,42 @@
+{
+ "id": "p037-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 37,
+ "printed_page": "2-15",
+ "kind": "photo",
+ "caption": "Engine Cooling reference information (surge tank)",
+ "alt": "Engine compartment photo with an inset of the surge tank filler cap and coolant surge tank, beside warning boxes.",
+ "size_px": [
+  993,
+  1088
+ ],
+ "key": [
+  {
+   "n": "SURGE TANK FILLER CAP",
+   "label": "Surge tank filler cap"
+  },
+  {
+   "n": "COOLANT SURGE TANK",
+   "label": "Coolant surge tank"
+  }
+ ],
+ "expected": [
+  "SURGE TANK FILLER CAP",
+  "COOLANT SURGE TANK"
+ ],
+ "rings": [],
+ "missing": [
+  "SURGE TANK FILLER CAP",
+  "COOLANT SURGE TANK"
+ ],
+ "svg": "clean/p037-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  993.0,
+  1088.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 270,
+ "svg_snapped": 2
+}

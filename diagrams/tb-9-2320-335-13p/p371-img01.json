@@ -1,0 +1,114 @@
+{
+ "id": "p371-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 371,
+ "printed_page": "21-13",
+ "kind": "assembly view",
+ "caption": "21-4.2. REAR DIFFERENTIAL AND SUPPORT BRACKETS REPLACEMENT",
+ "alt": "Underside view of the rear differential showing two coolant hoses, clamps and differential adapters.",
+ "size_px": [
+  1360,
+  1251
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Coolant hose"
+  },
+  {
+   "n": "2",
+   "label": "Coolant hose"
+  },
+  {
+   "n": "3",
+   "label": "Clamp"
+  },
+  {
+   "n": "4",
+   "label": "Differential adapter"
+  },
+  {
+   "n": "5",
+   "label": "Clamp"
+  },
+  {
+   "n": "6",
+   "label": "Differential adapter"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 432.5,
+   "y": 61.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1278.5,
+   "y": 291.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1311.0,
+   "y": 590.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1297.0,
+   "y": 840.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 866.0,
+   "y": 1133.0,
+   "r": 35.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 48.5,
+   "y": 677.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p371-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1360.0,
+  1251.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 108,
+ "svg_snapped": 0
+}

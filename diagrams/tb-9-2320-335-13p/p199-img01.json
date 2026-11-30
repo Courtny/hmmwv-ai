@@ -1,0 +1,454 @@
+{
+ "id": "p199-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 199,
+ "printed_page": "7-19",
+ "kind": "symbol/icon",
+ "caption": "7-7.1. BRAKE LINES REPLACEMENT (SERIAL NUMBERS 300000 AND ABOVE) (Cont’d)",
+ "alt": "Curved solid arrow pointing to a detail circle outline.",
+ "size_px": [
+  2126,
+  2655
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Rear tee union"
+  },
+  {
+   "n": "4",
+   "label": "Clamp"
+  },
+  {
+   "n": "5",
+   "label": "Brake line"
+  },
+  {
+   "n": "6",
+   "label": "Capscrew"
+  },
+  {
+   "n": "7",
+   "label": "Washer"
+  },
+  {
+   "n": "8",
+   "label": "Clamp"
+  },
+  {
+   "n": "9",
+   "label": "Rear union"
+  },
+  {
+   "n": "10",
+   "label": "Capscrew"
+  },
+  {
+   "n": "11",
+   "label": "Washer"
+  },
+  {
+   "n": "12",
+   "label": "Clamp"
+  },
+  {
+   "n": "14",
+   "label": "Left frame rail support bracket"
+  },
+  {
+   "n": "15",
+   "label": "Left frame rail support bracket"
+  },
+  {
+   "n": "13",
+   "label": "Brake line"
+  },
+  {
+   "n": "16",
+   "label": "Left frame rail"
+  },
+  {
+   "n": "17",
+   "label": "Clamp"
+  },
+  {
+   "n": "18",
+   "label": "Washer"
+  },
+  {
+   "n": "19",
+   "label": "Capscrew"
+  },
+  {
+   "n": "20",
+   "label": "Clamp"
+  },
+  {
+   "n": "21",
+   "label": "Washer"
+  },
+  {
+   "n": "22",
+   "label": "Capscrew"
+  },
+  {
+   "n": "23",
+   "label": "Clamp"
+  },
+  {
+   "n": "24",
+   "label": "Washer"
+  },
+  {
+   "n": "25",
+   "label": "Capscrew"
+  },
+  {
+   "n": "28",
+   "label": "Clamp"
+  },
+  {
+   "n": "29",
+   "label": "Rear union"
+  },
+  {
+   "n": "30",
+   "label": "Engine mount bracket"
+  },
+  {
+   "n": "2",
+   "label": "Pressure limiter valve"
+  },
+  {
+   "n": "3",
+   "label": "Pressure limiter valve"
+  }
+ ],
+ "expected": [
+  "1",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "13",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "28",
+  "29",
+  "30",
+  "2",
+  "3"
+ ],
+ "rings": [
+  {
+   "x": 1084.5,
+   "y": 226.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1354.5,
+   "y": 247.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1434.5,
+   "y": 289.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1526.5,
+   "y": 276.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1576.5,
+   "y": 340.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1627.5,
+   "y": 406.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1701.5,
+   "y": 444.0,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1791.0,
+   "y": 418.5,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "readings 10×3, 0×2"
+   ]
+  },
+  {
+   "x": 1792.0,
+   "y": 502.0,
+   "r": 35.0,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 11×4, 1×1"
+   ]
+  },
+  {
+   "x": 1855.5,
+   "y": 566.0,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "readings 12×5, 2×1"
+   ]
+  },
+  {
+   "x": 1928.5,
+   "y": 612.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "readings 13×5, 3×1"
+   ]
+  },
+  {
+   "x": 322.5,
+   "y": 1729.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1354.5,
+   "y": 1781.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1604.5,
+   "y": 1015.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "readings 14×5, 4×1"
+   ]
+  },
+  {
+   "x": 1230.5,
+   "y": 727.5,
+   "r": 35.5,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 736.5,
+   "y": 1513.5,
+   "r": 35.5,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 873.0,
+   "y": 1995.0,
+   "r": 35.0,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 798.5,
+   "y": 2029.5,
+   "r": 35.5,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 715.0,
+   "y": 2009.5,
+   "r": 35.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 631.0,
+   "y": 1851.0,
+   "r": 35.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 550.5,
+   "y": 1869.5,
+   "r": 35.5,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 468.0,
+   "y": 1845.5,
+   "r": 35.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 219.5,
+   "y": 1592.5,
+   "r": 35.5,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 146.0,
+   "y": 1607.0,
+   "r": 35.0,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 70.0,
+   "y": 1601.0,
+   "r": 35.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1567.0,
+   "y": 1886.5,
+   "r": 35.2,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1699.5,
+   "y": 2138.0,
+   "r": 35.2,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1385.5,
+   "y": 2520.0,
+   "r": 35.2,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1158.5,
+   "y": 158.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "OCR read '2', not in the key"
+   ]
+  },
+  {
+   "x": 1299.5,
+   "y": 182.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "OCR read '3', not in the key"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p199-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2126.0,
+  2655.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 278,
+ "svg_snapped": 0
+}

@@ -1,0 +1,335 @@
+{
+ "id": "p544-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 544,
+ "printed_page": "E-50",
+ "kind": "exploded view",
+ "caption": "Figure 17. Front-Rear Differential Cooler Hoses and Related Parts (Serial Number 300000 and Above)",
+ "alt": "Exploded view of front-to-rear differential cooler tubes, hoses, clamps and fittings with an inset view of a hose clamp.",
+ "size_px": [
+  2128,
+  2252
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Elbow, pipe to tube"
+  },
+  {
+   "n": "2",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "3",
+   "label": "Elbow, pipe"
+  },
+  {
+   "n": "4",
+   "label": "Hose, nonmetallic"
+  },
+  {
+   "n": "5",
+   "label": "Hose, nonmetallic"
+  },
+  {
+   "n": "6",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "7",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "8",
+   "label": "Nut, plain, hexagon"
+  },
+  {
+   "n": "9",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "10",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "11",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "12",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "13",
+   "label": "Clamp, loop"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13"
+ ],
+ "rings": [
+  {
+   "x": 1263.2,
+   "y": 1334.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 253.0,
+   "y": 394.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 839.3,
+   "y": 820.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1127.8,
+   "y": 823.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1038.0,
+   "y": 1827.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 424.8,
+   "y": 2070.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1489.2,
+   "y": 1803.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 907.7,
+   "y": 1865.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 512.5,
+   "y": 2043.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 836.4,
+   "y": 1323.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 898.8,
+   "y": 1615.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 964.2,
+   "y": 1296.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1067.2,
+   "y": 1672.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 615.6,
+   "y": 1838.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 277.9,
+   "y": 2062.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 349.2,
+   "y": 1691.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 583.7,
+   "y": 1895.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 244.7,
+   "y": 1786.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 721.3,
+   "y": 1977.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 697.0,
+   "y": 1769.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p544-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2128.0,
+  2252.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 233,
+ "svg_snapped": 0
+}

@@ -1,0 +1,364 @@
+{
+ "id": "p560-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 560,
+ "printed_page": "E-66",
+ "kind": "exploded view",
+ "caption": "Figure 23. Rear Service Brake Caliper Assembly (Serial Number 300000 and Above).",
+ "alt": "Exploded view of rear axle brake rotors, calipers, pads and adapters on both sides of a differential.",
+ "size_px": [
+  2128,
+  1407
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Bolt, machine"
+  },
+  {
+   "n": "2",
+   "label": "Washer, camlock"
+  },
+  {
+   "n": "3",
+   "label": "Rotor, disc brake"
+  },
+  {
+   "n": "4",
+   "label": "Disc brake shoe set"
+  },
+  {
+   "n": "5",
+   "label": "Retention pin"
+  },
+  {
+   "n": "6",
+   "label": "Brass adapter"
+  },
+  {
+   "n": "7",
+   "label": "Valve, bleeder, screw"
+  },
+  {
+   "n": "8",
+   "label": "Caliper, disc brake"
+  },
+  {
+   "n": "9",
+   "label": "Plate, wear, brake sh"
+  },
+  {
+   "n": "10",
+   "label": "Pin clip"
+  },
+  {
+   "n": "11",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "12",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "13",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "14",
+   "label": "Adapter, caliper, dis"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 155.4,
+   "y": 254.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 606.3,
+   "y": 243.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 468.7,
+   "y": 406.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 116.0,
+   "y": 583.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 255.1,
+   "y": 424.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 951.7,
+   "y": 1269.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1128.9,
+   "y": 1285.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1065.3,
+   "y": 1374.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1878.0,
+   "y": 918.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 883.9,
+   "y": 1048.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 890.7,
+   "y": 1139.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 836.4,
+   "y": 1007.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 131.9,
+   "y": 780.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 314.7,
+   "y": 718.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 388.8,
+   "y": 760.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1196.5,
+   "y": 904.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1203.8,
+   "y": 1114.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1012.8,
+   "y": 856.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 716.0,
+   "y": 888.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 846.3,
+   "y": 1306.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1565.9,
+   "y": 718.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1802.9,
+   "y": 850.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p560-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2128.0,
+  1407.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 140,
+ "svg_snapped": 0
+}

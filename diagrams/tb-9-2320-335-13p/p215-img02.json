@@ -1,0 +1,86 @@
+{
+ "id": "p215-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 215,
+ "printed_page": "7-35",
+ "kind": "assembly view",
+ "caption": "7-23. PARKING BRAKE CABLE REPLACEMENT",
+ "alt": "Parking brake cable at the equalizer cable bar and C-beam with the retaining ring.",
+ "size_px": [
+  990,
+  986
+ ],
+ "key": [
+  {
+   "n": "4",
+   "label": "Parking brake cable"
+  },
+  {
+   "n": "9",
+   "label": "Equalizer cable bar"
+  },
+  {
+   "n": "10",
+   "label": "C-beam"
+  },
+  {
+   "n": "11",
+   "label": "Retaining ring"
+  }
+ ],
+ "expected": [
+  "4",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 192.5,
+   "y": 910.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 634.5,
+   "y": 101.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 777.5,
+   "y": 916.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 570.5,
+   "y": 886.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p215-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  990.0,
+  986.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 70,
+ "svg_snapped": 0
+}

@@ -1,0 +1,100 @@
+{
+ "id": "p219-img03",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 219,
+ "printed_page": "7-39",
+ "kind": "assembly view",
+ "caption": "7-25. PARKING BRAKE ADJUSTMENT (Cont’d)",
+ "alt": "Top view of the parking brake caliper with stop bolt and the inboard and outboard pads.",
+ "size_px": [
+  1051,
+  1160
+ ],
+ "key": [
+  {
+   "n": "10",
+   "label": "Parking brake caliper"
+  },
+  {
+   "n": "12",
+   "label": "Brake rotor"
+  },
+  {
+   "n": "13",
+   "label": "Inboard pad"
+  },
+  {
+   "n": "9",
+   "label": "Stop bolt"
+  },
+  {
+   "n": "11",
+   "label": "Outboard pad"
+  }
+ ],
+ "expected": [
+  "10",
+  "12",
+  "13",
+  "9",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 56.0,
+   "y": 416.0,
+   "r": 35.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 603.0,
+   "y": 64.0,
+   "r": 35.0,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 948.5,
+   "y": 958.0,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 581.0,
+   "y": 980.5,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 395.0,
+   "y": 1018.5,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p219-img03.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1051.0,
+  1160.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 46,
+ "svg_snapped": 0
+}

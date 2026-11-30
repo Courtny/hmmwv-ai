@@ -1,0 +1,142 @@
+{
+ "id": "p245-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 245,
+ "printed_page": "8-25",
+ "kind": "assembly view",
+ "caption": "8-24.2. POWER STEERING HYDRAULIC SYSTEM PRESSURE AND RETURN HOSES",
+ "alt": "Power steering pump with pressure hose, elbow, return tube and return hose clamps.",
+ "size_px": [
+  1047,
+  1238
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Clamp"
+  },
+  {
+   "n": "2",
+   "label": "Return hose"
+  },
+  {
+   "n": "3",
+   "label": "Clamp"
+  },
+  {
+   "n": "4",
+   "label": "Tube"
+  },
+  {
+   "n": "5",
+   "label": "Power steering pump"
+  },
+  {
+   "n": "6",
+   "label": "Pressure hose"
+  },
+  {
+   "n": "7",
+   "label": "Nut"
+  },
+  {
+   "n": "8",
+   "label": "Elbow"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 174.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 519.5,
+   "y": 83.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 685.5,
+   "y": 92.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 857.5,
+   "y": 205.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 417.5,
+   "y": 1123.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 69.5,
+   "y": 934.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 73.5,
+   "y": 729.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 93.5,
+   "y": 502.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p245-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1047.0,
+  1238.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 53,
+ "svg_snapped": 0
+}

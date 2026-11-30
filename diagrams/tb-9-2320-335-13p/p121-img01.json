@@ -281,16 +281,16 @@
   "18",
   "19"
  ],
- "svg": "clean/p121-img01.svg",
- "svg_source": "VectorMagic",
+ "svg": "traced/p121-img01.svg",
+ "svg_source": "potrace",
  "viewbox": [
-  1063.0,
-  599.0
+  2126.0,
+  1197.0
  ],
- "scale": 0.5,
+ "scale": 1.0,
  "svg_problems": [],
- "svg_kb": 328,
- "svg_snapped": 2,
+ "svg_kb": 180,
+ "svg_snapped": 0,
  "review_notes": [
   "Key numbers 14, 15, 16, 17, 18, 19 are not drawn on this figure; they belong to the other figures on the page."
  ]

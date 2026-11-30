@@ -1,0 +1,113 @@
+{
+ "id": "p173-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 173,
+ "printed_page": "6-9",
+ "kind": "exploded view",
+ "caption": "6-7. HALFSHAFT MAINTENANCE (Cont’d)",
+ "alt": "Halfshaft end, wear sleeve and a length of pipe used to slide the sleeve on, with sleeve dimensions.",
+ "size_px": [
+  1178,
+  677
+ ],
+ "key": [
+  {
+   "n": "11.1",
+   "label": "Halfshaft seal surface"
+  },
+  {
+   "n": "11.2",
+   "label": "Halfshaft spline"
+  },
+  {
+   "n": "11.3",
+   "label": "Wear sleeve"
+  },
+  {
+   "n": "11.4",
+   "label": "Pipe or like item"
+  },
+  {
+   "n": "11.5",
+   "label": "Flange"
+  }
+ ],
+ "expected": [
+  "11.1",
+  "11.2",
+  "11.3",
+  "11.4",
+  "11.5"
+ ],
+ "rings": [
+  {
+   "x": 945.0,
+   "y": 334.5,
+   "r": 35.2,
+   "text": "114",
+   "n": "11.4",
+   "confidence": 0.95,
+   "notes": [
+    "readings 114×3, 14×1, 1×1, 11×1"
+   ]
+  },
+  {
+   "x": 405.5,
+   "y": 79.0,
+   "r": 35.2,
+   "text": "11",
+   "n": "11.1",
+   "confidence": 1,
+   "notes": [
+    "OCR read '11', not in the key"
+   ]
+  },
+  {
+   "x": 613.5,
+   "y": 181.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11.2",
+   "confidence": 1,
+   "notes": [
+    "readings 11×2, 1L×1, 110×1, 112×1, 1×1",
+    "OCR read '11', not in the key"
+   ]
+  },
+  {
+   "x": 777.5,
+   "y": 256.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11.3",
+   "confidence": 1,
+   "notes": [
+    "readings 11×5, 1L×1",
+    "OCR read '11', not in the key"
+   ]
+  },
+  {
+   "x": 531.5,
+   "y": 522.0,
+   "r": 35.2,
+   "text": "11",
+   "n": "11.5",
+   "confidence": 1,
+   "notes": [
+    "readings 11×4, 115×1, 11G×1",
+    "OCR read '11', not in the key"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p173-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1178.0,
+  677.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 25,
+ "svg_snapped": 0
+}

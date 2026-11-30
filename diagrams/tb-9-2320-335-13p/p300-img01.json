@@ -1,0 +1,131 @@
+{
+ "id": "p300-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 300,
+ "printed_page": "15-4",
+ "kind": "assembly view",
+ "caption": "15-3. ENGINE MOUNT AND INSULATOR MAINTENANCE (Cont'd)",
+ "alt": "Engine lifting sling attached to the engine and cylinder heads, with an enlarged detail of the sling bracket and capscrew.",
+ "size_px": [
+  2127,
+  1304
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Pin"
+  },
+  {
+   "n": "2",
+   "label": "Engine"
+  },
+  {
+   "n": "3",
+   "label": "Capscrew"
+  },
+  {
+   "n": "4",
+   "label": "Sling bracket"
+  },
+  {
+   "n": "5",
+   "label": "Left cylinder head"
+  },
+  {
+   "n": "6",
+   "label": "Capscrew"
+  },
+  {
+   "n": "7",
+   "label": "Right cylinder head"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 1141.0,
+   "y": 679.5,
+   "r": 35.8,
+   "text": null,
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading",
+    "only unmatched ring, paired with the only missing label"
+   ]
+  },
+  {
+   "x": 1175.0,
+   "y": 972.0,
+   "r": 36.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 809.5,
+   "y": 954.0,
+   "r": 36.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 277.0,
+   "y": 1070.0,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 130.0,
+   "y": 921.0,
+   "r": 36.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1915.0,
+   "y": 652.5,
+   "r": 36.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1778.5,
+   "y": 726.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p300-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2127.0,
+  1304.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 106,
+ "svg_snapped": 0
+}

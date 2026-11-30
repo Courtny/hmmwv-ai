@@ -1,0 +1,83 @@
+{
+ "id": "p287-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 287,
+ "printed_page": "11-3",
+ "kind": "assembly view",
+ "caption": "11-99. A/C AND FAN TOGGLE SWITCHES AND JUMPER WIRE REPLACEMENT (Cont’d)",
+ "alt": "Inset view of the A/C jumper wiring harness connecting to the A/C wiring harness along the body side.",
+ "size_px": [
+  1034,
+  1111
+ ],
+ "key": [
+  {
+   "n": "13",
+   "label": "A/C toggle switch jumper wiring harness"
+  },
+  {
+   "n": "15",
+   "label": "A/C wiring harness"
+  },
+  {
+   "n": "17",
+   "label": "P-clamp"
+  },
+  {
+   "n": "16",
+   "label": "\"A\" beam"
+  }
+ ],
+ "expected": [
+  "13",
+  "15",
+  "17",
+  "16"
+ ],
+ "rings": [
+  {
+   "x": 903.5,
+   "y": 162.0,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 476.5,
+   "y": 263.0,
+   "r": 35.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "OCR read '17', not in the key"
+   ]
+  },
+  {
+   "x": 379.0,
+   "y": 292.5,
+   "r": 35.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "OCR read '16', not in the key"
+   ]
+  }
+ ],
+ "missing": [
+  "15"
+ ],
+ "svg": "traced/p287-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1034.0,
+  1111.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 42,
+ "svg_snapped": 0
+}

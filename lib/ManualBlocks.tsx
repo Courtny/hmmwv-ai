@@ -16,8 +16,8 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
     else out.push(b);
   }
   let printed: string | null = null;
-  // Parts manuals: traced plates get a column of their own, beside the parts list on wide screens.
-  const plated = m.data.layout === "parts" && out.some((b) => b.t === "fig" && plateFor(m.id, b.id));
+  // Parts lists: traced plates get a column of their own, beside the parts list on wide screens.
+  const plated = out.some((b) => b.t === "fig" && plateFor(m.id, b.id));
   const body = (
     <div className="tm-body">
       {out.map((b, i) => {
@@ -147,7 +147,7 @@ function TableBlock({ m, k, id, printed }: { m: Manual; k: string | null; id: st
   const figCol = m.data.layout === "parts" ? t.columns.findIndex((c) => /^figure no$/i.test(c)) : -1;
   const lists = figCol >= 0 ? partsListSections(m) : null;
   // Parts lists: each row carries its item number, so the plate can find it.
-  const items = m.data.layout === "parts" && /^item no$/i.test(t.columns[0] ?? "");
+  const items = /^item no$/i.test(t.columns[0] ?? "");
   const cell = (c: string, l: number) => {
     const s = l === figCol ? lists?.get(c) : undefined;
     return s ? <Link href={sectionPath(m, s)}>{show(c)}</Link> : show(c);

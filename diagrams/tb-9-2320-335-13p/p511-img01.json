@@ -1,0 +1,342 @@
+{
+ "id": "p511-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 511,
+ "printed_page": "E-17",
+ "kind": "exploded view",
+ "caption": "Figure 6. Geared Fan Drive (Serial Number 300000 and Above) (Sheet 1 of 2)",
+ "alt": "Exploded view of the geared fan drive: gear drive housing, adapters, fan clutch, fan impeller and mounting hardware (sheet 1).",
+ "size_px": [
+  2082,
+  2272
+ ],
+ "key": [
+  {
+   "n": "2",
+   "label": "Adapter, straight, pi"
+  },
+  {
+   "n": "3",
+   "label": "Gear, drive assembly"
+  },
+  {
+   "n": "4",
+   "label": "Screw, cap, socket he"
+  },
+  {
+   "n": "5",
+   "label": "Fitting, lubrication"
+  },
+  {
+   "n": "6",
+   "label": "Adapter, gear drive"
+  },
+  {
+   "n": "7",
+   "label": "Bolt, machine"
+  },
+  {
+   "n": "8",
+   "label": "Screw, cap, socket he"
+  },
+  {
+   "n": "9",
+   "label": "Tube, metallic"
+  },
+  {
+   "n": "10",
+   "label": "Adapter, straight, tu"
+  },
+  {
+   "n": "11",
+   "label": "Tubing, nonmetallic"
+  },
+  {
+   "n": "12",
+   "label": "Bolt, machine"
+  },
+  {
+   "n": "13",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "14",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "15",
+   "label": "Impeller, fan, axial"
+  },
+  {
+   "n": "16",
+   "label": "Clutch, fan, engine"
+  },
+  {
+   "n": "17",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "18",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "19",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "*a",
+   "label": null
+  },
+  {
+   "n": "*b",
+   "label": null
+  }
+ ],
+ "expected": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "*a",
+  "*b"
+ ],
+ "rings": [
+  {
+   "x": 1453.5,
+   "y": 393.4,
+   "r": 35.4,
+   "text": "2",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1364.0,
+   "y": 411.3,
+   "r": 35.4,
+   "text": "2",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1692.6,
+   "y": 387.4,
+   "r": 35.4,
+   "text": "2",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1254.7,
+   "y": 916.9,
+   "r": 35.4,
+   "text": "2",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 950.8,
+   "y": 1074.5,
+   "r": 35.4,
+   "text": "2",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1040.2,
+   "y": 261.3,
+   "r": 35.4,
+   "text": "2",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1139.1,
+   "y": 1136.6,
+   "r": 35.4,
+   "text": "2",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1147.0,
+   "y": 1195.0,
+   "r": 35.4,
+   "text": "2",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1128.4,
+   "y": 1248.9,
+   "r": 35.4,
+   "text": "2",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1364.2,
+   "y": 1658.1,
+   "r": 35.4,
+   "text": "2",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1016.5,
+   "y": 2056.4,
+   "r": 35.4,
+   "text": "2",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 645.2,
+   "y": 2050.0,
+   "r": 35.4,
+   "text": "2",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 482.6,
+   "y": 1997.1,
+   "r": 35.4,
+   "text": "2",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 475.3,
+   "y": 1850.9,
+   "r": 35.4,
+   "text": "2",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1056.8,
+   "y": 466.2,
+   "r": 35.4,
+   "text": "2",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1170.5,
+   "y": 431.7,
+   "r": 35.4,
+   "text": "2",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1048.4,
+   "y": 408.6,
+   "r": 35.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1306.5,
+   "y": 802.7,
+   "r": 35.4,
+   "text": "2",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1595.2,
+   "y": 743.3,
+   "r": 35.4,
+   "text": "2",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p511-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2082.0,
+  2272.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 264,
+ "svg_snapped": 0,
+ "review_notes": [
+  "Items *a, *b have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+ ]
+}

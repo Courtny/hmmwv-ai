@@ -1,0 +1,42 @@
+{
+ "id": "p025-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 25,
+ "printed_page": "2-3",
+ "kind": "assembly view",
+ "caption": "Table 2-1. Unit Level Preventive Maintenance Checks and Services HMMWV, item 1 Brake System",
+ "alt": "Brake hydro-booster and master cylinder on vehicles with S/N 300000 and above.",
+ "size_px": [
+  610,
+  458
+ ],
+ "key": [
+  {
+   "n": "HYDRO-BOOSTER",
+   "label": "Hydro-booster"
+  },
+  {
+   "n": "MASTER CYLINDER",
+   "label": "Master cylinder"
+  }
+ ],
+ "expected": [
+  "HYDRO-BOOSTER",
+  "MASTER CYLINDER"
+ ],
+ "rings": [],
+ "missing": [
+  "HYDRO-BOOSTER",
+  "MASTER CYLINDER"
+ ],
+ "svg": "clean/p025-img02.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  610.0,
+  458.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 92,
+ "svg_snapped": 1
+}

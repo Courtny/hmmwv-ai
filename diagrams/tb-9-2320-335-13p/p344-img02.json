@@ -1,0 +1,114 @@
+{
+ "id": "p344-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 344,
+ "printed_page": "19-12",
+ "kind": "exploded view",
+ "caption": "19-4.1. TRANSMISSION/TRANSFER CASE ASSEMBLY INSTALLATION",
+ "alt": "Speedometer sensor, tie strap and nut at the transfer case, with switch leads.",
+ "size_px": [
+  1046,
+  1451
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Speedometer sensor"
+  },
+  {
+   "n": "2",
+   "label": "Tie strap"
+  },
+  {
+   "n": "3",
+   "label": "Nut"
+  },
+  {
+   "n": "4",
+   "label": "Transfer case"
+  },
+  {
+   "n": "5",
+   "label": "Transfer case switch leads"
+  },
+  {
+   "n": "6",
+   "label": "Leads"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 82.5,
+   "y": 101.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 528.5,
+   "y": 204.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 511.5,
+   "y": 411.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 796.5,
+   "y": 482.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 120.5,
+   "y": 1072.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 49.5,
+   "y": 965.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p344-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1046.0,
+  1451.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 65,
+ "svg_snapped": 0
+}

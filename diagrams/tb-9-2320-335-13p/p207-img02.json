@@ -1,0 +1,512 @@
+{
+ "id": "p207-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 207,
+ "printed_page": "7-27",
+ "kind": "exploded view",
+ "caption": "7-11.1. BRAKE PROTECTION GUARDS REPLACEMENT",
+ "alt": "Exploded view of front brake guards, brackets, crossmembers and fasteners.",
+ "size_px": [
+  2022,
+  1322
+ ],
+ "key": [
+  {
+   "n": "13",
+   "label": "Rear crossmember"
+  },
+  {
+   "n": "14",
+   "label": "Locknuts"
+  },
+  {
+   "n": "15",
+   "label": "Washers"
+  },
+  {
+   "n": "16",
+   "label": "Bracket"
+  },
+  {
+   "n": "17",
+   "label": "Washers"
+  },
+  {
+   "n": "18",
+   "label": "Capscrews"
+  },
+  {
+   "n": "19",
+   "label": "Bracket"
+  },
+  {
+   "n": "20",
+   "label": "Washers"
+  },
+  {
+   "n": "21",
+   "label": "Lockwashers"
+  },
+  {
+   "n": "22",
+   "label": "Capscrews"
+  },
+  {
+   "n": "23",
+   "label": "Locknuts"
+  },
+  {
+   "n": "24",
+   "label": "Washers"
+  },
+  {
+   "n": "25",
+   "label": "Right front brake guards"
+  },
+  {
+   "n": "26",
+   "label": "Washers"
+  },
+  {
+   "n": "27",
+   "label": "Capscrews"
+  },
+  {
+   "n": "28",
+   "label": "Washers"
+  },
+  {
+   "n": "29",
+   "label": "Lockwashers"
+  },
+  {
+   "n": "30",
+   "label": "Capscrew"
+  },
+  {
+   "n": "31",
+   "label": "Locknuts"
+  },
+  {
+   "n": "32",
+   "label": "Washers"
+  },
+  {
+   "n": "33",
+   "label": "Bracket"
+  },
+  {
+   "n": "34",
+   "label": "Washers"
+  },
+  {
+   "n": "35",
+   "label": "Capscrews"
+  },
+  {
+   "n": "36",
+   "label": "Left front brake guard"
+  },
+  {
+   "n": "37",
+   "label": "Front crossmember"
+  },
+  {
+   "n": "38",
+   "label": "Capscrew"
+  },
+  {
+   "n": "39",
+   "label": "Washer"
+  },
+  {
+   "n": "40",
+   "label": "Bracket"
+  },
+  {
+   "n": "41",
+   "label": "Washer"
+  },
+  {
+   "n": "42",
+   "label": "Locknut"
+  }
+ ],
+ "expected": [
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42"
+ ],
+ "rings": [
+  {
+   "x": 545.0,
+   "y": 352.5,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 837.5,
+   "y": 89.0,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "readings 14×5, 4×1"
+   ]
+  },
+  {
+   "x": 940.0,
+   "y": 144.0,
+   "r": 35.0,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1198.5,
+   "y": 69.0,
+   "r": 35.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1294.0,
+   "y": 109.0,
+   "r": 35.0,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "readings 17×5, 7×1"
+   ]
+  },
+  {
+   "x": 1352.5,
+   "y": 175.0,
+   "r": 35.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "readings 18×5, 8×1"
+   ]
+  },
+  {
+   "x": 1662.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1734.5,
+   "y": 131.5,
+   "r": 35.5,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1812.5,
+   "y": 181.5,
+   "r": 35.5,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1907.5,
+   "y": 207.5,
+   "r": 35.5,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "readings 22×5, 2×1"
+   ]
+  },
+  {
+   "x": 1879.5,
+   "y": 409.0,
+   "r": 35.2,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "readings 23×4, 93×1, 1×1"
+   ]
+  },
+  {
+   "x": 1439.0,
+   "y": 419.0,
+   "r": 35.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1402.5,
+   "y": 494.0,
+   "r": 35.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1848.5,
+   "y": 535.5,
+   "r": 35.5,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "readings 24×5, 84×1"
+   ]
+  },
+  {
+   "x": 1248.5,
+   "y": 457.5,
+   "r": 35.5,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 946.5,
+   "y": 579.5,
+   "r": 35.5,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "readings 26×5, A×1"
+   ]
+  },
+  {
+   "x": 1601.5,
+   "y": 750.0,
+   "r": 35.2,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 926.5,
+   "y": 676.5,
+   "r": 35.5,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "readings 27×5, 2×1"
+   ]
+  },
+  {
+   "x": 1573.5,
+   "y": 851.5,
+   "r": 35.5,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "readings 27×5, 272×1"
+   ]
+  },
+  {
+   "x": 1250.0,
+   "y": 754.5,
+   "r": 35.2,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1317.0,
+   "y": 810.5,
+   "r": 35.2,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1473.5,
+   "y": 887.5,
+   "r": 35.5,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1442.0,
+   "y": 1026.5,
+   "r": 35.2,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1392.0,
+   "y": 1117.0,
+   "r": 35.0,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1135.5,
+   "y": 1117.0,
+   "r": 35.2,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1050.0,
+   "y": 1151.5,
+   "r": 35.2,
+   "text": "34",
+   "n": "34",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1037.5,
+   "y": 1267.0,
+   "r": 35.2,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 867.0,
+   "y": 1168.5,
+   "r": 35.2,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 776.5,
+   "y": 1152.0,
+   "r": 35.2,
+   "text": "37",
+   "n": "37",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 659.5,
+   "y": 782.5,
+   "r": 35.5,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 571.5,
+   "y": 744.0,
+   "r": 35.2,
+   "text": "39",
+   "n": "39",
+   "confidence": 0.95,
+   "notes": [
+    "readings 39×5, 339×1"
+   ]
+  },
+  {
+   "x": 142.0,
+   "y": 706.5,
+   "r": 35.2,
+   "text": "40",
+   "n": "40",
+   "confidence": 0.95,
+   "notes": [
+    "readings 40×5, 4×1"
+   ]
+  },
+  {
+   "x": 57.5,
+   "y": 615.0,
+   "r": 35.2,
+   "text": "41",
+   "n": "41",
+   "confidence": 0.95,
+   "notes": [
+    "readings 41×5, 4×1"
+   ]
+  },
+  {
+   "x": 62.5,
+   "y": 314.0,
+   "r": 35.2,
+   "text": "42",
+   "n": "42",
+   "confidence": 0.95,
+   "notes": [
+    "readings 42×4, 12×2"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p207-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2022.0,
+  1322.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 114,
+ "svg_snapped": 0
+}

@@ -1,0 +1,142 @@
+{
+ "id": "p249-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 249,
+ "printed_page": "8-29",
+ "kind": "assembly view",
+ "caption": "8-24.2. POWER STEERING HYDRAULIC SYSTEM PRESSURE AND RETURN HOSES",
+ "alt": "Power steering pump with pressure hose, elbow, return tube and return hose clamps for installation.",
+ "size_px": [
+  1166,
+  1159
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Pressure hose"
+  },
+  {
+   "n": "19",
+   "label": "Return hose"
+  },
+  {
+   "n": "20",
+   "label": "Clamp"
+  },
+  {
+   "n": "24",
+   "label": "Clamp"
+  },
+  {
+   "n": "25",
+   "label": "Return tube"
+  },
+  {
+   "n": "26",
+   "label": "Power steering pump"
+  },
+  {
+   "n": "27",
+   "label": "Nut"
+  },
+  {
+   "n": "28",
+   "label": "Elbow"
+  }
+ ],
+ "expected": [
+  "1",
+  "19",
+  "20",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28"
+ ],
+ "rings": [
+  {
+   "x": 81.0,
+   "y": 801.0,
+   "r": 35.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 512.5,
+   "y": 104.5,
+   "r": 35.5,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 428.0,
+   "y": 48.5,
+   "r": 35.2,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 610.5,
+   "y": 142.0,
+   "r": 35.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 823.5,
+   "y": 222.5,
+   "r": 35.5,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 441.5,
+   "y": 999.5,
+   "r": 35.5,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 93.5,
+   "y": 671.5,
+   "r": 35.5,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 133.5,
+   "y": 536.0,
+   "r": 35.2,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p249-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1166.0,
+  1159.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 51,
+ "svg_snapped": 0
+}

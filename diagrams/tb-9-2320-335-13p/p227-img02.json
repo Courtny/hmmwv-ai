@@ -1,0 +1,88 @@
+{
+ "id": "p227-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 227,
+ "printed_page": "8-7",
+ "kind": "drawing",
+ "caption": "RUNFLAT COMPRESSOR (P/N 528236)",
+ "alt": "Runflat compressor P/N 528236 on the outer edge of a runflat, handle assembly facing up and strap centered around the runflat.",
+ "size_px": [
+  1051,
+  880
+ ],
+ "key": [
+  {
+   "n": "7",
+   "label": "Runflat"
+  },
+  {
+   "n": "11",
+   "label": "Runflat compressor"
+  },
+  {
+   "n": "12",
+   "label": "Handle assembly"
+  },
+  {
+   "n": "13",
+   "label": "Strap"
+  }
+ ],
+ "expected": [
+  "7",
+  "11",
+  "12",
+  "13"
+ ],
+ "rings": [
+  {
+   "x": 162.5,
+   "y": 799.0,
+   "r": 36.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 95.0,
+   "y": 189.5,
+   "r": 36.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 11×3, 1L×1"
+   ]
+  },
+  {
+   "x": 351.5,
+   "y": 61.0,
+   "r": 36.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 686.0,
+   "y": 59.0,
+   "r": 36.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p227-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1051.0,
+  880.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 60,
+ "svg_snapped": 0
+}

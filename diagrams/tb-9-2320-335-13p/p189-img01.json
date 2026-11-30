@@ -1,0 +1,128 @@
+{
+ "id": "p189-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 189,
+ "printed_page": "7-9",
+ "kind": "exploded view",
+ "caption": "7-4.1. SERVICE BRAKE CALIPER MAINTENANCE",
+ "alt": "Exploded view of a front brake caliper, rotor, capscrews, washers and brake line on the axle.",
+ "size_px": [
+  1863,
+  1576
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Capscrews"
+  },
+  {
+   "n": "2",
+   "label": "Washers"
+  },
+  {
+   "n": "3",
+   "label": "Anchor plate"
+  },
+  {
+   "n": "4",
+   "label": "Fitting"
+  },
+  {
+   "n": "5",
+   "label": "Brake line"
+  },
+  {
+   "n": "6",
+   "label": "Brake caliper"
+  },
+  {
+   "n": "7",
+   "label": "Rotor"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 227.0,
+   "y": 122.0,
+   "r": 35.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 520.5,
+   "y": 217.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 926.5,
+   "y": 440.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1086.0,
+   "y": 281.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1264.5,
+   "y": 54.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1542.0,
+   "y": 509.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1020.5,
+   "y": 965.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p189-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1863.0,
+  1576.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 50,
+ "svg_snapped": 0
+}

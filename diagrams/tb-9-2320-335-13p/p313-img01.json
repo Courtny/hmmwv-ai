@@ -1,0 +1,67 @@
+{
+ "id": "p313-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 313,
+ "printed_page": "15-17",
+ "kind": "assembly view",
+ "caption": "15-22. GLOW PLUG TIP REMOVAL (DAMAGED OR BROKEN) (Cont’d)",
+ "alt": "Two views of the cylinder head showing the injector nozzle opening and glow plug port, and the crankshaft torsion damper bolt.",
+ "size_px": [
+  1067,
+  909
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Injector nozzle opening"
+  },
+  {
+   "n": "2",
+   "label": "Glow plug port"
+  },
+  {
+   "n": "3",
+   "label": "Torsion damper bolt"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3"
+ ],
+ "rings": [
+  {
+   "x": 493.0,
+   "y": 707.0,
+   "r": 36.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 575.0,
+   "y": 286.0,
+   "r": 35.5,
+   "text": null,
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  }
+ ],
+ "missing": [
+  "3"
+ ],
+ "svg": "traced/p313-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1067.0,
+  909.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 60,
+ "svg_snapped": 0
+}

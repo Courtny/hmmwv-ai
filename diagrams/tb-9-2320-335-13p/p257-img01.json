@@ -1,0 +1,460 @@
+{
+ "id": "p257-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 257,
+ "printed_page": "9-5",
+ "kind": "exploded view",
+ "caption": "9-7. REAR BUMPER REPLACEMENT (Cont’d)",
+ "alt": "Rear bumper with its mounting brackets, braces, tiedown rings, trailer receptacle and hardware, with a detail circle of the shackle end.",
+ "size_px": [
+  2132,
+  2005
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Cotter pins"
+  },
+  {
+   "n": "2",
+   "label": "Nuts"
+  },
+  {
+   "n": "3",
+   "label": "Mounting brackets"
+  },
+  {
+   "n": "4",
+   "label": "Locknuts"
+  },
+  {
+   "n": "5",
+   "label": "Washers"
+  },
+  {
+   "n": "6",
+   "label": "Inner mounting brackets"
+  },
+  {
+   "n": "7",
+   "label": "Assembled locknuts"
+  },
+  {
+   "n": "8",
+   "label": "Trailer receptacle"
+  },
+  {
+   "n": "9",
+   "label": "Assembled locknuts"
+  },
+  {
+   "n": "10",
+   "label": "Rear bumper"
+  },
+  {
+   "n": "11",
+   "label": "Plate"
+  },
+  {
+   "n": "12",
+   "label": "Capscrews"
+  },
+  {
+   "n": "13",
+   "label": "Capscrews"
+  },
+  {
+   "n": "14",
+   "label": "Trailer receptacle cover"
+  },
+  {
+   "n": "15",
+   "label": "Capscrews"
+  },
+  {
+   "n": "16",
+   "label": "Tiedown rings"
+  },
+  {
+   "n": "17",
+   "label": "Capscrews"
+  },
+  {
+   "n": "18",
+   "label": "Washers"
+  },
+  {
+   "n": "19",
+   "label": "Capscrews"
+  },
+  {
+   "n": "20",
+   "label": "Washers"
+  },
+  {
+   "n": "21",
+   "label": "Locknuts"
+  },
+  {
+   "n": "22",
+   "label": "Braces"
+  },
+  {
+   "n": "23",
+   "label": "Locknuts"
+  },
+  {
+   "n": "24",
+   "label": "Spring washers"
+  },
+  {
+   "n": "25",
+   "label": "Shackles"
+  },
+  {
+   "n": "26",
+   "label": "Capscrews"
+  },
+  {
+   "n": "27",
+   "label": "Slotted nuts"
+  },
+  {
+   "n": "28",
+   "label": "Cotter pins"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28"
+ ],
+ "rings": [
+  {
+   "x": 445.0,
+   "y": 114.5,
+   "r": 35.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 575.0,
+   "y": 140.5,
+   "r": 35.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 669.0,
+   "y": 120.0,
+   "r": 37.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 868.0,
+   "y": 56.0,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 978.0,
+   "y": 109.0,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1479.5,
+   "y": 658.5,
+   "r": 35.5,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1046.0,
+   "y": 200.0,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1178.0,
+   "y": 136.0,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1317.0,
+   "y": 76.0,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1481.5,
+   "y": 211.0,
+   "r": 35.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1675.5,
+   "y": 156.5,
+   "r": 34.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 881.5,
+   "y": 1645.0,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1812.0,
+   "y": 144.0,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 2027.0,
+   "y": 348.0,
+   "r": 36.0,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1949.0,
+   "y": 829.5,
+   "r": 34.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1797.0,
+   "y": 793.5,
+   "r": 34.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1581.0,
+   "y": 761.5,
+   "r": 36.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1405.0,
+   "y": 872.0,
+   "r": 36.0,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1411.0,
+   "y": 956.0,
+   "r": 36.0,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 573.5,
+   "y": 877.0,
+   "r": 35.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1195.0,
+   "y": 1051.5,
+   "r": 36.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1052.0,
+   "y": 1107.0,
+   "r": 36.0,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 317.0,
+   "y": 707.5,
+   "r": 35.8,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 894.0,
+   "y": 1040.5,
+   "r": 35.8,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 499.0,
+   "y": 827.5,
+   "r": 36.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 406.0,
+   "y": 799.0,
+   "r": 36.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 210.5,
+   "y": 631.5,
+   "r": 35.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 313.5,
+   "y": 1520.0,
+   "r": 36.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 546.5,
+   "y": 1714.5,
+   "r": 35.5,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 735.5,
+   "y": 1765.0,
+   "r": 35.8,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "readings 26×5, 25×1"
+   ]
+  },
+  {
+   "x": 316.0,
+   "y": 1745.5,
+   "r": 35.8,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 172.5,
+   "y": 1642.0,
+   "r": 35.2,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p257-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2132.0,
+  2005.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 159,
+ "svg_snapped": 0
+}

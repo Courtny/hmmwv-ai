@@ -1,0 +1,58 @@
+{
+ "id": "p219-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 219,
+ "printed_page": "7-39",
+ "kind": "assembly view",
+ "caption": "7-25. PARKING BRAKE ADJUSTMENT (Cont’d)",
+ "alt": "Parking brake rod and adjusting nut at the clevis.",
+ "size_px": [
+  1042,
+  1238
+ ],
+ "key": [
+  {
+   "n": "7",
+   "label": "Parking brake rod"
+  },
+  {
+   "n": "8",
+   "label": "Nut"
+  }
+ ],
+ "expected": [
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 113.0,
+   "y": 594.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 297.0,
+   "y": 932.5,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p219-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1042.0,
+  1238.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 20,
+ "svg_snapped": 0
+}

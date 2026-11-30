@@ -1,0 +1,130 @@
+{
+ "id": "p237-img02",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 237,
+ "printed_page": "8-17",
+ "kind": "assembly view",
+ "caption": "8-20.1. STEERING GEAR, CENTER LINK, AND PITMAN ARM REPLACEMENT",
+ "alt": "Idler arm mounted on the frame with its locknut, washers and capscrew shown apart.",
+ "size_px": [
+  1044,
+  1309
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Center link"
+  },
+  {
+   "n": "5",
+   "label": "Washer"
+  },
+  {
+   "n": "6",
+   "label": "Locknut"
+  },
+  {
+   "n": "7",
+   "label": "Frame"
+  },
+  {
+   "n": "8",
+   "label": "Idler arm"
+  },
+  {
+   "n": "9",
+   "label": "Washer"
+  },
+  {
+   "n": "10",
+   "label": "Capscrew"
+  }
+ ],
+ "expected": [
+  "1",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 103.5,
+   "y": 158.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 344.0,
+   "y": 122.0,
+   "r": 35.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 384.5,
+   "y": 48.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "readings 6×2, 9×1"
+   ]
+  },
+  {
+   "x": 802.0,
+   "y": 100.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 789.0,
+   "y": 503.0,
+   "r": 35.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 645.5,
+   "y": 894.0,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 405.5,
+   "y": 1035.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p237-img02.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1044.0,
+  1309.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 46,
+ "svg_snapped": 0
+}

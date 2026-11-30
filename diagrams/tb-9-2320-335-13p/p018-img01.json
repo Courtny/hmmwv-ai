@@ -1,0 +1,151 @@
+{
+ "id": "p018-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 18,
+ "printed_page": "1-8",
+ "kind": "symbol/icon",
+ "caption": "1-26. SERVICE BRAKE SYSTEM OPERATION",
+ "alt": "Large curved arrow pointing from the brake assembly to the inset circle.",
+ "size_px": [
+  1830,
+  1626
+ ],
+ "key": [
+  {
+   "n": "C",
+   "label": "Master cylinder/reservoir"
+  },
+  {
+   "n": "A",
+   "label": "Brake linkage"
+  },
+  {
+   "n": "B",
+   "label": "Hydro-booster"
+  },
+  {
+   "n": "D",
+   "label": "Proportioning valve"
+  },
+  {
+   "n": "E",
+   "label": "Accumulator"
+  },
+  {
+   "n": "F",
+   "label": "Brake pedal"
+  },
+  {
+   "n": "G",
+   "label": "Brake pressure limiter"
+  }
+ ],
+ "expected": [
+  "C",
+  "A",
+  "B",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "rings": [
+  {
+   "x": 1085.0,
+   "y": 1288.0,
+   "r": 38.0,
+   "text": "E",
+   "n": "E",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1759.5,
+   "y": 242.0,
+   "r": 37.2,
+   "text": null,
+   "n": "C",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 1048.5,
+   "y": 502.5,
+   "r": 38.5,
+   "text": "BO",
+   "n": "B",
+   "confidence": 1,
+   "notes": [
+    "OCR read 'BO', not in the key"
+   ]
+  },
+  {
+   "x": 1481.5,
+   "y": 558.0,
+   "r": 37.2,
+   "text": null,
+   "n": "C",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 248.0,
+   "y": 874.5,
+   "r": 38.2,
+   "text": null,
+   "n": "A",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 463.5,
+   "y": 1016.5,
+   "r": 38.0,
+   "text": "FF",
+   "n": "F",
+   "confidence": 1,
+   "notes": [
+    "OCR read 'FF', not in the key"
+   ]
+  },
+  {
+   "x": 1287.0,
+   "y": 1325.5,
+   "r": 37.8,
+   "text": "DO",
+   "n": "D",
+   "confidence": 1,
+   "notes": [
+    "OCR read 'DO', not in the key"
+   ]
+  },
+  {
+   "x": 108.0,
+   "y": 1349.0,
+   "r": 37.5,
+   "text": null,
+   "n": "G",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p018-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1830.0,
+  1626.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 126,
+ "svg_snapped": 0
+}

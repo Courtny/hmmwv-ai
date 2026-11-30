@@ -1,0 +1,301 @@
+{
+ "id": "p157-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 157,
+ "printed_page": "5-7",
+ "kind": "assembly view",
+ "caption": "5-10.1. TRANSMISSION VENT LINE REPLACEMENT (SERIAL NUMBERS 300000 AND ABOVE) (Cont’d)",
+ "alt": "Underside of the vehicle showing the transmission, transfer case and frame rail with the vent line routing.",
+ "size_px": [
+  2101,
+  2680
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Tee fitting"
+  },
+  {
+   "n": "2",
+   "label": "Vent line"
+  },
+  {
+   "n": "3",
+   "label": "Transmission vent tube"
+  },
+  {
+   "n": "4",
+   "label": "Vent line"
+  },
+  {
+   "n": "5",
+   "label": "Cable tie"
+  },
+  {
+   "n": "6",
+   "label": "Engine mount bracket"
+  },
+  {
+   "n": "7",
+   "label": "Vent line"
+  },
+  {
+   "n": "9",
+   "label": "Clamp"
+  },
+  {
+   "n": "17",
+   "label": "Vent line"
+  },
+  {
+   "n": "11",
+   "label": "Bracket"
+  },
+  {
+   "n": "12",
+   "label": "Clamp"
+  },
+  {
+   "n": "13",
+   "label": "Capscrew"
+  },
+  {
+   "n": "14",
+   "label": "Cable tie"
+  },
+  {
+   "n": "15",
+   "label": "Heat sleeve"
+  },
+  {
+   "n": "16",
+   "label": "Cable tie"
+  },
+  {
+   "n": "18",
+   "label": "Tee fitting"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "9",
+  "17",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "18"
+ ],
+ "rings": [
+  {
+   "x": 117.0,
+   "y": 369.0,
+   "r": 35.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 286.0,
+   "y": 274.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 712.5,
+   "y": 369.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 608.0,
+   "y": 576.0,
+   "r": 35.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 202.5,
+   "y": 2086.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1400.5,
+   "y": 244.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1600.5,
+   "y": 164.0,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1725.0,
+   "y": 307.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1639.5,
+   "y": 1924.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 589.5,
+   "y": 2047.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1907.5,
+   "y": 362.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1508.5,
+   "y": 1974.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 11×5, 1×1"
+   ]
+  },
+  {
+   "x": 1918.5,
+   "y": 2176.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1974.5,
+   "y": 2296.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1868.5,
+   "y": 2468.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 339.5,
+   "y": 1989.5,
+   "r": 35.5,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 559.5,
+   "y": 1927.5,
+   "r": 35.5,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1665.5,
+   "y": 758.5,
+   "r": 35.5,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 633.0,
+   "y": 2475.0,
+   "r": 35.0,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1588.0,
+   "y": 2578.5,
+   "r": 35.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 214.0,
+   "y": 2359.0,
+   "r": 35.0,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p157-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  2101.0,
+  2680.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 377,
+ "svg_snapped": 0
+}

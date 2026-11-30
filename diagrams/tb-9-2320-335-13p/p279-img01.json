@@ -1,0 +1,270 @@
+{
+ "id": "p279-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 279,
+ "printed_page": "10-17",
+ "kind": "symbol/icon",
+ "caption": "10-75.3. HEATER FAN MOTOR RESISTOR ASSEMBLY (ELECTRONIC) REPLACEMENT (Cont’d)",
+ "alt": "Black block arrow marking the front of the vehicle.",
+ "size_px": [
+  1714,
+  2126
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Instrument cluster"
+  },
+  {
+   "n": "2",
+   "label": "Instrument panel"
+  },
+  {
+   "n": "3",
+   "label": "Harness lead 399"
+  },
+  {
+   "n": "4",
+   "label": "Nut"
+  },
+  {
+   "n": "5",
+   "label": "Harness lead 400"
+  },
+  {
+   "n": "6",
+   "label": "Nut"
+  },
+  {
+   "n": "7",
+   "label": "Harness lead 400"
+  },
+  {
+   "n": "8",
+   "label": "Resistor"
+  },
+  {
+   "n": "9",
+   "label": "Harness lead 400A"
+  },
+  {
+   "n": "10",
+   "label": "Harness lead 400D"
+  },
+  {
+   "n": "11",
+   "label": "Harness lead 399A"
+  },
+  {
+   "n": "12",
+   "label": "Threaded studs"
+  },
+  {
+   "n": "13",
+   "label": "Resistor plate"
+  },
+  {
+   "n": "14",
+   "label": "Nut"
+  },
+  {
+   "n": "15",
+   "label": "Capscrew"
+  },
+  {
+   "n": "16",
+   "label": "Washer"
+  },
+  {
+   "n": "17",
+   "label": "Capscrew"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 157.0,
+   "y": 452.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 311.0,
+   "y": 143.5,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 605.5,
+   "y": 73.5,
+   "r": 35.5,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 775.5,
+   "y": 56.5,
+   "r": 35.5,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 981.0,
+   "y": 183.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1153.5,
+   "y": 322.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1272.5,
+   "y": 398.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 919.5,
+   "y": 799.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1511.0,
+   "y": 509.5,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1657.5,
+   "y": 858.0,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1196.5,
+   "y": 1636.5,
+   "r": 35.5,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 11×5, 17×1"
+   ]
+  },
+  {
+   "x": 723.5,
+   "y": 1346.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 821.0,
+   "y": 1398.5,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 929.5,
+   "y": 1434.0,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1047.5,
+   "y": 1813.0,
+   "r": 35.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 578.5,
+   "y": 1752.5,
+   "r": 35.5,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 418.0,
+   "y": 1794.5,
+   "r": 35.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p279-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1714.0,
+  2126.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 108,
+ "svg_snapped": 0
+}

@@ -1,0 +1,170 @@
+{
+ "id": "p335-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 335,
+ "printed_page": "19-3",
+ "kind": "exploded view",
+ "caption": "19-3.1. TRANSMISSION/TRANSFER CASE ASSEMBLY REMOVAL",
+ "alt": "View of transmission vent lines, coolant hoses, clamps, vent tee and transfer case tubes at the transmission.",
+ "size_px": [
+  1547,
+  1287
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Transfer case inlet tube"
+  },
+  {
+   "n": "2",
+   "label": "Clamp"
+  },
+  {
+   "n": "3",
+   "label": "Coolant hose"
+  },
+  {
+   "n": "4",
+   "label": "Transfer case vent line"
+  },
+  {
+   "n": "5",
+   "label": "Vent tee"
+  },
+  {
+   "n": "6",
+   "label": "Main vent line"
+  },
+  {
+   "n": "7",
+   "label": "Clamp"
+  },
+  {
+   "n": "8",
+   "label": "Coolant hose"
+  },
+  {
+   "n": "9",
+   "label": "Transmission vent line"
+  },
+  {
+   "n": "10",
+   "label": "Transfer case outlet tube"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 736.0,
+   "y": 173.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1001.5,
+   "y": 72.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1135.0,
+   "y": 48.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1238.0,
+   "y": 301.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1197.0,
+   "y": 384.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1490.5,
+   "y": 433.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1209.5,
+   "y": 526.5,
+   "r": 35.5,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1498.5,
+   "y": 598.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1350.5,
+   "y": 980.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 942.5,
+   "y": 1144.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p335-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1547.0,
+  1287.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 62,
+ "svg_snapped": 0
+}

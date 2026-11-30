@@ -1,0 +1,100 @@
+{
+ "id": "p183-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 183,
+ "printed_page": "7-3",
+ "kind": "assembly view",
+ "caption": "7-2.1. SERVICE BRAKE SYSTEM BLEEDING INSTRUCTIONS",
+ "alt": "Master cylinder reservoir with pressure tank hose, shutoff valve and pressure tank for pressure bleeding the brakes.",
+ "size_px": [
+  1067,
+  1640
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Master cylinder reservoir"
+  },
+  {
+   "n": "2",
+   "label": "Pressure tank hose"
+  },
+  {
+   "n": "3",
+   "label": "Master cylinder reservoir cap"
+  },
+  {
+   "n": "4",
+   "label": "Valve"
+  },
+  {
+   "n": "5",
+   "label": "Pressure tank"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 208.5,
+   "y": 227.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 414.5,
+   "y": 87.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 432.5,
+   "y": 200.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 804.0,
+   "y": 853.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1005.0,
+   "y": 1033.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p183-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1067.0,
+  1640.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 66,
+ "svg_snapped": 0
+}

@@ -1,0 +1,128 @@
+{
+ "id": "p327-img04",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 327,
+ "printed_page": "17-11",
+ "kind": "exploded view",
+ "caption": "17-5. DIFFERENTIAL/TRANSFER CASE COOLER LINES REPLACEMENT",
+ "alt": "Frame rail with two brackets, washers and capscrews.",
+ "size_px": [
+  1047,
+  1077
+ ],
+ "key": [
+  {
+   "n": "30",
+   "label": "Frame"
+  },
+  {
+   "n": "31",
+   "label": "Bracket"
+  },
+  {
+   "n": "32",
+   "label": "Washer"
+  },
+  {
+   "n": "33",
+   "label": "Capscrew"
+  },
+  {
+   "n": "34",
+   "label": "Capscrew"
+  },
+  {
+   "n": "35",
+   "label": "Washer"
+  },
+  {
+   "n": "36",
+   "label": "Bracket"
+  }
+ ],
+ "expected": [
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36"
+ ],
+ "rings": [
+  {
+   "x": 718.5,
+   "y": 281.0,
+   "r": 35.2,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 930.0,
+   "y": 387.5,
+   "r": 35.2,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 990.5,
+   "y": 495.5,
+   "r": 35.5,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 949.5,
+   "y": 743.5,
+   "r": 35.5,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 641.0,
+   "y": 885.0,
+   "r": 35.0,
+   "text": "34",
+   "n": "34",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 529.0,
+   "y": 834.5,
+   "r": 35.2,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 431.5,
+   "y": 781.0,
+   "r": 35.2,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p327-img04.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1047.0,
+  1077.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 98,
+ "svg_snapped": 0
+}

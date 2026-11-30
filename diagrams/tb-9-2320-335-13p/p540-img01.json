@@ -1,0 +1,521 @@
+{
+ "id": "p540-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 540,
+ "printed_page": "E-46",
+ "kind": "exploded view",
+ "caption": "Figure 15. Rear Differential Cooler Hoses and Related Parts (Serial Number 300000 and Above)",
+ "alt": "Rear differential cooler tubes, hoses, clamps and brackets, with seven detail views A to G.",
+ "size_px": [
+  1970,
+  2333
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "2",
+   "label": "Hose, nonmetallic"
+  },
+  {
+   "n": "3",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "4",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "5",
+   "label": "Tube, bent, metallic"
+  },
+  {
+   "n": "6",
+   "label": "Hose, nonmetallic"
+  },
+  {
+   "n": "7",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "8",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "9",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "10",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "11",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "12",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "13",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "14",
+   "label": "Bracket, vehicular c"
+  },
+  {
+   "n": "15",
+   "label": "Clamp, loop"
+  },
+  {
+   "n": "16",
+   "label": "Bracket, angle"
+  },
+  {
+   "n": "17",
+   "label": "Screw, tapping"
+  },
+  {
+   "n": "18",
+   "label": "Bracket, vehicular c"
+  },
+  {
+   "n": "19",
+   "label": "Clamp, loop"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 449.7,
+   "y": 1598.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "10",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 95.6,
+   "y": 1686.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 184.7,
+   "y": 1548.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "7",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 233.6,
+   "y": 1599.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 303.5,
+   "y": 1584.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1232.7,
+   "y": 1590.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1235.2,
+   "y": 1713.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 896.5,
+   "y": 1514.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1232.4,
+   "y": 1651.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "16",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 714.8,
+   "y": 1697.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1375.8,
+   "y": 1626.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1504.6,
+   "y": 1574.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1579.9,
+   "y": 1576.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "9",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1547.6,
+   "y": 1808.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "18",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1868.1,
+   "y": 1944.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1458.0,
+   "y": 1530.6,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1339.2,
+   "y": 1753.1,
+   "r": 35.4,
+   "text": "1",
+   "n": "17",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1225.2,
+   "y": 1536.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1267.7,
+   "y": 1756.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1019.0,
+   "y": 1511.5,
+   "r": 35.4,
+   "text": "1",
+   "n": "15",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 703.7,
+   "y": 1507.3,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 908.1,
+   "y": 1676.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "13",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 954.8,
+   "y": 1712.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 877.0,
+   "y": 1586.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "14",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1383.5,
+   "y": 1803.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "8",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1693.1,
+   "y": 1597.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "19",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1686.4,
+   "y": 1997.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "11",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1697.3,
+   "y": 1934.4,
+   "r": 35.4,
+   "text": "1",
+   "n": "12",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 150.0,
+   "y": 486.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 391.1,
+   "y": 476.7,
+   "r": 35.4,
+   "text": "1",
+   "n": "6",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 482.8,
+   "y": 501.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "5",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 532.3,
+   "y": 281.9,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 738.9,
+   "y": 265.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 882.0,
+   "y": 237.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 749.2,
+   "y": 499.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 894.0,
+   "y": 405.8,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p540-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1970.0,
+  2333.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 354,
+ "svg_snapped": 0
+}

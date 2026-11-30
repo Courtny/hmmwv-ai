@@ -1,0 +1,42 @@
+{
+ "id": "p026-img04",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 26,
+ "printed_page": "2-4",
+ "kind": "assembly view",
+ "caption": "Table 2-1. Unit Level Preventive Maintenance Checks and Services HMMWV (Cont'd), item 1 Brake System",
+ "alt": "Rear parking brake pad and rotor on vehicles with S/N 300000 and above.",
+ "size_px": [
+  745,
+  696
+ ],
+ "key": [
+  {
+   "n": "PARKING BRAKE PAD",
+   "label": "Parking brake pad"
+  },
+  {
+   "n": "ROTOR",
+   "label": "Rotor"
+  }
+ ],
+ "expected": [
+  "PARKING BRAKE PAD",
+  "ROTOR"
+ ],
+ "rings": [],
+ "missing": [
+  "PARKING BRAKE PAD",
+  "ROTOR"
+ ],
+ "svg": "clean/p026-img04.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  745.0,
+  696.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 112,
+ "svg_snapped": 1
+}

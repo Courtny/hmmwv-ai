@@ -1,0 +1,168 @@
+{
+ "id": "p021-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 21,
+ "printed_page": "1-11",
+ "kind": "assembly view",
+ "caption": "1-27.1. STEERING CONTROL SYSTEM OPERATION (SERIAL NUMBERS 300000 AND ABOVE) (Cont’d)",
+ "alt": "Steering linkage from steering wheel to front wheels with column, shaft, gear, pitman arm, center link and tie rods.",
+ "size_px": [
+  1677,
+  1077
+ ],
+ "key": [
+  {
+   "n": "A",
+   "label": "Steering wheel"
+  },
+  {
+   "n": "B",
+   "label": "Steering column"
+  },
+  {
+   "n": "C",
+   "label": "Intermediate steering shaft"
+  },
+  {
+   "n": "D",
+   "label": "Steering gear"
+  },
+  {
+   "n": "E",
+   "label": "Pitman arm"
+  },
+  {
+   "n": "F",
+   "label": "Tie rod assembly"
+  },
+  {
+   "n": "G",
+   "label": "Geared hub"
+  },
+  {
+   "n": "H",
+   "label": "Center link"
+  },
+  {
+   "n": "I",
+   "label": "Idler arm"
+  }
+ ],
+ "expected": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I"
+ ],
+ "rings": [
+  {
+   "x": 401.0,
+   "y": 83.0,
+   "r": 38.0,
+   "text": "A",
+   "n": "A",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 975.5,
+   "y": 464.5,
+   "r": 39.0,
+   "text": "D",
+   "n": "D",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1055.5,
+   "y": 501.0,
+   "r": 39.2,
+   "text": "E",
+   "n": "E",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 724.5,
+   "y": 99.0,
+   "r": 39.2,
+   "text": "BO",
+   "n": "B",
+   "confidence": 1,
+   "notes": [
+    "OCR read 'BO', not in the key"
+   ]
+  },
+  {
+   "x": 936.0,
+   "y": 146.0,
+   "r": 39.0,
+   "text": null,
+   "n": "C",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 1116.0,
+   "y": 438.5,
+   "r": 39.2,
+   "text": "FF",
+   "n": "F",
+   "confidence": 1,
+   "notes": [
+    "OCR read 'FF', not in the key"
+   ]
+  },
+  {
+   "x": 398.0,
+   "y": 578.0,
+   "r": 38.5,
+   "text": null,
+   "n": "I",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 810.5,
+   "y": 788.0,
+   "r": 38.8,
+   "text": null,
+   "n": "H",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  },
+  {
+   "x": 1276.0,
+   "y": 872.5,
+   "r": 38.2,
+   "text": null,
+   "n": "G",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p021-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1677.0,
+  1077.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 40,
+ "svg_snapped": 0
+}

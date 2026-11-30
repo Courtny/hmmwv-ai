@@ -1,0 +1,102 @@
+{
+ "id": "p584-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 584,
+ "printed_page": "E-90",
+ "kind": "exploded view",
+ "caption": "Figure 32. Power Steering Gear and Mounting Hardware (Serial Number 246890 and Above).",
+ "alt": "Exploded view of a power steering gear and its mounting bolt, washers and frame bracket.",
+ "size_px": [
+  1665,
+  1235
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Steering gear"
+  },
+  {
+   "n": "2",
+   "label": "Washer, flat"
+  },
+  {
+   "n": "3",
+   "label": "Washer, lock"
+  },
+  {
+   "n": "4",
+   "label": "Screw, cap, hexagon head"
+  },
+  {
+   "n": "*a",
+   "label": null
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "*a"
+ ],
+ "rings": [
+  {
+   "x": 1196.0,
+   "y": 1100.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "3",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 478.6,
+   "y": 32.2,
+   "r": 35.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1095.9,
+   "y": 1051.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "2",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1350.5,
+   "y": 1179.0,
+   "r": 35.4,
+   "text": "1",
+   "n": "4",
+   "confidence": 1,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p584-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1665.0,
+  1235.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 66,
+ "svg_snapped": 0,
+ "review_notes": [
+  "Items *a have no number of their own on this plate (named in a bracket or legend, or not drawn)."
+ ]
+}

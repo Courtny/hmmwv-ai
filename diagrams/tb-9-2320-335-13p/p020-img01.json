@@ -1,0 +1,120 @@
+{
+ "id": "p020-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 20,
+ "printed_page": "1-10",
+ "kind": "assembly view",
+ "caption": "1-27.1. STEERING CONTROL SYSTEM OPERATION (SERIAL NUMBERS 300000 AND ABOVE)",
+ "alt": "Power steering components: oil reservoir, pump, hydro-booster, steering gear, cooler and serpentine belt with hoses.",
+ "size_px": [
+  1240,
+  1653
+ ],
+ "key": [
+  {
+   "n": "A",
+   "label": "Oil reservoir"
+  },
+  {
+   "n": "B",
+   "label": "Hydro-booster"
+  },
+  {
+   "n": "C",
+   "label": "Steering gear"
+  },
+  {
+   "n": "D",
+   "label": "Power steering cooler"
+  },
+  {
+   "n": "E",
+   "label": "Serpentine belt"
+  },
+  {
+   "n": "F",
+   "label": "Steering pump"
+  }
+ ],
+ "expected": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "rings": [
+  {
+   "x": 167.5,
+   "y": 70.5,
+   "r": 37.5,
+   "text": "A",
+   "n": "A",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 480.5,
+   "y": 1582.5,
+   "r": 37.5,
+   "text": "D",
+   "n": "D",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 196.5,
+   "y": 1497.0,
+   "r": 37.2,
+   "text": "E",
+   "n": "E",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 921.5,
+   "y": 190.5,
+   "r": 37.5,
+   "text": "BO",
+   "n": "B",
+   "confidence": 1,
+   "notes": [
+    "OCR read 'BO', not in the key"
+   ]
+  },
+  {
+   "x": 49.5,
+   "y": 724.5,
+   "r": 37.5,
+   "text": "FF",
+   "n": "F",
+   "confidence": 1,
+   "notes": [
+    "OCR read 'FF', not in the key"
+   ]
+  },
+  {
+   "x": 1157.5,
+   "y": 805.0,
+   "r": 37.2,
+   "text": null,
+   "n": "C",
+   "confidence": 1,
+   "notes": [
+    "no OCR reading"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p020-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1240.0,
+  1653.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 139,
+ "svg_snapped": 0
+}
