@@ -68,7 +68,7 @@ export default async function VariantPage({ params }: { params: Promise<{ slug: 
       {engine && <SpecSection title={`${v.designation} engine and transmission`} table="Table 3" block={engine}
         note={[series?.t3Note, "Swept volume is left out because Table 1 and Table 3 give different figures."].filter(Boolean).join(" ")} />}
       {perf && <SpecSection title={`${v.designation} automotive performance`} table="Table 9" block={perf} />}
-      {!series && <section className="sec"><p className="mono">The book gives no series column for {v.group} vehicles in Tables 3 or 9.</p></section>}
+      {!series && <section className="sec"><p className="mono">Tables 3 and 9 have no series column for {v.group} vehicles.</p></section>}
       {pics.length > 0 && <section className="sec"><h2>{v.designation} photos ({pics.length})</h2><div className="grid">{pics.map((p) => <PhotoFigure key={p.id} p={p} thumb />)}</div></section>}
       {siblings.length > 0 && <section className="sec"><h2 className="kicker">Also in this series</h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>{siblings.map((s) => <Link key={s.slug} href={`/variants/${s.slug}/`} className="card" style={{ padding: "8px 14px" }}>{s.designation}</Link>)}</div></section>}

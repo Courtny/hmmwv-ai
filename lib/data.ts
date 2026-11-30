@@ -14,7 +14,8 @@ export type TableRow = { group?: string; cells?: string[]; page: number; source_
 export type Table = { key: string; number: number; title: string; intro?: string; footnotes?: string[]; columns: string[]; pages: number[]; source_ids: string[]; rows: TableRow[] };
 export type TableImage = { id: string; page: number; table_key: string; image: string; title: string };
 
-export const photos = content as unknown as Photo[];
+/** Display-only repair: the generic alt text reads "... of the book", which site copy leaves out. Data stays as generated. */
+export const photos = (content as unknown as Photo[]).map((p) => ({ ...p, alt: p.alt.replace(/^((?:Photo|Diagram) from page \d+) of the book$/, "$1") }));
 export const tables = tablesData as unknown as Table[];
 export const tableImages = tablesIndex as unknown as TableImage[];
 

@@ -7,7 +7,7 @@ export function PhotoFigure({ p, thumb = false }: { p: Photo; thumb?: boolean })
   return (
     <figure>
       <Link href={`/photos/${p.id}/`}><img src={`/${thumb ? p.thumb : p.image}`} alt={c.alt} loading="lazy" width={p.width} height={p.height} /></Link>
-      <figcaption>{c.caption ?? <em>No caption in the book.</em>}{c.from && <em> (Caption printed with the other half of this spread.)</em>}</figcaption>
+      <figcaption>{c.caption ?? <em>No caption.</em>}{c.from && <em> (Caption printed with the other half of this spread.)</em>}</figcaption>
       <div className="mono">{c.credit ? `Photo: ${c.credit} · ` : ""}page {p.page} · {p.id}</div>
     </figure>
   );

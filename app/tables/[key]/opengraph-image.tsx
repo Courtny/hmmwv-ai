@@ -15,7 +15,7 @@ export default async function Image({ params }: { params: Promise<{ key: string 
   return card({
     kicker: `${num} · page${t.pages.length > 1 ? "s" : ""} ${t.pages.join(" and ")}`,
     title: name,
-    subtitle: "Transcribed cell by cell from the book. Values kept as printed.",
+    subtitle: "Transcribed cell by cell. Values kept as printed.",
     footer: `${rows} rows · ${t.columns.filter(Boolean).length} columns · hmmwv.ai/tables/${t.key}/`,
   });
 }

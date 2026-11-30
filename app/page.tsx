@@ -8,7 +8,7 @@ import { DraftBoard } from "@/lib/DraftBoard";
 
 export const metadata = pageMeta({ title: "Humvee (HMMWV) Variants, Specs and Photos | hmmwv.ai", absoluteTitle: true, description: "Humvee (HMMWV) reference: every factory variant with engine, dimensions and performance data, credited photos, spec tables and Army technical manuals.", path: "/" });
 
-/** A book image used as page art, with its credit and ID beside it. */
+/** An archive image used as page art, with its credit and ID beside it. */
 function Art({ id }: { id: string }) {
   const p = photoById(id)!, c = captionOf(p);
   return (
@@ -26,7 +26,7 @@ export default function Home() {
   const index: [string, string, string][] = [
     [`${variants.length} variants with year, engine and transmission`, "Variants", "/variants/"],
     [`${photos.length} images, each with its credit printed beside it`, "Photos", "/photos/"],
-    [`${tables.length} spec tables, values as printed in the book`, "Tables", "/tables/"],
+    [`${tables.length} spec tables, values as printed`, "Tables", "/tables/"],
     [`${manuals.length} technical manuals with diagrams and parts lists`, "Manuals", "/manuals/"],
   ];
   const ticker = variants.slice(0, 18).map((v) => <span key={v.slug}>{v.designation} · {v.year}</span>);
@@ -68,7 +68,7 @@ export default function Home() {
           <div className="story">
             <div className="kicker">The archive</div>
             <h2>What is on file</h2>
-            <p className="big">The book supplies the variants, tables and photographs. The Army manuals supply the drawings, procedures and parts.</p>
+            <p className="big">Variants, spec tables and photographs sit beside Army manuals with drawings, procedures and parts.</p>
             <p className="small">Table values stay as printed. Every image carries its credit, and manual figures point back to the page they came from.</p>
           </div>
           <h3 className="start">Start here:</h3>

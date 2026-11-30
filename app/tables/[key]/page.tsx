@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ key: stri
   const name = tableTitle(t);
   return pageMeta({
     title: /humvee/i.test(name) ? name : `Humvee ${name}`,
-    description: clip(`${name} for the HMMWV, transcribed from the book with values as printed.${t.intro ? " " + t.intro : ""}`),
+    description: clip(`${name} for the HMMWV, with values as printed.${t.intro ? " " + t.intro : ""}`),
     path: `/tables/${t.key}/`,
   });
 }
@@ -25,7 +25,7 @@ export default async function TablePage({ params }: { params: Promise<{ key: str
     "@type": "Dataset",
     "@id": abs(`/tables/${t.key}/#dataset`),
     name: `Humvee (HMMWV) ${name}`,
-    description: `${name}, transcribed cell by cell from pages ${t.pages.join(" and ")} of the book. Values are kept as printed.${t.intro ? " " + t.intro : ""}`,
+    description: `${name}, transcribed cell by cell from page${t.pages.length > 1 ? "s" : ""} ${t.pages.join(" and ")}. Values are kept as printed.${t.intro ? " " + t.intro : ""}`,
     url: abs(`/tables/${t.key}/`),
     isAccessibleForFree: true,
     variableMeasured: t.columns.filter(Boolean),
@@ -40,7 +40,7 @@ export default async function TablePage({ params }: { params: Promise<{ key: str
         {t.intro && <p style={{ maxWidth: "70ch" }}>{t.intro}</p>}
         <DataTable t={t} />
         {t.footnotes && t.footnotes.length > 0 && <ul className="mono">{t.footnotes.map((f, i) => <li key={i}>{f}</li>)}</ul>}
-        <div className="mono">Transcribed from pages {t.pages.join(", ")}. Typos printed in the book are kept as printed.</div>
+        <div className="mono">Transcribed from pages {t.pages.join(", ")}. Typos are kept as printed.</div>
         <h2 style={{ fontSize: 26 }}>Original scan</h2>
         {scans.map((s) => <img key={s.id} src={`/${s.image}`} alt={`Scan of ${t.title}, page ${s.page}`} loading="lazy" style={{ width: "100%", maxWidth: 1100, height: "auto" }} />)}
       </section>

@@ -10,7 +10,7 @@ npm run build                (static export to /out)
 - Content comes from /data/*.json. Do not hand-edit them. Read data/DATA-README.md first.
 - Every image has an ID (p127-img01) and a credit. Always render the credit beside the image.
 - Table values stay as printed in the book, typos included. Repair only at render time.
-- Style: grainy ivory ground, hairline-ruled cells, uppercase Inter Tight headings with Geist Mono labels. Vermilion (#FF3A06, text #B82A00) shapes are triangles; military green (#4B5320) shapes are squares. Photo grids and home art print in grayscale. Tokens live in app/globals.css, mirrored in lib/og.tsx (share images still set type in the older fonts in assets/fonts). No em dashes in copy.
+- Style: grainy ivory ground, hairline-ruled cells, uppercase Inter Tight headings with Geist Mono labels. Vermilion (#FF3A06, text #B82A00) shapes are triangles; military green (#4B5320) shapes are squares. Photo grids and home art print in grayscale. Tokens live in app/globals.css, mirrored in lib/og.tsx, which sets share images in the same fonts from assets/fonts. No em dashes in copy, and no references to "the book" as the source.
 - Remove `output: "export"` in next.config.mjs when adding server features (forum, Supabase, Clerk).
 
 ## Technical manuals
