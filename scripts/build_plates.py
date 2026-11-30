@@ -20,12 +20,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from build_procedures import diagram  # noqa: E402
+from tmdiagrams.capture import manual_number  # noqa: E402
 
 
 def main() -> None:
     tm = sys.argv[1]
     data = json.loads((ROOT / "data" / "manuals" / f"{tm}.json").read_text())
-    credit = f"US Army technical manual {tm.upper().replace('TM-', 'TM ', 1)}"
+    credit = f"US Army technical manual {manual_number(tm)}"
     plates, skipped = [], []
     for p in sorted((ROOT / "diagrams" / tm).glob("*.json")):
         reviewed = json.loads(p.read_text())

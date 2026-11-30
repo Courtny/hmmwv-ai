@@ -1,0 +1,101 @@
+{
+ "id": "p115-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 115,
+ "printed_page": "3-33",
+ "kind": "assembly view",
+ "caption": "3-68.1. THERMOSTAT BYPASS HOSE REPLACEMENT (SERIAL NUMBERS 300000 AND ABOVE)",
+ "alt": "Thermostat bypass hose with two clamps between the water pump and water crossover.",
+ "size_px": [
+  2107,
+  1360
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Water crossover"
+  },
+  {
+   "n": "2",
+   "label": "Clamp"
+  },
+  {
+   "n": "3",
+   "label": "Thermostat bypass hose"
+  },
+  {
+   "n": "4",
+   "label": "Clamp"
+  },
+  {
+   "n": "5",
+   "label": "Water pump"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 780.5,
+   "y": 48.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1771.5,
+   "y": 158.0,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1946.5,
+   "y": 535.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1849.5,
+   "y": 1069.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1316.5,
+   "y": 1258.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p115-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1054.0,
+  680.0
+ ],
+ "scale": 0.5002373042240151,
+ "svg_problems": [],
+ "svg_kb": 345,
+ "svg_snapped": 2
+}
+

@@ -1,0 +1,255 @@
+{
+ "id": "p117-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 117,
+ "printed_page": "3-35",
+ "kind": "assembly view",
+ "caption": "3-71.1. RADIATOR LOWER TUBE ASSEMBLY REPLACEMENT",
+ "alt": "Radiator lower tube assembly with hoses, clamps, tee, drainvalve and frame bracket.",
+ "size_px": [
+  1921,
+  1193
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Lower radiator hose"
+  },
+  {
+   "n": "2",
+   "label": "Capscrew"
+  },
+  {
+   "n": "3",
+   "label": "Washer"
+  },
+  {
+   "n": "4",
+   "label": "Frame bracket"
+  },
+  {
+   "n": "5",
+   "label": "Washer"
+  },
+  {
+   "n": "6",
+   "label": "Locknut"
+  },
+  {
+   "n": "7",
+   "label": "Clamp"
+  },
+  {
+   "n": "8",
+   "label": "Water pump inlet hose"
+  },
+  {
+   "n": "9",
+   "label": "Surge tank-to-lower radiator hose"
+  },
+  {
+   "n": "10",
+   "label": "Clamp"
+  },
+  {
+   "n": "11",
+   "label": "Radiator lower tube assembly"
+  },
+  {
+   "n": "12",
+   "label": "Transfer case coolant hose"
+  },
+  {
+   "n": "13",
+   "label": "Clamp"
+  },
+  {
+   "n": "14",
+   "label": "Tee"
+  },
+  {
+   "n": "15",
+   "label": "Drainvalve"
+  },
+  {
+   "n": "16",
+   "label": "Clamp"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16"
+ ],
+ "rings": [
+  {
+   "x": 49.0,
+   "y": 274.5,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 543.5,
+   "y": 112.5,
+   "r": 35.5,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 728.0,
+   "y": 195.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 760.5,
+   "y": 92.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 858.5,
+   "y": 84.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1082.5,
+   "y": 60.5,
+   "r": 35.5,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1666.5,
+   "y": 98.0,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1719.5,
+   "y": 234.0,
+   "r": 35.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1835.5,
+   "y": 310.0,
+   "r": 35.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1846.5,
+   "y": 495.0,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1824.0,
+   "y": 722.5,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1776.0,
+   "y": 1029.5,
+   "r": 35.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1657.5,
+   "y": 1003.0,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1548.0,
+   "y": 996.5,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1369.5,
+   "y": 1134.0,
+   "r": 35.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 244.5,
+   "y": 942.0,
+   "r": 35.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p117-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  961.0,
+  597.0
+ ],
+ "scale": 0.5002602811035919,
+ "svg_problems": [],
+ "svg_kb": 273,
+ "svg_snapped": 2
+}
+

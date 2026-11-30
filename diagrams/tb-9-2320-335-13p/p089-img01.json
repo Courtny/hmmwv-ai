@@ -1,0 +1,45 @@
+{
+ "id": "p089-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 89,
+ "printed_page": "3-7",
+ "kind": "assembly view",
+ "caption": "3-25. FUEL TANK AND SHIELD MAINTENANCE (Cont’d)",
+ "alt": "Fuel tank filler cap in the body wheel well.",
+ "size_px": [
+  873,
+  1033
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Fuel tank filler cap"
+  }
+ ],
+ "expected": [
+  "1"
+ ],
+ "rings": [
+  {
+   "x": 48.5,
+   "y": 344.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p089-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  873.0,
+  1033.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 65,
+ "svg_snapped": 2
+}
+

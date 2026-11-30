@@ -9,8 +9,8 @@ export const alt = "Maintenance procedure with parts diagram";
 export function generateStaticParams() { return procedures.map((p) => ({ manual: p.manualId, slug: p.slug })); }
 
 export default async function Image({ params }: { params: Promise<{ manual: string; slug: string }> }) {
-  const { slug } = await params;
-  const p = procedureBySlug(slug)!;
+  const { manual, slug } = await params;
+  const p = procedureBySlug(manual, slug)!;
   const svg = `data:image/svg+xml;base64,${Buffer.from(diagramSvg(p.diagrams[0].file, { ink: C.ink, bg: C.card })).toString("base64")}`;
   const [w, h] = p.diagrams[0].viewBox;
   // Fit inside the 1088 wide area under the title, which runs to three lines when long.

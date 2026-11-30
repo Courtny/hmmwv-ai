@@ -1,0 +1,457 @@
+{
+ "id": "p087-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 87,
+ "printed_page": "3-5",
+ "kind": "exploded view",
+ "caption": "3-8.1. ENGINE, TRANSMISSION, AND POWER STEERING OIL COOLER ASSEMBLY",
+ "alt": "Exploded view of the engine, transmission and power steering oil cooler with hinges, brackets, fittings, lines and radiator.",
+ "size_px": [
+  2120,
+  1696
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Oil cooler"
+  },
+  {
+   "n": "2",
+   "label": "Capscrew"
+  },
+  {
+   "n": "3",
+   "label": "Anti-rotation washer"
+  },
+  {
+   "n": "4",
+   "label": "Anti-rotation washer"
+  },
+  {
+   "n": "5",
+   "label": "Washer"
+  },
+  {
+   "n": "6",
+   "label": "Capscrew"
+  },
+  {
+   "n": "7",
+   "label": "Washer"
+  },
+  {
+   "n": "8",
+   "label": "Clip"
+  },
+  {
+   "n": "9",
+   "label": "Power steering cooler port"
+  },
+  {
+   "n": "10",
+   "label": "Hose clamp"
+  },
+  {
+   "n": "11",
+   "label": "Power steering fluid hose line"
+  },
+  {
+   "n": "12",
+   "label": "Power steering fluid hose line"
+  },
+  {
+   "n": "13",
+   "label": "Hose clamp"
+  },
+  {
+   "n": "14",
+   "label": "Power steering cooler port"
+  },
+  {
+   "n": "15",
+   "label": "Return line"
+  },
+  {
+   "n": "16",
+   "label": "Oil cooler port"
+  },
+  {
+   "n": "17",
+   "label": "Supply line"
+  },
+  {
+   "n": "18",
+   "label": "Oil cooler port"
+  },
+  {
+   "n": "19",
+   "label": "Capscrew"
+  },
+  {
+   "n": "20",
+   "label": "Bracket"
+  },
+  {
+   "n": "21",
+   "label": "Radiator"
+  },
+  {
+   "n": "22",
+   "label": "Hinge"
+  },
+  {
+   "n": "23",
+   "label": "Washer"
+  },
+  {
+   "n": "24",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "25",
+   "label": "Capscrew"
+  },
+  {
+   "n": "26",
+   "label": "Nut"
+  },
+  {
+   "n": "27",
+   "label": "Transmission fluid line"
+  },
+  {
+   "n": "28",
+   "label": "Transmission fluid cooler port"
+  },
+  {
+   "n": "29",
+   "label": "Transmission fluid line"
+  },
+  {
+   "n": "30",
+   "label": "Transmission fluid cooler port"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30"
+ ],
+ "rings": [
+  {
+   "x": 721.5,
+   "y": 48.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1012.0,
+   "y": 179.0,
+   "r": 35.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1093.5,
+   "y": 206.0,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1178.0,
+   "y": 233.0,
+   "r": 35.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1259.0,
+   "y": 267.5,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1331.0,
+   "y": 295.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1410.0,
+   "y": 325.5,
+   "r": 35.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1482.5,
+   "y": 365.5,
+   "r": 35.5,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1571.5,
+   "y": 425.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1643.5,
+   "y": 495.5,
+   "r": 35.5,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1751.5,
+   "y": 551.0,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "readings 11×5, 1×1"
+   ]
+  },
+  {
+   "x": 2009.5,
+   "y": 945.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1800.5,
+   "y": 1421.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1647.5,
+   "y": 1637.5,
+   "r": 35.5,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1362.5,
+   "y": 1578.0,
+   "r": 35.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1135.5,
+   "y": 1375.0,
+   "r": 35.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 972.0,
+   "y": 1352.5,
+   "r": 35.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 855.5,
+   "y": 1349.0,
+   "r": 35.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 773.5,
+   "y": 1315.5,
+   "r": 35.5,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 649.5,
+   "y": 1273.0,
+   "r": 35.2,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 450.0,
+   "y": 1262.5,
+   "r": 35.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 298.0,
+   "y": 1190.5,
+   "r": 35.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 217.5,
+   "y": 1071.5,
+   "r": 35.5,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 166.5,
+   "y": 989.5,
+   "r": 35.5,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 144.5,
+   "y": 908.0,
+   "r": 35.2,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 614.0,
+   "y": 498.5,
+   "r": 35.2,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 136.0,
+   "y": 292.0,
+   "r": 35.0,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "readings 27×5, 07×1"
+   ]
+  },
+  {
+   "x": 283.0,
+   "y": 221.0,
+   "r": 35.0,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 393.5,
+   "y": 147.5,
+   "r": 35.5,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "readings 29×5, 10×1"
+   ]
+  },
+  {
+   "x": 536.5,
+   "y": 130.5,
+   "r": 35.5,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p087-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1060.0,
+  848.0
+ ],
+ "scale": 0.5,
+ "svg_problems": [],
+ "svg_kb": 433,
+ "svg_snapped": 2
+}
+

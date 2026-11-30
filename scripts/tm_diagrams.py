@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from tmdiagrams import callouts, review, svg  # noqa: E402
-from tmdiagrams.capture import Capture, parse_page, slugify  # noqa: E402
+from tmdiagrams.capture import Capture, manual_number, parse_page, slugify  # noqa: E402
 
 WORK = ROOT / "work" / "diagrams"
 ASSETS = ROOT / "assets" / "diagrams"
@@ -212,7 +212,7 @@ def cmd_rematch(a) -> None:
 def cmd_emit(a) -> None:
     cap = Capture(a.capture)
     w = workdir(cap)
-    tm_name = cap.tm.upper().replace("TM-", "TM ", 1)
+    tm_name = manual_number(cap.tm)
     for fid in a.ids:
         fig = load_fig(w, fid)
         if not fig.get("svg"):

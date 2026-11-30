@@ -37,7 +37,7 @@ export function ProcedureView({ proc, srcs, path }: { proc: Procedure; srcs: str
   const stepsFor = (n: string) => proc.steps.flatMap((s) => (s.d === view && names(s.text).has(n) ? [s.n] : []));
 
   // A diagram window opened from this page follows the figure and the part picked here, and back.
-  useDiagramSync(proc.slug, { view, pinned, active }, (s) => { setView(s.view); setPinned(s.pinned); setActive(s.active); });
+  useDiagramSync(`${proc.manualId}/${proc.slug}`, { view, pinned, active }, (s) => { setView(s.view); setPinned(s.pinned); setActive(s.active); });
 
   const show = (d: number) => { if (d !== view) { setView(d); setPinned(null); setActive(null); } };
 

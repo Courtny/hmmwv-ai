@@ -1,0 +1,170 @@
+{
+ "id": "p133-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 133,
+ "printed_page": "3-51",
+ "kind": "assembly view",
+ "caption": "3-81.2. SERPENTINE DRIVEBELT MAINTENANCE (SERIAL NUMBERS 300000 AND ABOVE) (Cont'd)",
+ "alt": "Serpentine drivebelt routed around the engine pulleys, tensioner and idler pulleys.",
+ "size_px": [
+  1450,
+  1415
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Air conditioning compressor or idler pulley"
+  },
+  {
+   "n": "2",
+   "label": "Drivebelt"
+  },
+  {
+   "n": "3",
+   "label": "Upper idler pulleys"
+  },
+  {
+   "n": "4",
+   "label": "Alternator pulley"
+  },
+  {
+   "n": "5",
+   "label": "Idler pulley"
+  },
+  {
+   "n": "6",
+   "label": "Power steering pump pulley"
+  },
+  {
+   "n": "7",
+   "label": "Crankshaft pulley"
+  },
+  {
+   "n": "8",
+   "label": "Water pump pulley"
+  },
+  {
+   "n": "9",
+   "label": "Tensioner pulley"
+  },
+  {
+   "n": "10",
+   "label": "Belt tensioner"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 181.5,
+   "y": 61.5,
+   "r": 35.5,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 338.0,
+   "y": 57.5,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 584.0,
+   "y": 49.0,
+   "r": 35.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1397.5,
+   "y": 1009.0,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1247.0,
+   "y": 1103.0,
+   "r": 35.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1058.0,
+   "y": 1161.5,
+   "r": 35.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 513.0,
+   "y": 1367.0,
+   "r": 35.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 350.0,
+   "y": 1074.0,
+   "r": 35.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 262.5,
+   "y": 937.5,
+   "r": 35.5,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 48.0,
+   "y": 705.5,
+   "r": 35.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p133-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  725.0,
+  708.0
+ ],
+ "scale": 0.5,
+ "svg_problems": [],
+ "svg_kb": 300,
+ "svg_snapped": 2
+}

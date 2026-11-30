@@ -1,0 +1,171 @@
+{
+ "id": "p103-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 103,
+ "printed_page": "3-21",
+ "kind": "assembly view",
+ "caption": "3-62.1. RADIATOR AND FAN SHROUD ASSEMBLY MAINTENANCE",
+ "alt": "Right radiator stud, support bracket, airlift bracket and mounting hardware.",
+ "size_px": [
+  1588,
+  1238
+ ],
+ "key": [
+  {
+   "n": "12",
+   "label": "Right radiator stud"
+  },
+  {
+   "n": "13",
+   "label": "Right support bracket"
+  },
+  {
+   "n": "14",
+   "label": "Washer"
+  },
+  {
+   "n": "15",
+   "label": "Nut"
+  },
+  {
+   "n": "16",
+   "label": "Right airlift bracket"
+  },
+  {
+   "n": "17",
+   "label": "Capscrew"
+  },
+  {
+   "n": "18",
+   "label": "Lockwasher"
+  },
+  {
+   "n": "19",
+   "label": "Washer"
+  },
+  {
+   "n": "20",
+   "label": "Washer"
+  },
+  {
+   "n": "21",
+   "label": "Locknut"
+  }
+ ],
+ "expected": [
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "rings": [
+  {
+   "x": 444.5,
+   "y": 250.5,
+   "r": 35.5,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 549.0,
+   "y": 226.5,
+   "r": 35.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 884.5,
+   "y": 49.0,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1033.5,
+   "y": 80.0,
+   "r": 35.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1010.5,
+   "y": 552.5,
+   "r": 35.5,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1011.0,
+   "y": 1161.0,
+   "r": 35.0,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 836.0,
+   "y": 1175.5,
+   "r": 35.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 711.5,
+   "y": 1161.5,
+   "r": 35.5,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 473.5,
+   "y": 1048.0,
+   "r": 35.2,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 365.0,
+   "y": 1043.0,
+   "r": 35.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p103-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  794.0,
+  619.0
+ ],
+ "scale": 0.5,
+ "svg_problems": [],
+ "svg_kb": 254,
+ "svg_snapped": 2
+}
+

@@ -1,0 +1,291 @@
+{
+ "id": "p097-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 97,
+ "printed_page": "3-15",
+ "kind": "assembly view",
+ "caption": "3-25. FUEL TANK AND SHIELD MAINTENANCE (Cont’d)",
+ "alt": "Fuel supply and return lines, hoses, clamps and the fuel tank support straps with their hardware.",
+ "size_px": [
+  1068,
+  1021
+ ],
+ "key": [
+  {
+   "n": "13",
+   "label": "Fuel supply hose"
+  },
+  {
+   "n": "14",
+   "label": "Clamp"
+  },
+  {
+   "n": "15",
+   "label": "Fuel supply line"
+  },
+  {
+   "n": "16",
+   "label": "Fuel return line"
+  },
+  {
+   "n": "17",
+   "label": "Strap"
+  },
+  {
+   "n": "18",
+   "label": "Capscrew"
+  },
+  {
+   "n": "19",
+   "label": "Nut"
+  },
+  {
+   "n": "20",
+   "label": "Washer"
+  },
+  {
+   "n": "21",
+   "label": "Capscrew"
+  },
+  {
+   "n": "22",
+   "label": "Strap bracket"
+  },
+  {
+   "n": "23",
+   "label": "Rear strap"
+  },
+  {
+   "n": "24",
+   "label": "Support strap"
+  },
+  {
+   "n": "25",
+   "label": "Washer"
+  },
+  {
+   "n": "26",
+   "label": "Nut"
+  },
+  {
+   "n": "27",
+   "label": "Vehicular heater fuel supply line"
+  },
+  {
+   "n": "28",
+   "label": "Clamp"
+  },
+  {
+   "n": "29",
+   "label": "Fuel supply hose"
+  },
+  {
+   "n": "30",
+   "label": "Fuel supply hose"
+  }
+ ],
+ "expected": [
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30"
+ ],
+ "rings": [
+  {
+   "x": 49.5,
+   "y": 370.5,
+   "r": 35.5,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 198.5,
+   "y": 240.0,
+   "r": 35.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 299.5,
+   "y": 260.5,
+   "r": 35.5,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 389.0,
+   "y": 283.0,
+   "r": 35.0,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 497.5,
+   "y": 285.0,
+   "r": 35.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 635.0,
+   "y": 244.5,
+   "r": 35.2,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 578.5,
+   "y": 48.0,
+   "r": 35.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 984.5,
+   "y": 204.5,
+   "r": 35.5,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 984.5,
+   "y": 705.0,
+   "r": 35.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 627.5,
+   "y": 933.5,
+   "r": 35.5,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 873.5,
+   "y": 862.5,
+   "r": 35.5,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 839.0,
+   "y": 972.5,
+   "r": 35.2,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 328.5,
+   "y": 855.5,
+   "r": 35.5,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 226.5,
+   "y": 754.0,
+   "r": 35.2,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 137.0,
+   "y": 784.5,
+   "r": 35.2,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 69.0,
+   "y": 745.5,
+   "r": 35.2,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 627,
+   "y": 452,
+   "r": 35.2,
+   "text": "13",
+   "n": "18",
+   "confidence": 1,
+   "notes": []
+  },
+  {
+   "x": 627,
+   "y": 371,
+   "r": 35.2,
+   "text": "13",
+   "n": "19",
+   "confidence": 1,
+   "notes": []
+  },
+  {
+   "x": 861,
+   "y": 372,
+   "r": 35.2,
+   "text": "13",
+   "n": "23",
+   "confidence": 1,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p097-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  1068.0,
+  1021.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 239,
+ "svg_snapped": 2
+}

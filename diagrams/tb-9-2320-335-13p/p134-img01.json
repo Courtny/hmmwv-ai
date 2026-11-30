@@ -1,0 +1,101 @@
+{
+ "id": "p134-img01",
+ "tm": "tb-9-2320-335-13p",
+ "pdf_page": 134,
+ "printed_page": "3-52",
+ "kind": "assembly view",
+ "caption": "3-81.2. SERPENTINE DRIVEBELT MAINTENANCE (SERIAL NUMBERS 300000 AND ABOVE) (Cont'd)",
+ "alt": "Pulley alignment tool laid across the crankshaft, power steering pump and alternator pulleys.",
+ "size_px": [
+  2024,
+  555
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "Tab"
+  },
+  {
+   "n": "2",
+   "label": "Power steering pump pulley"
+  },
+  {
+   "n": "3",
+   "label": "Alternator pulley"
+  },
+  {
+   "n": "4",
+   "label": "Pulley alignment tool"
+  },
+  {
+   "n": "5",
+   "label": "Crankshaft pulley"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 408.5,
+   "y": 48.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 907.0,
+   "y": 70.5,
+   "r": 35.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1411.0,
+   "y": 68.5,
+   "r": 35.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 1047.0,
+   "y": 499.5,
+   "r": 35.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": []
+  },
+  {
+   "x": 298.5,
+   "y": 507.0,
+   "r": 35.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": []
+  }
+ ],
+ "missing": [],
+ "svg": "clean/p134-img01.svg",
+ "svg_source": "VectorMagic",
+ "viewbox": [
+  2024.0,
+  555.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 68,
+ "svg_snapped": 2
+}
+

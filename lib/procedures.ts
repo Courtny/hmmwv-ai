@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import tm9281523734 from "@/data/manuals/tm-9-2815-237-34-procedures.json";
+import tb9232033513p from "@/data/manuals/tb-9-2320-335-13p-procedures.json";
 
 /**
  * Maintenance procedures from the technical manuals: numbered steps beside traced parts
@@ -227,9 +228,11 @@ const fromGenerated = (g: Generated, manual: string): Procedure[] =>
 export const procedures: Procedure[] = [
   ...handWritten.map(fromHand),
   ...fromGenerated(tm9281523734 as unknown as Generated, "TM 9-2815-237-34"),
+  ...fromGenerated(tb9232033513p as unknown as Generated, "TB 9-2320-335-13&P"),
 ];
 
-export const procedureBySlug = (slug: string) => procedures.find((p) => p.slug === slug);
+/** Slugs are unique within a manual only. */
+export const procedureBySlug = (manualId: string, slug: string) => procedures.find((p) => p.manualId === manualId && p.slug === slug);
 
 export const procedurePath = (p: Procedure) => `/manuals/${p.manualId}/procedures/${p.slug}/`;
 const byPara = (a: Procedure, b: Procedure) =>
