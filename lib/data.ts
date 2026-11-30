@@ -34,6 +34,13 @@ export const variants: Variant[] = (variantsRaw as any[]).map((v) => {
   return { ...v, slug: n > 1 ? `${base}-${n}` : base };
 });
 
+/** For hand-written lists of designations: a misspelled one fails the build. */
+export const byDesignation = (d: string) => {
+  const v = variants.find((x) => x.designation === d);
+  if (!v) throw new Error(`no variant "${d}"`);
+  return v;
+};
+
 export const photoById = (id: string) => photos.find((p) => p.id === id);
 export const photosFor = (designation: string) => {
   const re = new RegExp(`(^|[^A-Za-z0-9])${designation.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![0-9]|[AR][0-9])`);

@@ -1,3 +1,4 @@
+import { glossary, entryPath } from "@/lib/glossary";
 import { variants, tables, groups, photos, seriesFor } from "@/lib/data";
 import { abs, tableTitle } from "@/lib/seo";
 import { manuals, manualPath, sectionPath, pdfUrl } from "@/lib/manuals";
@@ -25,6 +26,10 @@ export function GET() {
     "## Tables",
     "",
     ...tables.map((t) => `- [${tableTitle(t)}](${abs(`/tables/${t.key}/`)})${t.intro ? `: ${t.intro}` : ""}`),
+    "",
+    "## Glossary",
+    "",
+    ...Object.entries(glossary).map(([id, e]) => `- [${e.title}](${abs(entryPath(id))}): ${e.intro}`),
     "",
     "## Technical manuals",
     "",

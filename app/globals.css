@@ -75,6 +75,42 @@ tr.grp td::before{content:"";display:inline-block;width:9px;height:9px;backgroun
 .skip{position:absolute;left:-9999px;top:8px;background:var(--rust);color:#fff;padding:8px 12px;z-index:10}.skip:focus{left:16px}
 th[scope=row]{font:400 11px/1.6 var(--mono);text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--line);border-right:1px solid var(--line);white-space:normal}
 .lede{font-size:18px;max-width:65ch}
+/* Variant background: heading column beside the text, ruled between chapters */
+.about p{margin:0}
+.about-ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 32px;border-top:1px solid var(--line);padding-top:24px}
+.about-ch h3{font:500 20px/1.15 var(--sans);text-transform:uppercase;margin:0}
+.about-ch>div{display:flex;flex-direction:column;gap:14px;max-width:65ch}
+.about-ch ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.about-ch li{position:relative;padding-left:20px}
+.about-ch li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;background:var(--olive)}
+@media(max-width:700px){.about-ch{grid-template-columns:minmax(0,1fr)}}
+/* A term that opens a drawer: underlined like a link, with the vermilion triangle */
+.drawer-term{text-decoration:underline;text-decoration-color:var(--rust);text-underline-offset:3px}
+.drawer-term::after{content:"";display:inline-block;width:8px;height:7px;margin-left:5px;clip-path:var(--tri);background:var(--hot)}
+.drawer-term:hover{color:var(--rust)}
+.drawer-term:focus-visible,.drawer-close:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+/* Drawer: a sheet pulled in from the right edge */
+.drawer{position:fixed;inset:0 0 0 auto;margin:0;padding:0;width:min(520px,100%);max-width:100%;height:100%;max-height:100%;border:0;border-left:1px solid var(--ink);background:var(--paper);color:var(--ink);overscroll-behavior:contain;
+  translate:100% 0;transition:translate .35s cubic-bezier(.2,.7,.2,1),overlay .35s allow-discrete,display .35s allow-discrete}
+.drawer[open]{translate:0 0}
+@starting-style{.drawer[open]{translate:100% 0}}
+.drawer::backdrop{background:rgb(34 34 32/0);transition:background .35s,overlay .35s allow-discrete,display .35s allow-discrete}
+.drawer[open]::backdrop{background:rgb(34 34 32/.45)}
+@starting-style{.drawer[open]::backdrop{background:rgb(34 34 32/0)}}
+html:has(.drawer[open]){overflow:hidden}
+.drawer-panel{min-height:100%}
+.drawer-bar{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:stretch;border-bottom:1px solid var(--line);background:var(--paper)}
+.drawer-bar .kicker{align-self:center;padding:14px 24px}
+.drawer-bar form{display:flex}
+.drawer-close{border:0;border-left:1px solid var(--line);background:none;color:var(--ink);padding:14px 22px;font:400 11px/1.5 var(--mono);text-transform:uppercase;cursor:pointer}
+.drawer-close:hover{background:var(--olive);color:var(--paper)}
+.drawer-close:focus-visible{outline-offset:-4px}
+.drawer-body{display:flex;flex-direction:column;gap:22px;padding:28px 24px 40px}
+.drawer-body h2{font-size:32px}
+.drawer-body p{margin:0}
+.drawer-more{font:400 11px/1.5 var(--mono);text-transform:uppercase}
+.drawer-body .about-ch{grid-template-columns:minmax(0,1fr)}
+@media(prefers-reduced-motion:reduce){.drawer,.drawer::backdrop{transition:none}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:860px){
   .bar{grid-template-columns:1fr}
