@@ -2,6 +2,7 @@ import content from "@/data/content.json";
 import variantsRaw from "@/data/variants.json";
 import tablesData from "@/data/tables_data.json";
 import tablesIndex from "@/data/tables-index.json";
+import { namedImage } from "./imageNames";
 
 export type Photo = {
   id: string; kind: string; page: number; printed_page: number | null; caption: string | null; credit: string | null;
@@ -15,9 +16,16 @@ export type Table = { key: string; number: number; title: string; intro?: string
 export type TableImage = { id: string; page: number; table_key: string; image: string; title: string };
 
 /** Display-only repair: the generic alt text reads "... of the book", which site copy leaves out. Data stays as generated. */
-export const photos = (content as unknown as Photo[]).map((p) => ({ ...p, alt: p.alt.replace(/^((?:Photo|Diagram) from page \d+) of the book$/, "$1") }));
+const raw = (content as unknown as Photo[]).map((p) => ({ ...p, alt: p.alt.replace(/^((?:Photo|Diagram) from page \d+) of the book$/, "$1") }));
+export const photos: Photo[] = raw.map((p) => {
+  // The other half of a spread is named after the printed caption.
+  const words = p.caption ? p.alt : (p.related.length === 1 && raw.find((x) => x.id === p.related[0])?.alt) || p.alt;
+  return { ...p, image: namedImage(p.image, "humvee", words), thumb: namedImage(p.thumb, "humvee", words) };
+});
 export const tables = tablesData as unknown as Table[];
-export const tableImages = tablesIndex as unknown as TableImage[];
+export const tableImages = (tablesIndex as unknown as TableImage[]).map((t) => ({
+  ...t, image: namedImage(t.image, "humvee table", tables.find((x) => x.key === t.table_key)?.title),
+}));
 
 const seen = new Map<string, number>();
 export const variants: Variant[] = (variantsRaw as any[]).map((v) => {

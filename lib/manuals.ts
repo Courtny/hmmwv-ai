@@ -5,6 +5,7 @@ import setup9281523734 from "@/data/manuals/tm-9-2815-237-34-setup.json";
 import setup9281523734p from "@/data/manuals/tm-9-2815-237-34p-setup.json";
 import setup232033513p from "@/data/manuals/tb-9-2320-335-13p-setup.json";
 import { repairSections } from "./manualRepairs";
+import { namedImage } from "./imageNames";
 
 /**
  * Technical manuals. Content (sections, figures, tables) is generated into
@@ -141,7 +142,17 @@ const setupBoxes: Record<string, Record<string, SetupBox>> = {
 /** The manuals as the site shows them: captured text with its display repairs applied. */
 export const manuals: Manual[] = captured.map((m) => ({
   ...m,
-  data: { ...m.data, sections: repairSections(m.data.sections, m.data.figures, setupBoxes[m.id] ?? {}) },
+  data: {
+    ...m.data,
+    sections: repairSections(m.data.sections, m.data.figures, setupBoxes[m.id] ?? {}),
+    // Image paths carry what they show, for image search (lib/imageNames.ts).
+    cover: { ...m.data.cover, image: namedImage(m.data.cover.image, m.number, m.subject, m.noun) },
+    figures: Object.fromEntries(Object.entries(m.data.figures).map(([id, f]) => {
+      const words = f.alt || f.caption;
+      return [id, { ...f, image: namedImage(f.image, m.number, words), thumb: namedImage(f.thumb, m.number, words) }];
+    })),
+    tables: Object.fromEntries(Object.entries(m.data.tables).map(([key, t]) => [key, { ...t, crops: t.crops.map((c) => namedImage(c, m.number, t.title ?? "table")) }])),
+  },
 }));
 
 export const manualById = (id: string) => manuals.find((m) => m.id === id);
