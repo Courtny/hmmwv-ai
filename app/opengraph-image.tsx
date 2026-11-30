@@ -9,8 +9,8 @@ export default function Image() {
   return card({
     kicker: "Reference archive",
     title: "Humvee variants, specs and photos",
-    titleSize: 116,
-    subtitle: "Every factory HMMWV variant with engine, dimensions and performance data, transcribed from the book.",
+    titleSize: 84,
+    subtitle: "Every factory HMMWV variant with engine, dimensions and performance data.",
     stats: [
       { label: "Variants", value: String(variants.length) },
       { label: "Photos", value: `${photos.length}, credited` },

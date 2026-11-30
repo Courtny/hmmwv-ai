@@ -10,7 +10,7 @@ export function GET() {
   const lines = [
     "# hmmwv.ai",
     "",
-    "> Reference for the Humvee (HMMWV, High Mobility Multipurpose Wheeled Vehicle): every factory variant with engine, transmission, dimensions and performance, plus credited photos and spec tables transcribed from a published book. Table values are kept exactly as printed.",
+    "> Reference for the Humvee (HMMWV, High Mobility Multipurpose Wheeled Vehicle): every factory variant with engine, transmission, dimensions and performance, plus credited photos and spec tables. Table values are kept exactly as printed.",
     "",
     `The site covers ${variants.length} variants, ${photos.length} photos and ${tables.length} tables. Each variant page joins Table 1 (variants), Table 3 (engine), Table 8 (dimensions) and Table 9 (performance) by series. Photo credits belong to the rights holders named on each photo page.`,
     "",

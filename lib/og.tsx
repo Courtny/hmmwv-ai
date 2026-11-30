@@ -13,20 +13,20 @@ const Triangle = ({ size }: { size: number }) => (
 export const OG_SIZE = { width: 1200, height: 630 };
 
 const font = (f: string) => readFileSync(join(process.cwd(), "assets/fonts", f));
-type Font = { name: string; data: Buffer; weight: 400 | 500 | 600 | 700; style: "normal" };
+type Font = { name: string; data: Buffer; weight: 400 | 500 | 600; style: "normal" };
 let fonts: Font[] | undefined;
 export const ogFonts = (): Font[] => (fonts ??= [
-  { name: "Barlow", data: font("barlow-condensed-latin-700-normal.woff"), weight: 700, style: "normal" },
-  { name: "Plex", data: font("ibm-plex-sans-latin-400-normal.woff"), weight: 400, style: "normal" },
-  { name: "Plex", data: font("ibm-plex-sans-latin-600-normal.woff"), weight: 600, style: "normal" },
-  { name: "Mono", data: font("ibm-plex-mono-latin-500-normal.woff"), weight: 500, style: "normal" },
+  { name: "Sans", data: font("inter-tight-latin-400-normal.woff"), weight: 400, style: "normal" },
+  { name: "Sans", data: font("inter-tight-latin-500-normal.woff"), weight: 500, style: "normal" },
+  { name: "Sans", data: font("inter-tight-latin-600-normal.woff"), weight: 600, style: "normal" },
+  { name: "Mono", data: font("geist-mono-latin-500-normal.woff"), weight: 500, style: "normal" },
 ]);
 
-/** The hmmwv.ai mark: a green square with a condensed H and a vermilion triangle. */
+/** The hmmwv.ai mark: a green square with an H and a vermilion triangle. */
 export function Mark({ size }: { size: number }) {
   return (
     <div style={{ position: "relative", width: size, height: size, background: C.olive, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", borderRadius: 0 }}>
-      <div style={{ fontFamily: "Barlow", fontWeight: 700, fontSize: size * 0.78, color: C.paper, lineHeight: 1, marginTop: -size * 0.04 }}>H</div>
+      <div style={{ fontFamily: "Sans", fontWeight: 600, fontSize: size * 0.66, color: C.paper, lineHeight: 1 }}>H</div>
       <div style={{ position: "absolute", right: size * 0.06, top: size * 0.06, display: "flex" }}><Triangle size={size * 0.28} /></div>
     </div>
   );
@@ -35,21 +35,21 @@ export function Mark({ size }: { size: number }) {
 export type Stat = { label: string; value: string };
 
 /** Fit a headline to the card: shorter strings get bigger type. */
-const headSize = (s: string) => (s.length <= 8 ? 210 : s.length <= 14 ? 150 : s.length <= 28 ? 96 : 72);
+const headSize = (s: string) => (s.length <= 8 ? 180 : s.length <= 14 ? 112 : s.length <= 28 ? 80 : 58);
 
 export function card({ kicker, title, subtitle, stats = [], footer = "", titleSize }: { kicker: string; title: string; subtitle?: string; stats?: Stat[]; footer?: string; titleSize?: number }) {
   return new ImageResponse(
     (
-      <div style={{ position: "relative", width: "100%", height: "100%", display: "flex", flexDirection: "column", background: C.paper, fontFamily: "Plex", color: C.ink }}>
+      <div style={{ position: "relative", width: "100%", height: "100%", display: "flex", flexDirection: "column", background: C.paper, fontFamily: "Sans", color: C.ink }}>
         <div style={{ display: "flex", alignItems: "center", gap: 18, borderBottom: `2px solid ${C.line}`, padding: "22px 56px" }}>
           <Mark size={44} />
-          <div style={{ fontFamily: "Barlow", fontWeight: 700, fontSize: 34, letterSpacing: 2, color: C.ink, textTransform: "uppercase" }}>hmmwv.ai</div>
+          <div style={{ fontWeight: 600, fontSize: 30, letterSpacing: -0.5, color: C.ink, textTransform: "uppercase" }}>hmmwv.ai</div>
           <div style={{ flex: 1 }} />
           <div style={{ fontFamily: "Mono", fontSize: 20, color: C.muted, letterSpacing: 3, textTransform: "uppercase" }}>Humvee reference</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", flex: 1, padding: "40px 56px 0", gap: 12 }}>
           <div style={{ fontFamily: "Mono", fontSize: 22, color: C.olive, letterSpacing: 3, textTransform: "uppercase" }}>{kicker}</div>
-          <div style={{ fontFamily: "Barlow", fontWeight: 700, fontSize: titleSize ?? headSize(title), lineHeight: 0.92, textTransform: "uppercase" }}>{title}</div>
+          <div style={{ fontWeight: 500, fontSize: titleSize ?? headSize(title), letterSpacing: -0.035 * (titleSize ?? headSize(title)), lineHeight: 0.98, textTransform: "uppercase" }}>{title}</div>
           {subtitle && <div style={{ fontSize: 30, color: C.muted, lineHeight: 1.3, maxWidth: 1040, display: "flex" }}>{subtitle}</div>}
         </div>
         {stats.length > 0 ? (

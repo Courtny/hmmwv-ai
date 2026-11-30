@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const c = captionOf(p);
   return pageMeta({
     title: c.from ? `${heading(photoById(c.from)!.alt, 36)} (spread, ${p.id})` : `${heading(c.alt, 44)} (${p.id})`,
-    description: `${clip(`${c.caption ?? `${c.alt}. Uncaptioned ${p.kind} from the book`}${c.credit ? ` Photo: ${c.credit}.` : ""}`, 140)} (${p.id})`,
+    description: `${clip(`${c.caption ?? `${c.alt}. Uncaptioned ${p.kind}`}${c.credit ? ` Photo: ${c.credit}.` : ""}`, 140)} (${p.id})`,
     path: `/photos/${p.id}/`,
     image: p,
   });
@@ -40,7 +40,7 @@ export default async function PhotoPage({ params }: { params: Promise<{ id: stri
         <h1 style={{ fontSize: "clamp(24px, 3vw, 34px)" }}>{heading(c.alt)}</h1>
         <figure>
           <img src={`/${p.image}`} alt={c.alt} width={p.width} height={p.height} style={{ width: "100%", height: "auto", maxWidth: Math.min(1100, p.width) }} />
-          <figcaption style={{ fontSize: 18, maxWidth: "70ch", color: "inherit" }}>{c.caption ?? <em>No caption in the book.</em>}{c.from && <> <em>(Caption and credit printed with <Link href={`/photos/${c.from}/`}>{c.from}</Link>, the other half of this spread.)</em></>}</figcaption>
+          <figcaption style={{ fontSize: 18, maxWidth: "70ch", color: "inherit" }}>{c.caption ?? <em>No caption.</em>}{c.from && <> <em>(Caption and credit printed with <Link href={`/photos/${c.from}/`}>{c.from}</Link>, the other half of this spread.)</em></>}</figcaption>
         </figure>
         <div className="mono">{c.credit ? `Photo: ${c.credit} · ` : ""}page {p.page}{p.printed_page ? ` (printed ${p.printed_page})` : ""} · {p.id}</div>
         {vs.length > 0 && <div><h2 className="kicker">Variants in this photo</h2>
