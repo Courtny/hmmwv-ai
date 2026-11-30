@@ -1,8 +1,8 @@
-"""Check traced SVGs and make the potrace fallback match what the site expects.
+"""Trace line art with potrace, in the shape the site expects, and check the result.
 
 The site (lib/procedures.ts diagramSvg) recolours a two-tone trace: every non-white
-hex fill becomes ink and #ffffff becomes the card colour. VectorMagic's SVG already has
-that shape: viewBox = input pixels, flat <path fill="#rrggbb"> elements.
+hex fill becomes ink and #ffffff becomes the card colour. So a trace has viewBox = input
+pixels and flat <path fill="#rrggbb"> elements.
 """
 from __future__ import annotations
 
@@ -48,39 +48,8 @@ def problems(info: SvgInfo, png_size: tuple[int, int]) -> list[str]:
     if len(dark) > 1:
         out.append(f"{len(info.fills)} colours ({', '.join(sorted(info.fills))}); use a 2-colour palette")
     if info.bytes > 1_000_000:
-        out.append(f"large file ({info.bytes // 1000} kB); try a lower detail setting")
+        out.append(f"large file ({info.bytes // 1000} kB)")
     return out
-
-
-def snap_two_tone(src: Path, dst: Path, threshold: float = 0.5) -> int:
-    """Copy src to dst with every fill snapped to black or white by luminance.
-
-    VectorMagic sometimes keeps anti-aliasing greys even on 1-bit art. The site turns
-    every non-white fill into ink, so a near-white grey would print as a dark blob.
-    Paths stay in their original order, so a light layer over a dark one still reads
-    correctly. Returns how many distinct colours were snapped.
-    """
-    s = src.read_text(errors="replace")
-    # Other tracers (the capture kit's vectorize.py, older copies) write short hex like
-    # #fff; the site only recolours six-digit fills, so expand them first.
-    s = re.sub(r'fill="#([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])"',
-               lambda m: 'fill="#' + "".join(c * 2 for c in m.groups()) + '"', s)
-    # Metadata (C2PA provenance, editor data) would be inlined on the page as-is.
-    s = re.sub(r"<metadata\b.*?</metadata>|<c2pa:manifest\b.*?</c2pa:manifest>", "", s, flags=re.S)
-    s = re.sub(r'\s+xmlns:c2pa="[^"]*"', "", s)
-    seen: set[str] = set()
-
-    def snap(m: re.Match) -> str:
-        c = m.group(1).lower()
-        if c in ("#000000", "#ffffff"):
-            return f'fill="{c}"'
-        seen.add(c)
-        r, g, b = (int(c[i:i + 2], 16) / 255 for i in (1, 3, 5))
-        lum = 0.2126 * r + 0.7152 * g + 0.0722 * b
-        return 'fill="#ffffff"' if lum >= threshold else 'fill="#000000"'
-
-    dst.write_text(re.sub(r'fill="(#[0-9a-fA-F]{6})"', snap, s))
-    return len(seen)
 
 
 def potrace_available() -> bool:

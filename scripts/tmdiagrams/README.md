@@ -4,9 +4,8 @@ Turns figures from a technical manual capture (the output of the capture-technic
 task: `manifest.json`, `images/`, `pages/`) into what a procedure page needs: a two-tone
 SVG trace, the callout ring positions, and a draft `Procedure` entry for `lib/procedures.ts`.
 
-VectorMagic has no command line, so the trace step is a hand-off: the tool fills a folder,
-you run one VectorMagic batch, the tool picks the SVGs up. potrace is a fallback that runs
-on its own (`ingest --potrace`).
+Tracing is done with potrace, which runs unattended. It is the project's only tracer: on thin
+line art with small lettering it keeps numbers and fine lines sharp, in small files.
 
 ## Setup (once)
 
@@ -30,19 +29,12 @@ are kept in `diagrams/<tm>/<id>.json`, which is in git, so commit them after a r
    .venv/bin/python scripts/tm_diagrams.py prep CAPTURE --pages 190-200 --with-callouts
    ```
    Select with `--ids p193-img01 ...`, `--pages`, `--kind "exploded view"`, `--limit`.
-2. **Trace in VectorMagic** (batch mode): add every PNG in `to-trace/` (prep fills it with the figures that have no SVG in `out/` yet), use black-and-white line
-   art settings (no blending, high quality, 2 colours), export SVG to `out/` keeping the
-   file names. Any uniform scale is fine (VectorMagic exported at half the PNG size):
-   ingest scales the callouts to the SVG's viewBox and flags a changed aspect ratio.
-   On thin line art with small lettering (the TB 9-2320-335-13&P drawings) VectorMagic broke up
-   numbers and fine lines; potrace was sharper and about half the size, so that manual uses
-   `ingest CAPTURE --potrace-only`, with no VectorMagic batch.
-3. **Ingest**: check the SVGs (aspect, two colours, white background, size).
+2. **Ingest**: trace each figure with potrace and check the SVG (aspect, two colours, white
+   background, size). Existing traces are kept unless you add `--force`.
    ```bash
-   .venv/bin/python scripts/tm_diagrams.py ingest CAPTURE            # VectorMagic only
-   .venv/bin/python scripts/tm_diagrams.py ingest CAPTURE --potrace  # potrace for the rest
+   .venv/bin/python scripts/tm_diagrams.py ingest CAPTURE
    ```
-4. **Review**: open `review.html` (start the `diagram-review` server in `.claude/launch.json`,
+3. **Review**: open `review.html` (start the `diagram-review` server in `.claude/launch.json`,
    then go to `http://localhost:8765/<tm>/review.html`). Each figure shows the scan and the
    trace with the detected rings: green read and in the key, amber guessed, red unread.
    Fix a figure by editing `diagrams/<tm>/<id>.json` (set `n`, and `confidence` to 1 once checked;
@@ -54,12 +46,12 @@ are kept in `diagrams/<tm>/<id>.json`, which is in git, so commit them after a r
    `rematch CAPTURE` matches the stored readings to the key again without re-running OCR.
    It keeps rings set to confidence 1, reads decimal callouts ("51" for 5.1), and swaps the
    keys of two figures on one page when each matches the other's key better.
-5. **Emit**: copy approved traces to `assets/diagrams/` (it also writes a one-figure draft to
+4. **Emit**: copy approved traces to `assets/diagrams/` (it also writes a one-figure draft to
    `drafts/<id>.ts`, useful for a hand-written procedure).
    ```bash
    .venv/bin/python scripts/tm_diagrams.py emit CAPTURE --ids p193-img01
    ```
-6. **Build procedures**: one procedure per lettered subsection of a paragraph, from the
+5. **Build procedures**: one procedure per lettered subsection of a paragraph, from the
    manual data, the reviewed callouts and the emitted SVGs.
    ```bash
    .venv/bin/python scripts/build_procedures.py tm-9-2815-237-34
@@ -71,7 +63,7 @@ are kept in `diagrams/<tm>/<id>.json`, which is in git, so commit them after a r
    published as a draft (noindex). Subsections with a hand-written procedure are listed in
    `HAND_WRITTEN` at the top of the script.
 
-7. **Parts manuals (RPSTL)**: plates are not procedures. After emit, build the plates the work
+6. **Parts manuals (RPSTL)**: plates are not procedures. After emit, build the plates the work
    package pages show beside their parts lists (a callout finds the item's rows, a row its callout):
    ```bash
    .venv/bin/python scripts/build_plates.py tm-9-2815-237-34p

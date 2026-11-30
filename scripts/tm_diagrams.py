@@ -4,8 +4,7 @@
 Workflow, per TM capture folder (see scripts/tmdiagrams/README.md):
 
   prep     copy chosen figures to work/diagrams/<tm>/in/ and find their callouts
-  (you)    run VectorMagic batch: in/ -> out/ as SVG
-  ingest   check the SVGs in out/ (or trace with potrace), refresh the review page
+  ingest   trace them with potrace, check the SVGs, refresh the review page
   review   rebuild review.html after hand edits to diagrams/<tm>/<id>.json
   emit     copy approved SVGs to assets/diagrams/ and write procedure drafts
   status   counts per stage
@@ -32,7 +31,7 @@ ASSETS = ROOT / "assets" / "diagrams"
 
 def workdir(cap: Capture) -> Path:
     w = WORK / cap.tm
-    for sub in ("in", "out", "clean", "traced", "drafts", "to-trace"):
+    for sub in ("in", "traced", "drafts"):
         (w / sub).mkdir(parents=True, exist_ok=True)
     figdir(w).mkdir(parents=True, exist_ok=True)
     return w
@@ -93,23 +92,9 @@ def cmd_prep(a) -> None:
         flag = "" if ok == len(hits) and not missing else "  <- review"
         print(f"  [{i}/{len(figs)}] {f.id}: {len(hits)} rings, {ok} read in key, {len(missing)} missing{flag}")
     page = review.build(w, cap.tm)
-    # PNGs with no VectorMagic SVG yet, so a batch never re-traces finished figures.
-    todo = w / "to-trace"
-    shutil.rmtree(todo, ignore_errors=True)
-    todo.mkdir()
-    waiting = [png for png in sorted((w / "in").glob("*.png")) if not (w / "out" / f"{png.stem}.svg").exists()]
-    for png in waiting:
-        shutil.copyfile(png, todo / png.name)
     print(f"""
-Prepped {len(figs)} figures in {w.relative_to(ROOT)}/ ({len(waiting)} still to trace)
-
-Next, in VectorMagic (batch mode):
-  1. Add every PNG in {todo.relative_to(ROOT)}/
-  2. Settings for black-and-white line art: no blending, high quality,
-     2 colours (black and white). Same settings as the water crossover.
-  3. Export SVG into {(w / 'out').relative_to(ROOT)}/ keeping the file names
-     (p193-img01.png -> p193-img01.svg).
-Then run:  .venv/bin/python scripts/tm_diagrams.py ingest {a.capture}
+Prepped {len(figs)} figures in {w.relative_to(ROOT)}/
+Next:  .venv/bin/python scripts/tm_diagrams.py ingest {a.capture}
 
 Review page: {page}""")
 
@@ -119,38 +104,26 @@ Review page: {page}""")
 def cmd_ingest(a) -> None:
     cap = Capture(a.capture)
     w = workdir(cap)
-    n_vm = n_po = n_none = 0
-    for fid in fig_ids(w, a.ids):
+    if not svg.potrace_available():
+        raise SystemExit("potrace is not installed (brew install potrace).")
+    ids = fig_ids(w, a.ids)
+    for fid in ids:
         fig = load_fig(w, fid)
-        vm = w / "out" / f"{fid}.svg"
-        po = w / "traced" / f"{fid}.svg"
-        snapped = 0
-        if vm.exists() and not a.potrace_only:
-            # Review and emit use a two-tone copy; out/ stays as VectorMagic wrote it.
-            path = w / "clean" / f"{fid}.svg"
-            snapped = svg.snap_two_tone(vm, path)
-            src, n_vm = "VectorMagic", n_vm + 1
-        elif a.potrace or a.potrace_only:
-            if not svg.potrace_available():
-                raise SystemExit("potrace is not installed (brew install potrace).")
-            if not po.exists() or a.force:
-                svg.trace_potrace(w / "in" / f"{fid}.png", po)
-            src, path, n_po = "potrace", po, n_po + 1
-        else:
-            n_none += 1
-            continue
+        png, path = w / "in" / f"{fid}.png", w / "traced" / f"{fid}.svg"
+        if not png.exists():
+            shutil.copyfile(cap.figures[fid].file, png)
+        if not path.exists() or a.force:
+            svg.trace_potrace(png, path)
         info = svg.inspect(path)
-        fig.update(svg=str(path.relative_to(w)), svg_source=src, viewbox=list(info.viewbox),
+        fig.pop("svg_snapped", None)  # left by the earlier tracer
+        fig.update(svg=str(path.relative_to(w)), svg_source="potrace", viewbox=list(info.viewbox),
                    scale=info.viewbox[0] / fig["size_px"][0], svg_problems=svg.problems(info, tuple(fig["size_px"])),
                    svg_kb=info.bytes // 1000)
         save_fig(w, fig)
-        fig["svg_snapped"] = snapped
-        save_fig(w, fig)
         issues = "; ".join(fig["svg_problems"]) or "ok"
-        note = f", {snapped} grey shades snapped to black/white" if snapped else ""
-        print(f"  {fid}: {src}, {info.paths} paths, {info.bytes // 1000} kB{note}: {issues}")
+        print(f"  {fid}: {info.paths} paths, {info.bytes // 1000} kB: {issues}")
     page = review.build(w, cap.tm)
-    print(f"\n{n_vm} from VectorMagic, {n_po} from potrace, {n_none} not traced yet.\nReview page: {page}")
+    print(f"\n{len(ids)} traced.\nReview page: {page}")
 
 
 def cmd_review(a) -> None:
@@ -307,17 +280,16 @@ def cmd_status(a) -> None:
     clean = sum(1 for f in figs if f["rings"] and all(r.get("confidence", 0) >= 0.95 for r in f["rings"]) and not f["missing"])
     images = sum(1 for f in figs if f.get("not_callouts"))
     traced = sum(1 for f in figs if f.get("svg"))
-    waiting = len(list((w / "in").glob("*.png"))) - len(list((w / "out").glob("*.svg")))
     emitted = len(list((w / "drafts").glob("*.ts")))
     print(f"{cap.tm}: {len(cap.figures)} figures in capture, {len(figs)} prepped, {clean} with clean callouts, {images} image only,\n"
-          f"{traced} traced, {max(waiting, 0)} PNGs without a VectorMagic SVG, {emitted} emitted.")
+          f"{traced} traced, {emitted} emitted.")
 
 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
 
-    s = sub.add_parser("prep", help="choose figures, copy them for VectorMagic, find callouts")
+    s = sub.add_parser("prep", help="choose figures, copy them, find callouts")
     s.add_argument("capture", help="TM capture folder (the unzipped capture task output)")
     s.add_argument("--ids", nargs="+", help="figure ids, e.g. p193-img01")
     s.add_argument("--pages", help="PDF pages, e.g. 190-200,227")
@@ -327,12 +299,10 @@ def main() -> None:
     s.add_argument("--force", action="store_true", help="redo callout detection, discarding hand edits")
     s.set_defaults(fn=cmd_prep)
 
-    s = sub.add_parser("ingest", help="check VectorMagic output (or trace with potrace)")
+    s = sub.add_parser("ingest", help="trace figures with potrace and check them")
     s.add_argument("capture")
     s.add_argument("--ids", nargs="+")
-    s.add_argument("--potrace", action="store_true", help="trace figures that have no VectorMagic SVG with potrace")
-    s.add_argument("--potrace-only", action="store_true", help="use potrace even where a VectorMagic SVG exists (keeps thin lines and small lettering)")
-    s.add_argument("--force", action="store_true", help="re-run potrace even if a trace exists")
+    s.add_argument("--force", action="store_true", help="re-trace figures that already have a trace")
     s.set_defaults(fn=cmd_ingest)
 
     s = sub.add_parser("review", help="rebuild review.html")

@@ -18,4 +18,4 @@ Crops: apply_actions.py grows each one to take in callout circles, parts plate n
 `build` can be re-run after editing agent outputs (it starts from figv/manifest_v1.json).
 
 Notes: merge_fig.py expects every v1 figure id from figv/manifest_v1.json to appear in the verifier output; ids that don't match are listed as unmatched. Tables in Appendix-style vector blocks ("Figure C-2" data blocks) are tables, not figures.
-9. Optional: `python3 -I run_capture.py PDF WORK vectorize` traces every figure to a two-tone SVG in out/svg named by figure ID (potracer, no hand-off, about 5 to 15 s per figure). Needs `pip install potracer`. Output drops straight into the repo's `scripts/tm_diagrams.py ingest` flow; callout detection and review still happen there.
+9. Optional: `python3 -I run_capture.py PDF WORK vectorize` traces every figure to a two-tone SVG in out/svg named by figure ID (potracer, no hand-off, about 5 to 15 s per figure). Needs `pip install potracer`. The site does not need this stage: the repo's `scripts/tm_diagrams.py ingest` traces with potrace itself, and callout detection and review happen there.
