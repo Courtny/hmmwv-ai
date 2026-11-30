@@ -25,4 +25,4 @@ tools/capture-kit/ is the pipeline that turns a text-layer manual PDF into the c
 scripts/tm_diagrams.py turns captured TM figures into traced SVGs and callout positions (VectorMagic hand-off, potrace fallback). See scripts/tmdiagrams/README.md. Python venv in .venv; work files in work/ (ignored). Reviewed callouts live in diagrams/<tm>/<id>.json (tracked; edit them by hand during review, never with prep --force).
 
 ## First task
-Join the series tables so each variant page shows engine and performance like the M1025 prototype: map each designation to its series (M998, M998A1, M998A2) and pull the matching columns from tables 3, 8 and 9 in data/tables_data.json. Skip swept volume (Table 1 and Table 3 disagree). See README.md TODO for the rest.
+Join the series tables so each variant page shows engine and performance like the M1025 prototype: map each designation to its series (M998, M998A1, M998A2) and pull the matching columns from tables 3, 8 and 9 in data/tables_data.json. Skip swept volume (Table 1 and Table 3 disagree). See docs/TODO.md for the rest.
