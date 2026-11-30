@@ -1,5 +1,6 @@
 import tm9281523734 from "@/data/manuals/tm-9-2815-237-34.json";
 import tm9281523734p from "@/data/manuals/tm-9-2815-237-34p.json";
+import tb9232033513p from "@/data/manuals/tb-9-2320-335-13p.json";
 
 /**
  * Technical manuals. Content (sections, figures, tables) is generated into
@@ -104,6 +105,22 @@ export const manuals: Manual[] = [
     summary:
       "Repair parts and special tools for the Humvee's 6.2L and 6.5L V8 diesel engine at direct and general support: an illustration plate for each assembly with its parts list (stock number, CAGE code, part number, quantity and the vehicles each part fits), the special tools, and cross-reference indexes by stock number and part number.",
     data: tm9281523734p as unknown as Data,
+  },
+  {
+    id: "tb-9-2320-335-13p",
+    number: "TB 9-2320-335-13&P",
+    otherNumbers: [],
+    title: "Operator and Field Maintenance and Repair Parts and Special Tools List (RPSTL) Instructions",
+    subject: "M1151A1, M1152A1 and M1165A1 (serial numbers 300000 and above)",
+    noun: "technical bulletin",
+    equipment:
+      "Truck, utility: expanded capacity, armament carrier, IAP/armor ready, M1151A1 (2320-01-540-2038); truck, utility: expanded capacity, enhanced, IAP/armor ready, M1152A1 (2320-01-540-2007); truck, utility: command and control/general purpose vehicle, IAP/armor ready, M1165A1 (2320-01-540-2017). Serial numbers 300000 and above.",
+    date: "30 May 2008",
+    issuedBy: "Headquarters, Departments of the Army and Marine Corps",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "Advance operator and maintenance instructions and repair parts for the expanded capacity M1151A1, M1152A1 and M1165A1 Humvees, serial numbers 300000 and above. It supplements TM 9-2320-387-10, -24 and -24P with PMCS, lubrication, cooling, brake and steering tests, unit to general support maintenance procedures, the maintenance allocation chart, and a parts list with 46 illustration plates and cross-reference indexes.",
+    data: tb9232033513p as unknown as Data,
   },
 ];
 

@@ -373,6 +373,9 @@ def main() -> None:
         while u["blocks"][-1]["t"] == "page":
             u["pages"].remove(u["blocks"].pop()["pdf"])
 
+    if layout == "paragraphs":
+        units = split_rpstl_appendix(units, content)
+
     # Unique slugs (a paragraph id can only start one unit, but be safe).
     seen: dict[str, int] = {}
     for u in units:
@@ -452,6 +455,56 @@ def main() -> None:
     for u in units:
         nb = sum(x["t"] != "page" for x in u["blocks"])
         print(f"  {u['slug']:<70} p.{u['printed'][0] if u['printed'] else '?'}  {len(u['pages'])} pages, {nb} blocks")
+
+
+PLATE = re.compile(r"^Figure (\d+)\.\s*(.+?)\.?$")
+INDEX_KEYS = {"nsn-index": "Cross-reference indexes", "part-number-index": "Cross-reference indexes",
+              "kits-parts": "Kits", "bulk-parts": "Bulk items"}
+
+
+def split_rpstl_appendix(units: list[dict], content: dict) -> list[dict]:
+    """A maintenance manual can carry its parts list as an appendix (TB 9-2320-335-13&P, Appendix E):
+    plates printed "Figure N. Title." each followed by a parts list table keyed fig-N-parts. Split
+    such an appendix into one section per plate (plate plus parts list), then kits, bulk items and
+    the cross-reference indexes. The page text of plate and parts list pages repeats the tables and
+    callout digits, so those sections keep only their figures and tables."""
+    out = []
+    for u in units:
+        plates = [x for x in u["blocks"] if x["t"] == "fig" and PLATE.match((content.get(x["id"]) or {}).get("caption") or "")]
+        if u["kind"] != "appendix" or len(plates) < 5:
+            out.append(u)
+            continue
+        parts: list[dict] = [dict(u, blocks=[], pages=[])]
+        current = None
+        pending_page = None
+
+        def start(name: str, title: str) -> None:
+            nonlocal current
+            current = name
+            parts.append({**u, "slug": f"appendix-{u['id'].lower()}-{slugify(title)}"[:80].rstrip("-"),
+                          "title": f"Appendix {u['id']}. {title}", "blocks": [], "pages": []})
+
+        for x in u["blocks"]:
+            if x["t"] == "page":
+                pending_page = x
+                continue
+            m = PLATE.match((content.get(x["id"]) or {}).get("caption") or "") if x["t"] == "fig" else None
+            if m and current != f"fig-{m.group(1)}":
+                name = re.sub(r"\s*\(Sheet \d+ of \d+\)", "", m.group(2)).rstrip(".")
+                start(f"fig-{m.group(1)}", f"Figure {m.group(1)}. {name}")
+            elif x["t"] == "tbl" and x.get("key") in INDEX_KEYS and current != INDEX_KEYS[x["key"]]:
+                start(INDEX_KEYS[x["key"]], INDEX_KEYS[x["key"]])
+            sec = parts[-1]
+            if len(parts) > 1 and x["t"] not in ("fig", "tbl"):
+                continue  # plate and list pages: text repeats the tables
+            if pending_page and (not sec["blocks"] or sec["blocks"][-1] is not pending_page):
+                sec["blocks"].append(pending_page)
+                if pending_page["pdf"] not in sec["pages"]:
+                    sec["pages"].append(pending_page["pdf"])
+            pending_page = None
+            sec["blocks"].append(x)
+        out.extend(p for p in parts if any(b["t"] != "page" for b in p["blocks"]))
+    return out
 
 
 def render_cover(pdf: Path, pub: Path) -> dict:
