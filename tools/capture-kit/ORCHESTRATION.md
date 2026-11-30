@@ -14,6 +14,7 @@ Use a mid-tier model for builders and verifiers; a stronger model for the blind 
 9. Spot-check: open 10 random figures and 5 tables against the page, confirm counts in review.md, then send the zip of out/ (images, tables, excluded, pages, data, web, manual.md, captions.md, tables.md, manifest.json, review.md) with a short summary: counts, open issues, next steps.
 
 Parts manuals (RPSTL, folios like "0002 00-1"): prep puts RPSTL_NOTES.md in specs/; tell the figure and table agents to follow it with their spec. Callouts there are bare numbers, keys come from the parts list after each plate, and the cross-reference indexes are tables.
+Crops: apply_actions.py grows each one to take in callout circles, parts plate numbers and dimension text outside the embedded picture. After looking at flagged crops on contact sheets, fix the rest with resize or exclude actions and list the good ones in config.json `reviewed_crops`.
 `build` can be re-run after editing agent outputs (it starts from figv/manifest_v1.json).
 
 Notes: merge_fig.py expects every v1 figure id from figv/manifest_v1.json to appear in the verifier output; ids that don't match are listed as unmatched. Tables in Appendix-style vector blocks ("Figure C-2" data blocks) are tables, not figures.

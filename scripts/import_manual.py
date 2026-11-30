@@ -368,6 +368,8 @@ def main() -> None:
     layout = "parts" if wp_pages > 0.3 * len(structure) else "paragraphs"
     b = PartsBuilder(cap) if layout == "parts" else Builder(cap)
     b.run(n_pages)
+    for u in b.units:  # page text can still name a figure the capture excluded
+        u["blocks"] = [x for x in u["blocks"] if x["t"] != "fig" or x["id"] in content]
     units = [u for u in b.units if any(x["t"] != "page" for x in u["blocks"])]
     for u in units:  # a page marker with nothing after it belongs to the next section
         while u["blocks"][-1]["t"] == "page":

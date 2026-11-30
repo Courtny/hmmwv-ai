@@ -8,6 +8,7 @@ PDF = sys.argv[1]; doc = fitz.open(PDF); N = len(doc)
 for d in ("figv/out", "tbl/pages", "tbl/lines", "tbl/out1", "tbl/out2", "audit/sheets", "adj"):
     os.makedirs(d, exist_ok=True)
 shutil.copy("out/manifest.json", "figv/manifest_v1.json")
+shutil.copytree("out/images", "figv/images_v1", dirs_exist_ok=True)   # build re-renders over out/images
 for i, p in enumerate(doc, 1):
     p.get_pixmap(dpi=110, colorspace=fitz.csGRAY).save(f"tbl/pages/p-{i:03d}.png")
     ws = sorted(p.get_text("words"), key=lambda w: ((w[1] + w[3]) / 2, w[0])); lines, cur = [], []
