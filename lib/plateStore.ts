@@ -28,7 +28,9 @@ function paintRows() {
   const current = state.active ?? state.pinned;
   document.querySelectorAll<HTMLElement>("tr[data-item]").forEach((tr) => {
     tr.classList.toggle("on", tr.dataset.item === current);
-    tr.setAttribute("aria-pressed", String(tr.dataset.item === state.pinned));
+    const pinned = tr.dataset.item === state.pinned;
+    tr.classList.toggle("pinned", pinned);
+    tr.querySelector(".part-item")?.setAttribute("aria-pressed", String(pinned));
   });
 }
 
@@ -57,10 +59,8 @@ const onPin = (n: string) => {
   if (fig) setPlate({ full: fig });
 };
 
-/** Parts list rows answer to the plates: hover previews an item, a click or Enter pins it. */
+/** Parts list rows answer to the plates: hover or focus previews an item; a click on the row or its item number pins it. */
 function bindRows() {
-  const rows = document.querySelectorAll<HTMLElement>("tr[data-item]");
-  rows.forEach((tr) => { tr.tabIndex = 0; tr.setAttribute("role", "button"); });
   const over = (e: Event) => { const n = itemOf(e.target as Element); if (n) setPlate({ active: n }); };
   const out = (e: Event) => {
     const to = (e as MouseEvent).relatedTarget as Element | null;
@@ -72,21 +72,15 @@ function bindRows() {
     if (pinned) onPin(pinned);
   };
   const click = (e: Event) => {
-    // Links, buttons and the drawer they open do their own work.
-    if ((e.target as Element).closest("a, button, dialog")) return;
+    // Links, lookup buttons and the drawer they open do their own work.
+    if ((e.target as Element).closest("a, button:not(.part-item), dialog")) return;
     const n = itemOf(e.target as Element); if (n) pick(n);
-  };
-  const key = (e: KeyboardEvent) => {
-    if (e.key !== "Enter" && e.key !== " ") return;
-    const n = itemOf(e.target as Element);
-    if (n && (e.target as Element).matches("tr[data-item]")) { e.preventDefault(); pick(n); }
   };
   document.addEventListener("mouseover", over);
   document.addEventListener("mouseout", out);
   document.addEventListener("focusin", over);
   document.addEventListener("focusout", out);
   document.addEventListener("click", click);
-  document.addEventListener("keydown", key);
   paintRows();
   return () => {
     document.removeEventListener("mouseover", over);
@@ -94,6 +88,5 @@ function bindRows() {
     document.removeEventListener("focusin", over);
     document.removeEventListener("focusout", out);
     document.removeEventListener("click", click);
-    document.removeEventListener("keydown", key);
   };
 }

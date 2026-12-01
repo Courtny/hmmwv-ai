@@ -85,7 +85,7 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
           case "fig":
             return plated && plateFor(m.id, b.id) ? null : <FigureBlock key={i} m={m} id={b.id} />;
           case "tbl":
-            return <TableBlock key={i} m={m} k={b.key} id={b.id} printed={printed} lookup={lookup} />;
+            return <TableBlock key={i} m={m} k={b.key} id={b.id} printed={printed} lookup={lookup} plated={plated} />;
         }
       })}
       {lookup && <PartDrawer lookup={lookup} />}
@@ -144,7 +144,7 @@ function FigureBlock({ m, id }: { m: Manual; id: string }) {
 /** Parts list columns that open the part drawer. */
 const LOOKUP_COLS: Record<number, PartField> = { 1: "smr", 2: "nsn", 3: "cage", 4: "pn" };
 
-function TableBlock({ m, k, id, printed, lookup }: { m: Manual; k: string | null; id: string; printed: string | null; lookup: PartLookup | null }) {
+function TableBlock({ m, k, id, printed, lookup, plated }: { m: Manual; k: string | null; id: string; printed: string | null; lookup: PartLookup | null; plated: boolean }) {
   const t = k ? m.data.tables[k] : undefined;
   if (!t) return null;
   // A table continued over several pages is listed once, at its first page.
@@ -157,8 +157,11 @@ function TableBlock({ m, k, id, printed, lookup }: { m: Manual; k: string | null
   const items = /^item no$/i.test(t.columns[0] ?? "");
   const cell = (c: string, l: number, row: string[]) => {
     const field = items ? LOOKUP_COLS[l] : undefined;
-    const part = field && c && lookup?.rows[partKey(row)] ? partKey(row) : null;
+    const key = field && c ? partKey(row) : null;
+    const part = key && lookup?.rows[key] ? key : null;
     if (part) return <PartCell part={part} field={field!}>{show(c)}</PartCell>;
+    // Beside a plate, the item number is the keyboard's way to pin the row's item.
+    if (plated && items && l === 0 && c) return <button type="button" className="part-item" aria-pressed="false" title="Show this item on the plate">{show(c)}</button>;
     const s = l === figCol ? lists?.get(c) : undefined;
     return s ? <Link href={sectionPath(m, s)}>{show(c)}</Link> : show(c);
   };
