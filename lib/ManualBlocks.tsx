@@ -4,6 +4,8 @@ import { credit, pdfUrl, show, partsListSections, sectionPath } from "./manuals"
 import { proceduresForFigure, procedurePath } from "./procedures";
 import { plateFor } from "./plates";
 import { PartsPlate } from "./PartsPlate";
+import { partKey, partLookupFor, type PartField, type PartLookup } from "./partLookup";
+import { PartCell, PartDrawer } from "./PartDrawer";
 
 /** One manual section, block by block, as captured from the page text. */
 export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
@@ -18,6 +20,7 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
   let printed: string | null = null;
   // Parts lists: traced plates get a column of their own, beside the parts list on wide screens.
   const plated = out.some((b) => b.t === "fig" && plateFor(m.id, b.id));
+  const lookup = partLookupFor(m, s);
   const body = (
     <div className="tm-body">
       {out.map((b, i) => {
@@ -82,9 +85,10 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
           case "fig":
             return plated && plateFor(m.id, b.id) ? null : <FigureBlock key={i} m={m} id={b.id} />;
           case "tbl":
-            return <TableBlock key={i} m={m} k={b.key} id={b.id} printed={printed} />;
+            return <TableBlock key={i} m={m} k={b.key} id={b.id} printed={printed} lookup={lookup} />;
         }
       })}
+      {lookup && <PartDrawer lookup={lookup} />}
     </div>
   );
   if (!plated) return body;
@@ -137,7 +141,10 @@ function FigureBlock({ m, id }: { m: Manual; id: string }) {
   );
 }
 
-function TableBlock({ m, k, id, printed }: { m: Manual; k: string | null; id: string; printed: string | null }) {
+/** Parts list columns that open the part drawer. */
+const LOOKUP_COLS: Record<number, PartField> = { 1: "smr", 2: "nsn", 3: "cage", 4: "pn" };
+
+function TableBlock({ m, k, id, printed, lookup }: { m: Manual; k: string | null; id: string; printed: string | null; lookup: PartLookup | null }) {
   const t = k ? m.data.tables[k] : undefined;
   if (!t) return null;
   // A table continued over several pages is listed once, at its first page.
@@ -148,7 +155,10 @@ function TableBlock({ m, k, id, printed }: { m: Manual; k: string | null; id: st
   const lists = figCol >= 0 ? partsListSections(m) : null;
   // Parts lists: each row carries its item number, so the plate can find it.
   const items = /^item no$/i.test(t.columns[0] ?? "");
-  const cell = (c: string, l: number) => {
+  const cell = (c: string, l: number, row: string[]) => {
+    const field = items ? LOOKUP_COLS[l] : undefined;
+    const part = field && c && lookup?.rows[partKey(row)] ? partKey(row) : null;
+    if (part) return <PartCell part={part} field={field!}>{show(c)}</PartCell>;
     const s = l === figCol ? lists?.get(c) : undefined;
     return s ? <Link href={sectionPath(m, s)}>{show(c)}</Link> : show(c);
   };
@@ -165,13 +175,14 @@ function TableBlock({ m, k, id, printed }: { m: Manual; k: string | null; id: st
               r.group ? (
                 <tr key={j} className="grp"><td colSpan={width}>{show(r.group)}</td></tr>
               ) : (
-                <tr key={j} data-item={items && r.cells?.[0] ? r.cells[0] : undefined}>{(r.cells ?? []).map((c, l) => <td key={l}>{cell(c, l)}</td>)}</tr>
+                <tr key={j} data-item={items && r.cells?.[0] ? r.cells[0] : undefined}>{(r.cells ?? []).map((c, l) => <td key={l}>{cell(c, l, r.cells!)}</td>)}</tr>
               ),
             )}
           </tbody>
         </table>
       </div>
       <figcaption className="mono">
+        {items && lookup && "Select a stock number, CAGE code, part number or SMR code to look it up. "}
         Transcribed from {credit(m, printed)}. Values as printed.
         {t.crops.map((c, j) => <span key={c}> <a href={`/${c}`}>Scan{t.crops.length > 1 ? ` ${j + 1}` : ""}</a></span>)}
       </figcaption>

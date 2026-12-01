@@ -72,7 +72,8 @@ function bindRows() {
     if (pinned) onPin(pinned);
   };
   const click = (e: Event) => {
-    if ((e.target as Element).closest("a")) return;
+    // Links, buttons and the drawer they open do their own work.
+    if ((e.target as Element).closest("a, button, dialog")) return;
     const n = itemOf(e.target as Element); if (n) pick(n);
   };
   const key = (e: KeyboardEvent) => {
