@@ -1,6 +1,7 @@
+import tb9232033513p from "@/data/manuals/tb-9-2320-335-13p-lookup.json";
 import tm9281523734p from "@/data/manuals/tm-9-2815-237-34p-lookup.json";
 import type { Manual, ManualTable, Section } from "./manuals";
-import { show } from "./manuals";
+import { manuals, show } from "./manuals";
 
 /**
  * What the part drawer says about one row of a parts list: the printed identifiers, decoded, with
@@ -23,10 +24,11 @@ type Lookup = {
   companies: Record<string, { name: string; city: string; state: string; country: string; status: string }>;
 };
 
-const all: Lookup[] = [tm9281523734p as unknown as Lookup];
+const all: Lookup[] = [tm9281523734p as unknown as Lookup, tb9232033513p as unknown as Lookup];
 
-/** Trial: the drawer is on these pages only. */
-const PAGES = new Set(["tm-9-2815-237-34p/0018-fuel-injection-pump-and-fuel-filter-lines-6-2l-and-6-5l-naturally-aspirated"]);
+/** The columns that make a table a repair parts list, as captured. */
+const PARTS_COLS = ["item no", "smr code", "nsn", "cagec", "part number", "description and usable on codes (uoc)", "qty"];
+export const isPartsList = (t: ManualTable) => PARTS_COLS.every((c, i) => t.columns[i]?.toLowerCase() === c);
 
 export type PartField = "smr" | "nsn" | "cage" | "pn";
 export type Link = { label: string; href: string };
@@ -49,10 +51,11 @@ export type PartInfo = {
   possible: { nsn: string; note: string; links: Link[] }[];
   links: { nsn: Link[]; pn: Link[] };
 };
-export type PartLookup = { published: string; rows: Record<string, PartInfo> };
+/** smrFrom: the manual the SMR meanings come from, when the page's own manual has no code tables. */
+export type PartLookup = { published: string; smrFrom: string | null; rows: Record<string, PartInfo> };
 
-/** One row's key: the printed stock number, CAGE code and part number. */
-export const partKey = (cells: string[]) => `${cells[2]}|${cells[3]}|${cells[4]}`;
+/** One row's key: every printed cell, because one part can be listed twice with different quantities. */
+export const partKey = (cells: string[]) => cells.join("|");
 
 // Acquisition advice codes, DoD 4100.39-M Volume 10, Table 58, in short.
 const AAC: Record<string, [string, string, boolean?]> = {
@@ -170,13 +173,17 @@ function partInfo(m: Manual, data: Lookup, cells: string[]): PartInfo {
   };
 }
 
-/** The drawer's content for every parts list row on a page, if the page has the drawer. */
+/** The drawer's content for every parts list row on a page; null for pages without a parts list. */
 export function partLookupFor(m: Manual, s: Section): PartLookup | null {
   const data = all.find((d) => d.manual === m.id);
-  if (!data || !PAGES.has(`${m.id}/${s.slug}`)) return null;
-  const tables = s.blocks.flatMap((b) => (b.t === "tbl" && b.key && m.data.tables[b.key] ? [m.data.tables[b.key] as ManualTable] : []));
+  if (!data) return null;
+  const tables = s.blocks.flatMap((b) => {
+    const t = b.t === "tbl" && b.key ? m.data.tables[b.key] : undefined;
+    return t && isPartsList(t) ? [t] : [];
+  });
+  const codes = m.data.tables["source-codes"] ? m : manuals.find((x) => x.data.tables["source-codes"])!;
   const rows: PartLookup["rows"] = {};
   for (const t of tables)
-    for (const r of t.rows) if (r.cells?.length === 7) rows[partKey(r.cells)] = partInfo(m, data, r.cells);
-  return Object.keys(rows).length ? { published: isoDate(data.published), rows } : null;
+    for (const r of t.rows) if (r.cells?.length === 7) rows[partKey(r.cells)] = partInfo(codes, data, r.cells);
+  return Object.keys(rows).length ? { published: isoDate(data.published), smrFrom: codes === m ? null : codes.number, rows } : null;
 }

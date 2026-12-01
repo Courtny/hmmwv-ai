@@ -60,7 +60,7 @@ function Block({ field, value, picked, children }: { field: PartField; value: st
   );
 }
 
-function Detail({ p, field, published }: { p: PartInfo; field: PartField; published: string }) {
+function Detail({ p, field, published, smrFrom }: { p: PartInfo; field: PartField; published: string; smrFrom: string | null }) {
   const { nsn, pn, cage, smr } = p.printed;
   const blocks: Record<PartField, React.ReactNode> = {
     nsn: (
@@ -114,6 +114,7 @@ function Detail({ p, field, published }: { p: PartInfo; field: PartField; publis
             <div key={i}><dt className="mono">{s.code}</dt><dd>{s.meaning}</dd></div>
           ))}
         </dl>
+        {smrFrom && p.smr.length > 0 && <p className="mono">Meanings as listed in {smrFrom}.</p>}
       </Block>
     ),
   };
@@ -151,7 +152,7 @@ export function PartDrawer({ lookup }: { lookup: PartLookup }) {
   const part = pick ? lookup.rows[pick.key] : undefined;
   return (
     <Drawer id={ID} kicker="Part lookup" title={part?.name ?? ""}>
-      {part && pick && <Detail key={pick.n} p={part} field={pick.field} published={lookup.published} />}
+      {part && pick && <Detail key={pick.n} p={part} field={pick.field} published={lookup.published} smrFrom={lookup.smrFrom} />}
     </Drawer>
   );
 }
