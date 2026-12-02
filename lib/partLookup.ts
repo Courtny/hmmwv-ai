@@ -1,5 +1,7 @@
 import tb9232033513p from "@/data/manuals/tb-9-2320-335-13p-lookup.json";
 import tm9281523734p from "@/data/manuals/tm-9-2815-237-34p-lookup.json";
+import tm932028024p1 from "@/data/manuals/tm-9-2320-280-24p-1-lookup.json";
+import tm932028024p2 from "@/data/manuals/tm-9-2320-280-24p-2-lookup.json";
 import type { Manual, ManualTable, Section } from "./manuals";
 import { manuals, show } from "./manuals";
 
@@ -24,7 +26,10 @@ type Lookup = {
   companies: Record<string, { name: string; city: string; state: string; country: string; status: string }>;
 };
 
-const all: Lookup[] = [tm9281523734p as unknown as Lookup, tb9232033513p as unknown as Lookup];
+const all: Lookup[] = [tm9281523734p as unknown as Lookup, tb9232033513p as unknown as Lookup,
+  tm932028024p1 as unknown as Lookup,
+  tm932028024p2 as unknown as Lookup,
+];
 
 /** The columns that make a table a repair parts list, as captured. */
 const PARTS_COLS = ["item no", "smr code", "nsn", "cagec", "part number", "description and usable on codes (uoc)", "qty"];

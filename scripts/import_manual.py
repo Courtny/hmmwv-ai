@@ -109,6 +109,8 @@ def parse_toc(md: str) -> dict[str, str]:
     out = {}
     for m in re.finditer(r"^(CHAPTER \d+|APPENDIX [A-Z])\.?\s*\|\s*([A-Z][A-Z/ ,&-]+?)\s*(?:\||\.\s\.)", md, re.M):
         out[m.group(1)] = m.group(2).strip()
+    for m in re.finditer(r"^(?:# )?(APPENDIX [A-Z])\.\s+([A-Z][A-Z/ ,&()-]+?)\s*(?:\. \.|$)", md, re.M):
+        out.setdefault(m.group(1), m.group(2).strip())
     return out
 
 
@@ -176,6 +178,14 @@ class Builder:
             p = self.cap / "pages" / f"page-{n:03d}.md"
             if p.exists():
                 self.toc.update(parse_toc(p.read_text()))
+        # Cover and contents pages come before the first numbered paragraph; headings there ("# APPENDIX D"
+        # on a cover tab strip) are not sections.
+        self.first_para_page = 0
+        for n in range(1, n_pages + 1):
+            p = self.cap / "pages" / f"page-{n:03d}.md"
+            if p.exists() and re.search(r"^(?:## )?\d+-\d+\. [A-Z]", p.read_text(), re.M):
+                self.first_para_page = n
+                break
         self.new_unit(slug="front-matter", kind="front", id=None, chapter=None, section=None,
                       title="Warnings and front matter")
         for n in range(1, n_pages + 1):
@@ -191,6 +201,11 @@ class Builder:
     def read_page(self, n: int, md: str) -> None:
         self.page = (n, self.printed_of(md))
         self.page_marked = False
+        # A contents page lists chapters and appendices as headings ("# APPENDIX D. ..."); they are
+        # entries, not the start of a section, so they stay text of the front matter.
+        self.in_toc = self.unit["kind"] == "front" and (bool(re.search(r"^TABLE OF CONTENTS\b", md, re.M))
+                                                        or len(re.findall(r"(?:\. ){4,}", md)) >= 5
+                                                        or n < getattr(self, "first_para_page", 0))
         self.read_body(md)
 
     def read_body(self, md: str) -> None:
@@ -257,6 +272,9 @@ class Builder:
         """Handle chapter, appendix, section and paragraph headings. True if consumed."""
         if line.startswith("# "):
             text = strip_cont(line[2:])
+            if getattr(self, "in_toc", False):
+                self.add({"t": "p", "text": text})
+                return True
             m = re.match(r"^CHAPTER (\d+)", text)
             if m:
                 self.chapter, self.section = m.group(1), None
@@ -292,6 +310,13 @@ class Builder:
         if not para:
             return False
         pid, title = para
+        if self.unit["kind"] == "back":
+            return False  # index entries ("2-3.1. M1113/M1114") are not headings
+        stray = re.match(r"^1(\d+-\d+(?:\.\d+)?)$", pid)
+        if stray and self.chapter and stray.group(1).startswith(self.chapter + "-"):
+            pid = stray.group(1)  # a page-number digit run into the heading ("12-21" for "2-21")
+        if re.match(r"^\d+-", pid) and self.unit["kind"] != "appendix":
+            self.chapter = pid.split("-")[0]
         title, rest = split_title(join_spaced(title))
         if rest:
             self.pending_text = rest
@@ -375,6 +400,9 @@ def main() -> None:
     for u in b.units:  # page text can still name a figure the capture excluded
         u["blocks"] = [x for x in u["blocks"] if x["t"] != "fig" or x["id"] in content]
     units = [u for u in b.units if any(x["t"] != "page" for x in u["blocks"])]
+    if len(units) == 1 and units[0]["kind"] == "front":
+        # No numbered paragraphs found (hand receipts, short bulletins): the one section is the whole text.
+        units[0]["title"] = "Full text"
     for u in units:  # a page marker with nothing after it belongs to the next section
         while u["blocks"][-1]["t"] == "page":
             u["pages"].remove(u["blocks"].pop()["pdf"])

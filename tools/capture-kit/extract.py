@@ -324,8 +324,11 @@ for pno in range(n_pages):
             source_images=[dict(xref=x) for x in g["xrefs"]],
             confidence=0.8, notes=[]))
     for k, rc in enumerate(excl, 1):
-        cp = page.get_pixmap(dpi=DPI, clip=fitz.Rect(rc), colorspace=fitz.csGRAY)
-        cp.save(os.path.join(OUT, "excluded", f"p{pdf_page:03d}-x{k:02d}.png"))
+        try:   # a degenerate (zero-size) excluded rect cannot be rendered; skip it
+            cp = page.get_pixmap(dpi=DPI, clip=fitz.Rect(rc), colorspace=fitz.csGRAY)
+            cp.save(os.path.join(OUT, "excluded", f"p{pdf_page:03d}-x{k:02d}.png"))
+        except Exception as e:
+            print(f"p{pdf_page}: excluded rect {k} skipped ({e})")
 
 # caption = figure label/title if printed, else "paragraph, subsection"
 for m in manifest:

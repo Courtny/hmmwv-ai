@@ -1,6 +1,13 @@
 import tm9281523734 from "@/data/manuals/tm-9-2815-237-34.json";
 import tm9281523734p from "@/data/manuals/tm-9-2815-237-34p.json";
 import tb9232033513p from "@/data/manuals/tb-9-2320-335-13p.json";
+import tm932038710 from "@/data/manuals/tm-9-2320-387-10.json";
+import tm932028010 from "@/data/manuals/tm-9-2320-280-10.json";
+import tm932028010hr from "@/data/manuals/tm-9-2320-280-10-hr.json";
+import tm932038710hr from "@/data/manuals/tm-9-2320-387-10-hr.json";
+import tm93203566bd from "@/data/manuals/tm-9-2320-356-bd.json";
+import tm932028024p1 from "@/data/manuals/tm-9-2320-280-24p-1.json";
+import tm932028024p2 from "@/data/manuals/tm-9-2320-280-24p-2.json";
 import setup9281523734 from "@/data/manuals/tm-9-2815-237-34-setup.json";
 import setup9281523734p from "@/data/manuals/tm-9-2815-237-34p-setup.json";
 import setup232033513p from "@/data/manuals/tb-9-2320-335-13p-setup.json";
@@ -33,6 +40,8 @@ export type Section = {
   id: string | null;
   /** Parts lists: the functional group code printed in the contents ("0100"). */
   code?: string | null;
+  /** Parts lists with figures instead of work packages: "Figure 38A". */
+  label?: string | null;
   chapter: string | null;
   section: string | null;
   title: string;
@@ -131,6 +140,123 @@ const captured: Manual[] = [
       "Advance operator and maintenance instructions and repair parts for the expanded capacity M1151A1, M1152A1 and M1165A1 Humvees, serial numbers 300000 and above. It supplements TM 9-2320-387-10, -24 and -24P with PMCS, lubrication, cooling, brake and steering tests, unit to general support maintenance procedures, the maintenance allocation chart, and a parts list with 46 illustration plates and cross-reference indexes.",
     data: tb9232033513p as unknown as Data,
   },
+  {
+    id: "tm-9-2320-387-10",
+    number: "TM 9-2320-387-10",
+    otherNumbers: ["Air Force TO 36A12-1A-3061-1"],
+    title: "Operator's Manual",
+    subject: "S250 shelter carrier M1113 and up-armored carrier M1114",
+    noun: "operator's manual",
+    equipment:
+      "Truck, utility: S250 shelter carrier, 4x4, M1113 (2320-01-412-0143); truck, utility: up-armored carrier, 4x4, M1114 (2320-01-413-3739).",
+    date: "January 2000",
+    issuedBy: "Headquarters, Departments of the Army and the Air Force",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "Operator instructions for the expanded capacity M1113 and M1114 Humvees: controls and indicators, preventive maintenance checks and services, operation under usual and unusual conditions, lubrication, troubleshooting and operator maintenance, with component, basic issue item, expendable supply, stowage and lubrication appendices.",
+    data: tm932038710 as unknown as Data,
+  },
+  {
+    id: "tm-9-2320-280-10",
+    number: "TM 9-2320-280-10",
+    otherNumbers: ["Air Force TO 36A12-1A-2091-1", "Marine Corps TM 2320-10/6B"],
+    title: "Operator's Manual",
+    subject: "M998 series cargo/troop carrier and variants",
+    noun: "operator's manual",
+    equipment:
+      "Truck, utility: cargo/troop carrier, 1-1/4 ton, 4x4, M998 (2320-01-107-7155) and M998A1 (2320-01-371-9577); with winch, M1038 and M1038A1; and the other M998 series variants listed on the cover.",
+    date: "January 1996",
+    issuedBy: "Headquarters, Departments of the Army, the Air Force, and Marine Corps",
+    supersedes: "TM 9-2320-280-10, 18 June 1991",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "Operator instructions for the M998 series Humvee and its variants: controls and indicators, preventive maintenance checks and services, operation under usual and unusual conditions, lubrication, troubleshooting and operator maintenance, with component, basic issue item, expendable supply, stowage, loading plan and lubrication appendices.",
+    data: tm932028010 as unknown as Data,
+  },
+  {
+    id: "tm-9-2320-280-10-hr",
+    number: "TM 9-2320-280-10-HR",
+    otherNumbers: ["Air Force TO 36A12-1A-2091-3"],
+    title: "Hand Receipt Covering Contents of Components of End Item (COEI), Basic Issue Items (BII), and Additional Authorization List (AAL)",
+    subject: "M998 series cargo/troop carrier and variants",
+    noun: "hand receipt",
+    equipment:
+      "Truck, utility: cargo/troop carrier, 1-1/4 ton, 4x4, M998 (2320-01-107-7155) and M998A1 (2320-01-371-9577); with winch, M1038 and M1038A1; and the other M998 series variants listed on the cover.",
+    date: "May 1999",
+    issuedBy: "Headquarters, Departments of the Army and the Air Force",
+    supersedes: "TM 9-2320-280-10-HR, 31 January 1996",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "The hand receipt that goes with the M998 series operator's manual: the components of end item, basic issue items and additional authorization list, with stock numbers, quantities and the vehicles each item is used on.",
+    data: tm932028010hr as unknown as Data,
+  },
+  {
+    id: "tm-9-2320-387-10-hr",
+    number: "TM 9-2320-387-10-HR",
+    otherNumbers: ["Air Force TO 36A12-1A-3061-2"],
+    title: "Hand Receipt Covering Contents of Components of End Item (COEI), Basic Issue Items (BII), and Additional Authorization List (AAL)",
+    subject: "S250 shelter carrier M1113 and up-armored carrier M1114",
+    noun: "hand receipt",
+    equipment:
+      "Truck, utility: S250 shelter carrier, 4x4, M1113 (2320-01-412-0143); truck, utility: up-armored carrier, 4x4, M1114 (2320-01-413-3739).",
+    date: "October 2001",
+    issuedBy: "Headquarters, Departments of the Army and the Air Force",
+    supersedes: "TM 9-2320-387-10-HR, 17 October 1997",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "The hand receipt that goes with the M1113 and M1114 operator's manual: the components of end item, basic issue items and additional authorization list, with stock numbers and quantities.",
+    data: tm932038710hr as unknown as Data,
+  },
+  {
+    id: "tm-9-2320-356-bd",
+    number: "TM 9-2320-356-BD",
+    otherNumbers: [],
+    title: "Operator's, Organizational, Direct Support and General Support Maintenance: Battlefield Damage Assessment and Repair",
+    subject: "Tactical wheeled vehicles, including the M998 series Humvee",
+    noun: "technical manual",
+    equipment:
+      "Tactical wheeled vehicles: truck, utility, 1/4-ton, 4x4, M151 series and M718 series; truck, utility, 5/4-ton, 4x4, M966, M996, M997, M998, M1025, M1026, M1035, M1036, M1037, M1038, M1043, M1044, M1045, M1046 and S250.",
+    date: "18 December 1987",
+    issuedBy: "Headquarters, Department of the Army",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "How to assess and repair combat damage to tactical wheeled vehicles: assessment flow charts by system (engine, fuel, cooling, electrical, transmission, axles, brakes, steering, frame, wrecker and crane, communications), self-recovery, expedient repairs, special and fabricated tools, alternate sources of supply and POL substitutes.",
+    data: tm93203566bd as unknown as Data,
+  },
+  {
+    id: "tm-9-2320-280-24p-1",
+    number: "TM 9-2320-280-24P-1",
+    otherNumbers: ["Air Force TO 36A12-1A-3044-1", "Marine Corps TM 2320-24P/8B"],
+    title: "Unit, Direct Support and General Support Maintenance Repair Parts and Special Tools List (Volume 1 of 2)",
+    subject: "Humvee cargo, troop, TOW, armament, shelter and ambulance carriers",
+    noun: "repair parts list",
+    equipment:
+      "Truck, utility: cargo/troop carrier M998 and M998A1; M1038 series; heavy variant M1097 series and M1123; TOW carriers M966 series, M1121, M1045 series and M1046 series; armament carriers M1025, M1026, M1043 and M1044 series; S250 shelter carriers M1037 and M1042; ambulances M996, M996A1, M997 series and M1035 series.",
+    date: "March 2001",
+    issuedBy: "Headquarters, Departments of the Army, the Air Force, and Marine Corps",
+    supersedes: "TM 9-2320-280-24P-1, 31 January 1996",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "Volume 1 of the Humvee unit, direct support and general support parts list: figures 1 to 326, from the engine through the body and soft top. Each figure has its parts plate and a parts list giving item, SMR code, NSN, CAGEC, part number, description with usable on codes, and quantity.",
+    data: tm932028024p1 as unknown as Data,
+  },
+  {
+    id: "tm-9-2320-280-24p-2",
+    number: "TM 9-2320-280-24P-2",
+    otherNumbers: ["Air Force TO 36A12-1A-3044-2", "Marine Corps TM 2320-24P/8B"],
+    title: "Unit, Direct Support and General Support Maintenance Repair Parts and Special Tools List (Volume 2 of 2)",
+    subject: "Humvee cargo, troop, TOW, armament, shelter and ambulance carriers",
+    noun: "repair parts list",
+    equipment:
+      "Truck, utility: cargo/troop carrier M998 and M998A1; M1038 series; heavy variant M1097 series and M1123; TOW carriers M966 series, M1121, M1045 series and M1046 series; armament carriers M1025, M1026, M1043 and M1044 series; S250 shelter carriers M1037 and M1042; ambulances M996, M996A1, M997 series and M1035 series.",
+    date: "March 2001",
+    issuedBy: "Headquarters, Departments of the Army, the Air Force, and Marine Corps",
+    supersedes: "TM 9-2320-280-24P-2, 31 January 1996",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "Volume 2 of the Humvee unit, direct support and general support parts list: figures 329 to 512, special tools and kits, plus the national stock number and part number cross reference indexes. Each figure has its parts plate and a parts list giving item, SMR code, NSN, CAGEC, part number, description with usable on codes, and quantity.",
+    data: tm932028024p2 as unknown as Data,
+  },
 ];
 
 const setupBoxes: Record<string, Record<string, SetupBox>> = {
@@ -165,7 +291,7 @@ export const pdfName = (m: Manual) => m.data.pdf.file.split("/").pop()!;
 
 /** "Para. 2-40", "WP 0002", "Appendix B", "Front matter" */
 export const sectionLabel = (s: Section) =>
-  s.kind === "para" ? `para. ${s.id}` : s.kind === "wp" ? `WP ${s.id}` : s.kind === "appendix" ? `Appendix ${s.id}` : s.kind === "back" ? "Back matter" : "Front matter";
+  s.kind === "para" ? `para. ${s.id}` : s.kind === "wp" ? (s.label ?? `WP ${s.id}`) : s.kind === "appendix" ? `Appendix ${s.id}` : s.kind === "back" ? "Back matter" : "Front matter";
 
 /** Where a section sits: "Chapter 2. Maintenance instructions" or, in a parts list, "Group 01. Engine". */
 export const sectionPlace = (m: Manual, s: Section) => (s.kind === "wp" ? s.chapter : s.chapter ? chapterTitle(m, s.chapter) : null);
@@ -213,7 +339,7 @@ export function partsListSections(m: Manual) {
   for (const s of m.data.sections)
     for (const b of s.blocks) {
       if (b.t !== "tbl" || !b.key) continue;
-      const k = b.key.match(/^fig-(\d+)-parts$/)?.[1] ?? { "bulk-parts": "BULK", "kits-parts": "KITS" }[b.key];
+      const k = b.key.match(/^fig-(\d+[A-Z]?)-parts$/)?.[1] ?? { "bulk-parts": "BULK", "kits-parts": "KITS" }[b.key];
       if (k && !out.has(k)) out.set(k, s);
     }
   return out;
@@ -254,7 +380,7 @@ export function sectionSummary(m: Manual, s: Section, procedures = 0) {
   const figs = figuresIn(m, s).length;
   const name = s.kind === "appendix" ? s.title.replace(/^Appendix \w\. /, "") : s.title;
   const where =
-    s.kind === "para" ? `paragraph ${s.id} of ${m.number}` : s.kind === "wp" ? `work package ${s.id} of ${m.number}` : s.kind === "appendix" ? `appendix ${s.id} of ${m.number}` : `the ${sectionLabel(s).toLowerCase()} of ${m.number}`;
+    s.kind === "para" ? `paragraph ${s.id} of ${m.number}` : s.kind === "wp" ? `${s.label ? s.label.toLowerCase() : `work package ${s.id}`} of ${m.number}` : s.kind === "appendix" ? `appendix ${s.id} of ${m.number}` : `the ${sectionLabel(s).toLowerCase()} of ${m.number}`;
   const subs = subsections(s).filter((x) => x.length < 40).slice(0, 6).map((x) => x.replace(/^\w\.\s+/, "").replace(/\.$/, "").toLowerCase());
   const extras = [figs && `${figs} figure${figs === 1 ? "" : "s"}`, procedures && `${procedures} interactive procedure${procedures === 1 ? "" : "s"}`].filter(Boolean) as string[];
   const lead =
