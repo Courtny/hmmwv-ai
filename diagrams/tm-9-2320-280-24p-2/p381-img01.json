@@ -1,0 +1,223 @@
+{
+ "id": "p381-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 381,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 436. Power steering oil cooler kit",
+ "alt": "Parts plate for figure 436: Power steering oil cooler kit.",
+ "size_px": [
+  1822,
+  2068
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE,P/N 6490610019,29 INCHES LONG,USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612."
+  },
+  {
+   "n": "2",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE,P/ N 6490610019,45 INCHES LONG,USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612"
+  },
+  {
+   "n": "3",
+   "label": "STRAP,TIEDOWN,ELECT USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612."
+  },
+  {
+   "n": "4",
+   "label": "PLUG,PIPE USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612"
+  },
+  {
+   "n": "5",
+   "label": "CLAMP,HOSE USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612"
+  },
+  {
+   "n": "6",
+   "label": "COOLER,FLUID,TRANSM USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612."
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT 5/16,USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT 5/16,USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,FLAT 5/16,USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612"
+  },
+  {
+   "n": "10",
+   "label": "WASHER,LOCK 5/16,USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612"
+  },
+  {
+   "n": "11",
+   "label": "SCREW,CAP,SOCKET HE 5/16-18 X 2-1/ 2,USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705612"
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,POWER STE ,POWER STEERING OIL COOLER USBL EFF 1 THRU 99,999"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 1156.0,
+   "y": 795.5,
+   "r": 14.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1187.0,
+   "y": 543.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 998.0,
+   "y": 951.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 953.5,
+   "y": 1200.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1452.5,
+   "y": 1322.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1149.5,
+   "y": 1375.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1049.0,
+   "y": 1793.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 354.5,
+   "y": 2006.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 370.5,
+   "y": 1919.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 463.5,
+   "y": 1665.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 479.5,
+   "y": 1586.5,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 511.0,
+   "y": 1502.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p381-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2068.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 63
+}

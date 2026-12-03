@@ -1,0 +1,403 @@
+{
+ "id": "p909-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 909,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 259. Oxygen bottle mounting, litter bumpers,and litter frame plugs,left HAND,M996 and M996A1 ambulance",
+ "alt": "Parts plate for figure 259: Oxygen bottle mounting, litter bumpers,and litter frame plugs,left HAND,M996 and M996A1 ambulance.",
+ "size_px": [
+  1811,
+  1507
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "2",
+   "label": "BUMPER,NONMETALLIC"
+  },
+  {
+   "n": "3",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "4",
+   "label": "LOOP,STRAP FASTENER"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,MACHINE #10-32 X 5/8"
+  },
+  {
+   "n": "6",
+   "label": "BUMPER,NONMETALLIC"
+  },
+  {
+   "n": "7",
+   "label": "NUT,SELF-LOCKING,HE #10-32"
+  },
+  {
+   "n": "8",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "9",
+   "label": "PLUG,PROTECTIVE,DUS"
+  },
+  {
+   "n": "10",
+   "label": "SCREW,MACHINE #10-32 X 3/4"
+  },
+  {
+   "n": "11",
+   "label": "NUT,PLAIN,BLIND RIV #10-32"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,MACHINE #10-32 X .50"
+  },
+  {
+   "n": "13",
+   "label": "BUMPER,PLASTIC"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13"
+ ],
+ "rings": [
+  {
+   "x": 243.5,
+   "y": 444.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 379.5,
+   "y": 797.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 334.5,
+   "y": 289.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 415.0,
+   "y": 338.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 589.0,
+   "y": 533.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 464.5,
+   "y": 218.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 588.0,
+   "y": 221.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1195.0,
+   "y": 553.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1445.0,
+   "y": 745.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1235.0,
+   "y": 777.0,
+   "r": 12.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1497.5,
+   "y": 950.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1048.5,
+   "y": 1146.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 538.5,
+   "y": 224.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 565.0,
+   "y": 60.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 792.0,
+   "y": 168.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1509.0,
+   "y": 1020.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1063.0,
+   "y": 339.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1480.5,
+   "y": 407.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1526.5,
+   "y": 1340.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1207.0,
+   "y": 1398.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1302.0,
+   "y": 158.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 985.0,
+   "y": 637.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1520.5,
+   "y": 704.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1366.0,
+   "y": 510.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×1, CLLR×1"
+   ]
+  },
+  {
+   "x": 1084.5,
+   "y": 703.5,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1499.0,
+   "y": 812.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1037.0,
+   "y": 1280.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 537.0,
+   "y": 585.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p909-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1811.0,
+  1507.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 165
+}

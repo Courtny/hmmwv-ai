@@ -1,0 +1,215 @@
+{
+ "id": "p571-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 571,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 487D. Flexible brake line kit",
+ "alt": "Parts plate for figure 487D: Flexible brake line kit.",
+ "size_px": [
+  1824,
+  2268
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BRACKET,ANGLE L.H.,PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "2",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K3503."
+  },
+  {
+   "n": "3",
+   "label": "SCREW,TAPPING PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "4",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K3503."
+  },
+  {
+   "n": "5",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K3503."
+  },
+  {
+   "n": "6",
+   "label": "COUPLING,TUBE PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "8",
+   "label": "BOLT,MACHINE PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,HOSE ASSE FLEXIBLE BRAKE LINES"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 475.0,
+   "y": 541.0,
+   "r": 19.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1645.5,
+   "y": 722.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 620.0,
+   "y": 931.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 816.0,
+   "y": 409.0,
+   "r": 19.6,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1014.5,
+   "y": 389.0,
+   "r": 19.6,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1148.0,
+   "y": 691.0,
+   "r": 19.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1269.0,
+   "y": 1184.5,
+   "r": 11.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1432.0,
+   "y": 673.0,
+   "r": 19.6,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1206.5,
+   "y": 1360.0,
+   "r": 19.6,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1240.0,
+   "y": 1402.0,
+   "r": 19.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 501.0,
+   "y": 1589.0,
+   "r": 19.6,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 477.0,
+   "y": 1491.0,
+   "r": 20.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×3, 6×1"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p571-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1824.0,
+  2268.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 271
+}

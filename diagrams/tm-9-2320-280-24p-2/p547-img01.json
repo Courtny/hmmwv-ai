@@ -1,0 +1,358 @@
+{
+ "id": "p547-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 547,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 484. Tachometer parts kit",
+ "alt": "Parts plate for figure 484: Tachometer parts kit.",
+ "size_px": [
+  1822,
+  2297
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "STRAP,TIEDOWN,ELECT PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "2",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "3",
+   "label": "BRACKET,ANGLE PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,CAP,HEXAGON H PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,CAP,HEXAGON H PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "6",
+   "label": "WASHER,LOCK PART OF KIT P/N 57K3532."
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K3532."
+  },
+  {
+   "n": "8",
+   "label": "BRACKET,DOUBLE ANGL PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "9",
+   "label": "PLATE,MOUNTING PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "10",
+   "label": "SCREW,CAP,HEXAGON H PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "11",
+   "label": "NUT,PLAIN,BLIND RIV PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "12",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "13",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "14",
+   "label": "SCREW,CAP,HEXAGON H PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "15",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "16",
+   "label": "BRACKET,MOUNTING PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "17",
+   "label": "SCREW,TAPPING THREA PART OF KIT P/N 57K3532"
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,TACHOMETE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 1468.0,
+   "y": 348.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 161.5,
+   "y": 550.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 435.5,
+   "y": 1779.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 695.0,
+   "y": 1112.0,
+   "r": 14.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1416.0,
+   "y": 814.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1430.0,
+   "y": 954.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 475.0,
+   "y": 1471.0,
+   "r": 23.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1432.0,
+   "y": 1010.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1694.0,
+   "y": 1211.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 469.5,
+   "y": 2113.5,
+   "r": 16.6,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1436.5,
+   "y": 1065.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1699.5,
+   "y": 1256.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 491.5,
+   "y": 1516.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 330.5,
+   "y": 1679.5,
+   "r": 19.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1453.0,
+   "y": 1123.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1510.0,
+   "y": 1161.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '9' on a second pass"
+   ]
+  },
+  {
+   "x": 1687.5,
+   "y": 1133.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 219.0,
+   "y": 2242.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 253.5,
+   "y": 1729.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '14' on a second pass"
+   ]
+  },
+  {
+   "x": 696.0,
+   "y": 1452.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 191.0,
+   "y": 1226.0,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "3",
+  "11",
+  "12",
+  "15",
+  "KIT"
+ ],
+ "svg": "traced/p547-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2297.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 403
+}

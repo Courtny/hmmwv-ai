@@ -1,0 +1,193 @@
+{
+ "id": "p781-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 781,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 221. Heater access door and related HARDWARE,M996 and M996A1 ambulance",
+ "alt": "Parts plate for figure 221: Heater access door and related HARDWARE,M996 and M996A1 ambulance.",
+ "size_px": [
+  1687,
+  1580
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SEAL MAKE FROM SEAL, P/N R-495-T, 31.28 INCHES LONG"
+  },
+  {
+   "n": "2",
+   "label": "SEAL MAKE FROM SEAL, P/N R-495-T, 11.56 INCHES LONG"
+  },
+  {
+   "n": "3",
+   "label": "PANEL"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,PANEL FASTENE"
+  },
+  {
+   "n": "5",
+   "label": "WASHER,LOCK"
+  },
+  {
+   "n": "6",
+   "label": "SEAL MAKE FROM SEAL, P/N R-495-T, 33.56 INCHES LONG"
+  },
+  {
+   "n": "7",
+   "label": "SEAL MAKE FROM SEAL, P/N R-495-T, 4.72 INCHES LONG"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 800.5,
+   "y": 418.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 547.0,
+   "y": 517.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 865.0,
+   "y": 519.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 866.0,
+   "y": 551.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 867.5,
+   "y": 617.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 868.5,
+   "y": 649.0,
+   "r": 11.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 992.0,
+   "y": 82.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 974.5,
+   "y": 1516.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 689.0,
+   "y": 1426.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 513.0,
+   "y": 1180.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 177.5,
+   "y": 1029.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "3"
+ ],
+ "svg": "traced/p781-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1687.0,
+  1580.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 67
+}

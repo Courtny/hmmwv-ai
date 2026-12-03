@@ -1,0 +1,273 @@
+{
+ "id": "p691-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 691,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 190. Brake protection guard (rear)",
+ "alt": "Parts plate for figure 190: Brake protection guard (rear).",
+ "size_px": [
+  1517,
+  1753
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 5/16"
+  },
+  {
+   "n": "3",
+   "label": "NUT,SELF-LOCKING,HE 3/8-16"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "5",
+   "label": "BRACKET,ANGLE REAR"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON H 5/16-18 X 2.75."
+  },
+  {
+   "n": "7",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X 1.25"
+  },
+  {
+   "n": "8",
+   "label": "GUARD,BRUSH,VEHICUL"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 749.5,
+   "y": 87.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1199.5,
+   "y": 140.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 571.5,
+   "y": 1489.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1128.0,
+   "y": 170.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 565.5,
+   "y": 884.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 936.0,
+   "y": 953.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 2×2, Z×1"
+   ]
+  },
+  {
+   "x": 596.0,
+   "y": 1376.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 2×2, Z×1"
+   ]
+  },
+  {
+   "x": 1286.5,
+   "y": 518.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1180.0,
+   "y": 292.5,
+   "r": 15.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1301.0,
+   "y": 604.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 442.5,
+   "y": 737.5,
+   "r": 11.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1120.0,
+   "y": 1250.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1170.0,
+   "y": 761.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 634.5,
+   "y": 1258.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 946.0,
+   "y": 782.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 6×2, 9×1"
+   ]
+  },
+  {
+   "x": 569.0,
+   "y": 1023.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1140.5,
+   "y": 1389.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 7×2, L×1"
+   ]
+  },
+  {
+   "x": 1052.0,
+   "y": 1614.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p691-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1517.0,
+  1753.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 105
+}

@@ -1,0 +1,202 @@
+{
+ "id": "p457-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 457,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 123. Transmission vent lines and attaching hardware",
+ "alt": "Parts plate for figure 123: Transmission vent lines and attaching hardware.",
+ "size_px": [
+  1761,
+  1225
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "TUBE MAKE FROM TUBE, P/N CPR104420- 1, 41 INCHES LONG"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,TAPPING 3/8-16 X .62"
+  },
+  {
+   "n": "3",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "4",
+   "label": "TEE,HOSE"
+  },
+  {
+   "n": "5",
+   "label": "TUBE MAKE FROM TUBE, P/N CPR104420- 1, 64 INCHES LONG"
+  },
+  {
+   "n": "6",
+   "label": "TUBE MAKE FROM TUBE, P/N CPR104420- 1, 11 INCHES LONG"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 289.5,
+   "y": 306.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1290.0,
+   "y": 58.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 408.5,
+   "y": 171.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1587.0,
+   "y": 319.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1475.0,
+   "y": 112.0,
+   "r": 17.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 466.0,
+   "y": 276.0,
+   "r": 17.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1329.5,
+   "y": 321.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1197.5,
+   "y": 329.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 709.5,
+   "y": 222.5,
+   "r": 16.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1290.0,
+   "y": 621.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1621.0,
+   "y": 106.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 934.0,
+   "y": 180.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1085.0,
+   "y": 513.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p457-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1761.0,
+  1225.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 79
+}

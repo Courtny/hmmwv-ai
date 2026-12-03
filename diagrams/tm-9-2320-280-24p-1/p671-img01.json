@@ -1,0 +1,524 @@
+{
+ "id": "p671-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 671,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 184. Upper control arm brackets, spring seats,related parts,and mounting hardware",
+ "alt": "Parts plate for figure 184: Upper control arm brackets, spring seats,related parts,and mounting hardware.",
+ "size_px": [
+  1770,
+  1913
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,SELF-LOCKING,HE 1/2-13"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 1/2"
+  },
+  {
+   "n": "3",
+   "label": "BRACKET,VEHICULAR C REAR BUMPER,LH."
+  },
+  {
+   "n": "4",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 3.75"
+  },
+  {
+   "n": "5",
+   "label": "CHANNEL,STRUCTURAL"
+  },
+  {
+   "n": "6",
+   "label": "FRAME SECTION,STRUC"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 1.25"
+  },
+  {
+   "n": "8",
+   "label": "SPACER,PLATE"
+  },
+  {
+   "n": "9",
+   "label": "SPACER,PLATE .060 INCH"
+  },
+  {
+   "n": "10",
+   "label": "ARM,CONTROL,VEHICUL UPPER CONTROL ARM"
+  },
+  {
+   "n": "11",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 4.25"
+  },
+  {
+   "n": "12",
+   "label": "PLATE,MENDING"
+  },
+  {
+   "n": "13",
+   "label": "SCREW,CAP,HEXAGON H 3/4-10 X 4.50"
+  },
+  {
+   "n": "14",
+   "label": "WASHER,FLAT 3/4"
+  },
+  {
+   "n": "15",
+   "label": "FRAME,STRUCTURAL,VE"
+  },
+  {
+   "n": "16",
+   "label": "PLATE,REINFORCEMENT"
+  },
+  {
+   "n": "17",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 4.50"
+  },
+  {
+   "n": "18",
+   "label": "SEAT,SPRING VEHICUL"
+  },
+  {
+   "n": "19",
+   "label": "NUT,SELF-LOCKING,HE 3/4-10"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 449.5,
+   "y": 70.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1184.0,
+   "y": 750.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1712.0,
+   "y": 939.5,
+   "r": 20.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 870.0,
+   "y": 986.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 233.0,
+   "y": 1032.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1110.0,
+   "y": 1177.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 520.0,
+   "y": 72.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 642.5,
+   "y": 75.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1350.5,
+   "y": 451.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1560.0,
+   "y": 763.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1123.0,
+   "y": 765.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 804.5,
+   "y": 1008.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 289.5,
+   "y": 1012.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1154.0,
+   "y": 1154.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 518.5,
+   "y": 1380.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 584.5,
+   "y": 72.0,
+   "r": 17.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 730.0,
+   "y": 74.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1249.5,
+   "y": 498.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1083.0,
+   "y": 92.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1056.0,
+   "y": 390.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1349.0,
+   "y": 838.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 750.5,
+   "y": 1272.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 59.0,
+   "y": 1845.5,
+   "r": 14.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1432.0,
+   "y": 809.0,
+   "r": 17.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 684.5,
+   "y": 1305.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1494.5,
+   "y": 789.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 589.5,
+   "y": 1357.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1223.0,
+   "y": 1129.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 964.5,
+   "y": 1522.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 111.5,
+   "y": 1212.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 891.0,
+   "y": 1549.0,
+   "r": 24.4,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 14×5, 74×1"
+   ]
+  },
+  {
+   "x": 867.5,
+   "y": 1593.0,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 509.5,
+   "y": 1637.5,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 444.0,
+   "y": 1416.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 236.5,
+   "y": 1516.0,
+   "r": 22.6,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 51.5,
+   "y": 1234.5,
+   "r": 23.8,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "6",
+  "11"
+ ],
+ "svg": "traced/p671-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1770.0,
+  1913.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 174
+}

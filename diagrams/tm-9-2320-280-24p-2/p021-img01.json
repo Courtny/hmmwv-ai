@@ -1,0 +1,115 @@
+{
+ "id": "p021-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 21,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 330. Reflectors",
+ "alt": "Parts plate for figure 330: Reflectors.",
+ "size_px": [
+  1822,
+  1527
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,SELF-LOCKING,AS 1/4-20"
+  },
+  {
+   "n": "2",
+   "label": "REFLECTOR,INDICATIN AMBER"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,MACHINE 1/4-20 X 5/8"
+  },
+  {
+   "n": "4",
+   "label": "REFLECTOR,INDICATIN RED"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "rings": [
+  {
+   "x": 1686.5,
+   "y": 923.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 752.0,
+   "y": 118.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1784.0,
+   "y": 1124.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1151.0,
+   "y": 806.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1537.5,
+   "y": 954.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1676.0,
+   "y": 1128.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p021-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1527.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 177
+}

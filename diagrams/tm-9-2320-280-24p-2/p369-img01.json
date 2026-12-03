@@ -1,0 +1,150 @@
+{
+ "id": "p369-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 369,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 432. Rearview mirror mounting kit",
+ "alt": "Parts plate for figure 432: Rearview mirror mounting kit.",
+ "size_px": [
+  1689,
+  2026
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "MIRROR ASSEMBLY,REA REARVIEW,R.H. PART OF KIT P/N 57K3214"
+  },
+  {
+   "n": "2",
+   "label": "BOLT,MACHINE 5/16-18 X 1.25 PART OF KIT P/N 57K3214"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,LOCK 5/16 PART OF KIT P/N 57K3214"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT 5/16 PART OF KIT P/N 57K3214"
+  },
+  {
+   "n": "5",
+   "label": "NUT,PLAIN,BLIND RIV PART OF KIT P/N 57K3214"
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,MIRROR AS USBL EFF 1 THRU 99,999"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 602.5,
+   "y": 801.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 597.5,
+   "y": 1096.0,
+   "r": 11.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 599.0,
+   "y": 1525.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 697.5,
+   "y": 1566.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 527.5,
+   "y": 1498.0,
+   "r": 17.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 921.5,
+   "y": 133.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 458.5,
+   "y": 1438.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 758.0,
+   "y": 1090.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p369-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1689.0,
+  2026.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 125
+}

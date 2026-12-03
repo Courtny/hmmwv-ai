@@ -1,0 +1,225 @@
+{
+ "id": "p589-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 589,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 493. Air conditioner condenser and evaporator LINES,M997,M997A1, and M997A2 ambulance",
+ "alt": "Parts plate for figure 493: Air conditioner condenser and evaporator LINES,M997,M997A1, and M997A2 ambulance.",
+ "size_px": [
+  1784,
+  1874
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "O-RING"
+  },
+  {
+   "n": "2",
+   "label": "TUBE AND FITTINGS,M"
+  },
+  {
+   "n": "3",
+   "label": "O-RING"
+  },
+  {
+   "n": "4",
+   "label": "TUBE AND FITTINGS,M"
+  },
+  {
+   "n": "5",
+   "label": "INSULATION SLEEVING"
+  },
+  {
+   "n": "6",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "7",
+   "label": "O-RING"
+  },
+  {
+   "n": "8",
+   "label": "TUBE ASSEMBLY,METAL"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 658.5,
+   "y": 410.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1641.5,
+   "y": 469.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1641.5,
+   "y": 492.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1641.5,
+   "y": 651.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×1, I×1"
+   ]
+  },
+  {
+   "x": 856.5,
+   "y": 386.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1199.5,
+   "y": 948.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1347.0,
+   "y": 1052.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1555.0,
+   "y": 1463.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1118.0,
+   "y": 1688.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 6×3, 9×1"
+   ]
+  },
+  {
+   "x": 1145.5,
+   "y": 704.0,
+   "r": 19.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 385.0,
+   "y": 857.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 728.0,
+   "y": 1172.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1110.5,
+   "y": 717.0,
+   "r": 13.6,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 497.0,
+   "y": 1235.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p589-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1784.0,
+  1874.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 140
+}

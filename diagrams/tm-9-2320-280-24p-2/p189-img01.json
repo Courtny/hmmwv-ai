@@ -1,0 +1,281 @@
+{
+ "id": "p189-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 189,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 380. Swingfire heater kit, circuit breaker and related parts",
+ "alt": "Parts plate for figure 380: Swingfire heater kit, circuit breaker and related parts.",
+ "size_px": [
+  1752,
+  1428
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,PLAIN,HEXAGON #8-32 PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,LOCK PART OF KIT P/N 5705615."
+  },
+  {
+   "n": "3",
+   "label": "SCREW,MACHINE #8-32 X 3/4 PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "4",
+   "label": "CIRCUIT BREAKER PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "5",
+   "label": "GROMMET,NONMETALLIC PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "6",
+   "label": "PLATE,INSTRUCTION PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "7",
+   "label": "GROMMET,NONMETALLIC PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "8",
+   "label": "SWITCH,THERMOSTATIC PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "9",
+   "label": "CONNECTOR SET,ELECT PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "10",
+   "label": "PLATE,IDENTIFICATIO PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "11",
+   "label": "MARKER,IDENTIFICATI PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "12",
+   "label": "WASHER,LOCK 3/4 PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "13",
+   "label": "CABLE NIPPLE,ELECTR PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "14",
+   "label": "NUT,SELF-LOCKING,HE 1/4-28 PART OF KIT P/N 5705615"
+  },
+  {
+   "n": "15",
+   "label": "CUTOUT RELAY,ENGINE 24 VOLTS PART OF KIT P/N 5705615"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "rings": [
+  {
+   "x": 643.0,
+   "y": 250.5,
+   "r": 28.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 859.5,
+   "y": 788.5,
+   "r": 25.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1139.0,
+   "y": 272.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1221.5,
+   "y": 285.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1324.5,
+   "y": 495.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1052.5,
+   "y": 595.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1462.0,
+   "y": 601.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1181.0,
+   "y": 683.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1292.0,
+   "y": 960.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1258.5,
+   "y": 1030.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1357.0,
+   "y": 1125.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1306.0,
+   "y": 1309.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×3, 17×2"
+   ]
+  },
+  {
+   "x": 903.0,
+   "y": 1005.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 813.5,
+   "y": 951.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 725.5,
+   "y": 731.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 651.5,
+   "y": 795.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p189-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1752.0,
+  1428.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 105
+}

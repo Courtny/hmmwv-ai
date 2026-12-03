@@ -1,0 +1,321 @@
+{
+ "id": "p1131-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1131,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 328. Rearview mirror and mounting hardware",
+ "alt": "Parts plate for figure 328: Rearview mirror and mounting hardware.",
+ "size_px": [
+  1688,
+  1999
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "ARM,REARVIEW MIRROR L.H.,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "2",
+   "label": ".BOLT,MACHINE 5/16-18 X 1.25,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "3",
+   "label": ".BRACKET,MIRROR PIVO USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "4",
+   "label": ".WASHER,FLAT 3/8,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "5",
+   "label": ".ARM,REARVIEW MIRROR USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "6",
+   "label": ".NUT,SELF-LOCKING,HE 5/16-18,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "7",
+   "label": ".WASHER,LOCK 5/16,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "8",
+   "label": "BOLT,MACHINE 5/16-18 X 7/8,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,FLAT 5/16,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "10",
+   "label": "ARM,REARVIEW MIRROR L.H.,USBL EFF 1 THRI 99,999"
+  },
+  {
+   "n": "11",
+   "label": "WASHER,FLAT 1/2,USBL EFF 1 THRU 99, 999"
+  },
+  {
+   "n": "12",
+   "label": "MIRROR ASSEMBLY,REA USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "13",
+   "label": ".NUT,SELF-LOCKING,HE 1/4-28,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "14",
+   "label": ".WASHER,FLAT 9/32,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "15",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "16",
+   "label": "NUT,PLAIN,ROUND USBL EFF 1 THRU 99, 999"
+  },
+  {
+   "n": "17",
+   "label": "WASHER,LOCK 3/8,USBL EFF 1 THRU 99, 999"
+  },
+  {
+   "n": "18",
+   "label": "WASHER,FLAT 3/8,USBL EFF 1 THRU 99, 999"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18"
+ ],
+ "rings": [
+  {
+   "x": 726.0,
+   "y": 1304.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 817.0,
+   "y": 1455.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 975.5,
+   "y": 1523.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1055.5,
+   "y": 1689.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1043.0,
+   "y": 1502.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 804.5,
+   "y": 1793.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1508.5,
+   "y": 1204.0,
+   "r": 19.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 766.5,
+   "y": 1742.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1556.5,
+   "y": 1028.0,
+   "r": 15.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 831.0,
+   "y": 1064.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 929.0,
+   "y": 1024.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1162.5,
+   "y": 1142.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1076.0,
+   "y": 1238.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1138.5,
+   "y": 1341.5,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1400.0,
+   "y": 822.0,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 516.5,
+   "y": 1840.5,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 422.0,
+   "y": 1621.0,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 460.0,
+   "y": 1559.0,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "12",
+  "14"
+ ],
+ "svg": "traced/p1131-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1688.0,
+  1999.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 125
+}

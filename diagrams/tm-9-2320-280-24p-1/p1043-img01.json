@@ -1,0 +1,268 @@
+{
+ "id": "p1043-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1043,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 297. Two and four litter ambulance body,red cross markings, M996,M996A1,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 297: Two and four litter ambulance body,red cross markings, M996,M996A1,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1792,
+  1994
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "2",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "3",
+   "label": "PANEL,BODY,VEHICULA"
+  },
+  {
+   "n": "4",
+   "label": "NUT,PLAIN,BLIND RIV"
+  },
+  {
+   "n": "5",
+   "label": "CLIP,SPRING TENSION"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,MACHINE #10-32 X 7/8"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,MACHINE"
+  },
+  {
+   "n": "8",
+   "label": "NUT,PLAIN,BLIND RIV"
+  },
+  {
+   "n": "9",
+   "label": "PANEL,BODY,VEHICULA"
+  },
+  {
+   "n": "10",
+   "label": "PANEL,BODY,VEHICULA"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 190.5,
+   "y": 346.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 424.0,
+   "y": 759.0,
+   "r": 40.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 329.5,
+   "y": 294.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 471.5,
+   "y": 279.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1510.5,
+   "y": 340.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1119.5,
+   "y": 1166.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1468.0,
+   "y": 1037.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 758.0,
+   "y": 297.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1448.5,
+   "y": 1262.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1496.0,
+   "y": 143.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 911.5,
+   "y": 300.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1576.5,
+   "y": 1087.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 958.0,
+   "y": 1293.5,
+   "r": 11.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1398.5,
+   "y": 197.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 917.0,
+   "y": 428.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1229.5,
+   "y": 987.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1605.0,
+   "y": 272.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "10"
+ ],
+ "svg": "traced/p1043-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1792.0,
+  1994.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 140
+}

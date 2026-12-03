@@ -1,0 +1,160 @@
+{
+ "id": "p059-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 59,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 342. Heater blower ASSEMBLY,M996 and M996A1 ambulance",
+ "alt": "Parts plate for figure 342: Heater blower ASSEMBLY,M996 and M996A1 ambulance.",
+ "size_px": [
+  1822,
+  2270
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "FAN,CENTRIFUGAL"
+  },
+  {
+   "n": "2",
+   "label": ".SCREW,TAPPING,THREA"
+  },
+  {
+   "n": "3",
+   "label": ".RESISTOR,FIXED,FILM"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X .75"
+  },
+  {
+   "n": "5",
+   "label": "WASHER,LOCK 1/4"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,BLIND RIV"
+  },
+  {
+   "n": "7",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "8",
+   "label": "RIVET,BLIND 3/16"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 1003.5,
+   "y": 545.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1007.5,
+   "y": 733.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1202.0,
+   "y": 1104.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1202.5,
+   "y": 1226.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1282.5,
+   "y": 2111.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 336.0,
+   "y": 1799.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 330.5,
+   "y": 1576.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 184.5,
+   "y": 2168.5,
+   "r": 16.6,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '8' on a second pass"
+   ]
+  }
+ ],
+ "missing": [
+  "1"
+ ],
+ "svg": "traced/p059-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2270.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 48
+}

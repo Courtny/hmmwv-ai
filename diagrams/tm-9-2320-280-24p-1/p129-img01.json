@@ -1,0 +1,491 @@
+{
+ "id": "p129-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 129,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 33. Tensioner,idler pulley,and mounting hardware",
+ "alt": "Parts plate for figure 33: Tensioner,idler pulley,and mounting hardware.",
+ "size_px": [
+  1942,
+  1771
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "3",
+   "label": "COVER,IDLER PULLEY"
+  },
+  {
+   "n": "4",
+   "label": "PULLEY,FLAT"
+  },
+  {
+   "n": "5",
+   "label": "SPACER,IDLER PULLEY"
+  },
+  {
+   "n": "6",
+   "label": "WASHER,LOCK"
+  },
+  {
+   "n": "7",
+   "label": "NUT,PLAIN,HEXAGON"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,SHOULDERED"
+  },
+  {
+   "n": "9",
+   "label": "BRACKET,VEHICULAR C"
+  },
+  {
+   "n": "10",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "11",
+   "label": "WASHER,LOCK"
+  },
+  {
+   "n": "12",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "13",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "14",
+   "label": "TENSIONER"
+  },
+  {
+   "n": "15",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "16",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "17",
+   "label": "COVER,IDLER PULLEY"
+  },
+  {
+   "n": "18",
+   "label": "PULLEY,GROOVE"
+  },
+  {
+   "n": "19",
+   "label": "SPACER,SLEEVE"
+  },
+  {
+   "n": "20",
+   "label": "STUD,SHOULDERED"
+  },
+  {
+   "n": "21",
+   "label": "ADAPTER"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "rings": [
+  {
+   "x": 296.0,
+   "y": 348.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1231.0,
+   "y": 389.0,
+   "r": 13.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1293.0,
+   "y": 479.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 390.0,
+   "y": 303.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1381.0,
+   "y": 426.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 195.5,
+   "y": 917.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 871.5,
+   "y": 974.0,
+   "r": 20.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 467.5,
+   "y": 244.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1443.5,
+   "y": 358.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 611.5,
+   "y": 159.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1568.5,
+   "y": 278.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 884.5,
+   "y": 75.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1804.5,
+   "y": 198.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 565.0,
+   "y": 798.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1245.5,
+   "y": 158.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1610.5,
+   "y": 856.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1328.0,
+   "y": 130.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1678.5,
+   "y": 829.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1748.0,
+   "y": 727.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1474.0,
+   "y": 945.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1264.0,
+   "y": 1136.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 10×3, 0×1"
+   ]
+  },
+  {
+   "x": 910.0,
+   "y": 1507.5,
+   "r": 19.6,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×4, 1×1"
+   ]
+  },
+  {
+   "x": 975.5,
+   "y": 1686.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×3, 1×1"
+   ]
+  },
+  {
+   "x": 839.5,
+   "y": 1730.0,
+   "r": 22.6,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 779.5,
+   "y": 1566.5,
+   "r": 20.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 639.0,
+   "y": 1339.0,
+   "r": 20.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 469.5,
+   "y": 1292.0,
+   "r": 20.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 112.0,
+   "y": 1220.0,
+   "r": 20.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 264.5,
+   "y": 868.0,
+   "r": 21.4,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 348.0,
+   "y": 767.0,
+   "r": 20.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 386.0,
+   "y": 649.0,
+   "r": 22.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 711.5,
+   "y": 425.5,
+   "r": 20.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "19"
+ ],
+ "svg": "traced/p129-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1942.0,
+  1771.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 120
+}

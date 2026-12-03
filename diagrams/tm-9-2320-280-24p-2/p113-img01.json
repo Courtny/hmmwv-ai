@@ -1,0 +1,211 @@
+{
+ "id": "p113-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 113,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 364. Arctic kit,fuel injection pump,engine gaskets,and CDR tube",
+ "alt": "Parts plate for figure 364: Arctic kit,fuel injection pump,engine gaskets,and CDR tube.",
+ "size_px": [
+  1822,
+  2089
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WASHER,FLAT PART OF KIT P/N 5705698."
+  },
+  {
+   "n": "2",
+   "label": "GASKET PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "3",
+   "label": "CLAMP,HOSE PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "4",
+   "label": "HOSE,NONMETALLIC PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "5",
+   "label": "TUBE ASSEMBLY,METAL PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "6",
+   "label": "WASHER,LOCK PART OF KIT P/N 5705698."
+  },
+  {
+   "n": "7",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18 PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "8",
+   "label": "TUBE,BENT,METALLIC PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "9",
+   "label": "HOSE,PREFORMED PART OF KIT P/N 5705698"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 837.0,
+   "y": 373.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 908.5,
+   "y": 389.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 276.5,
+   "y": 397.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1109.5,
+   "y": 427.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 109.0,
+   "y": 464.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1154.5,
+   "y": 730.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 662.0,
+   "y": 989.5,
+   "r": 19.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1398.0,
+   "y": 1138.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1268.0,
+   "y": 1985.5,
+   "r": 11.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 648.0,
+   "y": 1247.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1164.5,
+   "y": 920.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 464.5,
+   "y": 1084.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '9' on a second pass"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "5",
+  "6"
+ ],
+ "svg": "traced/p113-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2089.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 248
+}

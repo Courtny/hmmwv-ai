@@ -1,0 +1,160 @@
+{
+ "id": "p497-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 497,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 471. 10,500 LB hydraulic winch accessory kit",
+ "alt": "Parts plate for figure 471: 10,500 LB hydraulic winch accessory kit.",
+ "size_px": [
+  1822,
+  1937
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "2",
+   "label": "WINCH,DRUM,VEHICULA PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "3",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,CAP,HEXAGON H PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "5",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON H PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "7",
+   "label": "SPACER,PLATE PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,WINCH"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 1466.0,
+   "y": 349.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1117.0,
+   "y": 890.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 273.0,
+   "y": 559.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 471.5,
+   "y": 953.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 584.0,
+   "y": 1191.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 948.0,
+   "y": 1819.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 640.5,
+   "y": 653.5,
+   "r": 19.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 530.5,
+   "y": 1593.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "KIT"
+ ],
+ "svg": "traced/p497-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1937.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 328
+}

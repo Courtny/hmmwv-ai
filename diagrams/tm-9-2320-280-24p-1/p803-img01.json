@@ -1,0 +1,640 @@
+{
+ "id": "p803-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 803,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 227. Interior tunnel,cowl,floor insulation,mounting components (foam),and exterior insulation (sheet 2 of 2)",
+ "alt": "Parts plate for figure 227: Interior tunnel,cowl,floor insulation,mounting components (foam),and exterior insulation.",
+ "size_px": [
+  1822,
+  2236
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "INSULATION PANEL,VE OUTER,UPPER,LH."
+  },
+  {
+   "n": "2",
+   "label": "INSULATION PANEL,VE FRONT,FLOOR,LH."
+  },
+  {
+   "n": "3",
+   "label": "SCREW,MACHINE #10-32 X 1/2"
+  },
+  {
+   "n": "4",
+   "label": "TUBE,BENT,METALLIC FRONT,LH"
+  },
+  {
+   "n": "5",
+   "label": "TUBE,BENT,METALLIC INTERMEDIATE,LH."
+  },
+  {
+   "n": "6",
+   "label": "RETAINER,INSULATION UPPER FRONT,LH."
+  },
+  {
+   "n": "7",
+   "label": "RETAINER,INSULATION UPPER REAR,LH"
+  },
+  {
+   "n": "8",
+   "label": "CAP-PLUG,PROTECTIVE"
+  },
+  {
+   "n": "9",
+   "label": "PAD,CUSHIONING UPPER FRONT,L.H"
+  },
+  {
+   "n": "10",
+   "label": "INSULATION PANEL,VE SIDE,R.H"
+  },
+  {
+   "n": "11",
+   "label": "MOLDING,METAL FRONT,RH"
+  },
+  {
+   "n": "12",
+   "label": "INSULATION BLANKET, FRONT FLOOR,RH."
+  },
+  {
+   "n": "13",
+   "label": "TUBE,BENT,METALLIC"
+  },
+  {
+   "n": "14",
+   "label": "SCREW,MACHINE #10-32 X 1/2"
+  },
+  {
+   "n": "15",
+   "label": "CLIP,RETAINING R.H"
+  },
+  {
+   "n": "16",
+   "label": "NUT,PLAIN,ASSEMBLED #10-32"
+  },
+  {
+   "n": "17",
+   "label": "RETAINER,INSULATION UPPER,RH"
+  },
+  {
+   "n": "18",
+   "label": "INSULATION PANEL,VE FRONT,R.H"
+  },
+  {
+   "n": "19",
+   "label": "INSULATION BLANKET, FRONT,LH, USBL EFF 1 THRU 46161"
+  },
+  {
+   "n": "20",
+   "label": "RETAINER,INSULATION UPPER REAR,LH"
+  },
+  {
+   "n": "21",
+   "label": "INSULATION PANEL,VE INTERMEDIATE REAR,LH"
+  },
+  {
+   "n": "22",
+   "label": "TUBE,BENT,METALLIC INTERMEDIATE REAR,LH"
+  },
+  {
+   "n": "23",
+   "label": "SCREW,TAPPING THREA #10-16 X 1.00"
+  },
+  {
+   "n": "24",
+   "label": "BEZEL,AUTOMOTIVE TR LOWER REAR,LH"
+  },
+  {
+   "n": "25",
+   "label": "INSULATION PANEL,VE L.H. AND R.H. REAR SEAT BASE"
+  },
+  {
+   "n": "26",
+   "label": "INSULATION,THERMAL, REAR,LH"
+  },
+  {
+   "n": "27",
+   "label": "INSULATION PANEL,VE L.H"
+  },
+  {
+   "n": "28",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 1.00"
+  },
+  {
+   "n": "29",
+   "label": "BEZEL,AUTOMOTIVE TR COWL FLOOR,R.H."
+  },
+  {
+   "n": "30",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "31",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "32",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "33",
+   "label": "SPACER,STRAIGHT"
+  },
+  {
+   "n": "34",
+   "label": "BRACKET,ANGLE"
+  },
+  {
+   "n": "35",
+   "label": "BRACKET,ANGLE L.H"
+  },
+  {
+   "n": "36",
+   "label": "SCREW,TAPPING THREA #10-32 X .62"
+  },
+  {
+   "n": "37",
+   "label": "INSULATION,THERMAL,O R.H. UPPER A BEAM CLOSEOUT"
+  },
+  {
+   "n": "38",
+   "label": "BRACKET,MULTIPLE AN"
+  },
+  {
+   "n": "39",
+   "label": "RIVET,BLIND"
+  },
+  {
+   "n": "40",
+   "label": "INSULATION,THERMAL,O L.H. COWL TOP."
+  },
+  {
+   "n": "41",
+   "label": "INSULATION,THERMAL,O L.H. UPPER COWL TOP"
+  },
+  {
+   "n": "42",
+   "label": "INSULATION,THERMAL,O L.H. UPPER A BEAM CLOSEOUT"
+  },
+  {
+   "n": "43",
+   "label": "PIN,STRAIGHT,HEADLE"
+  },
+  {
+   "n": "44",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "45",
+   "label": "INSULATION,THERMAL,"
+  },
+  {
+   "n": "46",
+   "label": "STRAP,TIE-DOWN ELEC"
+  },
+  {
+   "n": "47",
+   "label": "RETAINER ASSY,COWL L.H. INNER COWL."
+  },
+  {
+   "n": "48",
+   "label": "NUT,SELF-LOCKING,EX"
+  },
+  {
+   "n": "49",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "50",
+   "label": "SCREW,MACHINE"
+  },
+  {
+   "n": "51",
+   "label": "INSULATION,THERMAL,O L.H. INNER COWL"
+  },
+  {
+   "n": "52",
+   "label": "INSULATION,THERMAL,O CENTER A BEAM."
+  },
+  {
+   "n": "53",
+   "label": "RETAINER ASSEMBLY R.H. INNER COWL"
+  },
+  {
+   "n": "54",
+   "label": "INSULATION,THERMAL,O R.H. INNER COWL"
+  },
+  {
+   "n": "55",
+   "label": "INSULATION,THERMAL,O R.H. LOWER A BEAM CLOUSEOUT"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "50",
+  "51",
+  "52",
+  "53",
+  "54",
+  "55"
+ ],
+ "rings": [
+  {
+   "x": 280.5,
+   "y": 369.5,
+   "r": 25.0,
+   "text": "37",
+   "n": "37",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 955.0,
+   "y": 22.5,
+   "r": 24.4,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 377.0,
+   "y": 51.5,
+   "r": 24.4,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1304.5,
+   "y": 121.0,
+   "r": 23.8,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 994.0,
+   "y": 166.5,
+   "r": 24.4,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 596.5,
+   "y": 545.0,
+   "r": 23.8,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 633.5,
+   "y": 25.5,
+   "r": 25.0,
+   "text": "39",
+   "n": "39",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 718.0,
+   "y": 94.5,
+   "r": 25.6,
+   "text": "40",
+   "n": "40",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1185.5,
+   "y": 126.0,
+   "r": 22.6,
+   "text": "41",
+   "n": "41",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1696.5,
+   "y": 340.0,
+   "r": 25.0,
+   "text": "42",
+   "n": "42",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 545.5,
+   "y": 719.0,
+   "r": 25.0,
+   "text": "43",
+   "n": "43",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1254.5,
+   "y": 735.5,
+   "r": 25.0,
+   "text": "43",
+   "n": "43",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1667.0,
+   "y": 909.5,
+   "r": 25.6,
+   "text": "45",
+   "n": "45",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1388.5,
+   "y": 1292.5,
+   "r": 25.0,
+   "text": "46",
+   "n": "46",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 182.0,
+   "y": 1510.5,
+   "r": 25.6,
+   "text": "46",
+   "n": "46",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1461.0,
+   "y": 1464.0,
+   "r": 25.6,
+   "text": "47",
+   "n": "47",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1613.0,
+   "y": 1540.5,
+   "r": 24.4,
+   "text": "48",
+   "n": "48",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 896.5,
+   "y": 2190.0,
+   "r": 25.0,
+   "text": "48",
+   "n": "48",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1513.5,
+   "y": 1854.0,
+   "r": 25.0,
+   "text": "49",
+   "n": "49",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1010.0,
+   "y": 2120.5,
+   "r": 25.6,
+   "text": "49",
+   "n": "49",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1398.5,
+   "y": 1944.5,
+   "r": 25.0,
+   "text": "50",
+   "n": "50",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1156.5,
+   "y": 2055.5,
+   "r": 25.0,
+   "text": "50",
+   "n": "50",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1003.5,
+   "y": 1382.0,
+   "r": 21.4,
+   "text": "51",
+   "n": "51",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 51×4, 5×1"
+   ]
+  },
+  {
+   "x": 804.0,
+   "y": 1455.0,
+   "r": 24.4,
+   "text": "52",
+   "n": "52",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 704.5,
+   "y": 1802.5,
+   "r": 23.8,
+   "text": "53",
+   "n": "53",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 348.0,
+   "y": 1605.0,
+   "r": 24.4,
+   "text": "54",
+   "n": "54",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 137.5,
+   "y": 894.5,
+   "r": 23.8,
+   "text": "55",
+   "n": "55",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "44"
+ ],
+ "svg": "traced/p803-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2236.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 321
+}

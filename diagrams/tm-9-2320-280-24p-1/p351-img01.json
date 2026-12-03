@@ -1,0 +1,214 @@
+{
+ "id": "p351-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 351,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 94. Aspirator/resuscitator cable ASSEMBLY,M996,M996A1,M997, M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 94: Aspirator/resuscitator cable ASSEMBLY,M996,M996A1,M997, M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1822,
+  2259
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WIRING HARNESS"
+  },
+  {
+   "n": "2",
+   "label": ".INSULATION SLEEVING RED,6 AWG, MAKE FROM INSULATION SLEEVING,P/N M23053/15-112-2,0.75 INCHES LONG"
+  },
+  {
+   "n": "3",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "4",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "5",
+   "label": ".TERMINAL,LUG 6 AWG,3/8 STUD"
+  },
+  {
+   "n": "6",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "7",
+   "label": ".INSULATION SLEEVING BLACK,6 AWG, MAKE FROM HEATSHRINK,P/N M23053/15- 112-0,0.75 INCHES LONG"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,MACHINE #10-32 X .75"
+  },
+  {
+   "n": "9",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "10",
+   "label": "STRAP,TIEDOWN,ELECT"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 202.5,
+   "y": 779.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 465.5,
+   "y": 774.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 727.5,
+   "y": 762.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 987.0,
+   "y": 779.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1245.0,
+   "y": 786.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1576.0,
+   "y": 216.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1488.0,
+   "y": 779.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1487.0,
+   "y": 246.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1445.0,
+   "y": 482.0,
+   "r": 17.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 685.5,
+   "y": 1932.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 862.0,
+   "y": 1956.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 741.5,
+   "y": 2131.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "10"
+ ],
+ "svg": "traced/p351-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2259.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 86
+}

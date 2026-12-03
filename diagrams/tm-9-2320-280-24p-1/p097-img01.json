@@ -1,0 +1,45 @@
+{
+ "id": "p097-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 97,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 20. Glow plug",
+ "alt": "Parts plate for figure 20: Glow plug.",
+ "size_px": [
+  1221,
+  1212
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "GLOW PLUG"
+  }
+ ],
+ "expected": [
+  "1"
+ ],
+ "rings": [
+  {
+   "x": 773.5,
+   "y": 329.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p097-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1221.0,
+  1212.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 7
+}

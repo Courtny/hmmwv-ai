@@ -1,0 +1,241 @@
+{
+ "id": "p217-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 217,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 391. Top plate support and attaching hardware",
+ "alt": "Parts plate for figure 391: Top plate support and attaching hardware.",
+ "size_px": [
+  1884,
+  1712
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,MACHINE 1/4-28 X .875 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "2",
+   "label": "PLATE,MENDING PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "3",
+   "label": "PLATE,SEAM PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "4",
+   "label": "SUPPORT PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "5",
+   "label": "SUPPORT PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,EXTENDED 1/4-28 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "7",
+   "label": "CLAMP,LOOP PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "8",
+   "label": "SUPPORT PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "9",
+   "label": "STRAP,RETAINING,PART OF KIT P/N 5705611"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 801.5,
+   "y": 73.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 424.5,
+   "y": 300.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1798.5,
+   "y": 449.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 772.5,
+   "y": 541.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1212.5,
+   "y": 934.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 659.5,
+   "y": 230.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1259.5,
+   "y": 104.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1472.5,
+   "y": 260.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1700.0,
+   "y": 346.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1576.0,
+   "y": 824.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 689.0,
+   "y": 1353.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 6×2, 9×1"
+   ]
+  },
+  {
+   "x": 359.5,
+   "y": 1368.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1697.0,
+   "y": 815.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1458.5,
+   "y": 1305.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 341.0,
+   "y": 1167.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p217-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1884.0,
+  1712.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 58
+}

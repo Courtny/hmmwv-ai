@@ -1,0 +1,301 @@
+{
+ "id": "p263-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 263,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 400. Deep water fording kit, hydro-boost vent line,engine and transmission dipstick,and tube assemblies",
+ "alt": "Parts plate for figure 400: Deep water fording kit, hydro-boost vent line,engine and transmission dipstick,and tube assemblies.",
+ "size_px": [
+  1822,
+  2261
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "TUBE ASSEMBLY,METAL PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "2",
+   "label": ".O-RING"
+  },
+  {
+   "n": "3",
+   "label": "GAGE ROD-CAP,LIQUID PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "4",
+   "label": "GAGE ROD-CAP,LIQUID"
+  },
+  {
+   "n": "5",
+   "label": "TUBE,BENT,METALLIC PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "6",
+   "label": ".PACKING,PREFORMED"
+  },
+  {
+   "n": "7",
+   "label": "ELBOW,PIPE TO HOSE PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "8",
+   "label": "TUBE MAKE FROM TUBE, P/N CPR104420- 1, 20 INCHES LONG PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "9",
+   "label": "CLAMP,LOOP PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "10",
+   "label": "NUT,PLAIN,ASSEMBLED PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "11",
+   "label": "CLAMP,LOOP PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "12",
+   "label": "WASHER,FLAT 1/4 PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "13",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20 PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "14",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 3/4 PART OF KIT P/N 5705693"
+  },
+  {
+   "n": "KIT",
+   "label": "MODIFICATION KIT,VE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 29.0,
+   "y": 36.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1334.5,
+   "y": 961.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 775.0,
+   "y": 1146.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1050.5,
+   "y": 2016.5,
+   "r": 20.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 99.0,
+   "y": 35.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 807.5,
+   "y": 573.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 933.5,
+   "y": 232.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1201.5,
+   "y": 209.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 165.0,
+   "y": 36.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 232.0,
+   "y": 35.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '6' on a second pass"
+   ]
+  },
+  {
+   "x": 1124.0,
+   "y": 523.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1203.0,
+   "y": 1169.5,
+   "r": 29.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1002.0,
+   "y": 1741.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 969.0,
+   "y": 1915.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1128.0,
+   "y": 2009.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 733.0,
+   "y": 2106.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 627.5,
+   "y": 2132.0,
+   "r": 22.6,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "8",
+  "10",
+  "11",
+  "13",
+  "KIT"
+ ],
+ "svg": "traced/p263-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2261.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 253
+}

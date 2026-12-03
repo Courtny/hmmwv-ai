@@ -1,0 +1,195 @@
+{
+ "id": "p411-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 411,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 444. Kit,prime mover,lt. HOWITZER,105 MM L119,WINCH control and storage box",
+ "alt": "Parts plate for figure 444: Kit,prime mover,lt. HOWITZER,105 MM L119,WINCH control and storage box.",
+ "size_px": [
+  1822,
+  1835
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOX ACCESSORIES STO PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 1/2,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "3",
+   "label": "NUT,SELF-LOCKING 1/2-13,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "4",
+   "label": "CONTROL HANDLE PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "5",
+   "label": "BOLT,MACHINE 1/2-13 X 1.50,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,MACHINE 1/4-20 X .750,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "7",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K1628."
+  },
+  {
+   "n": "8",
+   "label": "WASHER,LOCK 1/4,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "9",
+   "label": "NUT,PLAIN,HEXAGON 1/4-20,PART OF KIT P/N 57K1628"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 505.5,
+   "y": 421.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1495.0,
+   "y": 531.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1254.0,
+   "y": 1647.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1563.5,
+   "y": 502.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1664.5,
+   "y": 777.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 522.0,
+   "y": 1401.0,
+   "r": 22.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1120.0,
+   "y": 1767.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 743.5,
+   "y": 1771.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 636.0,
+   "y": 1693.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 172.0,
+   "y": 1198.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 85.5,
+   "y": 1149.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p411-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1835.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 100
+}

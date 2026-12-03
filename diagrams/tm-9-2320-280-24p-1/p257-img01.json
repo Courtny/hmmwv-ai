@@ -1,0 +1,738 @@
+{
+ "id": "p257-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 257,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 69. Batteries,cables,and related parts",
+ "alt": "Parts plate for figure 69: Batteries,cables,and related parts.",
+ "size_px": [
+  1822,
+  2293
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,PLAIN,HEXAGON 1/2-13"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,LOCK 1/2"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,MACHINE 1/4-20 X 1.00"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "5",
+   "label": "TERMINAL,FEEDTHRU"
+  },
+  {
+   "n": "6",
+   "label": ".NUT,PLAIN,HEXAGON"
+  },
+  {
+   "n": "7",
+   "label": ".WASHER,LOCK 1/2"
+  },
+  {
+   "n": "8",
+   "label": ".WASHER,FLAT 1/2"
+  },
+  {
+   "n": "9",
+   "label": ".NUT"
+  },
+  {
+   "n": "10",
+   "label": "CABLE ASSEMBLY MAKE FROM WIRE,P/N M13486/1-14, 25 INCHES LONG"
+  },
+  {
+   "n": "11",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "12",
+   "label": ".INSULATION SLEEVING"
+  },
+  {
+   "n": "13",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "14",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "15",
+   "label": "ADAPTER,BATTERY TER"
+  },
+  {
+   "n": "16",
+   "label": "BOOT,DUST AND MOIST PART OF KIT P/N 5935425"
+  },
+  {
+   "n": "17",
+   "label": "CAP,PROTECTIVE,DUST PART OF KIT P/N 5935425"
+  },
+  {
+   "n": "18",
+   "label": "ADAPTER,BATTERY TER"
+  },
+  {
+   "n": "19",
+   "label": "CABLE ASSEMBLY MAKE FROM WIRE, P/N M13486/1-14, 13 INCHES LONG"
+  },
+  {
+   "n": "20",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "21",
+   "label": ".INSULATION SLEEVING"
+  },
+  {
+   "n": "22",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "23",
+   "label": "BATTERY,STORAGE"
+  },
+  {
+   "n": "24",
+   "label": "CABLE ASSEMBLY MAKE FROM WIRE, P/N M13486/1-14, 21 INCHES LONG"
+  },
+  {
+   "n": "25",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "26",
+   "label": ".INSULATION SLEEVING"
+  },
+  {
+   "n": "27",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "28",
+   "label": "SHUNT,INSTRUMENT"
+  },
+  {
+   "n": "29",
+   "label": ".WASHER,LOCK 3/8"
+  },
+  {
+   "n": "30",
+   "label": ".SCREW,MACHINE #10-32 X .375"
+  },
+  {
+   "n": "31",
+   "label": ".WASHER,LOCK #10"
+  },
+  {
+   "n": "32",
+   "label": ".WASHER,FLAT #10"
+  },
+  {
+   "n": "33",
+   "label": "SCREW,CAP,HEXAGON H 1/2 X 3.00"
+  },
+  {
+   "n": "34",
+   "label": "NUT,SELF-LOCKING,AS 1/4-20"
+  },
+  {
+   "n": "35",
+   "label": "LEAD,ELECTRICAL"
+  },
+  {
+   "n": "36",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "37",
+   "label": ".INSULATION SLEEVING MAKE FROM INSULATION SLEEVING,P/N M23053/4- 304-0,1 INCH LONG"
+  },
+  {
+   "n": "38",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "39",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "40",
+   "label": "BOLT,MACHINE 3/8-16"
+  },
+  {
+   "n": "41",
+   "label": "CLAMP,LOOP"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41"
+ ],
+ "rings": [
+  {
+   "x": 118.0,
+   "y": 285.5,
+   "r": 19.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 253.5,
+   "y": 1200.5,
+   "r": 33.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 166.0,
+   "y": 303.0,
+   "r": 19.6,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 767.0,
+   "y": 1008.0,
+   "r": 24.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 421.5,
+   "y": 412.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 3×4, 8×1"
+   ]
+  },
+  {
+   "x": 1653.5,
+   "y": 394.5,
+   "r": 23.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 477.0,
+   "y": 427.5,
+   "r": 19.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 868.5,
+   "y": 534.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 422.0,
+   "y": 1967.5,
+   "r": 20.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 179.0,
+   "y": 575.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 244.0,
+   "y": 298.5,
+   "r": 26.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1333.0,
+   "y": 458.5,
+   "r": 19.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 47.5,
+   "y": 2047.0,
+   "r": 15.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 825.5,
+   "y": 220.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1268.5,
+   "y": 442.0,
+   "r": 19.6,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 930.5,
+   "y": 238.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1067.5,
+   "y": 334.0,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1156.5,
+   "y": 297.5,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1788.0,
+   "y": 633.5,
+   "r": 24.4,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '15' on a second pass"
+   ]
+  },
+  {
+   "x": 815.5,
+   "y": 1079.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 921.0,
+   "y": 1455.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 578.0,
+   "y": 1936.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 679.0,
+   "y": 1650.0,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1524.0,
+   "y": 905.5,
+   "r": 24.4,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 612.0,
+   "y": 1504.0,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 901.0,
+   "y": 1145.5,
+   "r": 25.6,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1512.5,
+   "y": 1225.5,
+   "r": 26.2,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 973.5,
+   "y": 1122.5,
+   "r": 22.6,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1444.0,
+   "y": 1250.5,
+   "r": 23.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1010.5,
+   "y": 1078.0,
+   "r": 25.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 22×3, 9×1"
+   ]
+  },
+  {
+   "x": 1550.0,
+   "y": 1367.0,
+   "r": 25.6,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '23' on a second pass"
+   ]
+  },
+  {
+   "x": 1256.5,
+   "y": 2118.5,
+   "r": 25.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 875.5,
+   "y": 925.0,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 528.5,
+   "y": 1573.5,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 810.0,
+   "y": 959.0,
+   "r": 24.4,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 458.5,
+   "y": 1534.5,
+   "r": 25.0,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1043.5,
+   "y": 758.5,
+   "r": 26.2,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 706.5,
+   "y": 703.5,
+   "r": 26.2,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 660.5,
+   "y": 666.0,
+   "r": 22.6,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 977.5,
+   "y": 634.5,
+   "r": 25.0,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 33×3, 3×1"
+   ]
+  },
+  {
+   "x": 100.0,
+   "y": 541.0,
+   "r": 25.6,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 535.5,
+   "y": 378.5,
+   "r": 26.2,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1087.5,
+   "y": 806.0,
+   "r": 26.2,
+   "text": "40",
+   "n": "40",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1264.0,
+   "y": 1026.0,
+   "r": 22.0,
+   "text": "41",
+   "n": "41",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "10",
+  "13",
+  "14",
+  "19",
+  "24",
+  "27",
+  "28",
+  "32",
+  "34",
+  "35",
+  "37",
+  "39"
+ ],
+ "svg": "traced/p257-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2293.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 214
+}

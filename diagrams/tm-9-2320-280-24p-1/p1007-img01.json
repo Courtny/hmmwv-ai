@@ -1,0 +1,316 @@
+{
+ "id": "p1007-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1007,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 284. S250 shelter tailgate mounting components",
+ "alt": "Parts plate for figure 284: S250 shelter tailgate mounting components.",
+ "size_px": [
+  1794,
+  1646
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOLT,MACHINE 5/16-18 X 1-1/8"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 5/16"
+  },
+  {
+   "n": "3",
+   "label": "CHAIN ASSEMBLY,SING L.H"
+  },
+  {
+   "n": "4",
+   "label": ".BRACKET,ANGLE L.H"
+  },
+  {
+   "n": "5",
+   "label": ".LINK,CHAIN,LAP"
+  },
+  {
+   "n": "6",
+   "label": ".COVER,CHAIN,TAILGAT"
+  },
+  {
+   "n": "7",
+   "label": ".CHAIN,WELDED"
+  },
+  {
+   "n": "8",
+   "label": ".COVER,CHAIN,TAILGAT"
+  },
+  {
+   "n": "9",
+   "label": ".CHAIN,WELDED"
+  },
+  {
+   "n": "10",
+   "label": ".COVER,CHAIN,TAILGAT"
+  },
+  {
+   "n": "11",
+   "label": ".HOOK,CHAIN,S R.H"
+  },
+  {
+   "n": "12",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18"
+  },
+  {
+   "n": "13",
+   "label": "SCREW,MACHINE #10-24 X .75"
+  },
+  {
+   "n": "14",
+   "label": "WASHER,FLAT #10"
+  },
+  {
+   "n": "15",
+   "label": "MOUNT,RESILIENT"
+  },
+  {
+   "n": "16",
+   "label": "LATCH,DOOR,VEHICULA L.H"
+  },
+  {
+   "n": "17",
+   "label": "NUT,PLAIN,EXTENDED #10-24"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 980.5,
+   "y": 523.0,
+   "r": 13.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 819.5,
+   "y": 913.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1010.5,
+   "y": 1497.5,
+   "r": 21.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 985.0,
+   "y": 984.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1313.0,
+   "y": 1138.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 653.5,
+   "y": 1007.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1002.5,
+   "y": 1299.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 686.5,
+   "y": 1036.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 768.0,
+   "y": 1103.0,
+   "r": 17.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 867.5,
+   "y": 1130.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 921.5,
+   "y": 1134.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 856.5,
+   "y": 1292.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1011.5,
+   "y": 1397.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1357.5,
+   "y": 1165.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 771.5,
+   "y": 1475.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 715.0,
+   "y": 1444.5,
+   "r": 24.4,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 648.5,
+   "y": 1427.5,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 418.5,
+   "y": 1340.5,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "3",
+  "11",
+  "17"
+ ],
+ "svg": "traced/p1007-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1794.0,
+  1646.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 171
+}

@@ -1,0 +1,349 @@
+{
+ "id": "p511-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 511,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 139. Front halfshaft assembly, left and right side",
+ "alt": "Parts plate for figure 139: Front halfshaft assembly, left and right side.",
+ "size_px": [
+  1862,
+  2079
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SHAFT,AXLE,AUTOMOTI FRONT,R.H"
+  },
+  {
+   "n": "2",
+   "label": ".CLAMP,BOOT 35.1MM PART OF KIT P/N 2990054,PART OF KIT P/N 2990055,PART OF KIT P/N 57K3515"
+  },
+  {
+   "n": "3",
+   "label": ".BOOT PART OF KIT P/N 2990054,PART OF KIT P/N 2990055,PART OF KIT P/N 57K3515"
+  },
+  {
+   "n": "4",
+   "label": ".CLAMP,BOOT 106.8MM PART OF KIT P/N 57K3515,PART OF KIT P/N 2990054,PART OF KIT P/N 2990055"
+  },
+  {
+   "n": "5",
+   "label": ".RING,SPACER PART OF KIT P/N 2390077 PART OF KIT P/N 2990054 PART OF KIT P/N 2390055 PART OF KIT P/N 57K3515."
+  },
+  {
+   "n": "6",
+   "label": ".RING,RETAINING PART OF KIT P/N 2390077,PART OF KIT P/N 2990054,PART OF KIT P/N 2990055,PART OF KIT P/N 57K3515"
+  },
+  {
+   "n": "7",
+   "label": ".JOINT ASSEMBLY FIXED PART OF KIT P/N 2990054,PART OF KIT P/N 2990055."
+  },
+  {
+   "n": "8",
+   "label": ".DEFLECTOR,DIRT AND PART OF KIT P/N 2990054,PART OF KIT P/N 2990055"
+  },
+  {
+   "n": "9",
+   "label": ".SHAFT,SHOULDERED L.H. PART OF KIT P/N 2990054"
+  },
+  {
+   "n": "10",
+   "label": ".PARTS KIT,AXLE,VEHI BOOT CLAMP, 102.5MM PART OF KIT P/N 57K3515"
+  },
+  {
+   "n": "11",
+   "label": ".SPIDER ASSEMBLY PART OF KIT P/N 2390077"
+  },
+  {
+   "n": "12",
+   "label": ".INSERT PART OF KIT P/N 2390077"
+  },
+  {
+   "n": "13",
+   "label": ".JOINT,PLUNGE PART OF KIT P/N 2390077"
+  },
+  {
+   "n": "14",
+   "label": "WASHER,LOCK"
+  },
+  {
+   "n": "15",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "16",
+   "label": "BOLT,MACHINE 10-1.5 X 35MM"
+  },
+  {
+   "n": "17",
+   "label": "WASHER,LOCK 10MM"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 1557.0,
+   "y": 1282.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 950.5,
+   "y": 1484.0,
+   "r": 21.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×3, 1×2"
+   ]
+  },
+  {
+   "x": 705.0,
+   "y": 440.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 966.0,
+   "y": 1256.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 950.0,
+   "y": 507.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 756.5,
+   "y": 1209.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1143.0,
+   "y": 549.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1182.5,
+   "y": 661.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1010.0,
+   "y": 1890.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1224.5,
+   "y": 681.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 610.5,
+   "y": 1712.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1419.0,
+   "y": 715.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1635.5,
+   "y": 789.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1236.5,
+   "y": 1387.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1140.0,
+   "y": 2022.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 646.5,
+   "y": 1332.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 413.5,
+   "y": 1215.0,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1632.5,
+   "y": 1175.5,
+   "r": 22.6,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1725.0,
+   "y": 1203.0,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 139.0,
+   "y": 1723.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 54.0,
+   "y": 1688.5,
+   "r": 24.4,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "11"
+ ],
+ "svg": "traced/p511-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1862.0,
+  2079.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 106
+}

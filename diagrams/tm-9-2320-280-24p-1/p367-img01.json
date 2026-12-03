@@ -1,0 +1,260 @@
+{
+ "id": "p367-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 367,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 98. Transmission shift control and neutral start switch",
+ "alt": "Parts plate for figure 98: Transmission shift control and neutral start switch.",
+ "size_px": [
+  1540,
+  2339
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CONTROL ASSEMBLY,GA"
+  },
+  {
+   "n": "2",
+   "label": ".INDICATOR,SHIFT"
+  },
+  {
+   "n": "3",
+   "label": ".KNOB KIT"
+  },
+  {
+   "n": "4",
+   "label": ".KNOB"
+  },
+  {
+   "n": "5",
+   "label": ".SWITCH,SAFETY,NEUTR"
+  },
+  {
+   "n": "6",
+   "label": ".STRAP,TIEDOWN,ELECT"
+  },
+  {
+   "n": "7",
+   "label": ".STRAP,TIEDOWN,ELECT"
+  },
+  {
+   "n": "8",
+   "label": ".STRAP,TIEDOWN,ELECT 3/16\" X 7.25\"."
+  },
+  {
+   "n": "9",
+   "label": ".BOOT,DUST AND MOIST"
+  },
+  {
+   "n": "10",
+   "label": ".SWITCH ASSEMBLY REVERSE LIGHTS"
+  },
+  {
+   "n": "11",
+   "label": "PLATE,MOUNTING"
+  },
+  {
+   "n": "12",
+   "label": "INSULATION SLEEVING 1 INCH LONG"
+  },
+  {
+   "n": "13",
+   "label": "NUT,SELF-LOCKING,HE"
+  },
+  {
+   "n": "14",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "15",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 7/8"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "rings": [
+  {
+   "x": 479.0,
+   "y": 285.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1002.0,
+   "y": 240.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1264.5,
+   "y": 265.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1120.0,
+   "y": 1403.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1440.0,
+   "y": 1550.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1433.5,
+   "y": 1705.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1281.0,
+   "y": 1981.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 617.0,
+   "y": 1859.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 939.5,
+   "y": 1415.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 471.0,
+   "y": 1581.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 518.5,
+   "y": 1378.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 513.0,
+   "y": 1236.0,
+   "r": 22.0,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 517.0,
+   "y": 1149.0,
+   "r": 22.0,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 486.0,
+   "y": 738.0,
+   "r": 22.0,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1"
+ ],
+ "svg": "traced/p367-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1540.0,
+  2339.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 181
+}

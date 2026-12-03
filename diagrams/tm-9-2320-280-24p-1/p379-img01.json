@@ -1,0 +1,52 @@
+{
+ "id": "p379-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 379,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 102. Torque converter",
+ "alt": "Parts plate for figure 102: Torque converter.",
+ "size_px": [
+  1249,
+  754
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "TORQUE CONVERTER"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,CAP,HEXAGON H #10-1.5 X 60 MM"
+  }
+ ],
+ "expected": [
+  "1",
+  "2"
+ ],
+ "rings": [
+  {
+   "x": 665.0,
+   "y": 699.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1"
+ ],
+ "svg": "traced/p379-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1249.0,
+  754.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 22
+}

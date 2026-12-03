@@ -1,0 +1,161 @@
+{
+ "id": "p151-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 151,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 372. Arctic kit,diverter box, ducting,insulation,and radio mounting brackets",
+ "alt": "Parts plate for figure 372: Arctic kit,diverter box, ducting,insulation,and radio mounting brackets.",
+ "size_px": [
+  1822,
+  2234
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BRACKET,DOUBLE ANGL"
+  },
+  {
+   "n": "2",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "3",
+   "label": "INSULATION,THERMAL PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "4",
+   "label": "GROMMET,NONMETALLIC PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "5",
+   "label": "WASHER,LOCK 3/8 PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "6",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "7",
+   "label": "INSULATION,THERMAL PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,VEHICULAR"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 1340.5,
+   "y": 196.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 466.0,
+   "y": 1921.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 900.5,
+   "y": 1995.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1492.5,
+   "y": 569.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1426.0,
+   "y": 1323.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 890.5,
+   "y": 1599.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 446.5,
+   "y": 2021.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 488.0,
+   "y": 1778.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "7",
+  "KIT"
+ ],
+ "svg": "traced/p151-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2234.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 276
+}

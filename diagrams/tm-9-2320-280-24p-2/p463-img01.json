@@ -1,0 +1,100 @@
+{
+ "id": "p463-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 463,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 460. Modification kit, windshield retainer",
+ "alt": "Parts plate for figure 460: Modification kit, windshield retainer.",
+ "size_px": [
+  1737,
+  1051
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "FRAME,WINDOW,VEHICU PART OF KIT P/N 57K3206"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,MACHINE #10-24 X 3/4 PART OF KIT P/N 57K3206"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,LOCK PART OF KIT P/N 57K3206."
+  },
+  {
+   "n": "4",
+   "label": "INSERT,SCREW THREAD PART OF KIT P/N 57K3206"
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,WINDSHIEL"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 1322.5,
+   "y": 706.0,
+   "r": 25.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1268.0,
+   "y": 185.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1382.5,
+   "y": 293.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1213.5,
+   "y": 567.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p463-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1737.0,
+  1051.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 141
+}

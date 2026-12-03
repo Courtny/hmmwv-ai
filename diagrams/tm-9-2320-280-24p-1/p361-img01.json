@@ -1,0 +1,373 @@
+{
+ "id": "p361-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 361,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 96. NBC wiring HARNESS,M996 and M996A1 ambulance (sheet 2 of 2)",
+ "alt": "Parts plate for figure 96: NBC wiring HARNESS,M996 and M996A1 ambulance.",
+ "size_px": [
+  1822,
+  1997
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WIRING HARNESS"
+  },
+  {
+   "n": "2",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "3",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "4",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "5",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "6",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "7",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "8",
+   "label": ".INSULATION SLEEVING MAKE FROM INSULATION,P/N M23053/4-303-2,3 INCHES LONG"
+  },
+  {
+   "n": "9",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "10",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "11",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "12",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "13",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "14",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "15",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "16",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "17",
+   "label": ".INSULATION SLEEVING MAKE FROM INSULATION,P/N M23053/4-303-0,3 INCHES LONG"
+  },
+  {
+   "n": "18",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "19",
+   "label": "SCREW,MACHINE #10-32 X .75"
+  },
+  {
+   "n": "20",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "21",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "22",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "23",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "24",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "25",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "26",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "27",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "28",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "29",
+   "label": "WASHER,FLAT #10"
+  },
+  {
+   "n": "30",
+   "label": "RETAINER,ASSEMBLY"
+  },
+  {
+   "n": "31",
+   "label": "BUSHING,NONMETALLIC"
+  },
+  {
+   "n": "32",
+   "label": "STRAP,TIEDOWN,ELECT"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32"
+ ],
+ "rings": [
+  {
+   "x": 208.0,
+   "y": 1357.0,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 427.0,
+   "y": 1304.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1302.0,
+   "y": 1856.0,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 587.5,
+   "y": 1347.5,
+   "r": 25.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 737.5,
+   "y": 1367.0,
+   "r": 21.4,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 984.0,
+   "y": 1359.5,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1238.5,
+   "y": 1354.5,
+   "r": 25.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1648.5,
+   "y": 1359.0,
+   "r": 25.0,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 345.5,
+   "y": 1671.0,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 459.5,
+   "y": 1671.5,
+   "r": 25.0,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 717.0,
+   "y": 1669.5,
+   "r": 24.4,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1125.5,
+   "y": 1667.5,
+   "r": 23.8,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1259.5,
+   "y": 1653.5,
+   "r": 25.0,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1301.0,
+   "y": 1630.5,
+   "r": 22.0,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1477.0,
+   "y": 1648.5,
+   "r": 24.4,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "29"
+ ],
+ "svg": "traced/p361-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1997.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 155
+}

@@ -1,0 +1,339 @@
+{
+ "id": "p537-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 537,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 481. Buss ASSEMBLY-400 amp alternator kit",
+ "alt": "Parts plate for figure 481: Buss ASSEMBLY-400 amp alternator kit.",
+ "size_px": [
+  1868,
+  1643
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "TERMINAL ASSEMBLY PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "2",
+   "label": "BUSS,CONDUCTOR PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,LOCK PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K0273."
+  },
+  {
+   "n": "5",
+   "label": "NUT,PLAIN,HEXAGON PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON H PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,LOCK 1/4 PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "9",
+   "label": "NUT,PLAIN,BLIND RIV PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "10",
+   "label": "GROMMET,NONMETALLIC PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "KIT",
+   "label": "400 AMP ALTERNATOR"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 317.5,
+   "y": 279.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1324.0,
+   "y": 526.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1653.0,
+   "y": 530.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1567.0,
+   "y": 803.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1690.0,
+   "y": 938.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1803.0,
+   "y": 1075.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1464.0,
+   "y": 1098.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1643.0,
+   "y": 1514.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1493.5,
+   "y": 762.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1639.0,
+   "y": 916.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1756.0,
+   "y": 1057.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1413.5,
+   "y": 1065.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1585.5,
+   "y": 1488.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1632.0,
+   "y": 845.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1736.0,
+   "y": 959.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1349.0,
+   "y": 1172.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1804.0,
+   "y": 1371.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1743.0,
+   "y": 1548.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1119.0,
+   "y": 1553.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1036.0,
+   "y": 1502.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 965.0,
+   "y": 1460.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1015.0,
+   "y": 1233.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 613.0,
+   "y": 1073.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p537-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1868.0,
+  1643.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 172
+}

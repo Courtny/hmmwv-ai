@@ -1,0 +1,218 @@
+{
+ "id": "p919-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 919,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 263. Web shelf net assembly, M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 263: Web shelf net assembly, M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1619,
+  1691
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WEB SHELF,STOWAGE"
+  },
+  {
+   "n": "2",
+   "label": "LOOP,STRAP FASTENER"
+  },
+  {
+   "n": "3",
+   "label": "NUT,PLAIN,BLIND RIV #10-32 X 1.75"
+  },
+  {
+   "n": "4",
+   "label": "ANCHOR PLATE,BOX"
+  },
+  {
+   "n": "5",
+   "label": "RIVET,SOLID 3/16"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,MACHINE #10-32 X 3/4"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,MACHINE #10-32 X .50"
+  },
+  {
+   "n": "8",
+   "label": "NUT,SELF-LOCKING,HE #10-32"
+  },
+  {
+   "n": "9",
+   "label": "SCREW,MACHINE #10-32 X .88"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 356.0,
+   "y": 270.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 932.5,
+   "y": 1419.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 410.0,
+   "y": 657.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1114.5,
+   "y": 931.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 806.0,
+   "y": 1020.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1269.5,
+   "y": 934.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1434.0,
+   "y": 1030.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1358.0,
+   "y": 1110.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 681.5,
+   "y": 781.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1050.5,
+   "y": 996.0,
+   "r": 17.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 908.0,
+   "y": 980.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 481.0,
+   "y": 1127.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 482.0,
+   "y": 856.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p919-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1619.0,
+  1691.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 88
+}

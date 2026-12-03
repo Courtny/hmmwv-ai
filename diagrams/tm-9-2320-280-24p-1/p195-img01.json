@@ -1,0 +1,1282 @@
+{
+ "id": "p195-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 195,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 45. Starter motor assembly",
+ "alt": "Parts plate for figure 45: Starter motor assembly.",
+ "size_px": [
+  1822,
+  2370
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WASHER,FLAT .31 THICK PART OF KIT P/N 90-2840"
+  },
+  {
+   "n": "2",
+   "label": "PLATE ASSEMBLY,STAR"
+  },
+  {
+   "n": "3",
+   "label": ".SEAL"
+  },
+  {
+   "n": "4",
+   "label": ".BEARING,SLEEVE"
+  },
+  {
+   "n": "5",
+   "label": ".SCREW,FILL HEAD PART OF KIT P/N 90- 2838"
+  },
+  {
+   "n": "6",
+   "label": "GASKET INTERMEDIATE PART OF KIT P/N 36-630"
+  },
+  {
+   "n": "7",
+   "label": "SPACER 0.108 THICK PART OF KIT P/N 90-2840"
+  },
+  {
+   "n": "8",
+   "label": "DRIVE,ENGINE,ELECTR"
+  },
+  {
+   "n": "9",
+   "label": "O-RING 4-7/16"
+  },
+  {
+   "n": "10",
+   "label": "PINION STOP STARTER PART OF KIT P/N 90-2841"
+  },
+  {
+   "n": "11",
+   "label": "SNAP RING STARTER PART OF KIT P/N 90 -2841"
+  },
+  {
+   "n": "12",
+   "label": "SHIFTER FORK,NONVEH"
+  },
+  {
+   "n": "13",
+   "label": "PIN STRAIGHT PART OF KIT P/N 90-2206"
+  },
+  {
+   "n": "14",
+   "label": "PLUG YOKE ADJUSTING PART OF KIT P/N 90-2206"
+  },
+  {
+   "n": "15",
+   "label": "GASKET PLUG PART OF KIT P/N 90-2206."
+  },
+  {
+   "n": "16",
+   "label": "PLUG YOKE ADJUSTING PART OF KIT P/N 90-2206"
+  },
+  {
+   "n": "17",
+   "label": "HOUSING,PINION,STAR"
+  },
+  {
+   "n": "18",
+   "label": ".BEARING,SLEEVE"
+  },
+  {
+   "n": "19",
+   "label": "SCREW HEX HD PART OF KIT P/N 90-2836"
+  },
+  {
+   "n": "20",
+   "label": "SOLENOID,ELECTRICAL"
+  },
+  {
+   "n": "21",
+   "label": ".CORE ASSEMBLY,SOLEN"
+  },
+  {
+   "n": "22",
+   "label": ".NUT PART OF KIT P/N 90-2206"
+  },
+  {
+   "n": "23",
+   "label": ".SNAP RING CORE END PART OF KIT P/N 90-816"
+  },
+  {
+   "n": "24",
+   "label": ".RETAINER CORE PART OF KIT P/N 90- 816"
+  },
+  {
+   "n": "25",
+   "label": ".SPRING CORE PART OF KIT P/N 90-816."
+  },
+  {
+   "n": "26",
+   "label": ".RETAINER CORE PART OF KIT P/N 90- 816"
+  },
+  {
+   "n": "27",
+   "label": ".BOOT PART OF KIT P/N 90-816"
+  },
+  {
+   "n": "28",
+   "label": ".WASHER,SOLENOID PART OF KIT P/N 90- 816"
+  },
+  {
+   "n": "29",
+   "label": ".WASHER,LOCK"
+  },
+  {
+   "n": "30",
+   "label": ".SCREW,MACHINE #10-32 X 3/8"
+  },
+  {
+   "n": "31",
+   "label": ".COVER AND CONTACT PART OF KIT P/N SAT-1004FS"
+  },
+  {
+   "n": "32",
+   "label": ".GASKET PART OF KIT P/N SAT-1004FS PART OF KIT P/N 37-123A"
+  },
+  {
+   "n": "33",
+   "label": ".NUT HEXAGON ELASTIC PART OF KIT P/N 90-2225"
+  },
+  {
+   "n": "34",
+   "label": ".WASHER PLAIN #10 PART OF KIT P/N 90-2225"
+  },
+  {
+   "n": "35",
+   "label": ".CONTACT ASSEMBLY PART OF KIT P/N 90 -2225"
+  },
+  {
+   "n": "36",
+   "label": ".SPRING PART OF KIT P/N 90-2225"
+  },
+  {
+   "n": "37",
+   "label": ".WASHER STEEL #10 PART OF KIT P/N 90-2225"
+  },
+  {
+   "n": "38",
+   "label": "ARMATURE,MOTOR"
+  },
+  {
+   "n": "39",
+   "label": "THRUST WASHER 0.0659 THICK PART OF KIT P/N 90-2840"
+  },
+  {
+   "n": "40",
+   "label": "THRUST WASHER .15 THICK PART OF KIT P/N 90-2840"
+  },
+  {
+   "n": "41",
+   "label": "GASKET"
+  },
+  {
+   "n": "42",
+   "label": "FRAME AND FIELD ASY"
+  },
+  {
+   "n": "43",
+   "label": ".SCREW,MACHINE #10-32 X 1/2"
+  },
+  {
+   "n": "44",
+   "label": ".WASHER,FLAT"
+  },
+  {
+   "n": "45",
+   "label": ".HOLDER,ELECTRICAL C"
+  },
+  {
+   "n": "46",
+   "label": ".BRUSH STARTER MOTOR PART OF KIT P/N MFJ-2012BS"
+  },
+  {
+   "n": "47",
+   "label": ".SCREW,MACHINE #10-32 X 3/8"
+  },
+  {
+   "n": "48",
+   "label": ".SPRING BRUSH PART OF KIT P/N MFY- 19S"
+  },
+  {
+   "n": "49",
+   "label": ".NUT,PLAIN,HEXAGON #10-32"
+  },
+  {
+   "n": "50",
+   "label": ".WASHER,LOCK #10"
+  },
+  {
+   "n": "51",
+   "label": ".SCREW,MACHINE #8-32 X 3/8"
+  },
+  {
+   "n": "52",
+   "label": ".SEAL,O-RING STARTER PART OF KIT P/N 8S4680"
+  },
+  {
+   "n": "53",
+   "label": "BUSHING INSULATING PART OF KIT P/N 90-2837"
+  },
+  {
+   "n": "54",
+   "label": "WASHER,NEOPRENE PART OF KIT P/N 90- 2837"
+  },
+  {
+   "n": "55",
+   "label": "WASHER INSULATING PART OF KIT P/N 90 -2837"
+  },
+  {
+   "n": "56",
+   "label": "WASHER,CAP,STARTER PART OF KIT P/N 90-2837"
+  },
+  {
+   "n": "57",
+   "label": "WASHER PLAIN PART OF KIT P/N 90-2837"
+  },
+  {
+   "n": "58",
+   "label": "WASHER LOCK PART OF KIT P/N 90-2837."
+  },
+  {
+   "n": "59",
+   "label": "NUT,HEXAGON 3/8-16 PART OF KIT P/N 90-2837"
+  },
+  {
+   "n": "60",
+   "label": "BRACKET,STARTER MOT"
+  },
+  {
+   "n": "61",
+   "label": "NUT,HEXAGON 3/8-16 PART OF KIT P/N 90-2837"
+  },
+  {
+   "n": "62",
+   "label": "WASHER INSULATING PART OF KIT P/N 90 -2837"
+  },
+  {
+   "n": "63",
+   "label": "WASHER,PLAIN 3/8 PART OF KIT P/N 90 -2837"
+  },
+  {
+   "n": "64",
+   "label": "STUD,TERMINAL PART OF KIT P/N 90- -2837"
+  },
+  {
+   "n": "65",
+   "label": "SCREW MACHINE #10-32 XN 3/4 PART OF KIT P/N 90-2836"
+  },
+  {
+   "n": "66",
+   "label": "STUD,TERMINAL PART OF KIT P/N 90- 2837"
+  },
+  {
+   "n": "67",
+   "label": "END PLATE"
+  },
+  {
+   "n": "68",
+   "label": ".FELT OIL RETAINER PART OF KIT P/N 90-2838"
+  },
+  {
+   "n": "69",
+   "label": ".BEARING,ABS BRONZE PART OF KIT P/N 90-2838"
+  },
+  {
+   "n": "70",
+   "label": "STUD,TERMINAL PART OF KIT P/N 90- 2837"
+  },
+  {
+   "n": "71",
+   "label": "WASHER,INSULATING PART OF KIT P/N 90-2837"
+  },
+  {
+   "n": "72",
+   "label": "BUSHING,INSULATING PART OF KIT P/N 90-2837"
+  },
+  {
+   "n": "73",
+   "label": "WASHER,NEOPRENE PART OF KIT P/N 90- 2837"
+  },
+  {
+   "n": "74",
+   "label": "WASHER,INSULATING PART OF KIT P/N 90 -2837"
+  },
+  {
+   "n": "75",
+   "label": "WASHER,CAP PART OF KIT P/N 90-2837"
+  },
+  {
+   "n": "76",
+   "label": "SCREW HEX HD 1/4-20 X 3/8 PART OF KIT P/N 90-2836"
+  },
+  {
+   "n": "77",
+   "label": "WASHER,PLAIN PART OF KIT P/N 90-2837"
+  },
+  {
+   "n": "78",
+   "label": "NUT,HEXAGON 1/2-13 PART OF KIT P/N 90-2837"
+  },
+  {
+   "n": "79",
+   "label": "BRACKET,SOLENOID"
+  },
+  {
+   "n": "80",
+   "label": "WASHER LOCK PART OF KIT P/N 90-2837."
+  },
+  {
+   "n": "81",
+   "label": "NUT,HEXAGON 1/2-13 PART OF KIT P/N 90-2837"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42",
+  "43",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "50",
+  "51",
+  "52",
+  "53",
+  "54",
+  "55",
+  "56",
+  "57",
+  "58",
+  "59",
+  "60",
+  "61",
+  "62",
+  "63",
+  "64",
+  "65",
+  "66",
+  "67",
+  "68",
+  "69",
+  "70",
+  "71",
+  "72",
+  "73",
+  "74",
+  "75",
+  "76",
+  "77",
+  "78",
+  "79",
+  "80",
+  "81"
+ ],
+ "rings": [
+  {
+   "x": 57.0,
+   "y": 687.5,
+   "r": 19.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 28.5,
+   "y": 2167.0,
+   "r": 14.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 28.0,
+   "y": 2284.5,
+   "r": 15.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 194.5,
+   "y": 670.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 254.0,
+   "y": 652.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1178.0,
+   "y": 1317.5,
+   "r": 23.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 4×3, 41×2"
+   ]
+  },
+  {
+   "x": 262.0,
+   "y": 892.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 473.0,
+   "y": 494.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 6×2, 0×1"
+   ]
+  },
+  {
+   "x": 987.5,
+   "y": 1562.5,
+   "r": 21.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 547.0,
+   "y": 518.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 28.0,
+   "y": 2205.0,
+   "r": 14.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 649.5,
+   "y": 471.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 65.5,
+   "y": 2169.5,
+   "r": 15.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '8' on a second pass"
+   ]
+  },
+  {
+   "x": 818.0,
+   "y": 375.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 891.5,
+   "y": 385.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 967.5,
+   "y": 397.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 972.0,
+   "y": 275.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1200.0,
+   "y": 93.0,
+   "r": 22.0,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1289.5,
+   "y": 67.0,
+   "r": 22.6,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 14×3, 4×2"
+   ]
+  },
+  {
+   "x": 1457.5,
+   "y": 59.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 15×5, 5×1"
+   ]
+  },
+  {
+   "x": 1547.5,
+   "y": 45.5,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 16×3, 6×1, 1×1"
+   ]
+  },
+  {
+   "x": 316.0,
+   "y": 90.5,
+   "r": 24.4,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 17×3, 12×1"
+   ]
+  },
+  {
+   "x": 1523.5,
+   "y": 189.0,
+   "r": 23.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1431.5,
+   "y": 491.5,
+   "r": 23.8,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1217.5,
+   "y": 695.0,
+   "r": 22.6,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1343.0,
+   "y": 1011.5,
+   "r": 25.6,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1320.5,
+   "y": 1065.0,
+   "r": 25.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 23×4, 22×1"
+   ]
+  },
+  {
+   "x": 1233.0,
+   "y": 1098.0,
+   "r": 25.6,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1173.5,
+   "y": 1110.0,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1098.5,
+   "y": 1147.0,
+   "r": 25.0,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1044.0,
+   "y": 1174.0,
+   "r": 25.6,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 983.0,
+   "y": 1210.5,
+   "r": 24.4,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 798.5,
+   "y": 1317.0,
+   "r": 25.0,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 724.0,
+   "y": 1368.5,
+   "r": 25.6,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 630.5,
+   "y": 1090.5,
+   "r": 22.6,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 790.5,
+   "y": 865.0,
+   "r": 25.0,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 888.5,
+   "y": 830.0,
+   "r": 25.0,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 944.5,
+   "y": 808.5,
+   "r": 25.0,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1022.5,
+   "y": 786.0,
+   "r": 25.0,
+   "text": "37",
+   "n": "37",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1491.5,
+   "y": 1077.5,
+   "r": 25.0,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1284.0,
+   "y": 1237.0,
+   "r": 25.6,
+   "text": "39",
+   "n": "39",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 204.5,
+   "y": 1756.0,
+   "r": 23.8,
+   "text": "41",
+   "n": "41",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 594.5,
+   "y": 1487.5,
+   "r": 26.2,
+   "text": "43",
+   "n": "43",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 642.5,
+   "y": 1511.5,
+   "r": 26.2,
+   "text": "44",
+   "n": "44",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 694.0,
+   "y": 1964.0,
+   "r": 26.8,
+   "text": "46",
+   "n": "46",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 601.0,
+   "y": 2013.5,
+   "r": 26.8,
+   "text": "47",
+   "n": "47",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 512.5,
+   "y": 1991.5,
+   "r": 26.2,
+   "text": "48",
+   "n": "48",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 48×3, 4×1"
+   ]
+  },
+  {
+   "x": 354.5,
+   "y": 1765.5,
+   "r": 26.2,
+   "text": "50",
+   "n": "50",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 220.5,
+   "y": 1685.5,
+   "r": 22.6,
+   "text": "51",
+   "n": "51",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 268.0,
+   "y": 1649.5,
+   "r": 25.6,
+   "text": "52",
+   "n": "52",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 948.5,
+   "y": 1724.0,
+   "r": 25.0,
+   "text": "53",
+   "n": "53",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1003.0,
+   "y": 1732.5,
+   "r": 25.6,
+   "text": "54",
+   "n": "54",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1045.5,
+   "y": 1766.5,
+   "r": 25.0,
+   "text": "55",
+   "n": "55",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1131.0,
+   "y": 1821.0,
+   "r": 25.6,
+   "text": "57",
+   "n": "57",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1352.0,
+   "y": 1945.0,
+   "r": 25.6,
+   "text": "58",
+   "n": "58",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 58×4, 5×1"
+   ]
+  },
+  {
+   "x": 1286.0,
+   "y": 1874.5,
+   "r": 26.8,
+   "text": "60",
+   "n": "60",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 60×4, 0×1"
+   ]
+  },
+  {
+   "x": 1278.5,
+   "y": 2082.5,
+   "r": 21.4,
+   "text": "61",
+   "n": "61",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 61×5, 6×1"
+   ]
+  },
+  {
+   "x": 893.0,
+   "y": 1978.5,
+   "r": 25.6,
+   "text": "62",
+   "n": "62",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 810.5,
+   "y": 1993.5,
+   "r": 25.0,
+   "text": "63",
+   "n": "63",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 800.0,
+   "y": 1919.5,
+   "r": 24.4,
+   "text": "64",
+   "n": "64",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 421.0,
+   "y": 2128.0,
+   "r": 24.4,
+   "text": "65",
+   "n": "65",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 65×3, 05×1"
+   ]
+  },
+  {
+   "x": 365.5,
+   "y": 2127.5,
+   "r": 25.0,
+   "text": "66",
+   "n": "66",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 215.0,
+   "y": 1559.5,
+   "r": 24.4,
+   "text": "70",
+   "n": "70",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 92.5,
+   "y": 1459.5,
+   "r": 22.6,
+   "text": "71",
+   "n": "71",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 71×2, 1×1"
+   ]
+  },
+  {
+   "x": 396.5,
+   "y": 1447.5,
+   "r": 23.8,
+   "text": "73",
+   "n": "73",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 73×3, 13×1"
+   ]
+  },
+  {
+   "x": 268.0,
+   "y": 1372.0,
+   "r": 24.4,
+   "text": "75",
+   "n": "75",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 75×3, 15×1"
+   ]
+  },
+  {
+   "x": 489.0,
+   "y": 1179.0,
+   "r": 24.4,
+   "text": "76",
+   "n": "76",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 76×2, 6×1"
+   ]
+  },
+  {
+   "x": 390.5,
+   "y": 1231.5,
+   "r": 23.8,
+   "text": "77",
+   "n": "77",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 77×3, 12×1"
+   ]
+  },
+  {
+   "x": 337.5,
+   "y": 1196.5,
+   "r": 25.0,
+   "text": "78",
+   "n": "78",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 193.5,
+   "y": 1133.5,
+   "r": 25.0,
+   "text": "79",
+   "n": "79",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 315.5,
+   "y": 1011.0,
+   "r": 25.0,
+   "text": "80",
+   "n": "80",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 161.5,
+   "y": 1063.0,
+   "r": 21.4,
+   "text": "80",
+   "n": "80",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 80×1, 81×1"
+   ]
+  },
+  {
+   "x": 75.0,
+   "y": 1296.0,
+   "r": 25.6,
+   "text": "80",
+   "n": "80",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 54.5,
+   "y": 1105.5,
+   "r": 21.4,
+   "text": "81",
+   "n": "81",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "20",
+  "32",
+  "34",
+  "40",
+  "42",
+  "45",
+  "49",
+  "56",
+  "59",
+  "67",
+  "68",
+  "69",
+  "72",
+  "74"
+ ],
+ "svg": "traced/p195-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2370.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 263
+}

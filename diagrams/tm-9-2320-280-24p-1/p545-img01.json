@@ -1,0 +1,463 @@
+{
+ "id": "p545-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 545,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 148. Axle differential",
+ "alt": "Parts plate for figure 148: Axle differential.",
+ "size_px": [
+  1822,
+  2229
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "HOUSING,MECHANICAL"
+  },
+  {
+   "n": "2",
+   "label": ".HOUSING"
+  },
+  {
+   "n": "3",
+   "label": ".BOLT,MACHINE 1/2-13 X 2.35"
+  },
+  {
+   "n": "4",
+   "label": ".CAP"
+  },
+  {
+   "n": "5",
+   "label": "SPACER,SLEEVE"
+  },
+  {
+   "n": "6",
+   "label": "BEARING,ROLLER,TAPE"
+  },
+  {
+   "n": "7",
+   "label": "SEAL,PLAIN ENCASED"
+  },
+  {
+   "n": "8",
+   "label": "DEFLECTOR,DIRT AND USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "9",
+   "label": "FLANGE,COMPANION,UN USBL EFF 1 TO 44824,REAR ONLY"
+  },
+  {
+   "n": "10",
+   "label": "NUT,SELF-LOCKING,HE 7/8-14"
+  },
+  {
+   "n": "11",
+   "label": "YOKE,UNIVERSAL JOIN FRONT ONLY"
+  },
+  {
+   "n": "12",
+   "label": "SHAFT,AXLE,AUTOMOTI"
+  },
+  {
+   "n": "13",
+   "label": "BEARING,BALL,ANNULA"
+  },
+  {
+   "n": "14",
+   "label": "SEAL,PLAIN ENCASED"
+  },
+  {
+   "n": "15",
+   "label": "FLANGE,OUTPUT SHAFT"
+  },
+  {
+   "n": "16",
+   "label": "PACKING,PREFORMED"
+  },
+  {
+   "n": "17",
+   "label": "SPACER,RING 0.1110-0.1120 PART OF KIT P/N 5579445"
+  },
+  {
+   "n": "18",
+   "label": "BEARING,ROLLER,TAPE"
+  },
+  {
+   "n": "19",
+   "label": "BEARING,ROLLER,TAPE"
+  },
+  {
+   "n": "20",
+   "label": "SPACER,RING 0.0745-0.0755 PART OF KIT P/N 5579453"
+  },
+  {
+   "n": "21",
+   "label": "COVER,DIFFERENTIAL"
+  },
+  {
+   "n": "22",
+   "label": ".COVER 5/16-18 X 5/8"
+  },
+  {
+   "n": "23",
+   "label": ".PLUG,PIPE 1/2-14"
+  },
+  {
+   "n": "24",
+   "label": "SCREW,MACHINE"
+  },
+  {
+   "n": "25",
+   "label": "DIFFERENTIAL GEAR U"
+  },
+  {
+   "n": "26",
+   "label": "SCREW,CAP,HEXAGON H 7/16-20 X 7/8"
+  },
+  {
+   "n": "27",
+   "label": "GEAR SET,BEVEL,MATC"
+  },
+  {
+   "n": "28",
+   "label": ".PINION GEAR"
+  },
+  {
+   "n": "29",
+   "label": ".RING"
+  },
+  {
+   "n": "30",
+   "label": "PLUG,PIPE,MAGNETIC 1/8-27 X 3/8"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30"
+ ],
+ "rings": [
+  {
+   "x": 850.0,
+   "y": 479.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 587.5,
+   "y": 2039.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 677.0,
+   "y": 1905.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1157.5,
+   "y": 427.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1379.5,
+   "y": 341.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1443.0,
+   "y": 315.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1518.0,
+   "y": 275.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1728.5,
+   "y": 439.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1736.5,
+   "y": 1036.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 10×5, T0×1"
+   ]
+  },
+  {
+   "x": 1658.0,
+   "y": 688.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×3, 17×3"
+   ]
+  },
+  {
+   "x": 1248.0,
+   "y": 788.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1353.5,
+   "y": 848.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1409.5,
+   "y": 879.0,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1567.0,
+   "y": 901.0,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1650.5,
+   "y": 989.0,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1302.5,
+   "y": 1680.0,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1151.0,
+   "y": 1769.5,
+   "r": 22.0,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 969.0,
+   "y": 1814.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1137.5,
+   "y": 1965.5,
+   "r": 25.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 490.5,
+   "y": 2005.0,
+   "r": 23.8,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 125.5,
+   "y": 2156.0,
+   "r": 23.8,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 114.0,
+   "y": 1692.0,
+   "r": 25.6,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 178.0,
+   "y": 1327.5,
+   "r": 24.4,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 735.0,
+   "y": 1667.5,
+   "r": 25.6,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 375.0,
+   "y": 1696.5,
+   "r": 26.8,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "6",
+  "21",
+  "24",
+  "27",
+  "30"
+ ],
+ "svg": "traced/p545-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2229.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 123
+}

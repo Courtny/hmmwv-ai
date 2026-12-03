@@ -1,0 +1,686 @@
+{
+ "id": "p238-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 238,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 397A. Engine and crew compartment heater and related parts (sheet 1 of 2)",
+ "alt": "Parts plate for figure 397A: Engine and crew compartment heater and related parts.",
+ "size_px": [
+  1800,
+  1913
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE P/N MS521304A203R 25.0 INCHES LONG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "2",
+   "label": "CLAMP,HOSE PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "3",
+   "label": "REDUCER,TUBE PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "4",
+   "label": "HOSE,PREFORMED PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "5",
+   "label": "TUBE ASSEMBLY,METAL PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "6",
+   "label": "CLAMP,HOSE PART OF KIT P/N 57K3497."
+  },
+  {
+   "n": "7",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE P/N 9438381 2.50 INCHES LONG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "8",
+   "label": "HEATER ASSEMBLY PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "9",
+   "label": ".CLAMP,LOOP"
+  },
+  {
+   "n": "10",
+   "label": ".PIPE,INTAKE"
+  },
+  {
+   "n": "11",
+   "label": ".PIPE,EXHAUST"
+  },
+  {
+   "n": "12",
+   "label": ".CLAMP,LOOP"
+  },
+  {
+   "n": "13",
+   "label": ".CABLE ASSEMBLY,SPEC"
+  },
+  {
+   "n": "14",
+   "label": "ADAPTER,CONNECTOR PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "15",
+   "label": "ADAPTER,CONNECTOR PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "16",
+   "label": "TERMINAL,QUICK SE PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "17",
+   "label": "INSULATOR,BUSHING PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "18",
+   "label": "CABLE,NIPPLE PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "19",
+   "label": "TERMINAL,LUG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "20",
+   "label": "SHELL,ELECTRICAL PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "21",
+   "label": "WASHER,SLOTTED PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "22",
+   "label": "TERMINAL,LUG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "23",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE P/N 9438381 2.00 INCHES LONG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "24",
+   "label": "NUT,SELF-LOCKING PART OF KIT P/N... 57K3497"
+  },
+  {
+   "n": "25",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K3497."
+  },
+  {
+   "n": "26",
+   "label": "STRAP,TIEDOWN ELEC PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "27",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE P/N MS521304B203R 15.0 INCHES LONG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "28",
+   "label": "MENDER,HOSE PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "29",
+   "label": "HOSE,PREFORMED PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "30",
+   "label": "HEATER,VEHICULAR,CO"
+  },
+  {
+   "n": "31",
+   "label": ".HARNESS,ELECTRICAL"
+  },
+  {
+   "n": "32",
+   "label": ".CONTROL BOX,ELECTRI"
+  },
+  {
+   "n": "33",
+   "label": ".PUMP,COOLING SYSTEM"
+  },
+  {
+   "n": "34",
+   "label": ".STRAP,RETAINING"
+  },
+  {
+   "n": "35",
+   "label": ".SCREW,TAPPING"
+  },
+  {
+   "n": "36",
+   "label": ".SHIELD,FUEL PUMP"
+  },
+  {
+   "n": "37",
+   "label": ".SCREW,MACHINE"
+  },
+  {
+   "n": "38",
+   "label": ".O-RING"
+  },
+  {
+   "n": "39",
+   "label": ".HARNESS,ELECTRICAL E"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39"
+ ],
+ "rings": [
+  {
+   "x": 283.5,
+   "y": 376.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1218.0,
+   "y": 1101.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 421.0,
+   "y": 321.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 848.5,
+   "y": 391.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1378.0,
+   "y": 559.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 874.5,
+   "y": 564.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 559.0,
+   "y": 662.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 452.0,
+   "y": 705.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 653.5,
+   "y": 969.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1142.5,
+   "y": 1268.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 521.0,
+   "y": 341.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 650.5,
+   "y": 908.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1225.5,
+   "y": 346.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 947.5,
+   "y": 1034.5,
+   "r": 11.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1045.5,
+   "y": 1297.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1365.5,
+   "y": 398.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1505.0,
+   "y": 477.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1507.0,
+   "y": 642.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 618.0,
+   "y": 1072.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 566.5,
+   "y": 1304.0,
+   "r": 17.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 293.5,
+   "y": 1531.5,
+   "r": 21.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 16×3, 6×2"
+   ]
+  },
+  {
+   "x": 1509.5,
+   "y": 583.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 920.0,
+   "y": 1584.0,
+   "r": 22.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 18×2, 8×1"
+   ]
+  },
+  {
+   "x": 1571.5,
+   "y": 1197.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 704.0,
+   "y": 1361.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 19×1, 9×1"
+   ]
+  },
+  {
+   "x": 981.0,
+   "y": 1622.5,
+   "r": 22.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×1, 16×1"
+   ]
+  },
+  {
+   "x": 1590.0,
+   "y": 1301.5,
+   "r": 22.0,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1217.5,
+   "y": 1360.5,
+   "r": 22.6,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 710.0,
+   "y": 1773.5,
+   "r": 22.0,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 936.0,
+   "y": 1852.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1026.0,
+   "y": 1681.0,
+   "r": 19.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 309.0,
+   "y": 1489.5,
+   "r": 22.0,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 934.0,
+   "y": 1621.5,
+   "r": 22.0,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 320.5,
+   "y": 1440.0,
+   "r": 22.6,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 505.0,
+   "y": 1767.0,
+   "r": 22.0,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 285.0,
+   "y": 1725.5,
+   "r": 20.8,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 576.5,
+   "y": 1200.0,
+   "r": 22.6,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 602.0,
+   "y": 872.5,
+   "r": 23.2,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 387.0,
+   "y": 726.5,
+   "r": 24.4,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 513.0,
+   "y": 687.0,
+   "r": 23.2,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "11",
+  "16",
+  "20",
+  "22",
+  "24",
+  "26",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39"
+ ],
+ "svg": "traced/p238-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1800.0,
+  1913.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 197
+}

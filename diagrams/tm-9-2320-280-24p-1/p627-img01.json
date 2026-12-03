@@ -1,0 +1,132 @@
+{
+ "id": "p627-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 627,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 171. Power steering gear and mounting hardware",
+ "alt": "Parts plate for figure 171: Power steering gear and mounting hardware.",
+ "size_px": [
+  1775,
+  1044
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "STEERING GEAR"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 7/16"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,LOCK 7/16"
+  },
+  {
+   "n": "4",
+   "label": "BOLT,SELF-LOCKING 7/16-14 X 4.00"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,CAP,HEXAGON H 7/16-14 X 5.25."
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 203.0,
+   "y": 40.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1522.0,
+   "y": 558.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1349.0,
+   "y": 750.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1588.0,
+   "y": 579.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1418.0,
+   "y": 773.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1718.5,
+   "y": 625.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1592.5,
+   "y": 837.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p627-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1775.0,
+  1044.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 56
+}

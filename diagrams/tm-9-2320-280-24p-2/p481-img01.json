@@ -1,0 +1,128 @@
+{
+ "id": "p481-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 481,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 465. Cover,access cargo floor modification kit",
+ "alt": "Parts plate for figure 465: Cover,access cargo floor modification kit.",
+ "size_px": [
+  1703,
+  1678
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K3529."
+  },
+  {
+   "n": "2",
+   "label": "SCREW,MACHINE PART OF KIT P/N 57K3529"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,LOCK PART OF KIT P/N 57K3529."
+  },
+  {
+   "n": "4",
+   "label": "COVER,ACCESS PART OF KIT P/N 57K3529"
+  },
+  {
+   "n": "5",
+   "label": "INSERT,SCREW THREAD PART OF KIT P/N 57K3529"
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,FLOOR VEH"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 397.5,
+   "y": 167.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×2, L×2"
+   ]
+  },
+  {
+   "x": 1519.0,
+   "y": 1194.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 611.0,
+   "y": 114.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 615.5,
+   "y": 198.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1110.0,
+   "y": 94.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 358.0,
+   "y": 589.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p481-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1703.0,
+  1678.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 135
+}

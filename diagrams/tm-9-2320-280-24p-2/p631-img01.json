@@ -1,0 +1,106 @@
+{
+ "id": "p631-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 631,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 500. Special tools,transmission",
+ "alt": "Parts plate for figure 500: Special tools,transmission.",
+ "size_px": [
+  1800,
+  2222
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "HANDLE,DRIVE TRANSMISSION,BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0267."
+  },
+  {
+   "n": "2",
+   "label": "TOOL SET,BUSHING,SE TRANSMISSION, BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0266"
+  },
+  {
+   "n": "3",
+   "label": "GAGE,PIN SELECTOR BAND APPLY,BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0266"
+  },
+  {
+   "n": "4",
+   "label": "HANDLE,SLIDE HAMMER SLIDE HAMMER, 5/8-16, 3/8-16,BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0266"
+  },
+  {
+   "n": "5",
+   "label": "INSTALLER,OIL SEAL TRANSMISSION OIL PUMP,BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0268"
+  },
+  {
+   "n": "6",
+   "label": "TOOL,ALIGNMENT,CLUT INTERMEDIATE, BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0266"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 1295.5,
+   "y": 50.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1291.5,
+   "y": 842.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1209.5,
+   "y": 1790.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 497.0,
+   "y": 1813.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "6"
+ ],
+ "svg": "traced/p631-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1800.0,
+  2222.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 74
+}

@@ -1,0 +1,1077 @@
+# capture-kit bundle (tools/capture-kit from hmmwv-ai, 41c4978, 2026-11-25)
+python3 -c "import re,os;t=open('kit.txt').read();[(os.makedirs('capture-kit',exist_ok=True),open('capture-kit/'+n,'w').write(b)) for n,b in re.findall(r'^=== FILE (.+?) ===\n(.*?)(?=^=== FILE |\Z)',t,re.S|re.M)]"
+=== FILE ADJ_SPEC.md ===
+# Figure adjudication ({TITLE})
+A blind auditor counted illustrations per page and disagreed with the extraction on the pages below. Decide, per page, what the correct set of figures is.
+
+Inputs:
+- {WORK}/adj/p-NNN.png : 100 dpi page scans (612x792 pt page; so pt = px * 0.72). Look at them with Read. Crops of extracted figures are in {WORK}/out/images/<id>.png.
+- {WORK}/adj/current_figures.json : current extraction on these pages (id, bbox_pt [x0,y0,x1,y1] in PDF points, caption, kind).
+- Page text: {WORK}/out/pages/page-NNN.md
+
+A "figure" = one distinct illustration (drawing, exploded view, photo, decal). Insets/magnified detail circles that belong to a main drawing are part of that drawing, not separate figures. Do NOT count rules, heading boxes, page borders, table grids, signatures, forms, or page-number glyphs. Two views that are clearly one split drawing (halves with a shared outline) should be merged.
+
+For EACH page, output one entry:
+{"pdf_page":33,"audit_count":2,"extracted_count":3,"verdict":"audit right|extraction right|both defensible","actions":[
+   {"op":"keep","id":"p033-img01"},
+   {"op":"merge","ids":["p115-img01","p115-img02"],"reason":"two halves of one split view"},
+   {"op":"exclude","id":"p264-img01","reason":"signature block"},
+   {"op":"add","bbox_pt":[x0,y0,x1,y1],"caption":"","kind":"","alt":"one plain sentence","callouts":[{"n":"1","label":"..."}],"reason":"missed small drawing"},
+   {"op":"resize","id":"p047-img01","bbox_pt":[x0,y0,x1,y1],"reason":"crop includes a second drawing that should be its own figure"}],
+ "note":"short"}
+Be conservative: only propose add/merge/exclude/resize when you can see it on the scan. bbox_pt must be tight around the drawing including its callouts. For "add" write callout labels only if the page text names them; otherwise empty list.
+Write {WORK}/adj/figure_actions.json as {"pages":[...entries...]} and save after every 5 pages. Final reply: one line of counts per op type.
+=== FILE ADJ_TBL.md ===
+# Table adjudication ({TITLE})
+A blind auditor's table count disagreed with the extraction on the pages in {WORK}/adj/disagreements.json (table_pages); page images are already at {WORK}/adj/t-P.png. To re-render: python3 -c "import fitz;d=fitz.open('{PDF}');d[P-1].get_pixmap(dpi=130).save('{WORK}/adj/t-P.png')" (set P) and view them; the text layer is `pdftotext -f P -l P -layout` on the same PDF.
+For each page decide whether it carries a data table (grid of rows/columns of data). If yes, transcribe it exactly as printed (never correct typos) following {WORK}/specs/TBL_SPEC.md (id p004-tbl01 etc., columns, rows, group rows, notes, y_top/y_bottom in PDF points, confidence). If it is not a table, say why.  Where the extraction found two tables and the auditor one, say which is a real data table and which is a header list or duplicate.
+Write {WORK}/tbl/out2/ADJ.json in the TBL_SPEC output format (tables + not_tables). Do NOT open {WORK}/tbl/out1. Final reply: one line.
+=== FILE AUDIT_SPEC.md ===
+# Blind audit: count figures and tables per page ({TITLE}, {N} pages)
+
+You are an independent auditor. You have NOT seen any extraction results and must not look at {WORK}/out, {WORK}/tbl or {WORK}/figv. Only use the contact sheets.
+
+Inputs: {WORK}/audit/sheets/s-01.png onward (see plan.json audit_sheets). Each sheet shows 6 PDF pages (3 across, 2 down), each labelled "PDF PAGE n".
+
+For every page report:
+- figures: number of distinct illustrations (drawings, exploded views, photos, decals, symbols/graphics that are art). Count each separate drawing once, even when it has many callouts. Do NOT count rules, boxes around headings, page borders, or table grids.
+- tables: number of distinct data tables or tabular data blocks (grids of rows and columns, parts lists, specification and torque tables, vector data blocks like a "material block" box). Do NOT count prose, forms with blank lines you cannot read as data, or alphabetical index text.
+- unsure: true if the sheet resolution does not let you be certain; add a short note.
+
+Be careful with: pages where one large drawing is split by a text step, two drawings stacked in one column, and small icons next to steps.
+Write {WORK}/audit/counts.json as {"pages":{"1":{"figures":0,"tables":0,"unsure":false,"note":""}, ... "{N}":{...}}} and save after every 5 sheets. Cover ALL {N} pages. Final reply: totals only (figures, tables, unsure pages).
+=== FILE FIG_SPEC.md ===
+# Figure verification and callout-key spec ({TITLE})
+
+Inputs (all under {WORK}):
+- out/manifest.json  list of figure records (id, pdf_page, caption, paragraph, subsection, callouts (noisy regex guesses), legend_lines, size_px, source_images)
+- out/images/<id>.png  the figure, extracted exactly as embedded in the PDF (1-bit, 300 ppi). Large drawings that the PDF stored as stacked strips were already stitched.
+- out/scans/p-NNN.png  100 dpi grayscale page render (NNN = PDF page), exists for every page that has figures
+- out/pages/page-NNN.md  the page text (steps, warnings) from the PDF text layer. Callout numbers in the drawing refer to the parenthesised numbers in these steps, e.g. "fuel injection nozzles (6)".
+
+For EVERY figure whose pdf_page is in your range:
+1. Look at the page scan first, then the figure crop if you need detail. Decide:
+   - crop_ok: is the figure complete (nothing cut off, no second unrelated figure glued in, no stray text/rules)? If not, say what is wrong in crop_issue.
+   - kind: exploded view | assembly view | photo | decal/label | diagram/chart | symbol/icon | other
+   - caption_ok: the caption in the manifest is derived from the paragraph heading above the figure. Is that the right heading for this picture? If the page carries a printed "Figure x" label or the drawing obviously illustrates a different step/subsection, give caption_fix.
+2. Write the callout key. Callouts are the circled numbers or letters inside the drawing. Build a clean list {"n": "6", "label": "Fuel injection nozzle"} by reading the drawing together with the step text on the page.
+   - One entry per callout shown in the drawing. Labels are nomenclature only (noun phrase, as written in the manual), no verbs, no step text.
+   - Keep singular/plural as the manual writes it. If the same number is called out twice in the drawing keep one entry.
+   - Lettered callouts (A, B, C ...) are keyed by a legend list beside the art (all-caps names). The circled letters are not in the text layer, so assign each letter to its legend name by looking at the drawing and the legend order; report confidence.
+   - If a callout appears in the drawing but no text names it, use "label": null and add a note. If the drawing has no callouts, use an empty list.
+   - Never invent names. If you cannot tell, label null.
+3. alt: one plain sentence describing the picture for a web page (what part, what view). No marketing language.
+4. If a figure on the page is missing from the manifest (you can see a drawing that has no figure record), add it under "missing_figures" with a short description and rough position.
+
+Write ONE json file to the output path you are given, saving after every few pages:
+{"range":[first,last],"figures":[
+ {"id":"p040-img01","crop_ok":true,"crop_issue":null,"kind":"exploded view","caption_ok":true,"caption_fix":null,
+  "callouts":[{"n":"5","label":"Cylinder head"}],"callout_confidence":0.9,"alt":"Exploded view of fuel injection nozzles, hoses and clamps on one cylinder head.","notes":[]}],
+ "missing_figures":[{"pdf_page":0,"description":"","position":""}]}
+Your final reply is one line with counts (figures checked, crop problems, caption fixes, low-confidence keys). Do not paste data.
+=== FILE ORCHESTRATION.md ===
+# Orchestration (Claude follows this after `run_capture.py ... prep`)
+
+Work dir has: out/ (figures, pages, manifest), specs/ (agent instructions with paths filled in), plan.json (page batches), tbl/ audit/ figv/ adj/.
+Use a mid-tier model for builders and verifiers; a stronger model for the blind second table pass, the audit, and adjudication. Tell every agent to save its JSON after every few pages. Run independent agents in parallel.
+
+1. FIGURE VERIFY. One agent per range in plan.json `figure_verifiers`. Prompt: "Follow specs/FIG_SPEC.md for pdf pages A-B. Write {work}/figv/out/G{n}.json."
+2. TABLES PASS 1. One agent per range in `table_transcribers`. Prompt: "Follow specs/TBL_SPEC.md for pages A-B. Write {work}/tbl/out1/{letter}.json."
+3. TABLES PASS 2 (blind, stronger model, can run with 1-2 in parallel). Same ranges, same spec, output tbl/out2/{letter}.json. Forbid reading tbl/out1.
+4. AUDIT. One stronger agent (or two halves) following specs/AUDIT_SPEC.md. Writes audit/counts.json. Forbid reading out/, tbl/out*, figv/.
+5. `python3 -I run_capture.py PDF WORK adjprep` then `python3 -I diff_tables.py` (cwd=work, env TM_TBL=tbl). Review tbl/diff_report.json: settle every real cell difference against the page scan. Where out1 and out2 disagree, correct out2 (the canonical pass) and add a note; never keep a silent fix.
+6. ADJUDICATE. One agent for figure_pages (specs/ADJ_SPEC.md -> adj/figure_actions.json). One agent for table_pages (specs/ADJ_TBL.md -> tbl/out2/ADJ.json). If table_pages is empty, skip. If figure_pages is empty write {"pages":[]}.
+7. Edit config.json for this manual: signature_pages, table_drop (duplicates found in adjudication), source_problems (blank pages, missing figures or tables the text refers to, printed typos, numbers that look wrong), representation_notes.
+8. `python3 -I run_capture.py PDF WORK build` (finalize encodes lossless WebP: it can take minutes, run it in the background).
+9. Spot-check: open 10 random figures and 5 tables against the page, confirm counts in review.md, then send the zip of out/ (images, tables, excluded, pages, data, web, manual.md, captions.md, tables.md, manifest.json, review.md) with a short summary: counts, open issues, next steps.
+
+Parts manuals (RPSTL, folios like "0002 00-1"): prep puts RPSTL_NOTES.md in specs/; tell the figure and table agents to follow it with their spec. Callouts there are bare numbers, keys come from the parts list after each plate, and the cross-reference indexes are tables.
+`build` can be re-run after editing agent outputs (it starts from figv/manifest_v1.json).
+
+Notes: merge_fig.py expects every v1 figure id from figv/manifest_v1.json to appear in the verifier output; ids that don't match are listed as unmatched. Tables in Appendix-style vector blocks ("Figure C-2" data blocks) are tables, not figures.
+9. Optional: `python3 -I run_capture.py PDF WORK vectorize` traces every figure to a two-tone SVG in out/svg named by figure ID (potracer, no hand-off, about 5 to 15 s per figure). Needs `pip install potracer`. Output drops straight into the repo's `scripts/tm_diagrams.py ingest` flow; callout detection and review still happen there.
+=== FILE README.md ===
+# capture-technical-manual kit
+
+Drop in a PDF, run the stages. Scripts do the deterministic work, agents do the checking. Claude follows ORCHESTRATION.md.
+
+    python3 -I run_capture.py manual.pdf ./work all-scripts "Manual title"   # extract + prep
+    (agents: verify, tables x2, audit; then adjprep, adjudication)           # see ORCHESTRATION.md
+    python3 -I run_capture.py manual.pdf ./work build
+
+Needs: PyMuPDF, pillow, numpy. Works on PDFs with a text layer; scans need OCR first (tesseract).
+Per-manual settings live in work/config.json (title, signature pages, tables to drop, source problems).
+extract.py heading patterns (HEAD_RE, APPX_RE, SUB_RE) match the numbered paragraphs of US Army TMs (2-15. TITLE);
+adjust them for other manuals. Tested end to end on TM 9-2815-237-34 (271 pages); the driver stages were tested on a 20 page slice with stub agent outputs.
+=== FILE RPSTL_NOTES.md ===
+# RPSTL notes: for Repair Parts and Special Tools Lists. prep copies it into specs/; point the figure and table agents at it; it overrides FIG_SPEC and TBL_SPEC where they differ.
+
+Typical layout (written for TM 9-2815-237-34P; check the contents list of a new manual): an
+introduction (WP 0001), then one work package per figure: an illustration plate ("Figure N. Title."
+printed at the bottom, no page folio) followed by its parts list pages, then Bulk items and Kits,
+special tools (their own figures), and two cross-reference indexes (National Stock Number index,
+Part Number index). Printed page numbers are work-package folios like "0002 00-1"; plates show
+only "0002 00" in the header.
+
+## Figures (FIG_SPEC)
+- Callouts are BARE numbers at the end of a leader line, not circled. Read them on the plate.
+- The key comes from the parts list that follows the plate (rows headed "FIG. N ..."), not from step
+  text. One entry per item number shown on the plate. Label = the item's nomenclature, the first
+  part of column (6) before any qualifier, written in sentence case with a space after each comma:
+  "WASHER,FLAT" -> "Washer, flat". The print truncates nomenclature at 19 characters
+  ("SCREW,CAP,HEXAGON H"); complete a truncated last word only when the full word is certain
+  ("Screw, cap, hexagon head") and add a note; otherwise keep it as printed.
+- An item number with several rows (different years, engines or part numbers): one entry, the first
+  row's nomenclature; if the nomenclature differs between rows, list the others in notes.
+- Footnote markers like "*a" are keyed by a legend on the plate ("*a PART OF ITEM 1"): keep the entry
+  with "n": "*a", "label": null, and put the legend text in notes.
+- Bracket boxes ("1 -> 2 thru 6", an assembly and its parts) are not callouts; mention them in notes.
+- Caption: the printed "Figure N. Title." on the plate is authoritative; caption_fix it if the
+  manifest caption is missing or different. "(Sheet 1 of 2)" plates keep the sheet text.
+- Every numbered item in the parts list should appear on the plate. List any that do not in notes.
+
+## Tables (TBL_SPEC)
+- Parts list pages: one table per figure. table_key "fig-N-parts" (N = the FIG. number); for the
+  Bulk and Kits lists use "bulk-parts" and "kits-parts". label "Figure N parts list" (or "Bulk items
+  parts list", "Kits parts list"). title = the figure title as printed in the FIG. line. Each page is
+  its own id; later pages of the same list use the same table_key and continues_from.
+- columns exactly: ["Item no","SMR code","NSN","CAGEC","Part number","Description and usable on codes (UOC)","Qty"]
+- The "GROUP 01 ENGINE 0100 ENGINE ASSEMBLY FIG. 1 ENGINE AND CONTAINER ASSEMBLY" line is a
+  {"group": ...} row, text as printed.
+- One row per parts entry. Column (6) joins every wrapped line of that entry with single spaces, in
+  printed order, including qualifiers, "UOC:..." lists and notes. Drop dot leaders (runs of 3 or more
+  dots) and nothing else. NSN as printed (13 digits, no dashes). "END OF FIGURE" is not a row.
+- Cross-reference indexes ARE tables here (override of "index pages are not tables"): table_key
+  "nsn-index" and "part-number-index", columns as printed in their header
+  (e.g. ["CAGE","Part number","Stock number","Figure no","Item no"]), one row per line.
+- Introduction pages: tables only where there is a real grid (code tables); prose is not a table.
+- The DA Form 2028 sample pages are forms: list them under not_tables.
+=== FILE TBL_SPEC.md ===
+# Table transcription spec ({TITLE})
+
+You get a set of PDF pages. For each page you have:
+- {WORK}/tbl/pages/p-NNN.png   (110 dpi page image, NNN = PDF page number; look at it with Read)
+- {WORK}/tbl/lines/p-NNN.json  (text layer: lines with y0,y1 in PDF points (page 612x792) and words as [x0,x1,text])
+Use BOTH: the text layer gives exact characters, the image gives layout (columns, groups, row spans).
+
+## Your job
+1. For every page, decide which regions are TABLES (grid of data: specs, calibration data, parts lists, torque limits, wear limits, abbreviation lists with 2+ columns, and the vector "Figure C-n" data blocks in Appendix C which have a printed label like "Figure C-2. Fuel Supply Hose"). Plain index pages and prose are NOT tables: list them under "not_tables" with a reason (index, TOC, prose, authentication page).
+2. Give every table an id `p{pdf_page:03d}-tbl{nn}` (nn = reading order on that page, from 01).
+3. Transcribe each to JSON exactly as printed. Do NOT correct typos, spellings or odd numbers. Keep units, fractions, plus-minus signs, dashes as printed. If a cell is empty use "". If two cells are merged/spanned, repeat the value in each covered cell and note it in `notes`.
+4. Record the vertical extent so we can crop it: `y_top` and `y_bottom` in PDF points taken from the lines json (include the caption and the table's last row, add ~4pt margin).
+5. Continuations: if a table continues from the previous page ("Cont'd", repeated header), give the same `table_key` (e.g. "table-2-2") and set `continues_from` to the previous id.
+
+## Output (write ONE json file to the path you are given, save it every few pages, not only at the end)
+{
+ "pages_done": [..],
+ "tables": [
+  {"id":"p239-tbl01","pdf_page":239,"printed_page":"2-217","label":"Table 2-3","table_key":"table-2-3","title":"General Repair Standards (6.5L)","continues_from":null,
+   "y_top":70.0,"y_bottom":410.5,
+   "columns":["Item","Dimension","Limit"],          // flatten multi-row headers with ": " e.g. "Torque: Pound feet"
+   "rows":[ {"group":"Cylinder block"}, {"cells":["Bore","4.0625","4.0655"]} ],
+   "footnotes":["..."],"notes":["any layout issue, merged cells, illegible bits"],"confidence":0.0-1.0}
+ ],
+ "not_tables":[{"pdf_page":18,"reason":"table of contents, captured as text"}]
+}
+Every row's cells length must equal len(columns). Put row-group labels in {"group": "..."} rows.
+Report confidence honestly; anything under 0.85 needs a note saying what is unclear.
+Final reply: one line with counts (tables, rows, low-confidence). Do not paste the data in your reply.
+=== FILE adjprep.py ===
+#!/usr/bin/env python3
+"""After audit/counts.json exists. Usage: python3 -I adjprep.py <pdf>
+Lists pages where blind audit and extraction disagree, writes adj/p-NNN.png + adj/current_figures.json, and tbl pages needing adjudication."""
+import sys, os, json, fitz
+doc = fitz.open(sys.argv[1]); C = json.load(open("audit/counts.json"))["pages"]; M = json.load(open("out/manifest.json"))
+fig = {}; 
+for m in M:
+    if m.get("type", "figure") == "figure": fig.setdefault(m["pdf_page"], []).append(m)
+import glob
+tabs = {}
+for f in glob.glob("tbl/out2/*.json"):
+    for t in json.load(open(f))["tables"]: tabs[t["pdf_page"]] = tabs.get(t["pdf_page"], 0) + 1
+fp, tp = [], []
+for k, v in C.items():
+    pg = int(k)
+    if v["figures"] != len(fig.get(pg, [])): fp.append(pg)
+    if pg in range(1, len(doc) + 1) and v["tables"] != tabs.get(pg, 0): tp.append(pg)
+for pg in fp: doc[pg - 1].get_pixmap(dpi=100, colorspace=fitz.csGRAY).save(f"adj/p-{pg:03d}.png")
+for pg in tp: doc[pg - 1].get_pixmap(dpi=130).save(f"adj/t-{pg}.png")
+json.dump([dict(id=m["id"], bbox_pt=m["bbox_pt"], caption=m["caption"], kind=m.get("kind")) for pg in fp for m in fig.get(pg, [])], open("adj/current_figures.json", "w"), indent=1)
+json.dump(dict(figure_pages=fp, table_pages=tp), open("adj/disagreements.json", "w"), indent=1)
+print("figure disagreements", len(fp), "table disagreements", len(tp))
+=== FILE apply_actions.py ===
+#!/usr/bin/env python3
+import json, os, re, shutil, fitz
+import os; PDF = os.environ["TM_PDF"]; OUT = os.environ.get("TM_OUT","out"); DPI = 300
+doc = fitz.open(PDF)
+M = json.load(open(f"{OUT}/manifest.json")); json.dump(M, open(f"{OUT}/manifest_before_adjudication.json", "w"), indent=1)
+ACT = {e["pdf_page"]: e for e in json.load(open("adj/figure_actions.json"))["pages"]}
+by = {}
+for m in M: by.setdefault(m["pdf_page"], []).append(m)
+
+def position(rc, W, H):
+    return f"{'top' if rc.y0 < H/3 else 'middle' if rc.y0 < 2*H/3 else 'bottom'}-{'left' if rc.x0 < W/3 else 'right' if rc.x0 > W/2 else 'centre'}"
+
+def render(pno, rc, path):
+    scratch = fitz.open(PDF); sp = scratch[pno]
+    rc = fitz.Rect(rc)
+    for w in sp.get_text("words"):
+        wr = fitz.Rect(w[:4]); t = w[4].strip()
+        if (wr & rc).get_area() > 0.5 * wr.get_area() and re.fullmatch(r"\(?(\d{1,2}|[A-Z])\)?", t): continue
+        sp.add_redact_annot(wr, fill=(1, 1, 1))
+    sp.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_NONE)
+    W, H = sp.rect.width, sp.rect.height
+    clip = fitz.Rect(max(0, rc.x0-3), max(0, rc.y0-3), min(W, rc.x1+3), min(H, rc.y1+3))
+    cp = sp.get_pixmap(dpi=DPI, clip=clip, colorspace=fitz.csGRAY); cp.save(path); scratch.close()
+    return [cp.width, cp.height]
+
+final = []
+changed_pages = set(ACT)
+for m in M:
+    if m["pdf_page"] not in changed_pages: final.append(m)
+log = []
+for pg, e in sorted(ACT.items()):
+    pno = pg - 1; W, H = doc[pno].rect.width, doc[pno].rect.height
+    figs = {m["id"]: dict(m) for m in by.get(pg, [])}
+    consumed = set(); newf = []
+    for a in e["actions"]:
+        op = a["op"]
+        if op == "resize":
+            figs[a["id"]]["bbox_pt"] = a["bbox_pt"]; figs[a["id"]].setdefault("notes", []).append("crop adjusted after audit adjudication: " + a.get("reason", ""))
+        elif op == "exclude" and a["id"] not in figs:
+            log.append(f"exclude {a['id']}: already left out by extraction (signature_pages)")
+        elif op == "exclude":
+            m = figs.pop(a["id"]); consumed.add(a["id"])
+            r = fitz.Rect(m["bbox_pt"]); os.makedirs(f"{OUT}/excluded", exist_ok=True)
+            if os.path.exists(f"{OUT}/{m['file']}"):  # gone already when build runs a second time
+                shutil.copy(f"{OUT}/{m['file']}", f"{OUT}/excluded/{m['id']}-excluded.png")
+            log.append(f"excluded {m['id']}: {a.get('reason','')}")
+        elif op == "merge":
+            ids = a["ids"]; base = figs[ids[0]]
+            r = fitz.Rect(base["bbox_pt"])
+            for i in ids[1:]:
+                o = figs.pop(i); r |= fitz.Rect(o["bbox_pt"])
+                have = {(c["n"], c["label"]) for c in base["callouts"]}
+                base["callouts"] += [c for c in o["callouts"] if (c["n"], c["label"]) not in have]
+                base["notes"] += o.get("notes", [])
+            base["bbox_pt"] = [round(v, 1) for v in r]; base["notes"].append(f"merged {', '.join(ids)} after audit adjudication: {a.get('reason','')}")
+            log.append(f"merged {ids}")
+        elif op == "add":
+            newf.append(dict(id=None, type="figure", pdf_page=pg, printed_page=(by[pg][0]["printed_page"] if pg in by else None), bbox_pt=a["bbox_pt"], page_pt=[W, H],
+                             caption=a.get("caption") or None, caption_source="visual check", kind=a.get("kind"), alt=a.get("alt"),
+                             callouts=[dict(n=str(c["n"]), label=c.get("label")) for c in a.get("callouts", [])], callout_confidence=0.8,
+                             paragraph=None, subsection=None, figure_label=None, figure_title=None, source_images=[],
+                             notes=["added after blind audit found a drawing the first extraction missed: " + a.get("reason", "")], confidence=0.8, needs_review=False))
+            log.append(f"added on p{pg}")
+    allf = list(figs.values()) + newf
+    allf.sort(key=lambda m: (round(m["bbox_pt"][1] / 20), m["bbox_pt"][0]))
+    # clear this page's old images, re-render all of its figures
+    for old in by.get(pg, []):
+        p = f"{OUT}/{old['file']}"
+        if os.path.exists(p): os.remove(p)
+    for k, m in enumerate(allf, 1):
+        m["id"] = f"p{pg:03d}-img{k:02d}"; m["file"] = f"images/{m['id']}.png"
+        m["size_px"] = render(pno, m["bbox_pt"], f"{OUT}/{m['file']}")
+        rc = fitz.Rect(m["bbox_pt"]); m["position"] = position(rc, W, H); m["page_pt"] = [W, H]
+        m["notes"] = list(dict.fromkeys(m.get("notes", [])))
+        final.append(m)
+final.sort(key=lambda m: (m["pdf_page"], m["id"]))
+json.dump(final, open(f"{OUT}/manifest.json", "w"), indent=1)
+print("\n".join(log)); print("figures now", len(final), "on", len({m['pdf_page'] for m in final}), "pages")
+=== FILE build_tables.py ===
+#!/usr/bin/env python3
+import json, glob, os, re, csv, shutil, fitz, collections
+import os; PDF = os.environ["TM_PDF"]; OUT = os.environ.get("TM_OUT","out"); DPI = 300
+doc = fitz.open(PDF)
+CFG = json.load(open("config.json")) if os.path.exists("config.json") else {}
+PROFILE = CFG.get("profile")
+for d in ("tables", "data/tables"):
+    shutil.rmtree(f"{OUT}/{d}", ignore_errors=True); os.makedirs(f"{OUT}/{d}")
+T = []
+for f in sorted(glob.glob("tbl/out2/*.json")):
+    for t in json.load(open(f))["tables"]:
+        t["_src"] = os.path.basename(f); T.append(t)
+drop = {tuple(k.split("|")): v for k, v in CFG.get("table_drop", {}).items()}   # "A.json|p008-tbl01": reason
+T = [t for t in T if (t["_src"], t["id"]) not in drop]
+# tie-break edits from checking the scan
+for t in T:
+    if PROFILE == "tm-9-2815-237-34" and t["id"] == "p159-tbl01":
+        for i, r in enumerate(t["rows"]):
+            if r.get("cells") and r["cells"][3].strip() == "****" :
+                t["rows"][i - 1]["cells"][3] = t["rows"][i - 1]["cells"][3].rstrip() + "****"; r["cells"][3] = ""
+                t["notes"].append("footnote marker **** is printed just beneath the 0.5 min. value; attached to that value (checked against the scan)")
+    if PROFILE == "tm-9-2815-237-34" and t["id"] in ("p258-tbl01", "p259-tbl01"):
+        t["notes"].append("two-line ranges: the newton-metre cells print the low and high value on separate lines with no hyphen; kept as printed, joined with a space")
+by = collections.defaultdict(list)
+for t in T: by[t["pdf_page"]].append(t)
+manifest = json.load(open(f"{OUT}/manifest.json")); manifest = [m for m in manifest if m.get("type") != "table"]
+struct = json.load(open(f"{OUT}/structure.json")); pp = {s["pdf_page"]: s["printed_page"] for s in struct}
+idmap = {}
+for pg in sorted(by):
+    ts = sorted(by[pg], key=lambda t: t["y_top"])
+    for k, t in enumerate(ts, 1):
+        nid = f"p{pg:03d}-tbl{k:02d}"; idmap[t["id"]] = nid; t["old_id"] = t["id"]; t["id"] = nid
+for t in T:
+    if t.get("continues_from"): t["continues_from"] = idmap.get(t["continues_from"], t["continues_from"])
+    pg = t["pdf_page"]; W, H = doc[pg - 1].rect.width, doc[pg - 1].rect.height
+    clip = fitz.Rect(26, max(0, t["y_top"] - 4), W - 26, min(H, t["y_bottom"] + 4))
+    cp = doc[pg - 1].get_pixmap(dpi=DPI, clip=clip, colorspace=fitz.csGRAY); cp.save(f"{OUT}/tables/{t['id']}.png")
+    t["file"] = f"tables/{t['id']}.png"; t["size_px"] = [cp.width, cp.height]
+    t["printed_page"] = t.get("printed_page") or pp.get(pg)
+    manifest.append(dict(id=t["id"], file=t["file"], pdf_page=pg, printed_page=t["printed_page"], type="table", bbox_pt=[round(v, 1) for v in clip],
+                         page_pt=[W, H], size_px=t["size_px"], label=t.get("label"), table_key=t["table_key"], title=t.get("title") or t.get("label") or t["table_key"],
+                         continues_from=t.get("continues_from"), confidence=t.get("confidence"), notes=t.get("notes", []), needs_review=(t.get("confidence") or 1) < 0.85))
+# merge continuations by table_key, write json + csv
+groups = collections.OrderedDict()
+for t in sorted(T, key=lambda t: (t["pdf_page"], t["y_top"])): groups.setdefault(t["table_key"], []).append(t)
+index = []; md = ["# Tables\n"]
+for key, parts in groups.items():
+    cols = parts[0]["columns"]; rows = []; stack = {}
+    for t in parts:
+        if len(t["columns"]) != len(cols): t["notes"].append("column count differs from the first part")
+        for r in t["rows"]:
+            r = dict(r); r["source_id"] = t["id"]; r["page"] = t["pdf_page"]; rows.append(r)
+    has_group = any("group" in r for r in rows)
+    out_rows = []; path = {}
+    for r in rows:
+        lvl = r.get("level", 1)
+        if "group" in r:
+            path = {k: v for k, v in path.items() if k < lvl}; path[lvl] = r["group"]; continue
+        gp = [path[k] for k in sorted(path) if k < lvl or "level" not in r]
+        out_rows.append(dict(group=": ".join(g.rstrip(":") for g in gp) if gp else "", cells=r["cells"], source_id=r["source_id"], page=r["page"]))
+    meta = dict(key=key, label=parts[0].get("label"), title=parts[0].get("title") or parts[0].get("label") or key, pages=[t["pdf_page"] for t in parts], source_ids=[t["id"] for t in parts],
+                columns=cols, rows=rows, rows_flat=out_rows, footnotes=sum((t.get("footnotes") or [] for t in parts), []), notes=sum((t.get("notes") or [] for t in parts), []),
+                confidence=min(t.get("confidence") or 1 for t in parts), printed_as_is=True)
+    json.dump(meta, open(f"{OUT}/data/tables/{key}.json", "w"), indent=1)
+    with open(f"{OUT}/data/tables/{key}.csv", "w", newline="") as fh:
+        w = csv.writer(fh); w.writerow((["group"] if has_group else []) + cols)
+        for r in out_rows: w.writerow(([r["group"]] if has_group else []) + r["cells"])
+    index.append(dict(key=key, label=meta["label"], title=meta["title"], pages=meta["pages"], source_ids=meta["source_ids"], columns=len(cols), rows=len(out_rows), confidence=meta["confidence"]))
+    md.append(f"\n## {meta['label'] or ''} {meta['title']}  \n`{key}`, pages {', '.join(map(str, meta['pages']))}, source {', '.join(meta['source_ids'])}\n")
+    md.append("| " + " | ".join((["Group"] if has_group else []) + cols) + " |"); md.append("|" + "---|" * (len(cols) + (1 if has_group else 0)))
+    for r in out_rows: md.append("| " + " | ".join(([r["group"]] if has_group else []) + [c.replace("|", "\\|") for c in r["cells"]]) + " |")
+    for n in meta["footnotes"]: md.append(f"\n*{n}*")
+json.dump(index, open(f"{OUT}/data/tables_index.json", "w"), indent=1)
+open(f"{OUT}/tables.md", "w").write("\n".join(md) + "\n")
+json.dump(manifest, open(f"{OUT}/manifest.json", "w"), indent=1)
+print("tables", len(T), "table_keys", len(groups), "rows", sum(i["rows"] for i in index))
+=== FILE config.example.json ===
+{"title": "TM 9-2815-237-34", "subtitle": "Engine, diesel 6.2L / 6.5L, DS and GS maintenance",
+ "profile": null, "signature_pages": [5, 7, 9, 11],
+ "table_drop": {"A.json|p008-tbl01": "reason the table is not a table"},
+ "source_problems": ["- **Page 15 is blank in this PDF.** Describe missing content here."],
+ "representation_notes": ["- Any layout decision a reader should know about."]}
+=== FILE diff_tables.py ===
+#!/usr/bin/env python3
+"""Cell-by-cell diff of first-pass (out1) and blind second-pass (out2) table transcriptions.
+Writes tbl/diff_report.json and prints a summary. Tables are matched by pdf_page and order on the page."""
+import json, glob, re, os, collections
+
+import os; BASE = os.environ.get("TM_TBL","tbl")
+
+
+def load(d):
+    tabs, notab = [], []
+    for f in sorted(glob.glob(f"{BASE}/{d}/*.json")):
+        j = json.load(open(f))
+        tabs += j.get("tables", [])
+        notab += j.get("not_tables", [])
+    return tabs, notab
+
+
+def norm(s):
+    s = "" if s is None else str(s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def loose(s):
+    return re.sub(r"[\s ]+", "", norm(s)).replace("’", "'").replace("–", "-").replace("—", "-")
+
+
+def flat(t):
+    """flatten to list of (kind, cells) rows"""
+    out = []
+    for r in t["rows"]:
+        if "group" in r:
+            out.append(("group", [norm(r["group"])]))
+        else:
+            out.append(("row", [norm(c) for c in r["cells"]]))
+    return out
+
+
+a_tabs, a_not = load("out1")
+b_tabs, b_not = load("out2")
+by_page_a = collections.defaultdict(list)
+by_page_b = collections.defaultdict(list)
+for t in a_tabs: by_page_a[t["pdf_page"]].append(t)
+for t in b_tabs: by_page_b[t["pdf_page"]].append(t)
+
+report = dict(pages=[], summary={})
+tot_cells = same = loose_same = differ = 0
+struct_issues = []
+for page in sorted(set(by_page_a) | set(by_page_b)):
+    A, B = by_page_a.get(page, []), by_page_b.get(page, [])
+    if len(A) != len(B):
+        struct_issues.append(dict(page=page, issue="table count differs", first=len(A), second=len(B),
+                                  first_ids=[t["id"] for t in A], second_ids=[t["id"] for t in B]))
+    for ta, tb in zip(A, B):
+        fa, fb = flat(ta), flat(tb)
+        entry = dict(page=page, id=ta["id"], second_id=tb["id"], label=ta.get("label"), rows_first=len(fa), rows_second=len(fb),
+                     cols_first=len(ta["columns"]), cols_second=len(tb["columns"]), cell_diffs=[], header_diffs=[])
+        for i, (x, y) in enumerate(zip(ta["columns"], tb["columns"])):
+            if norm(x) != norm(y):
+                entry["header_diffs"].append(dict(col=i, first=norm(x), second=norm(y)))
+        if len(fa) != len(fb):
+            struct_issues.append(dict(page=page, id=ta["id"], issue="row count differs", first=len(fa), second=len(fb)))
+        for ri, (ra, rb) in enumerate(zip(fa, fb)):
+            ka, ca = ra; kb, cb = rb
+            if ka != kb:
+                entry["cell_diffs"].append(dict(row=ri, kind="row-vs-group", first=ca, second=cb)); differ += 1
+                continue
+            if len(ca) != len(cb):
+                entry["cell_diffs"].append(dict(row=ri, kind="width", first=ca, second=cb)); differ += 1
+                continue
+            for ci, (x, y) in enumerate(zip(ca, cb)):
+                tot_cells += 1
+                if x == y: same += 1
+                elif loose(x) == loose(y): loose_same += 1; same += 1
+                else:
+                    differ += 1
+                    entry["cell_diffs"].append(dict(row=ri, col=ci, first=x, second=y,
+                                                    row_label=ca[0] if ca else ""))
+        report["pages"].append(entry)
+
+report["struct_issues"] = struct_issues
+report["not_tables_first"] = a_not
+report["not_tables_second"] = b_not
+report["summary"] = dict(tables_first=len(a_tabs), tables_second=len(b_tabs), cells_compared=tot_cells, identical=same,
+                         whitespace_or_punct_only=loose_same, differing=differ,
+                         tables_with_diffs=sum(1 for e in report["pages"] if e["cell_diffs"] or e["header_diffs"]))
+json.dump(report, open(f"{BASE}/diff_report.json", "w"), indent=1)
+print(json.dumps(report["summary"], indent=1))
+print("structure issues:", len(struct_issues))
+for s in struct_issues[:20]: print(" ", s)
+for e in report["pages"]:
+    if e["cell_diffs"] or e["header_diffs"]:
+        print(f"p{e['page']} {e['id']} ({e['label']}): {len(e['cell_diffs'])} cell diffs, {len(e['header_diffs'])} header diffs")
+=== FILE extract.py ===
+#!/usr/bin/env python3
+"""Extract text, figures (with context captions + callout keys) from a text-layer technical manual PDF.
+Usage: python3 -I extract.py in.pdf outdir
+Writes: pages/page-NNN.md, manual.md, images/pNNN-imgNN.png, excluded/, manifest.json (figures), structure.json
+"""
+import sys, os, re, json, shutil
+import fitz
+
+PDF, OUT = sys.argv[1], sys.argv[2]
+CFG = json.load(open("config.json")) if os.path.exists("config.json") else {}
+DPI = 300
+Z = DPI / 72.0
+
+for d in ("pages", "images", "excluded", "scans"):
+    shutil.rmtree(os.path.join(OUT, d), ignore_errors=True)
+    os.makedirs(os.path.join(OUT, d))
+
+doc = fitz.open(PDF)
+HEAD_RE = re.compile(r"^((?:\d{1,2}|[A-F])-\d{1,3}(?:\.\d+)?)\.\s+([A-Z0-9(][A-Z0-9 ,/&()'\-\.]+.*)$")   # 2-15. ENGINE DISASSEMBLY
+APPX_RE = re.compile(r"^((?:APPENDIX [A-Z]|CHAPTER \d+|Section [IVX]+\.).*)$")
+SUB_RE = re.compile(r"^([IVXl]{1,4}|[A-Z])\.\s+([A-Z][A-Za-z0-9 ,/&()'\-]+)$")                      # I. Fuel Injection Nozzles
+FIG_RE = re.compile(r"^(Figure|FIGURE)\s+((?:[A-Z0-9]+-)?\d+(?:\.\d+)?)\.?\s*(.*)$")
+TAB_RE = re.compile(r"^(Table|TABLE)\s+([A-Z0-9]+-\d+(?:\.\d+)?)\.?\s*(.*)$")
+PAGENO_RE = re.compile(r"^(?:[A-Z]|[ivx]+|\d{1,2}|Index)?-?\d{0,3}(?:\.\d+)?(?:/\(.*blank\))?$")
+CALL_RE = re.compile(r"([A-Za-z][A-Za-z0-9 /,\-']{2,60}?)\s*\((\d{1,2}|[A-Z])\)")                    # nozzles (6)
+
+
+import numpy as np
+
+def load_raster(doc, xref):
+    try:
+        pm = fitz.Pixmap(doc, xref)
+        if pm.alpha:
+            pm = fitz.Pixmap(pm, 0)
+        if pm.colorspace is not None and pm.colorspace.n > 1:
+            pm = fitz.Pixmap(fitz.csGRAY, pm)
+        return np.frombuffer(pm.samples, dtype=np.uint8).reshape(pm.height, pm.width).copy()
+    except Exception:
+        return None
+
+
+def stitch(items, tol=1.6):
+    """Merge rasters that abut exactly (strips of one drawing). Geometry only; the page render composites them."""
+    items = [dict(i) for i in items]
+    changed = True
+    while changed:
+        changed = False
+        for i in range(len(items)):
+            for j in range(len(items)):
+                if i == j: continue
+                ra, rb = items[i]["rect"], items[j]["rect"]
+                v = abs(ra.x0 - rb.x0) <= tol and abs(ra.x1 - rb.x1) <= tol and abs(rb.y0 - ra.y1) <= tol
+                h = abs(ra.y0 - rb.y0) <= tol and abs(ra.y1 - rb.y1) <= tol and abs(rb.x0 - ra.x1) <= tol
+                if v or h:
+                    items[i] = dict(rect=fitz.Rect(ra) | fitz.Rect(rb), xrefs=items[i]["xrefs"] + items[j]["xrefs"], arr=None)
+                    items.pop(j); changed = True
+                    break
+            if changed: break
+    return items
+
+
+def dedupe(items):
+    out = []
+    for it in sorted(items, key=lambda i: -(i["rect"].width * i["rect"].height)):
+        r = it["rect"]
+        if any((fitz.Rect(r) & o["rect"]).get_area() > 0.9 * min(r.get_area(), o["rect"].get_area()) and abs(r.width - o["rect"].width) < 3 and abs(r.height - o["rect"].height) < 3 for o in out):
+            continue
+        out.append(it)
+    return out
+
+def page_blocks(page):
+    """Return lines (not blocks): words clustered by y so step numbers rejoin their text."""
+    words = page.get_text("words")      # x0,y0,x1,y1,word,block,line,wordno
+    words.sort(key=lambda w: ((w[1] + w[3]) / 2, w[0]))
+    lines, cur = [], []
+    for w in words:
+        yc = (w[1] + w[3]) / 2
+        if cur and abs(yc - cur[0]) > 3.0:
+            lines.append(cur[1:]); cur = []
+        if not cur:
+            cur = [yc]
+        cur.append(w)
+    if cur:
+        lines.append(cur[1:])
+    out = []
+    for ln in lines:
+        ln.sort(key=lambda w: w[0])
+        txt, tab, prev = "", False, None
+        for w in ln:
+            if prev is not None:
+                gap = w[0] - prev[2]
+                if gap > 14:
+                    txt += " | "; tab = True
+                else:
+                    txt += " "
+            txt += w[4]; prev = w
+        out.append(dict(x0=ln[0][0], y0=min(w[1] for w in ln), x1=ln[-1][2], y1=max(w[3] for w in ln), text=txt.strip(), tab=tab))
+    return [o for o in out if o["text"]]
+
+
+def printed_page(blocks, h):
+    def clean(text):
+        t = re.sub(r"\bChange \d+\b", " ", text).replace("|", " ")
+        return re.sub(r"/\s*\(?[^/()]*\bblank\)?", "", t, flags=re.I).strip()  # "iii/(iv Blank)", "A/B blank"
+
+    # Work package folios ("0002 00-1": package 0002, its page 1), checked first so the
+    # page part alone ("00-1") is not taken for a chapter folio. They sit above the PIN line.
+    for b in sorted([b for b in blocks if b["y0"] > h - 110], key=lambda b: -b["y0"]):
+        m = re.search(r"(?:^|\s)(\d{4} \d{2}-\d+(?:\.\d+)?)$", clean(b["text"]))
+        if m:
+            return m.group(1)
+    pat = re.compile(r"^(?:[A-Z]-\d{1,3}|\d{1,2}-\d{1,3}(?:\.\d+)?|[ivx]{1,5}|[a-b]|Index\s?\d+|[A-Z]|\d{1,3})$")
+    for b in sorted([b for b in blocks if b["y0"] > h - 70], key=lambda b: -b["y0"]):
+        t = clean(b["text"])
+        if re.match(r"^(Figure|Table|FIGURE|TABLE)\s+[\w-]+\.", t):
+            continue  # a caption printed low on the page ("Figure 2. ... (Sheet 1 of 2).")
+        for tok in reversed(t.split()):
+            if pat.match(tok) and tok not in ("TM",):
+                return tok
+        m = re.search(r"(?<![\w-])(Index\s+\d+|[A-Z]-\d+|\d-\d+(?:\.\d+)?)(?![\w-])", t)  # not inside "TM 9-2815-237-34P"
+        if m:
+            return m.group(1)
+    # Illustration plates print no folio, only the work package in the running header.
+    for b in [b for b in blocks if b["y0"] < 50]:
+        m = re.search(r"(?:^|\s)(\d{4} \d{2})$", b["text"].replace("|", " ").strip())
+        if m:
+            return m.group(1)
+    return None
+
+
+def img_boxes(page):
+    boxes = []
+    for info in page.get_image_info(xrefs=True):
+        r = fitz.Rect(info["bbox"])
+        boxes.append(dict(rect=r, w=info["width"], h=info["height"], xref=info.get("xref", 0)))
+    return boxes
+
+
+def cluster(rects, gap=6):
+    rects = [fitz.Rect(r) for r in rects]
+    changed = True
+    while changed:
+        changed = False
+        out = []
+        while rects:
+            a = rects.pop()
+            merged = True
+            while merged:
+                merged = False
+                for i, b in enumerate(rects):
+                    if (a.x0 - gap <= b.x1 and b.x0 - gap <= a.x1 and a.y0 - gap <= b.y1 and b.y0 - gap <= a.y1):
+                        a |= b
+                        rects.pop(i)
+                        merged = True
+                        changed = True
+                        break
+            out.append(a)
+        rects = out
+    return sorted(rects, key=lambda r: (round(r.y0 / 20), r.x0))
+
+
+# running headers/footers: short lines near the top or bottom that repeat on many pages
+from collections import Counter
+_c = Counter()
+for _p in doc:
+    _H = _p.rect.height
+    for _b in page_blocks(_p):
+        if _b["y0"] < 50 or _b["y0"] > _H - 60:
+            _c[re.sub(r"\d+", "#", _b["text"])] += 1
+RUNNING = {t for t, n in _c.items() if n >= max(4, 0.25 * len(doc)) and len(t) > 4}
+manifest, structure, page_md = [], [], []
+cur_head, cur_sub = None, None
+n_pages = len(doc)
+for pno in range(n_pages):
+    page = doc[pno]
+    W, H = page.rect.width, page.rect.height
+    pdf_page = pno + 1
+    blocks = page_blocks(page)
+    pp = printed_page(blocks, H)
+
+    # ---- text + headings -------------------------------------------------------------------
+    md, heads_here, figs_text, tabs_text = [f"<a id=\"p{pdf_page:03d}\"></a>", f"<!-- pdf page {pdf_page} | printed page {pp} -->"], [], [], []
+    buf, buf_y = [], None
+    def flush():
+        global buf
+        if buf:
+            md.append(" ".join(buf)); md.append("")
+        buf = []
+    STEP = re.compile(r"^(\d{1,2}|[a-z])\.\s")
+    for b in blocks:
+        s_ = b["text"].strip()
+        if not s_ or re.sub(r"\d+", "#", s_) in RUNNING or s_ == pp or re.fullmatch(r"(Change \d+)?\s*" + re.escape(pp or "@@") + r"\s*(Change \d+)?", s_):
+            continue
+        if APPX_RE.match(s_) and len(s_) < 90 and not b["tab"] and (s_.startswith(("APPENDIX", "CHAPTER")) or s_.startswith("Section")):
+            flush(); md.append(f"\n# {s_}\n")
+            if s_.startswith("Section"):
+                cur_sub = s_
+            else:
+                cur_head, cur_sub = s_, None
+            heads_here.append(dict(kind="para", id=s_.split()[0] + " " + s_.split()[1] if s_.startswith(("APPENDIX", "CHAPTER")) else "Section", title=s_, y=b["y0"])) if s_.startswith(("APPENDIX", "CHAPTER")) else heads_here.append(dict(kind="sub", title=s_, y=b["y0"]))
+            continue
+        m = HEAD_RE.match(s_)
+        if m and len(s_) < 110 and not b["tab"]:
+            flush(); cur_head, cur_sub = f"{m.group(1)}. {m.group(2)}", None
+            heads_here.append(dict(kind="para", id=m.group(1), title=m.group(2), y=b["y0"]))
+            md.append(f"\n## {s_}\n"); continue
+        m = SUB_RE.match(s_)
+        if m and len(s_) < 70 and (b["x1"] - b["x0"]) < 330:
+            flush(); cur_sub = s_
+            heads_here.append(dict(kind="sub", title=s_, y=b["y0"]))
+            md.append(f"\n### {s_}\n"); continue
+        m = FIG_RE.match(s_)
+        if m:
+            figs_text.append(dict(label=f"Figure {m.group(2)}", title=m.group(3).strip(), y=b["y0"], x=b["x0"]))
+        m = TAB_RE.match(s_)
+        if m:
+            tabs_text.append(dict(label=f"Table {m.group(2)}", title=m.group(3).strip(), y=b["y0"]))
+        if re.match(r"^(WARNING|CAUTION|NOTE)\b", s_):
+            flush(); md.append(f"> **{s_}**"); md.append(""); continue
+        if b["tab"]:
+            flush(); md.append(s_); md.append(""); continue
+        new_item = bool(STEP.match(s_)) or s_.startswith("\u2022") or s_.startswith("-")
+        gap_big = buf_y is not None and (b["y0"] - buf_y) > 15
+        if new_item or gap_big:
+            flush()
+        buf.append(s_); buf_y = b["y1"]
+    flush()
+    text_md = "\n".join(md)
+    open(os.path.join(OUT, "pages", f"page-{pdf_page:03d}.md"), "w").write(text_md + "\n")
+    page_md.append(text_md)
+    structure.append(dict(pdf_page=pdf_page, printed_page=pp, headings=heads_here, tables=tabs_text, figure_labels=figs_text,
+                          head_at_end=cur_head, sub_at_end=cur_sub, words=len(page.get_text().split())))
+
+    # ---- figures -----------------------------------------------------------------------------
+    raw = img_boxes(page)
+    heading_ys = [(h["y"]) for h in heads_here]
+    page_has_table = bool(tabs_text) or any("Table" in b["text"][:6] for b in blocks)
+    head_lines = [b for b in blocks if HEAD_RE.match(b["text"]) or SUB_RE.match(b["text"]) or APPX_RE.match(b["text"])]
+    big = [r for r in raw if r["rect"].width >= 30 and r["rect"].height >= 30 and r["rect"].width * r["rect"].height >= 2500]
+    excl = []
+    keep = []
+    keep_items = []
+    for r in big:
+        rc = r["rect"]
+        # thin rules/bars and full-page-width banners are not figures
+        area = rc.width * rc.height
+        has_head = any(rc.x0 - 2 <= (b["x0"] + b["x1"]) / 2 <= rc.x1 + 2 and rc.y0 - 2 <= (b["y0"] + b["y1"]) / 2 <= rc.y1 + 2 for b in head_lines)
+        if min(rc.width, rc.height) < 30 or (rc.height < 40 and rc.width > 0.8 * W):
+            excl.append(rc)
+        elif has_head and area < 45000:       # boxed paragraph heading drawn as a raster
+            excl.append(rc)
+        elif page_has_table and area < 12000 and min(rc.width, rc.height) < 75:   # table rules / dash glyph strips
+            excl.append(rc)
+        elif pdf_page in CFG.get("signature_pages", []) and rc.height < 100:   # signature blocks on authentication pages
+            excl.append(rc)
+        else:
+            keep.append(rc); keep_items.append((rc, r["xref"]))
+    items = [dict(rect=fitz.Rect(rc), xrefs=[xr], arr=None) for rc, xr in keep_items]
+    groups = sorted(dedupe(stitch(items)), key=lambda it: (round(it["rect"].y0 / 20), it["rect"].x0))
+    if not groups and not excl:
+        continue
+    pix = page.get_pixmap(dpi=100, colorspace=fitz.csGRAY)
+    pix.save(os.path.join(OUT, "scans", f"p-{pdf_page:03d}.png")) if groups else None
+    all_x = {xr for _, xr in keep_items if xr}
+    words_all = page.get_text("words")
+    for k, g in enumerate(groups, 1):
+        rc, xref = g["rect"], (g["xrefs"][0] if g["xrefs"] else 0)
+        # expand to catch callout bubbles that are vector/text near the raster
+        pad = 3
+        crop = fitz.Rect(max(0, rc.x0 - pad), max(0, rc.y0 - pad), min(W, rc.x1 + pad), min(H, rc.y1 + pad))
+        scratch = fitz.open(PDF); sp = scratch[pno]
+        for xr in all_x - set(g["xrefs"]):
+            try: sp.delete_image(xr)
+            except Exception: pass
+        lines_of = {}
+        for w in words_all:
+            lines_of.setdefault((w[5], w[6]), []).append(w[4].strip())
+        for w in words_all:
+            wr = fitz.Rect(w[:4]); t = w[4].strip()
+            inside = (wr & rc).get_area() > 0.5 * wr.get_area()
+            line = lines_of[(w[5], w[6])]
+            if inside and all(re.fullmatch(r"\d{1,3},?|thru|THRU|and|AND|,", x) for x in line) and any(x.lower() in ("thru", "and") for x in line):
+                continue                           # bracket box "10 thru 28" (an assembly and its parts): keep whole
+            if re.search(r"PART OF ITEM|USED ON|\bITEM\b", " ".join(line)):
+                sp.add_redact_annot(wr, fill=(1, 1, 1)); continue   # plate legend: its digits are not callouts
+            if inside and re.fullmatch(r"\(?(\d{1,2}|[A-Z])\)?", t):
+                continue                           # callout digits/letters drawn as text: keep
+            sp.add_redact_annot(wr, fill=(1, 1, 1))
+        sp.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_NONE)
+        cp = sp.get_pixmap(dpi=DPI, clip=crop, colorspace=fitz.csGRAY)
+        cp.save(os.path.join(OUT, "images", f"p{pdf_page:03d}-img{k:02d}.png"))
+        size_px = [cp.width, cp.height]
+        scratch.close()
+        fid = f"p{pdf_page:03d}-img{k:02d}"
+        # context caption: nearest heading above this figure on this page, else carried heading
+        above = [h for h in heads_here if h["y"] < rc.y0]
+        para = next((h for h in reversed(above) if h["kind"] == "para"), None)
+        sub = next((h for h in reversed(above) if h["kind"] == "sub"), None)
+        ftxt = [f for f in figs_text if abs(f["y"] - rc.y1) < 80 or abs(f["y"] - rc.y0) < 60 or rc.y0 - 10 <= f["y"] <= rc.y1 + 10]
+        # text on this page that touches the figure: steps above/below, used for callouts
+        ctx = [b["text"] for b in blocks if not (b["y0"] > rc.y1 or b["y1"] < rc.y0) is False or True]
+        callouts, seen = [], set()
+        for b in blocks:
+            for m in CALL_RE.finditer(b["text"]):
+                name, n = m.group(1).strip(" ,-"), m.group(2)
+                name = re.sub(r"^(?:and|the|from|on|of|to|with|remove|install|using|a|an|one|two|three|four|five|six|seven|eight|nine|ten|\d+)\s+", "", name, flags=re.I)
+                if (n, name) not in seen and len(name) > 2:
+                    seen.add((n, name))
+                    callouts.append(dict(n=n, label=name))
+        legend = []
+        for b in blocks:   # all-caps legend lines beside the art; circled callout letters are inline glyphs and lost in text
+            t = b["text"].strip()
+            if (t.isupper() and 3 < len(t) < 45 and not b["tab"] and not HEAD_RE.match(t) and not t.startswith(("WARNING", "CAUTION", "NOTE", "TM ", "ARMY")) and re.sub(r"\d+", "#", t) not in RUNNING
+                    and abs((b["y0"] + b["y1"]) / 2 - (rc.y0 + rc.y1) / 2) < (rc.height / 2 + 140)):
+                legend.append(t)
+        manifest.append(dict(
+            id=fid, file=f"images/{fid}.png", pdf_page=pdf_page, printed_page=pp, type="figure",
+            bbox_pt=[round(v, 1) for v in rc], page_pt=[W, H], size_px=size_px,
+            position=f"{'top' if rc.y0 < H / 3 else 'middle' if rc.y0 < 2 * H / 3 else 'bottom'}-{'left' if rc.x0 < W / 3 else 'right' if rc.x0 > W / 2 else 'centre'}",
+            paragraph=(para or {}).get("title") and f"{para['id']}. {para['title']}" or cur_head,
+            subsection=(sub or {}).get("title") or cur_sub,
+            figure_label=ftxt[0]["label"] if ftxt else None, figure_title=ftxt[0]["title"] if ftxt else None,
+            caption=None, callouts=callouts, legend_lines=legend,
+            source_images=[dict(xref=x) for x in g["xrefs"]],
+            confidence=0.8, notes=[]))
+    for k, rc in enumerate(excl, 1):
+        cp = page.get_pixmap(dpi=DPI, clip=fitz.Rect(rc), colorspace=fitz.csGRAY)
+        cp.save(os.path.join(OUT, "excluded", f"p{pdf_page:03d}-x{k:02d}.png"))
+
+# caption = figure label/title if printed, else "paragraph, subsection"
+for m in manifest:
+    if m["figure_label"]:
+        m["caption"] = f"{m['figure_label']}. {m['figure_title']}".strip(". ")
+    else:
+        bits = [x for x in (m["paragraph"], m["subsection"]) if x]
+        m["caption"] = " > ".join(bits) if bits else None
+        m["notes"].append("caption derived from heading context; no printed figure caption")
+    if not m["caption"]:
+        m["confidence"] = 0.4
+        m["notes"].append("no heading context found")
+
+json.dump(manifest, open(os.path.join(OUT, "manifest.json"), "w"), indent=1)
+json.dump(structure, open(os.path.join(OUT, "structure.json"), "w"), indent=1)
+open(os.path.join(OUT, "manual.md"), "w").write("\n\n---\n\n".join(page_md) + "\n")
+print("pages", n_pages, "figures", len(manifest), "pages with figures", len({m['pdf_page'] for m in manifest}))
+print("excluded", len(os.listdir(os.path.join(OUT, "excluded"))))
+print("no caption:", sum(1 for m in manifest if not m["caption"]), "with callouts:", sum(1 for m in manifest if m["callouts"]))
+=== FILE finalize.py ===
+#!/usr/bin/env python3
+import json, os, re, glob, shutil, collections, cv2
+from PIL import Image
+OUT = "out"; CFG = json.load(open("config.json")) if os.path.exists("config.json") else {}
+M = json.load(open(f"{OUT}/manifest.json")); S = json.load(open(f"{OUT}/structure.json"))
+figs = [m for m in M if m["type"] == "figure"] if all("type" in m for m in M) else M
+figs = [m for m in M if m.get("type") == "figure"]; tabs = [m for m in M if m.get("type") == "table"]
+by_f = collections.defaultdict(list); by_t = collections.defaultdict(list)
+for m in figs: by_f[m["pdf_page"]].append(m)
+for m in tabs: by_t[m["pdf_page"]].append(m)
+
+# 1. page md: append figure/table references, rebuild manual.md
+full = []
+for s in S:
+    p = s["pdf_page"]; f = f"{OUT}/pages/page-{p:03d}.md"; txt = open(f).read().rstrip() + "\n"
+    if by_f[p] or by_t[p]:
+        txt += "\n---\n"
+        for m in by_f[p]:
+            txt += f"\n**{m['id']}** ({m.get('kind') or 'figure'}): {m['caption']}\n"
+            if m["callouts"]: txt += "  Key: " + "; ".join(f"({c['n']}) {c['label'] or 'unnamed'}" for c in m["callouts"]) + "\n"
+        for m in by_t[p]:
+            txt += f"\n**{m['id']}** (table): {m.get('label') or ''} {m['title']}  [data: data/tables/{m['table_key']}.json]\n"
+    open(f, "w").write(txt); full.append(txt)
+open(f"{OUT}/manual.md", "w").write("\n\n---\n\n".join(full))
+
+# 2. diagrams.json (callout keys) and captions.md
+diag = [dict(diagram_id=m["id"], page=m["pdf_page"], kind=m.get("kind"), caption=m["caption"], alt=m.get("alt"),
+             callouts=m["callouts"], callout_confidence=m.get("callout_confidence"), needs_review=m.get("needs_review", False)) for m in figs]
+json.dump(diag, open(f"{OUT}/data/diagrams.json", "w"), indent=1)
+cap = ["# Figure captions and callout keys\n", "Captions are built from the manual's paragraph headings, since the manual prints no figure captions (except Appendix C figure labels). Callout keys come from the drawing plus the step text.\n"]
+for m in figs:
+    cap.append(f"\n## {m['id']}  (pdf page {m['pdf_page']}, printed {m['printed_page']})\n**{m['caption']}**  \n*{m.get('kind') or ''}.* {m.get('alt') or ''}")
+    if m["callouts"]: cap.append("\n| Callout | Name |\n|---|---|\n" + "\n".join(f"| {c['n']} | {c['label'] or '(not named in the text)'} |" for c in m["callouts"]))
+    if m.get("needs_review"): cap.append("\n*Needs review: " + "; ".join(m["notes"][-2:]) + "*")
+open(f"{OUT}/captions.md", "w").write("\n".join(cap) + "\n")
+
+# 3. review.md
+TITLE = CFG.get("title") or os.path.splitext(os.path.basename(os.environ.get("TM_PDF", "manual")))[0]
+rev = [f"# Review list: {TITLE} capture\n"]
+rev.append("## Source problems (not extraction errors)\n")
+blank = [s["pdf_page"] for s in S if s["words"] < 5]
+rev += CFG.get("source_problems", [])
+if blank: rev.append("- Pages with no text layer content (blank or image-only in the PDF): " + ", ".join(map(str, blank)) + ". Check whether content is missing.")
+nf = [s["pdf_page"] for s in S if not s["printed_page"]]
+rev.append(f"- Printed page numbers were not detected on {len(nf)} of {len(S)} pages (folios on those pages are missing or in a layout the extractor does not read). PDF page numbers are used for IDs.\n")
+rev.append("## Representation choices\n")
+rev += ["- Figures are page-region renders at 300 dpi with page text removed except circled callout digits and letters, so callouts survive and orientation is correct.",
+        "- Neighbouring panels that touch can leave a sliver of the next panel at an edge (noted on those figures).",
+        "- Printed typos and odd numbers are kept as printed in the data.\n"] + CFG.get("representation_notes", [])
+nr = [m for m in figs if m.get("needs_review")]
+rev.append(f"## Figures that need a person to look ({len(nr)})\n")
+for m in nr: rev.append(f"- **{m['id']}** (page {m['pdf_page']}): " + "; ".join(n for n in m["notes"] if "caption derived" not in n)[:230] + f"; unnamed callouts: {', '.join(c['n'] for c in m['callouts'] if c['label'] is None) or 'none'}")
+rev.append("\n## Verification record\n")
+try:
+    before = json.load(open(f"{OUT}/manifest_before_adjudication.json")); nb = sum(1 for m in before if m.get("type") != "table")
+    rev.append(f"- Figures: {nb} after first extraction and agent verification, {len(figs)} after blind-audit adjudication.")
+except Exception: pass
+try:
+    d = json.load(open("tbl/diff_report.json"))["summary"]
+    rev.append(f"- Tables transcribed twice independently and compared cell by cell: {d['cells_compared']} cells compared; {d['differing']} cells differ, mostly layout choices (row splits, page-spill rows), and the second pass is used.")
+except Exception: pass
+rev.append("")
+open(f"{OUT}/review.md", "w").write("\n".join(rev) + "\n")
+
+# 4. web package
+W = f"{OUT}/web"; shutil.rmtree(W, ignore_errors=True)
+for d in ("images", "thumbs", "tables"): os.makedirs(f"{W}/{d}")
+content = []
+for m in figs:
+    im = Image.open(f"{OUT}/{m['file']}").convert("L")
+    im.save(f"{W}/images/{m['id']}.webp", "WEBP", lossless=True, quality=100, method=6)
+    t = im.copy(); t.thumbnail((480, 480), Image.LANCZOS); t.save(f"{W}/thumbs/{m['id']}.webp", "WEBP", quality=85)
+    content.append(dict(id=m["id"], kind=m.get("kind"), page=m["pdf_page"], printed_page=m["printed_page"], caption=m["caption"], alt=m.get("alt"),
+                        callouts=m["callouts"], paragraph=m.get("paragraph"), subsection=m.get("subsection"), needs_review=m.get("needs_review", False),
+                        width=im.width, height=im.height, image=f"images/{m['id']}.webp", thumb=f"thumbs/{m['id']}.webp", original=m["file"]))
+tabs_out = []
+for m in tabs:
+    im = Image.open(f"{OUT}/{m['file']}").convert("L"); im.save(f"{W}/tables/{m['id']}.webp", "WEBP", quality=85, method=6)
+    tabs_out.append(dict(id=m["id"], page=m["pdf_page"], printed_page=m["printed_page"], label=m.get("label"), title=m["title"], table_key=m["table_key"],
+                         continues_from=m.get("continues_from"), image=f"tables/{m['id']}.webp", data=f"data/tables/{m['table_key']}.json", csv=f"data/tables/{m['table_key']}.csv", needs_review=m.get("needs_review", False)))
+json.dump(content, open(f"{W}/content.json", "w"), indent=1); json.dump(tabs_out, open(f"{W}/tables.json", "w"), indent=1)
+shutil.copytree(f"{OUT}/data", f"{W}/data"); shutil.copy(f"{OUT}/captions.md", W); shutil.copy(f"{OUT}/tables.md", W)
+shutil.copytree(f"{OUT}/pages", f"{W}/pages"); shutil.copy(f"{OUT}/manual.md", W)
+json.dump([dict(page=s["pdf_page"], printed_page=s["printed_page"], headings=[h for h in s["headings"] if h["kind"] in ("para",)]) for s in S], open(f"{W}/data/structure.json", "w"), indent=1)
+open(f"{W}/README.md", "w").write(f"""# {TITLE} web package
+
+{CFG.get("subtitle", "")} ({len(S)} PDF pages).
+
+- `pages/` and `manual.md`: page text (markdown, page anchors `#p013`, printed page in a comment)
+- `images/` (lossless WebP, {len(content)} figures) and `thumbs/` (480 px): id `pNNN-imgNN`, pNNN = PDF page
+- `content.json`: per figure id, caption, alt text, callout key, page, size, needs_review
+- `tables/` (crops of {len(tabs_out)} table regions), `tables.json`, and `data/tables/*.json|csv`: transcribed tables, one file per table key (continuations merged)
+- `data/diagrams.json`: callout keys per figure (n, label)
+- `captions.md`, `tables.md`: readable collections
+- Data keeps typos exactly as printed. See `review.md` in the parent folder for known source problems.
+""")
+print("figures", len(content), "tables", len(tabs_out), "needs_review", len(nr))
+import subprocess; print(subprocess.run(["du", "-sh", W, f"{W}/images"], capture_output=True, text=True).stdout)
+=== FILE merge_fig.py ===
+#!/usr/bin/env python3
+"""Merge verified figure records (agents, keyed to v1 ids) onto the re-rendered manifest by page + bbox overlap."""
+import json, glob, re, fitz
+M = json.load(open('out/manifest.json')); V1 = {m['id']: m for m in json.load(open('figv/manifest_v1.json'))}
+AG = {}
+for g in sorted(glob.glob('figv/out/G*.json')):
+    for r in json.load(open(g))['figures']: AG[r['id']] = r
+missing = [x for g in sorted(glob.glob('figv/out/G*.json')) for x in json.load(open(g)).get('missing_figures', [])]
+STALE = re.compile(r'flip|upside|rotated|scrambl|strip|stitched|180|orientation|mirror', re.I)
+
+def iou(a, b):
+    A, B = fitz.Rect(a), fitz.Rect(b); i = (A & B).get_area()
+    return i / max(1e-6, min(A.get_area(), B.get_area()))
+
+unmatched = []; low = 0
+for m in M:
+    best, bs = None, 0
+    for o in V1.values():
+        if o['pdf_page'] != m['pdf_page']: continue
+        s = iou(m['bbox_pt'], o['bbox_pt'])
+        if s > bs: best, bs = o, s
+    if not best or bs < 0.5 or best['id'] not in AG:
+        unmatched.append(m['id']); continue
+    r = AG[best['id']]
+    m['v1_id'] = best['id']
+    m['kind'] = r.get('kind')
+    m['alt'] = r.get('alt')
+    if r.get('caption_fix'):
+        m['caption_regex'] = m['caption']; m['caption'] = r['caption_fix']; m['caption_source'] = 'visual check'
+    else:
+        m['caption_source'] = 'heading context'
+    m['callouts'] = [dict(n=str(c['n']), label=c.get('label')) for c in r.get('callouts', [])]
+    m['callout_confidence'] = r.get('callout_confidence')
+    m['notes'] = [n for n in m['notes'] if 'derived from heading' not in n]
+    if m['caption_source'] == 'heading context': m['notes'].append('caption derived from heading context; no printed figure caption')
+    for n in r.get('notes', []):
+        if not STALE.search(n): m['notes'].append(n)
+    ci = r.get('crop_issue')
+    if ci and not STALE.search(ci): m['notes'].append('crop: ' + ci)
+    nulls = sum(1 for c in m['callouts'] if c['label'] is None)
+    m['needs_review'] = bool((r.get('callout_confidence') or 1) < 0.8 or nulls or (ci and not STALE.search(ci)))
+    m['confidence'] = round(min(0.95, r.get('callout_confidence') or 0.9), 2)
+    m.pop('legend_lines', None)
+# overlap notes
+by = {}
+for m in M: by.setdefault(m['pdf_page'], []).append(m)
+for pg, ms in by.items():
+    for a in ms:
+        for b in ms:
+            if a is not b and (fitz.Rect(a['bbox_pt']) & fitz.Rect(b['bbox_pt'])).get_area() > 40:
+                a['notes'].append(f"overlaps {b['id']} on the page; edge fragments (callout letters) of the neighbour can appear")
+for m in M: m['notes'] = list(dict.fromkeys(m['notes']))
+json.dump(M, open('out/manifest.json', 'w'), indent=1)
+json.dump(missing, open('out/missing_figures.json', 'w'), indent=1)
+print('figures', len(M), 'unmatched', unmatched, 'needs_review', sum(1 for m in M if m.get('needs_review')))
+print('with callouts', sum(1 for m in M if m['callouts']), 'null-label callouts', sum(1 for m in M for c in m['callouts'] if c['label'] is None))
+print('caption from visual check', sum(1 for m in M if m.get('caption_source') == 'visual check'))
+=== FILE prep.py ===
+#!/usr/bin/env python3
+"""Prepare agent inputs after extract. Usage (run in workdir): python3 -I prep.py <pdf>
+Writes: figv/manifest_v1.json, tbl/pages/p-NNN.png (110dpi), tbl/lines/p-NNN.json, audit/sheets/s-NN.png (6 pages per sheet),
+        plan.json (page batches for agents)."""
+import sys, os, json, shutil, fitz
+from PIL import Image, ImageDraw
+PDF = sys.argv[1]; doc = fitz.open(PDF); N = len(doc)
+for d in ("figv/out", "tbl/pages", "tbl/lines", "tbl/out1", "tbl/out2", "audit/sheets", "adj"):
+    os.makedirs(d, exist_ok=True)
+shutil.copy("out/manifest.json", "figv/manifest_v1.json")
+for i, p in enumerate(doc, 1):
+    p.get_pixmap(dpi=110, colorspace=fitz.csGRAY).save(f"tbl/pages/p-{i:03d}.png")
+    ws = sorted(p.get_text("words"), key=lambda w: ((w[1] + w[3]) / 2, w[0])); lines, cur = [], []
+    for w in ws:
+        yc = (w[1] + w[3]) / 2
+        if cur and abs(yc - cur[0]) > 3: lines.append(cur[1:]); cur = []
+        if not cur: cur = [yc]
+        cur.append(w)
+    if cur: lines.append(cur[1:])
+    out = [dict(y0=round(min(w[1] for w in l), 1), y1=round(max(w[3] for w in l), 1), text=" ".join(w[4] for w in sorted(l, key=lambda w: w[0])),
+                words=[[round(w[0], 1), round(w[2], 1), w[4]] for w in sorted(l, key=lambda w: w[0])]) for l in lines]
+    json.dump(dict(pdf_page=i, width=p.rect.width, height=p.rect.height, lines=out), open(f"tbl/lines/p-{i:03d}.json", "w"))
+# contact sheets, 3 across x 2 down, labelled
+per, k = 6, 0
+for s0 in range(0, N, per):
+    tiles = []
+    for pg in range(s0 + 1, min(N, s0 + per) + 1):
+        im = Image.open(f"tbl/pages/p-{pg:03d}.png").convert("L"); d = ImageDraw.Draw(im); d.rectangle((0, 0, 190, 22), fill=255); d.text((4, 4), f"PDF PAGE {pg}", fill=0)
+        tiles.append(im)
+    w, h = tiles[0].size; sheet = Image.new("L", (w * 3, h * 2), 255)
+    for j, t in enumerate(tiles): sheet.paste(t, ((j % 3) * w, (j // 3) * h))
+    k += 1; sheet.save(f"audit/sheets/s-{k:02d}.png")
+def batches(n, size): return [[a, min(n, a + size - 1)] for a in range(1, n + 1, size)]
+json.dump(dict(pages=N, figure_verifiers=batches(N, 45), table_transcribers=batches(N, 40), audit_sheets=k), open("plan.json", "w"), indent=1)
+print("pages", N, "sheets", k, "plan.json written")
+=== FILE run_capture.py ===
+#!/usr/bin/env python3
+"""Driver for capture-technical-manual.
+  python3 -I run_capture.py <manual.pdf> <workdir> <stage> [title]
+Stages:
+  extract   text, figures (rendered), headings, manifest        [script]   -> then run `prep`
+  prep      agent inputs, contact sheets, plan.json, specs/     [script]
+  (agents)  see ORCHESTRATION.md: verify, tables x2, audit
+  adjprep   after audit/counts.json: disagreement pages + inputs [script]
+  (agents)  adjudicate figures and tables
+  build     merge_fig, apply_actions, build_tables, finalize     [script]
+  vectorize    trace out/images/*.png to two-tone SVG in out/svg (potrace, unattended) [script, after build]
+  all-scripts  extract + prep
+"""
+import os, sys, shutil, subprocess, json, fitz
+pdf, work, stage = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2]), sys.argv[3]
+title = sys.argv[4] if len(sys.argv) > 4 else os.path.splitext(os.path.basename(pdf))[0]
+kit = os.path.dirname(os.path.abspath(__file__))
+os.makedirs(work, exist_ok=True)
+for f in os.listdir(kit):
+    if f.endswith(".py") and f != "run_capture.py" or f in ("ORCHESTRATION.md", "config.example.json"):
+        shutil.copy(os.path.join(kit, f), work)
+if not os.path.exists(f"{work}/config.json"):
+    json.dump(dict(title=title, subtitle="", profile=None, signature_pages=[], table_drop={}, source_problems=[], representation_notes=[]), open(f"{work}/config.json", "w"), indent=1)
+env = dict(os.environ, TM_PDF=pdf, TM_OUT="out", TM_TBL="tbl")
+def run(*a): subprocess.run(["python3", "-I", *a], cwd=work, env=env, check=True)
+def specs():
+    n = len(fitz.open(pdf)); os.makedirs(f"{work}/specs", exist_ok=True)
+    for f in os.listdir(kit):
+        if f.endswith(".md") and f.endswith(("SPEC.md", "ADJ_TBL.md", "RPSTL_NOTES.md")):
+            t = open(f"{kit}/{f}").read().replace("{WORK}", work).replace("{PDF}", pdf).replace("{TITLE}", title).replace("{N}", str(n))
+            open(f"{work}/specs/{f}", "w").write(t)
+if stage in ("extract", "all-scripts"): run("extract.py", pdf, "out")
+if stage in ("prep", "all-scripts"): run("prep.py", pdf); specs(); print("agent specs in", work + "/specs", "; batches in plan.json; follow ORCHESTRATION.md")
+if stage == "adjprep": run("adjprep.py", pdf)
+if stage == "build":
+    # merge_fig works on the extraction manifest; apply_actions overwrites it, so start from
+    # the copy prep saved. This makes build safe to run again after editing agent outputs.
+    if os.path.exists(f"{work}/figv/manifest_v1.json"):
+        shutil.copy(f"{work}/figv/manifest_v1.json", f"{work}/out/manifest.json")
+    for s in ("merge_fig.py", "apply_actions.py", "build_tables.py", "finalize.py"): run(s)
+    print("DONE: web package in", work + "/out/web")
+if stage == "vectorize":
+    m = json.load(open(f"{work}/out/manifest.json"))
+    ids = [r["id"] for r in m if r.get("type") != "table" and os.path.exists(f"{work}/out/images/{r['id']}.png")]
+    run("vectorize.py", "out/images", "out/svg", *ids)
+    print("DONE:", len(ids), "SVGs in", work + "/out/svg (feed to scripts/tm_diagrams.py ingest)")
+=== FILE vectorize.py ===
+#!/usr/bin/env python3
+"""Trace figure PNGs to two-tone SVG with potrace (pure python potracer; no hand-off).
+Usage: python3 -I vectorize.py <images_dir> <svg_out_dir> [id ...]   (ids optional; default all *.png)
+Runs files in parallel (VZ_JOBS, default = CPU count). Needs: pip install potracer pillow numpy
+Output: <id>.svg, white background rect + one black path, viewBox = PNG pixel size."""
+import sys, os, numpy as np
+from PIL import Image
+import potrace
+src, dst = sys.argv[1], sys.argv[2]; ids = sys.argv[3:]
+os.makedirs(dst, exist_ok=True)
+files = [f"{i}.png" for i in ids] if ids else sorted(f for f in os.listdir(src) if f.endswith(".png"))
+def trace(path):
+    im = Image.open(path).convert("L"); w, h = im.size
+    bm = potrace.Bitmap(np.array(im) >= 140)  # True = light; potracer inverts internally
+    pl = bm.trace(turdsize=4, alphamax=1.0, opticurve=True, opttolerance=0.4)
+    d = []
+    for c in pl:
+        s = c.start_point; d.append(f"M{s.x:.1f},{s.y:.1f}")
+        for seg in c.segments:
+            if seg.is_corner: d.append(f"L{seg.c.x:.1f},{seg.c.y:.1f}L{seg.end_point.x:.1f},{seg.end_point.y:.1f}")
+            else: d.append(f"C{seg.c1.x:.1f},{seg.c1.y:.1f} {seg.c2.x:.1f},{seg.c2.y:.1f} {seg.end_point.x:.1f},{seg.end_point.y:.1f}")
+        d.append("Z")
+    return w, h, "".join(d)
+def one(f):
+    w, h, d = trace(os.path.join(src, f))
+    open(os.path.join(dst, f[:-4] + ".svg"), "w").write(
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}"><rect width="{w}" height="{h}" fill="#ffffff"/><path d="{d}" fill="#000000" fill-rule="evenodd"/></svg>')
+    return f, round(os.path.getsize(os.path.join(dst, f[:-4] + ".svg")) / 1024)
+if __name__ == "__main__":
+    from multiprocessing import Pool
+    with Pool(int(os.environ.get("VZ_JOBS", os.cpu_count() or 2))) as p:
+        for f, kb in p.imap_unordered(one, files): print(f, kb, "KB", flush=True)

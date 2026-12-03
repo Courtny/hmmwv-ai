@@ -1,0 +1,360 @@
+{
+ "id": "p419-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 419,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 447. Kit,prime mover,lt. HOWITZER,105 MM L119,TELEPHONE, remote,and tripod stowage",
+ "alt": "Parts plate for figure 447: Kit,prime mover,lt. HOWITZER,105 MM L119,TELEPHONE, remote,and tripod stowage.",
+ "size_px": [
+  1730,
+  1423
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "STRAP ASSEMBLY PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "2",
+   "label": "LOOP,STRAP,FASTENER PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,MACHINE PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "4",
+   "label": "STRAP,WEBBING PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "5",
+   "label": "NUT,LOCK #10-32,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,MACHINE #10-32 X 1.25,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,MACHINE #10-32 X 0.625,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT #10,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,FLAT #10,PART OF KIT P/N 57K1628"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 238.5,
+   "y": 647.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 398.0,
+   "y": 552.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1286.0,
+   "y": 555.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 970.0,
+   "y": 738.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 399.0,
+   "y": 788.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 962.0,
+   "y": 932.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 498.5,
+   "y": 417.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 501.5,
+   "y": 278.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1059.0,
+   "y": 784.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1197.0,
+   "y": 384.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1193.5,
+   "y": 722.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 862.5,
+   "y": 766.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 457.0,
+   "y": 788.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 441.0,
+   "y": 1140.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 825.5,
+   "y": 1217.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1158.0,
+   "y": 123.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1329.0,
+   "y": 393.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 591.0,
+   "y": 771.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 943.5,
+   "y": 825.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 405.0,
+   "y": 1002.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1022.5,
+   "y": 440.0,
+   "r": 19.6,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 803.0,
+   "y": 535.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 755.5,
+   "y": 636.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1239.5,
+   "y": 664.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 563.5,
+   "y": 687.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 887.5,
+   "y": 688.5,
+   "r": 13.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p419-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1730.0,
+  1423.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 200
+}

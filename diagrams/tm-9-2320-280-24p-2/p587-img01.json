@@ -1,0 +1,345 @@
+{
+ "id": "p587-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 587,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 492. Air conditioner lines and FITTINGS,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 492: Air conditioner lines and FITTINGS,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1899,
+  2168
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "TUBE ASSEMBLY,METAL"
+  },
+  {
+   "n": "2",
+   "label": "TUBE ASSEMBLY,METAL"
+  },
+  {
+   "n": "3",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "13",
+   "label": "PROTECTOR,HANDLE ED"
+  },
+  {
+   "n": "5",
+   "label": "HOSE ASSEMBLY,NONME"
+  },
+  {
+   "n": "6",
+   "label": "STRAP,TIEDOWN,ELECT"
+  },
+  {
+   "n": "7",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "9",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 3/4"
+  },
+  {
+   "n": "10",
+   "label": "VALVE ASSEMBLY,DIS"
+  },
+  {
+   "n": "11",
+   "label": "O-RING"
+  },
+  {
+   "n": "12",
+   "label": "VALVE ASSEMBLY,SUC"
+  },
+  {
+   "n": "14",
+   "label": "STRAP,TIEDOWN,ELECT"
+  },
+  {
+   "n": "15",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 1.00"
+  },
+  {
+   "n": "16",
+   "label": "WASHER,LOCK 1/4"
+  },
+  {
+   "n": "17",
+   "label": "NUT,PLAIN,BLIND RIV 1/4-20"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "13",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 296.0,
+   "y": 242.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 629.5,
+   "y": 283.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 478.5,
+   "y": 704.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 77.5,
+   "y": 838.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1768.0,
+   "y": 943.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1151.5,
+   "y": 811.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1523.0,
+   "y": 812.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1207.0,
+   "y": 1455.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1659.5,
+   "y": 873.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1713.5,
+   "y": 1143.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 76.0,
+   "y": 1167.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1693.5,
+   "y": 1264.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1793.5,
+   "y": 1673.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1642.5,
+   "y": 1832.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1605.5,
+   "y": 2086.5,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1553.0,
+   "y": 2029.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 720.0,
+   "y": 1360.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 13×5, 3×1"
+   ]
+  },
+  {
+   "x": 395.0,
+   "y": 1470.0,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 14×3, 94×1, 4×1"
+   ]
+  },
+  {
+   "x": 163.5,
+   "y": 1230.0,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 15×4, 5×2"
+   ]
+  },
+  {
+   "x": 114.0,
+   "y": 1199.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 16×4, 6×2"
+   ]
+  },
+  {
+   "x": 161.5,
+   "y": 792.5,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 17×5, 7×1"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p587-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1899.0,
+  2168.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 89
+}

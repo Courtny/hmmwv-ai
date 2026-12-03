@@ -1,0 +1,243 @@
+{
+ "id": "p219-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 219,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 392. Fuel can bracket,antenna mounting bracket,and composite light housing mounting hardware",
+ "alt": "Parts plate for figure 392: Fuel can bracket,antenna mounting bracket,and composite light housing mounting hardware.",
+ "size_px": [
+  1822,
+  1936
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,WOOD #10 X .875,PART OF KIT 5705611"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,WOOD #14 X .75,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "3",
+   "label": "BOLT,MACHINE 5/16-24 X 2.50,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "4",
+   "label": "NUT,SELF-LOCKING,HE 5/16-24,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "5",
+   "label": "SPACER,SLEEVE PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "6",
+   "label": "BRACKET ASSEMBLY,LI PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,CAP,HEXAGON H 3/8-24 X 1.75, PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,CAP,HEXAGON H 3/8-24 X 2.50, PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,FLAT 3/8,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "10",
+   "label": "PLATE,MENDING PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "11",
+   "label": "NUT,SELF-LOCKING,HE 3/8-24,PART OF KIT P/N 5705611"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 1113.0,
+   "y": 266.5,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 184.5,
+   "y": 435.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1531.5,
+   "y": 452.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1530.5,
+   "y": 535.5,
+   "r": 21.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 482.5,
+   "y": 583.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1615.5,
+   "y": 86.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1324.5,
+   "y": 351.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 914.0,
+   "y": 1757.5,
+   "r": 16.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1581.0,
+   "y": 419.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1557.0,
+   "y": 1116.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1259.0,
+   "y": 1469.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1171.0,
+   "y": 186.0,
+   "r": 12.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 790.0,
+   "y": 1419.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 715.5,
+   "y": 1019.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "3",
+  "6",
+  "7",
+  "11"
+ ],
+ "svg": "traced/p219-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1936.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 156
+}

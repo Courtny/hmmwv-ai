@@ -1,0 +1,157 @@
+{
+ "id": "p253-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 253,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 67. Fuel pressure transducer, fuel level transmitter,parking brake,backup light switches,and transfer indicator switch",
+ "alt": "Parts plate for figure 67: Fuel pressure transducer, fuel level transmitter,parking brake,backup light switches,and transfer indicator switch.",
+ "size_px": [
+  1822,
+  2054
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "TRANSMITTER,PRESSUR"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,MACHINE #10-24 X 1-1/4"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,LOCK #10"
+  },
+  {
+   "n": "4",
+   "label": "TRANSMITTER,LIQUID"
+  },
+  {
+   "n": "5",
+   "label": "GASKET"
+  },
+  {
+   "n": "6",
+   "label": "SWITCH,SENSITIVE"
+  },
+  {
+   "n": "7",
+   "label": "SWITCH,PUSH"
+  },
+  {
+   "n": "8",
+   "label": "LIGHT,INDICATOR USE WITH TRANSFER ASSEMBLY P/N 5937387 OR P/N 12447125"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 654.5,
+   "y": 67.5,
+   "r": 19.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1698.0,
+   "y": 387.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1719.0,
+   "y": 533.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1707.0,
+   "y": 938.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1710.0,
+   "y": 1283.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 606.5,
+   "y": 1447.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 207.5,
+   "y": 1101.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 146.0,
+   "y": 593.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p253-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2054.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 40
+}

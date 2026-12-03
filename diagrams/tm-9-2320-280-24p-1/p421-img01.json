@@ -1,0 +1,322 @@
+{
+ "id": "p421-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 421,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 114. Intermediate clutch and center support assembly",
+ "alt": "Parts plate for figure 114: Intermediate clutch and center support assembly.",
+ "size_px": [
+  1707,
+  1748
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SPRAG ASSEMBLY PART OF KIT P/N 8680915"
+  },
+  {
+   "n": "2",
+   "label": "RACE,OUTER PART OF KIT P/N 8680915"
+  },
+  {
+   "n": "3",
+   "label": "DISK,CLUTCH,VEHICUL PART OF KIT P/N 8680915"
+  },
+  {
+   "n": "4",
+   "label": "RING,RETAINING"
+  },
+  {
+   "n": "5",
+   "label": "RING,RETAINING"
+  },
+  {
+   "n": "6",
+   "label": "DISK,CLUTCH 1996,97,98,99,00,01"
+  },
+  {
+   "n": "7",
+   "label": "RING,DRIVE PLATE,TR"
+  },
+  {
+   "n": "8",
+   "label": "DISK,CLUTCH 1995 PART OF KIT P/N 24204441"
+  },
+  {
+   "n": "9",
+   "label": "RING,DRIVE PLATE,TR 1995,96,97,98"
+  },
+  {
+   "n": "10",
+   "label": "RING,RETAINING"
+  },
+  {
+   "n": "11",
+   "label": "SPRING AND RETAINER"
+  },
+  {
+   "n": "12",
+   "label": "PISTON 1995,PART OF KIT P/N 8680914"
+  },
+  {
+   "n": "13",
+   "label": "PACKING,PREFORMED PART OF KIT P/N 24204441 PART OF KIT P/N 24204449 PART OF KIT P/N 24205251 PART OF KIT P/N 24210954"
+  },
+  {
+   "n": "14",
+   "label": "PACKING,PREFORMED PART OF KIT P/N 24204441 PART OF KIT P/N 24204449 PART OF KIT P/N 24205251 PART OF KIT P/N 24210954"
+  },
+  {
+   "n": "15",
+   "label": "RETAINER,PACKING 1995,96,97 PART OF KIT P/N 24204441 PART OF KIT P/N 24205251 PART OF KIT P/N 24210954"
+  },
+  {
+   "n": "16",
+   "label": "PLUG,VENT 1995,96 PART OF KIT P/N 8680914"
+  },
+  {
+   "n": "17",
+   "label": "SUPPORT 1995,96 PART OF KIT P/N 8680914 PART OF KIT P/N 24205348"
+  },
+  {
+   "n": "18",
+   "label": "BEARING,WASHER,THRU"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18"
+ ],
+ "rings": [
+  {
+   "x": 1383.5,
+   "y": 267.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 290.5,
+   "y": 951.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 299.0,
+   "y": 1574.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 998.5,
+   "y": 61.0,
+   "r": 19.6,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1179.0,
+   "y": 37.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1509.5,
+   "y": 390.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1297.5,
+   "y": 448.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1302.5,
+   "y": 863.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 6×4, 9×1"
+   ]
+  },
+  {
+   "x": 536.0,
+   "y": 754.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 345.5,
+   "y": 854.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 643.5,
+   "y": 1691.5,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×4, 17×1"
+   ]
+  },
+  {
+   "x": 862.5,
+   "y": 1643.5,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 977.0,
+   "y": 1510.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1116.0,
+   "y": 1490.0,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1247.5,
+   "y": 1356.5,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1420.0,
+   "y": 1414.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1510.5,
+   "y": 1315.5,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1634.0,
+   "y": 1154.5,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "7",
+  "8"
+ ],
+ "svg": "traced/p421-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1707.0,
+  1748.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 183
+}

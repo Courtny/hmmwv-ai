@@ -1,0 +1,202 @@
+{
+ "id": "p225-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 225,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 57. 24V DC OUTLET,REAR,M996, M996A1,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 57: 24V DC OUTLET,REAR,M996, M996A1,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1748,
+  1837
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,EXTERNALLY RE"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,CAP,HEXAGON H #10-32 X 3/4"
+  },
+  {
+   "n": "3",
+   "label": "CONNECTOR,RECEPTACL"
+  },
+  {
+   "n": "4",
+   "label": "PLUG ASSEMBLY"
+  },
+  {
+   "n": "5",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "6",
+   "label": ".STRAP,TIEDOWN,ELECT"
+  },
+  {
+   "n": "7",
+   "label": ".PLATE,INSTRUCTION"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,TAPPING #6-32 X 3/8"
+  },
+  {
+   "n": "9",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "10",
+   "label": "CABLE NIPPLE,ELECTR"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 369.0,
+   "y": 503.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 548.5,
+   "y": 536.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1254.5,
+   "y": 886.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1027.0,
+   "y": 824.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1564.0,
+   "y": 1392.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1440.0,
+   "y": 1428.0,
+   "r": 17.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1444.0,
+   "y": 1482.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1061.5,
+   "y": 1254.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 58.5,
+   "y": 1772.0,
+   "r": 16.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 446.0,
+   "y": 1141.0,
+   "r": 17.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 145.0,
+   "y": 1089.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "4"
+ ],
+ "svg": "traced/p225-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1748.0,
+  1837.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 84
+}

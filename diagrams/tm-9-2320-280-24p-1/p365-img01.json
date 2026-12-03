@@ -1,0 +1,197 @@
+{
+ "id": "p365-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 365,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 97. Transmission and transfer control assembly and shift rod",
+ "alt": "Parts plate for figure 97: Transmission and transfer control assembly and shift rod.",
+ "size_px": [
+  1651,
+  1818
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CONTROL ASSEMBLY,TR"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,MACHINE 1/4-20 X 7/8"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "4",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "5",
+   "label": "BOLT,HOOK"
+  },
+  {
+   "n": "6",
+   "label": "PIN,COTTER 3/32 X 3/4"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "8",
+   "label": "TRUNNION,SHIFT CONT"
+  },
+  {
+   "n": "9",
+   "label": "LIGHT,INDICATOR TRANSFER"
+  },
+  {
+   "n": "10",
+   "label": "LIGHT,INDICATOR TRANSMISSION"
+  },
+  {
+   "n": "11",
+   "label": "SCREW,TAPPING"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 617.0,
+   "y": 407.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×4, M×1"
+   ]
+  },
+  {
+   "x": 1107.0,
+   "y": 288.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1162.0,
+   "y": 730.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1219.0,
+   "y": 886.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1295.5,
+   "y": 1119.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 441.5,
+   "y": 1372.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 202.0,
+   "y": 1359.5,
+   "r": 19.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 100.0,
+   "y": 1437.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 272.0,
+   "y": 1214.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 489.0,
+   "y": 1134.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "11"
+ ],
+ "svg": "traced/p365-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1651.0,
+  1818.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 80
+}

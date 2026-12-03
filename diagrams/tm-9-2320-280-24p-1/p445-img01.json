@@ -1,0 +1,484 @@
+{
+ "id": "p445-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 445,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 120. Control valve,accumulator, and related parts",
+ "alt": "Parts plate for figure 120: Control valve,accumulator, and related parts.",
+ "size_px": [
+  1534,
+  2276
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "HOUSING PART,TRANSM"
+  },
+  {
+   "n": "2",
+   "label": "RING,RETAINING PART OF KIT P/N 24206749"
+  },
+  {
+   "n": "3",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "4",
+   "label": "PACKING,PREFORMED PART OF KIT P/N 24206749"
+  },
+  {
+   "n": "5",
+   "label": "PISTON,CLUTCH SHAFT"
+  },
+  {
+   "n": "6",
+   "label": "PACKING,PREFORMED PART OF KIT P/N 24206749"
+  },
+  {
+   "n": "7",
+   "label": "SPRING,HELICAL,COMP"
+  },
+  {
+   "n": "8",
+   "label": "GASKET 1995,96 PART OF KIT P/N 24202111 PART OF KIT P/N 24204441 PART OF KIT P/N 24205251"
+  },
+  {
+   "n": "9",
+   "label": "PLATE,CV 1995"
+  },
+  {
+   "n": "10",
+   "label": "GASKET 1995,96 PART OF KIT P/N 24202111,PART OF KIT P/N 24204441"
+  },
+  {
+   "n": "11",
+   "label": "BALL,BEARING .25"
+  },
+  {
+   "n": "12",
+   "label": "VALVE ASSEMBLY 1995"
+  },
+  {
+   "n": "13",
+   "label": "SWITCH,PRESSURE"
+  },
+  {
+   "n": "14",
+   "label": "BOLT,MACHINE 6 X 1MM"
+  },
+  {
+   "n": "15",
+   "label": "TUBE,BENT,METALLIC 1995,96"
+  },
+  {
+   "n": "16",
+   "label": "BOLT,MACHINE 6 X 1 X 55MM"
+  },
+  {
+   "n": "17",
+   "label": "STRAP,RETAINING 1995,96"
+  },
+  {
+   "n": "18",
+   "label": "BOLT,MACHINE 1995,96"
+  },
+  {
+   "n": "19",
+   "label": "CLIP,RETAINING 1995,96"
+  },
+  {
+   "n": "20",
+   "label": "STOP,OIL DIPSTICK 1995,96"
+  },
+  {
+   "n": "21",
+   "label": "CLIP,SPRING TENSION"
+  },
+  {
+   "n": "22",
+   "label": "SPRING,HELICAL,COMP"
+  },
+  {
+   "n": "23",
+   "label": "PISTON PART OF KIT P/N 24206749"
+  },
+  {
+   "n": "24",
+   "label": "PIN,STRAIGHT,HEADLE PART OF KIT P/N 24206749"
+  },
+  {
+   "n": "25",
+   "label": "GASKET PART OF KIT P/N 24205251,PART OF KIT P/N 24202111,PART OF KIT P/N 24204441 PART OF KIT P/N 24210955 PART OF KIT P/N 24210954"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "rings": [
+  {
+   "x": 793.5,
+   "y": 100.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 619.5,
+   "y": 152.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 684.0,
+   "y": 64.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 678.5,
+   "y": 362.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 796.5,
+   "y": 887.0,
+   "r": 11.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1031.0,
+   "y": 66.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 987.0,
+   "y": 339.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1004.0,
+   "y": 412.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1005.5,
+   "y": 477.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 658.5,
+   "y": 555.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 998.0,
+   "y": 564.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1181.0,
+   "y": 568.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1202.5,
+   "y": 773.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1211.0,
+   "y": 921.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1147.5,
+   "y": 1122.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1248.0,
+   "y": 1121.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1220.5,
+   "y": 1573.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1217.5,
+   "y": 1636.0,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1283.0,
+   "y": 1810.0,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 844.0,
+   "y": 1606.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 862.0,
+   "y": 2001.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 854.5,
+   "y": 1893.5,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 586.5,
+   "y": 1978.0,
+   "r": 22.6,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 583.0,
+   "y": 1884.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 555.0,
+   "y": 1407.0,
+   "r": 24.4,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 613.0,
+   "y": 1351.0,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 660.0,
+   "y": 629.0,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 652.5,
+   "y": 487.0,
+   "r": 23.8,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 673.5,
+   "y": 420.5,
+   "r": 25.0,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 589.0,
+   "y": 309.5,
+   "r": 24.4,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p445-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1534.0,
+  2276.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 166
+}

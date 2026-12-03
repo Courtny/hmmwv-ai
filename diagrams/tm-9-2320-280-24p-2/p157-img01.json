@@ -1,0 +1,210 @@
+{
+ "id": "p157-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 157,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 373. Arctic kit,two man crew,bow, and mounting components",
+ "alt": "Parts plate for figure 373: Arctic kit,two man crew,bow, and mounting components.",
+ "size_px": [
+  1674,
+  2104
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOW,VEHICULAR TOP PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "2",
+   "label": "STRAP,RETAINING PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,MACHINE #10-32 X 1/2 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,MACHINE 1/4-20 X 3/8 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "5",
+   "label": "RAIL ASSEMBLY,HAND L.H. PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "6",
+   "label": ".STUD,TURNBUTTON FAS PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "7",
+   "label": ".RIVET,BLIND 1/8 DIA.,.126-.187 GRIP PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "8",
+   "label": "NUT,SELF-LOCKING,HE 5/16-24 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,LOCK 5/16 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "10",
+   "label": "BUCKLE PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "11",
+   "label": "BOLT,MACHINE 5/16-24 PART OF KIT P/N 57K0137"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 459.5,
+   "y": 248.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1378.5,
+   "y": 396.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1465.5,
+   "y": 372.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 2×3, Z×1"
+   ]
+  },
+  {
+   "x": 1602.5,
+   "y": 312.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1373.5,
+   "y": 559.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1286.0,
+   "y": 725.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1561.0,
+   "y": 584.5,
+   "r": 16.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1453.0,
+   "y": 756.0,
+   "r": 14.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 8×1, A×1"
+   ]
+  },
+  {
+   "x": 478.5,
+   "y": 1344.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 565.5,
+   "y": 1624.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 431.0,
+   "y": 1342.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "5",
+  "10"
+ ],
+ "svg": "traced/p157-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1674.0,
+  2104.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 222
+}

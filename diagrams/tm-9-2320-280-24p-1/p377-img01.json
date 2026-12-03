@@ -1,0 +1,240 @@
+{
+ "id": "p377-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 377,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 101. Transmission shift lever, shift bracket,and rod",
+ "alt": "Parts plate for figure 101: Transmission shift lever, shift bracket,and rod.",
+ "size_px": [
+  1810,
+  1905
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "PIN,COTTER 3/32 X 3/4"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "3",
+   "label": "CONNECTING LINK,RIG"
+  },
+  {
+   "n": "4",
+   "label": "NUT,PLAIN,HEXAGON 10-1.5MM"
+  },
+  {
+   "n": "5",
+   "label": "CONNECTING LINK,RIG"
+  },
+  {
+   "n": "6",
+   "label": "WASHER,LOCK 8MM"
+  },
+  {
+   "n": "7",
+   "label": "BOLT,MACHINE 8-1.25 X 35MM"
+  },
+  {
+   "n": "8",
+   "label": "LEVER ASSEMBLY,REMO"
+  },
+  {
+   "n": "9",
+   "label": "CONNECTING LINK,RIG"
+  },
+  {
+   "n": "10",
+   "label": ".TRUNNION,SHIFT CONT"
+  },
+  {
+   "n": "11",
+   "label": ".ROD"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 419.0,
+   "y": 1019.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 255.5,
+   "y": 1338.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 126.0,
+   "y": 1486.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 647.0,
+   "y": 1216.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 310.5,
+   "y": 1376.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 207.5,
+   "y": 1713.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 731.5,
+   "y": 1278.0,
+   "r": 17.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 671.5,
+   "y": 1371.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 746.0,
+   "y": 1434.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 625.5,
+   "y": 1754.0,
+   "r": 17.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 633.5,
+   "y": 1845.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 306.0,
+   "y": 1786.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 91.0,
+   "y": 1427.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 133.0,
+   "y": 1242.5,
+   "r": 19.6,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "9"
+ ],
+ "svg": "traced/p377-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1810.0,
+  1905.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 191
+}

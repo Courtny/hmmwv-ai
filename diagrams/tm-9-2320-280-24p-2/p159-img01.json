@@ -1,0 +1,433 @@
+{
+ "id": "p159-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 159,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 374. Arctic kit,two man crew curtain fasteners",
+ "alt": "Parts plate for figure 374: Arctic kit,two man crew curtain fasteners.",
+ "size_px": [
+  1779,
+  1801
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "INSULATION,FOAM MAKE FROM PLASTIC STRIP,P/N 5741221,12 INCHES LONG PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,MACHINE #10-24 X 5/8 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "3",
+   "label": "LOOP,STRAP FASTENER RART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "4",
+   "label": "BRACKET,DOUBLE ANGL PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "5",
+   "label": ".FASTENER,TAPE HOOK MAKE FROM FASTENER,TAPE,HOOK P/N 20197272, 31.75 INCHES"
+  },
+  {
+   "n": "6",
+   "label": ".CHANNEL"
+  },
+  {
+   "n": "7",
+   "label": "BOLT,MACHINE 5/16-18 X 2.00 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT 5/16 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "9",
+   "label": "FASTENER,TAPE,HOOK MAKE FROM FASTENER,TAPE,HOOK P/N 20197272, 6.50 INCHES PART OF KIT P/N 57K0137."
+  },
+  {
+   "n": "10",
+   "label": "FASTENER,TAPE,HOOK MAKE FROM FASTENER,TAPE,HOOK P/N 20197272,24 INCHES PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "11",
+   "label": "FASTENER,TAPE,HOOK MAKE FROM FASTENER,TAPE,HOOK P/N 20197272, 19.5 INCHES PART OF KIT P/N 57K0137."
+  },
+  {
+   "n": "12",
+   "label": "NUT,PLAIN,BLIND RIV 5/16-18 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "13",
+   "label": "PLASTIC MATERIA,CE PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "14",
+   "label": "WASHER,FLAT #10 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "15",
+   "label": "NUT,PLAIN,HEXAGON #10-24 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "16",
+   "label": "FASTENER,TAPE,HOOK R.H.,MAKE FROM FASTENER,TAPE,HOOK,P/N 20197272, 6.38 IN PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "17",
+   "label": "FASTENER,TAPE,HOOK MAKE FROM FASTENER,TAPE,HOOK P/N 20197272, 1.88 INCHES PART OF KIT P/N 57K0137."
+  },
+  {
+   "n": "18",
+   "label": "FASTENER,TAPE,HOOK R.H.,MAKE FROM FASTENER,TAPE,HOOK P/N 20197272,3.12 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "19",
+   "label": "FASTENER,TAPE,HOOK MAKE FROM FASTENER,TAPE,HOOK P/N 20197272,8.5 INCHES LONG PART OF KIT P/N 57K0137."
+  },
+  {
+   "n": "20",
+   "label": "BRACE,ARTIC CURTAI PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "21",
+   "label": ".FASTENER,TAPE HOOK MAKE FROM FASTENER,TAPE,HOOK P/N 20197272,19 INCHES LONG"
+  },
+  {
+   "n": "22",
+   "label": "BOLT,MACHINE 5/16-18 X 1.125 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "23",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18 PART OF KIT P/N 57K0137"
+  },
+  {
+   "n": "24",
+   "label": "TAPE,FASTENER HOOK MAKE FROM FASTENER,TAPE,HOOK P/N 20197272 PART OF KIT P/N 57K0137"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "rings": [
+  {
+   "x": 180.5,
+   "y": 403.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 334.0,
+   "y": 518.0,
+   "r": 13.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1590.5,
+   "y": 1012.0,
+   "r": 20.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 569.0,
+   "y": 1085.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1086.5,
+   "y": 536.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 702.5,
+   "y": 1083.0,
+   "r": 16.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1098.0,
+   "y": 582.0,
+   "r": 17.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1148.5,
+   "y": 318.5,
+   "r": 11.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1488.0,
+   "y": 372.5,
+   "r": 11.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 578.0,
+   "y": 715.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 965.0,
+   "y": 698.0,
+   "r": 17.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1325.5,
+   "y": 433.5,
+   "r": 16.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 249.5,
+   "y": 695.5,
+   "r": 27.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1322.5,
+   "y": 501.0,
+   "r": 17.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 704.0,
+   "y": 1226.0,
+   "r": 17.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 768.0,
+   "y": 1418.0,
+   "r": 17.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1369.5,
+   "y": 588.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1579.5,
+   "y": 609.0,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1006.0,
+   "y": 1078.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1007.5,
+   "y": 1121.0,
+   "r": 22.6,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 961.5,
+   "y": 1153.0,
+   "r": 22.6,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 313.5,
+   "y": 59.5,
+   "r": 25.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 697.5,
+   "y": 1179.0,
+   "r": 27.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 589.0,
+   "y": 1401.5,
+   "r": 23.2,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 309.5,
+   "y": 1253.5,
+   "r": 23.8,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "5",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "19",
+  "21"
+ ],
+ "svg": "traced/p159-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1779.0,
+  1801.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 201
+}

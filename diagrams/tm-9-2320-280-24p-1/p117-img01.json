@@ -1,0 +1,181 @@
+{
+ "id": "p117-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 117,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 28. Radiator shroud and related parts",
+ "alt": "Parts plate for figure 28: Radiator shroud and related parts.",
+ "size_px": [
+  1799,
+  1548
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SHIELD ASSEMBLY,SHR L.H"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,TAPPING 1/4-20 X 1/2"
+  },
+  {
+   "n": "3",
+   "label": "STRAP,RETAINING RADIATOR"
+  },
+  {
+   "n": "4",
+   "label": "RIVET,BLIND 1/8 DIA..126-.187 GRIP."
+  },
+  {
+   "n": "5",
+   "label": "SHROUD,FAN,RADIATOR"
+  },
+  {
+   "n": "6",
+   "label": "STRAP,RETAINING"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,LOCK 1/4"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 1/2"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 583.0,
+   "y": 262.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1437.5,
+   "y": 328.0,
+   "r": 13.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 731.5,
+   "y": 322.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1464.0,
+   "y": 56.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1522.0,
+   "y": 99.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1719.5,
+   "y": 336.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1052.0,
+   "y": 397.0,
+   "r": 13.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 617.0,
+   "y": 572.5,
+   "r": 12.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1240.5,
+   "y": 1222.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1276.0,
+   "y": 1337.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "6"
+ ],
+ "svg": "traced/p117-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1799.0,
+  1548.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 125
+}

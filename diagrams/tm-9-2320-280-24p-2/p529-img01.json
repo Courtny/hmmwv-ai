@@ -1,0 +1,136 @@
+{
+ "id": "p529-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 529,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 479. Dipstick and dummy connector PLUG-400 amp alternator kit",
+ "alt": "Parts plate for figure 479: Dipstick and dummy connector PLUG-400 amp alternator kit.",
+ "size_px": [
+  1740,
+  1936
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,ASSEMBLED WAS PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "2",
+   "label": "TUBE,DIPSTICK PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "3",
+   "label": "O-RING .355\"I.D PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "4",
+   "label": "STRAP,TIEDOWN,ELECT PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "5",
+   "label": "SHELL,ELECTRICAL CO PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "6",
+   "label": "DUMMY CONNECTOR,PLU PART OF KIT P/N 57K0273"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 515.5,
+   "y": 144.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1553.0,
+   "y": 390.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1047.5,
+   "y": 1194.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1027.5,
+   "y": 495.5,
+   "r": 14.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1037.5,
+   "y": 1516.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 652.5,
+   "y": 1553.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 449.0,
+   "y": 1581.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p529-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1740.0,
+  1936.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 167
+}

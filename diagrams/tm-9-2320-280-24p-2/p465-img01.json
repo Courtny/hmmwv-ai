@@ -1,0 +1,204 @@
+{
+ "id": "p465-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 465,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 461. Left rearview mirror relocation kit",
+ "alt": "Parts plate for figure 461: Left rearview mirror relocation kit.",
+ "size_px": [
+  1633,
+  1834
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,PLAIN,BLIND RIV PART OF KIT P/N 57K3213"
+  },
+  {
+   "n": "2",
+   "label": "BRACKET,ANGLE PART OF KIT P/N 57K3213"
+  },
+  {
+   "n": "3",
+   "label": "MIRROR HEAD,VEHICUL GREEN PART OF KIT P/N 57K3213"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K3213."
+  },
+  {
+   "n": "5",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 57K3213"
+  },
+  {
+   "n": "6",
+   "label": "WASHER,LOCK PART OF KIT P/N 57K3213."
+  },
+  {
+   "n": "7",
+   "label": "BRACKET,ANGLE PART OF KIT P/N 57K3213"
+  },
+  {
+   "n": "8",
+   "label": "BOLT,MACHINE PART OF KIT P/N 57K3213"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K3213."
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,MIRROR AS"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 478.5,
+   "y": 380.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 518.0,
+   "y": 454.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1059.0,
+   "y": 160.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 815.5,
+   "y": 601.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 546.5,
+   "y": 1316.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 426.5,
+   "y": 303.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 516.0,
+   "y": 844.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1517.5,
+   "y": 1294.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 493.5,
+   "y": 1126.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 7×1, L×1"
+   ]
+  },
+  {
+   "x": 390.0,
+   "y": 1004.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 499.0,
+   "y": 790.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×2, 6×1"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p465-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1633.0,
+  1834.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 129
+}

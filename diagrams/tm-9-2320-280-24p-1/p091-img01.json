@@ -1,0 +1,444 @@
+{
+ "id": "p091-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 91,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 17. Fuel filler pipe assembly and vent lines",
+ "alt": "Parts plate for figure 17: Fuel filler pipe assembly and vent lines.",
+ "size_px": [
+  1822,
+  2035
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CAP,FILLER OPENING"
+  },
+  {
+   "n": "2",
+   "label": "FILLER NECK"
+  },
+  {
+   "n": "3",
+   "label": ".GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "4",
+   "label": ".STRAINER ELEMENT,SE"
+  },
+  {
+   "n": "5",
+   "label": "ELBOW,PIPE TO TUBE"
+  },
+  {
+   "n": "6",
+   "label": ".NUT,TUBE COUPLING"
+  },
+  {
+   "n": "7",
+   "label": ".SLEEVE,COMPRESSION"
+  },
+  {
+   "n": "8",
+   "label": "TUBE MAKE FROM HOSE,P/N PFT-88-BLK- 100,45 INCHES LONG"
+  },
+  {
+   "n": "9",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "10",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "11",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 3/4"
+  },
+  {
+   "n": "13",
+   "label": "BUSHING,ELECTRICAL"
+  },
+  {
+   "n": "14",
+   "label": "TUBE MAKE FROM HOSE,P/N PFT-88-BLK- 100,27 INCHES LONG"
+  },
+  {
+   "n": "15",
+   "label": "SCREW,TAPPING 1/4-14 X 1/2"
+  },
+  {
+   "n": "16",
+   "label": "CLAMP,HOSE"
+  },
+  {
+   "n": "17",
+   "label": "HOSE,NONMETALLIC"
+  },
+  {
+   "n": "18",
+   "label": "CLAMP,LOOP"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18"
+ ],
+ "rings": [
+  {
+   "x": 1069.0,
+   "y": 960.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 82.5,
+   "y": 1019.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1071.5,
+   "y": 1048.5,
+   "r": 14.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 824.0,
+   "y": 1062.0,
+   "r": 13.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 209.5,
+   "y": 1287.0,
+   "r": 17.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 300.5,
+   "y": 1315.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 600.0,
+   "y": 905.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 648.0,
+   "y": 912.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 784.5,
+   "y": 854.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 887.5,
+   "y": 955.0,
+   "r": 17.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 738.5,
+   "y": 1060.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 615.5,
+   "y": 1523.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 883.5,
+   "y": 716.5,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1079.5,
+   "y": 889.5,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 732.5,
+   "y": 1120.0,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 10×5, 0×1"
+   ]
+  },
+  {
+   "x": 908.5,
+   "y": 1354.5,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 405.5,
+   "y": 1480.5,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 560.5,
+   "y": 1503.0,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1070.0,
+   "y": 767.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×4, 1×1"
+   ]
+  },
+  {
+   "x": 1557.5,
+   "y": 1008.5,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 888.5,
+   "y": 650.5,
+   "r": 22.6,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 904.5,
+   "y": 1454.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 335.0,
+   "y": 1462.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1391.5,
+   "y": 836.0,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1616.5,
+   "y": 795.5,
+   "r": 22.6,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1106.0,
+   "y": 1203.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 987.5,
+   "y": 1268.0,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1040.5,
+   "y": 1261.0,
+   "r": 22.6,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 928.0,
+   "y": 1299.0,
+   "r": 22.0,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "2",
+  "5",
+  "15"
+ ],
+ "svg": "traced/p091-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2035.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 127
+}

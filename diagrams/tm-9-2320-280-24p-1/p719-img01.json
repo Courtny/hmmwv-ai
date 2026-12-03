@@ -1,0 +1,107 @@
+{
+ "id": "p719-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 719,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 201. Body insulation",
+ "alt": "Parts plate for figure 201: Body insulation.",
+ "size_px": [
+  1798,
+  906
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "INSULATION,PANEL R.H. MAKE FROM PAD,P/N CF40BH52"
+  },
+  {
+   "n": "2",
+   "label": "INSULATION,PANEL R.H. MAKE FROM PAD,P/N CF40BH52"
+  },
+  {
+   "n": "3",
+   "label": "INSULATION,PANEL L.H. MAKE FROM PAD,P/N CF40BH52"
+  },
+  {
+   "n": "4",
+   "label": "INSULATION,PANEL L.H. MAKE FROM PAD,P/N CF40BH52"
+  },
+  {
+   "n": "5",
+   "label": "INSULATION,PANEL L.H.,MAKE FROM PAD,P/N CF40BH52"
+  },
+  {
+   "n": "6",
+   "label": "INSULATION,PANEL REAR,L.H.,MAKE FROM PAD,P/N CF40BH52"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 1084.0,
+   "y": 100.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1048.0,
+   "y": 406.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1353.0,
+   "y": 786.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 727.5,
+   "y": 676.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 6×2, 9×1"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "4"
+ ],
+ "svg": "traced/p719-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1798.0,
+  906.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 27
+}

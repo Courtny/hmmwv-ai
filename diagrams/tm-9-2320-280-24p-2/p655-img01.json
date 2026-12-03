@@ -1,0 +1,363 @@
+{
+ "id": "p655-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 655,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 510. Special tools,transmission, transfer case,and engine A2",
+ "alt": "Parts plate for figure 510: Special tools,transmission, transfer case,and engine A2.",
+ "size_px": [
+  1910,
+  2320
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "COMPRESSOR,CLUTCH S BOI: SEE PARA. 5.I,PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "2",
+   "label": "GAUGE BAND TO APPLY PIN(USED WITH J-38737) BOI: SEE PARA.5.I,PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "3",
+   "label": "TOOL,TRANS BAND PIN BOI:SEE PARA.5.I PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "4",
+   "label": "COMPRESSOR,CLUTCH S BOI:SEE PARA.5.I PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "5",
+   "label": "TOOL,TRANS SHAFT GEAR UNIT ASSEMBLY BOI:SEE PARA.5.I PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "6",
+   "label": "TOOL,TRANS PUMP ASS BOI:SEE PARA.5.I PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "7",
+   "label": "ADAPTER,TRANS FIXTU TRANSMISSION HOLDING FIXTURE BOI: SEE PARA.5.I PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "8",
+   "label": "SCREWDRIVER ATTACHM BOI:SEE PARA.5.I PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "9",
+   "label": "INSERTER,SEAL REAR CRANKSHAFT SEAL PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "10",
+   "label": "ADAPTER,TRANS CLUTC PISTON COMPRESSOR PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "11",
+   "label": "TOOL SET,TRANSMISSI BOI:SEE PARA.5.I PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "12",
+   "label": ".PROTECTOR,SEAL,INNE"
+  },
+  {
+   "n": "13",
+   "label": ".PROTECTOR,SEAL,OUTE"
+  },
+  {
+   "n": "14",
+   "label": ".BASE,TRANS TOOL SET"
+  },
+  {
+   "n": "15",
+   "label": "INSTALLATION TOOL,S BOI:SEE PARA.5.I PART OF KIT P/N 57K3218"
+  },
+  {
+   "n": "16",
+   "label": ".LG SEAL RING PROTEC"
+  },
+  {
+   "n": "17",
+   "label": ".PROTECTOR,S RING,SM"
+  },
+  {
+   "n": "18",
+   "label": ".SIZER"
+  },
+  {
+   "n": "19",
+   "label": ".SM SIZER,TRANS SEAL"
+  },
+  {
+   "n": "20",
+   "label": ".LRG PUSHER,TRANSMIS"
+  },
+  {
+   "n": "21",
+   "label": ".INSTALLER,SEAL"
+  },
+  {
+   "n": "22",
+   "label": "GAGE,THROTTLE BOI:SEE PARA. 5.I"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "rings": [
+  {
+   "x": 376.5,
+   "y": 321.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1000.5,
+   "y": 279.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1638.0,
+   "y": 333.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 168.5,
+   "y": 801.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 534.0,
+   "y": 814.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1133.0,
+   "y": 838.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1484.0,
+   "y": 791.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 91.5,
+   "y": 1430.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 665.5,
+   "y": 1379.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1450.0,
+   "y": 1247.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 122.0,
+   "y": 1773.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 551.5,
+   "y": 1857.5,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 13×4, 1×1"
+   ]
+  },
+  {
+   "x": 86.5,
+   "y": 2053.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 685.0,
+   "y": 1792.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 864.0,
+   "y": 1856.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1137.5,
+   "y": 1869.0,
+   "r": 22.6,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1080.5,
+   "y": 2014.0,
+   "r": 22.6,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1127.0,
+   "y": 2134.5,
+   "r": 24.4,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1373.5,
+   "y": 2129.0,
+   "r": 22.6,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1672.0,
+   "y": 1873.5,
+   "r": 25.6,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "11",
+  "15"
+ ],
+ "svg": "traced/p655-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1910.0,
+  2320.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 120
+}

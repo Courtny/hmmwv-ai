@@ -1,0 +1,638 @@
+{
+ "id": "p181-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 181,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 43A. ALTERNATOR,100 amp (prestolite)",
+ "alt": "Parts plate for figure 43A: ALTERNATOR,100 amp (prestolite).",
+ "size_px": [
+  1680,
+  2226
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,CAP,SOCKET HE"
+  },
+  {
+   "n": "2",
+   "label": "WASHER"
+  },
+  {
+   "n": "3",
+   "label": "FAN AND HUB ASSEMBL"
+  },
+  {
+   "n": "4",
+   "label": "SEAL,SINGLE LIP PART OF KIT P/N 5703776-1"
+  },
+  {
+   "n": "5",
+   "label": "PACKING,PREFORMED PART OF KIT P/N 5703776-1"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,SOCKET HE"
+  },
+  {
+   "n": "7",
+   "label": "END BELL,ELECTRICAL"
+  },
+  {
+   "n": "8",
+   "label": "SPACER,SLEEVE"
+  },
+  {
+   "n": "9",
+   "label": "PACKING,PREFORMED PART OF KIT P/N 5703776-1"
+  },
+  {
+   "n": "10",
+   "label": "BEARING,BALL,ANNULA"
+  },
+  {
+   "n": "11",
+   "label": "KEY,MACHINE 5/32-1/4"
+  },
+  {
+   "n": "12",
+   "label": "ROTOR,GENERATOR"
+  },
+  {
+   "n": "13",
+   "label": "SEAL,SINGLE LIP PART OF KIT P/N 5703776-1"
+  },
+  {
+   "n": "14",
+   "label": "CONNECTOR,ALTERNA"
+  },
+  {
+   "n": "15",
+   "label": "END BELL,ELECTRICAL"
+  },
+  {
+   "n": "16",
+   "label": "HOLDER AND STUD ASS PART OF KIT P/N 5703776-1"
+  },
+  {
+   "n": "17",
+   "label": "PACKING,PREFORMED"
+  },
+  {
+   "n": "18",
+   "label": "BRUSH,ELECTRICAL CO PART OF KIT P/N 5703776-1"
+  },
+  {
+   "n": "19",
+   "label": "SCREW,MACHINE #10-32 X 1/2"
+  },
+  {
+   "n": "20",
+   "label": "PLATE,RETAINING,BEA"
+  },
+  {
+   "n": "21",
+   "label": "SEAL,SINGLE LIP PART OF KIT P/N 5703776-1"
+  },
+  {
+   "n": "22",
+   "label": "SPACER,RING"
+  },
+  {
+   "n": "23",
+   "label": "PACKING,PREFORMED PART OF KIT P/N 5703776-1"
+  },
+  {
+   "n": "24",
+   "label": "BEARING,BALL,ANNULA"
+  },
+  {
+   "n": "25",
+   "label": "RECTIFIER,SEMICONDU"
+  },
+  {
+   "n": "26",
+   "label": "RECTIFIER AND LEAD PART OF KIT P/N 5703776"
+  },
+  {
+   "n": "27",
+   "label": "BOLT,ASSEMBLED WASH 1/4-28 X 1/2"
+  },
+  {
+   "n": "28",
+   "label": "RECTIFIER AND LEAD PART OF KIT P/N 5703776"
+  },
+  {
+   "n": "29",
+   "label": "SCREW,CAP,SOCKET HE #10-32"
+  },
+  {
+   "n": "30",
+   "label": "WASHER,LOCK"
+  },
+  {
+   "n": "31",
+   "label": "WASHER,LOCK #10"
+  },
+  {
+   "n": "32",
+   "label": "INSULATOR,WASHER"
+  },
+  {
+   "n": "33",
+   "label": "COVER,TERMINAL"
+  },
+  {
+   "n": "34",
+   "label": "WASHER,LOCK"
+  },
+  {
+   "n": "35",
+   "label": "SCREW,MACHINE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35"
+ ],
+ "rings": [
+  {
+   "x": 256.5,
+   "y": 534.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 607.0,
+   "y": 1207.5,
+   "r": 38.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 606.5,
+   "y": 1296.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 910.5,
+   "y": 1554.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 306.0,
+   "y": 497.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 357.0,
+   "y": 350.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 538.5,
+   "y": 409.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 769.5,
+   "y": 941.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 604.0,
+   "y": 396.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 689.0,
+   "y": 272.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 912.5,
+   "y": 160.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1087.0,
+   "y": 219.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 730.0,
+   "y": 984.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1138.0,
+   "y": 213.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 688.0,
+   "y": 1002.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 595.5,
+   "y": 1015.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 816.0,
+   "y": 801.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×2, 17×1"
+   ]
+  },
+  {
+   "x": 1075.0,
+   "y": 742.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1505.5,
+   "y": 916.0,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 752.0,
+   "y": 1388.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 794.5,
+   "y": 1519.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 950.5,
+   "y": 1387.5,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1135.5,
+   "y": 1391.5,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1107.5,
+   "y": 1485.5,
+   "r": 23.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1435.5,
+   "y": 1438.5,
+   "r": 23.8,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1404.5,
+   "y": 1747.0,
+   "r": 26.2,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1326.0,
+   "y": 1782.0,
+   "r": 23.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1239.5,
+   "y": 1796.5,
+   "r": 26.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1181.0,
+   "y": 1820.0,
+   "r": 25.6,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1108.5,
+   "y": 1880.0,
+   "r": 26.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 512.0,
+   "y": 1706.0,
+   "r": 25.6,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 763.5,
+   "y": 2060.5,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 532.5,
+   "y": 2121.5,
+   "r": 26.2,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 401.0,
+   "y": 2129.0,
+   "r": 26.8,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 403.0,
+   "y": 1899.0,
+   "r": 25.6,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 601.0,
+   "y": 1678.0,
+   "r": 25.6,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 423.5,
+   "y": 1601.0,
+   "r": 25.0,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 455.5,
+   "y": 1544.5,
+   "r": 25.0,
+   "text": "34",
+   "n": "34",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 446.5,
+   "y": 1506.0,
+   "r": 25.0,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "29",
+  "30",
+  "31"
+ ],
+ "svg": "traced/p181-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1680.0,
+  2226.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 205
+}

@@ -1,0 +1,345 @@
+{
+ "id": "p219-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 219,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 55. Personnel heater/vent and A/C control PANEL,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 55: Personnel heater/vent and A/C control PANEL,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1791,
+  1962
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "PANEL,VEHICULAR OPE"
+  },
+  {
+   "n": "2",
+   "label": ".SCREW,MACHINE #6-32 X 1/4"
+  },
+  {
+   "n": "3",
+   "label": ".SCREW,MACHINE #4-40 X 3/4"
+  },
+  {
+   "n": "4",
+   "label": ".SCREW,TAPPING #6-32 X 3/8"
+  },
+  {
+   "n": "5",
+   "label": ".PANEL"
+  },
+  {
+   "n": "6",
+   "label": ".SWITCH,TOGGLE"
+  },
+  {
+   "n": "7",
+   "label": ".SWITCH,TOGGLE"
+  },
+  {
+   "n": "8",
+   "label": ".LIGHT,INDICATOR"
+  },
+  {
+   "n": "9",
+   "label": ".BRACKET,MOUNTING"
+  },
+  {
+   "n": "10",
+   "label": ".NUT,SELF-LOCKING,HE #4-40"
+  },
+  {
+   "n": "11",
+   "label": ".SWITCH,TILT"
+  },
+  {
+   "n": "12",
+   "label": ".SCREW,CAP,HEXAGON H 1/4-20 X .50"
+  },
+  {
+   "n": "13",
+   "label": ".WASHER,LOCK 1/4"
+  },
+  {
+   "n": "14",
+   "label": ".CLAMP,HOSE"
+  },
+  {
+   "n": "15",
+   "label": ".BRACKET,MOUNTING"
+  },
+  {
+   "n": "16",
+   "label": ".CLAMP,LOOP 5/8"
+  },
+  {
+   "n": "17",
+   "label": ".SWITCH,TOGGLE"
+  },
+  {
+   "n": "18",
+   "label": ".SWITCH,THERMOSTATIC"
+  },
+  {
+   "n": "19",
+   "label": ".SWITCH,TOGGLE"
+  },
+  {
+   "n": "20",
+   "label": ".SCREW,MACHINE #10-32 X .50"
+  },
+  {
+   "n": "21",
+   "label": ".WASHER,LOCK #10"
+  },
+  {
+   "n": "22",
+   "label": ".SCREW,MACHINE #10-32 X .75"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "rings": [
+  {
+   "x": 1161.5,
+   "y": 1158.5,
+   "r": 20.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 265.0,
+   "y": 465.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 354.5,
+   "y": 428.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 590.5,
+   "y": 341.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1325.5,
+   "y": 396.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1558.0,
+   "y": 546.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1562.5,
+   "y": 781.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1596.0,
+   "y": 974.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1006.0,
+   "y": 1072.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1066.0,
+   "y": 1898.5,
+   "r": 23.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×3, 19×1"
+   ]
+  },
+  {
+   "x": 1686.0,
+   "y": 1088.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1541.5,
+   "y": 1259.0,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1636.5,
+   "y": 1559.0,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1226.5,
+   "y": 1484.0,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1104.5,
+   "y": 1570.0,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1348.0,
+   "y": 1798.0,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 222.0,
+   "y": 1254.5,
+   "r": 24.4,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 169.0,
+   "y": 1120.0,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "10",
+  "11",
+  "13",
+  "19",
+  "21"
+ ],
+ "svg": "traced/p219-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1791.0,
+  1962.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 153
+}

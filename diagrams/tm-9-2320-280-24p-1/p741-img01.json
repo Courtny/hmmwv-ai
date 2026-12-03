@@ -1,0 +1,198 @@
+{
+ "id": "p741-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 741,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 207. Rear fixed doors and mounting hardware",
+ "alt": "Parts plate for figure 207: Rear fixed doors and mounting hardware.",
+ "size_px": [
+  1808,
+  2002
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "DOOR,METAL,SWINGING L.H"
+  },
+  {
+   "n": "2",
+   "label": ".EYELET,TURNLOCK FAS"
+  },
+  {
+   "n": "3",
+   "label": ".STUD,TURNLOCK FASTE"
+  },
+  {
+   "n": "4",
+   "label": ".SEAL MAKE FROM GASKET,P/N R-451-N, 22 INCHES LONG"
+  },
+  {
+   "n": "5",
+   "label": ".SEAL MAKE FROM GASKET,P/N R-451-N, 50 INCHES LONG"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,ASSEMBLED #10-32"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "8",
+   "label": "BOLT,MACHINE 1/4-20 X 3/4"
+  },
+  {
+   "n": "9",
+   "label": "LOOP,STRAP FASTENER"
+  },
+  {
+   "n": "10",
+   "label": "SCREW,MACHINE #10-32 X .62"
+  },
+  {
+   "n": "11",
+   "label": "FASTENER"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 211.5,
+   "y": 848.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 691.0,
+   "y": 680.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1470.0,
+   "y": 564.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 572.0,
+   "y": 1608.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1615.5,
+   "y": 769.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 840.5,
+   "y": 394.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 913.5,
+   "y": 674.0,
+   "r": 15.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1680.5,
+   "y": 826.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1739.0,
+   "y": 941.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1744.5,
+   "y": 1040.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "6",
+  "11"
+ ],
+ "svg": "traced/p741-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1808.0,
+  2002.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 58
+}

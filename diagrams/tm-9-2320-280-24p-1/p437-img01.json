@@ -1,0 +1,265 @@
+{
+ "id": "p437-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 437,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 118. Control valve and related parts",
+ "alt": "Parts plate for figure 118: Control valve and related parts.",
+ "size_px": [
+  1745,
+  2081
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "GASKET USE ON YEAR MODEL UP TO 1988 PART OF KIT P/N 24204440"
+  },
+  {
+   "n": "2",
+   "label": "BALL,BEARING .25 DIA"
+  },
+  {
+   "n": "3",
+   "label": "GASKET"
+  },
+  {
+   "n": "4",
+   "label": "SOLENOID,ELECTRICAL"
+  },
+  {
+   "n": "5",
+   "label": "STRAINER ELEMENT,SE"
+  },
+  {
+   "n": "6",
+   "label": "TUBE,BENT,METALLIC"
+  },
+  {
+   "n": "7",
+   "label": "VALVE ASSEMBLY,TRAN"
+  },
+  {
+   "n": "8",
+   "label": "ROLLER AND SPRING A"
+  },
+  {
+   "n": "9",
+   "label": "BOLT,MACHINE 5/16-18 X 1.875"
+  },
+  {
+   "n": "10",
+   "label": "BOLT,MACHINE 1/4-20 X 1.62"
+  },
+  {
+   "n": "11",
+   "label": "VALVE,LINEAR,DIRECT"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 5/8"
+  },
+  {
+   "n": "13",
+   "label": "GASKET USE ON YEAR MODEL UP TO 1988 PART OF KIT P/N 24204440"
+  },
+  {
+   "n": "14",
+   "label": "PLATE,SPACER,VALVE USE ON YEAR MODEL UP TO 1988"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 424.5,
+   "y": 305.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1095.0,
+   "y": 220.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1261.5,
+   "y": 619.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1275.5,
+   "y": 738.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1692.0,
+   "y": 848.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1347.5,
+   "y": 1249.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1482.5,
+   "y": 1432.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1124.0,
+   "y": 1728.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1083.0,
+   "y": 1855.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1035.5,
+   "y": 1937.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 485.5,
+   "y": 1977.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 294.0,
+   "y": 1788.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×5, 1×1"
+   ]
+  },
+  {
+   "x": 996.0,
+   "y": 1106.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 326.5,
+   "y": 788.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 233.5,
+   "y": 628.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p437-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1745.0,
+  2081.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 158
+}

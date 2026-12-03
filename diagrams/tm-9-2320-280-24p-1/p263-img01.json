@@ -1,0 +1,245 @@
+{
+ "id": "p263-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 263,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 71. Battery mounting components and related parts",
+ "alt": "Parts plate for figure 71: Battery mounting components and related parts.",
+ "size_px": [
+  1685,
+  2107
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "RETAINER,BATTERY"
+  },
+  {
+   "n": "2",
+   "label": "NUT,PLAIN,HEXAGON 5/16-18"
+  },
+  {
+   "n": "3",
+   "label": "BOLT,HOOK"
+  },
+  {
+   "n": "4",
+   "label": "BOLT,HOOK"
+  },
+  {
+   "n": "5",
+   "label": "TRAY,BATTERY"
+  },
+  {
+   "n": "6",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "7",
+   "label": "EDGE PROTECTOR MAKE FROM GROMMET,P/ N MS21266-2N,4.5 INCHES LONG"
+  },
+  {
+   "n": "8",
+   "label": "MOUNT,RESILIENT"
+  },
+  {
+   "n": "9",
+   "label": "RIVET,BLIND 3/16 X .270 GRIP"
+  },
+  {
+   "n": "10",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "11",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 5/8"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "rings": [
+  {
+   "x": 464.0,
+   "y": 244.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 898.0,
+   "y": 102.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1140.5,
+   "y": 200.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1157.0,
+   "y": 407.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 905.0,
+   "y": 588.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1163.0,
+   "y": 769.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1045.0,
+   "y": 1153.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1123.0,
+   "y": 1278.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1366.5,
+   "y": 1285.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1489.0,
+   "y": 1218.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 738.5,
+   "y": 1992.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 466.5,
+   "y": 788.5,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×4, 17×1"
+   ]
+  },
+  {
+   "x": 518.0,
+   "y": 1834.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×1, 1L×1"
+   ]
+  },
+  {
+   "x": 505.5,
+   "y": 619.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p263-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1685.0,
+  2107.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 101
+}

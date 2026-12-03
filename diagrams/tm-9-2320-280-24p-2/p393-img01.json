@@ -1,0 +1,198 @@
+{
+ "id": "p393-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 393,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 439. KIT,S250 shelter tailgate mounting components",
+ "alt": "Parts plate for figure 439: KIT,S250 shelter tailgate mounting components.",
+ "size_px": [
+  1810,
+  1347
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOLT,MACHINE 5/16-18 X 1.13,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 5/16,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "3",
+   "label": "CHAIN ASSEMBLY,SING L.H.,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "4",
+   "label": "SPACER,PLATE PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "5",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,MACHINE #10-24 X 0.75,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT #10,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "8",
+   "label": "MOUNTING,RESILIENT PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "9",
+   "label": "LATCH,DOOR,VEHICULA L.H.,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "10",
+   "label": "NUT,PLAIN,ASSEMBLED #10-24,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "KIT",
+   "label": "HARDWARE KIT,MECHAN S250 SHELTER MOUNTING"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 848.5,
+   "y": 597.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 964.0,
+   "y": 659.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1290.5,
+   "y": 836.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 819.5,
+   "y": 839.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1341.0,
+   "y": 866.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 815.0,
+   "y": 1220.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 742.0,
+   "y": 1201.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 650.0,
+   "y": 1165.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 395.5,
+   "y": 1056.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×4, G×1"
+   ]
+  },
+  {
+   "x": 389.5,
+   "y": 903.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "4",
+  "KIT"
+ ],
+ "svg": "traced/p393-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1810.0,
+  1347.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 138
+}

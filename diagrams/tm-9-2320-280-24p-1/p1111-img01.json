@@ -1,0 +1,139 @@
+{
+ "id": "p1111-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1111,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 322. Cargo area soft top enclosure,top assembly",
+ "alt": "Parts plate for figure 322: Cargo area soft top enclosure,top assembly.",
+ "size_px": [
+  1907,
+  2178
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "TOP ASSEMBLY,TRUCK GREEN PART OF KIT P/N 12340765"
+  },
+  {
+   "n": "2",
+   "label": ".SOCKET,TURNBUTTON F"
+  },
+  {
+   "n": "3",
+   "label": ".CLINCH PLATE,TURNBU"
+  },
+  {
+   "n": "4",
+   "label": ".STRAP,RETAINING"
+  },
+  {
+   "n": "5",
+   "label": "..BUCKLE"
+  },
+  {
+   "n": "6",
+   "label": ".GROMMET,NONMETALLIC"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 85.5,
+   "y": 86.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 218.5,
+   "y": 58.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1063.0,
+   "y": 338.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1251.0,
+   "y": 400.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 364.0,
+   "y": 88.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 439.0,
+   "y": 86.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1423.0,
+   "y": 1147.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "6"
+ ],
+ "svg": "traced/p1111-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1907.0,
+  2178.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 416
+}

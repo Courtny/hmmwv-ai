@@ -1,0 +1,106 @@
+{
+ "id": "p337-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 337,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 90. Wiring harness,blackout jumper SWITCH,M996,M996A1,M997, M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 90: Wiring harness,blackout jumper SWITCH,M996,M996A1,M997, M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1725,
+  1305
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CABLE ASSEMBLY,SPEC"
+  },
+  {
+   "n": "2",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "3",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "4",
+   "label": ".INSULATION SLEEVING MAKE FROM INSULATION SLEEVING,P/N M23053/6- 107-0,7 INCHES LONG"
+  },
+  {
+   "n": "5",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "6",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 408.5,
+   "y": 976.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 635.5,
+   "y": 970.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 850.5,
+   "y": 976.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1292.0,
+   "y": 986.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "5"
+ ],
+ "svg": "traced/p337-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1725.0,
+  1305.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 33
+}

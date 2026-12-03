@@ -1,5 +1,7 @@
 import tm9281523734p from "@/data/manuals/tm-9-2815-237-34p-plates.json";
 import tb9232033513p from "@/data/manuals/tb-9-2320-335-13p-plates.json";
+import tm932028024p1 from "@/data/manuals/tm-9-2320-280-24p-1-plates.json";
+import tm932028024p2 from "@/data/manuals/tm-9-2320-280-24p-2-plates.json";
 import type { Diagram } from "./procedures";
 
 /**
@@ -13,7 +15,12 @@ export type Plate = Diagram & {
 };
 
 type Generated = { manual: string; plates: Plate[] };
-const all: Generated[] = [tm9281523734p as unknown as Generated, tb9232033513p as unknown as Generated];
+const all: Generated[] = [
+  tm9281523734p as unknown as Generated,
+  tb9232033513p as unknown as Generated,
+  tm932028024p1 as unknown as Generated,
+  tm932028024p2 as unknown as Generated,
+];
 
 /** The traced plate for a manual's figure, if it has one. Figure ids repeat across manuals. */
 export const plateFor = (manualId: string, figure: string) =>

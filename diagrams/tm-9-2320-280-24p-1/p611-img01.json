@@ -1,0 +1,257 @@
+{
+ "id": "p611-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 611,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 166. Service brake pedal assembly",
+ "alt": "Parts plate for figure 166: Service brake pedal assembly.",
+ "size_px": [
+  1822,
+  2252
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "PIN,SHOULDER,HEADED"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 3/4"
+  },
+  {
+   "n": "3",
+   "label": "SPRING,HELICAL,EXTE"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT 9/16"
+  },
+  {
+   "n": "5",
+   "label": "NUT,SELF-LOCKING,HE 9/16"
+  },
+  {
+   "n": "6",
+   "label": "WASHER,FLAT 1/2"
+  },
+  {
+   "n": "7",
+   "label": "PIN,COTTER 3/32 X 1.00"
+  },
+  {
+   "n": "8",
+   "label": "BEARING,SLEEVE"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,SPRING TENSI 1/2"
+  },
+  {
+   "n": "10",
+   "label": "PEDAL,CONTROL"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 403.0,
+   "y": 135.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 897.0,
+   "y": 673.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1127.5,
+   "y": 943.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1128.5,
+   "y": 1066.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 698.5,
+   "y": 245.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1169.5,
+   "y": 442.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1503.0,
+   "y": 571.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 967.0,
+   "y": 912.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1677.0,
+   "y": 675.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 981.0,
+   "y": 485.0,
+   "r": 12.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1416.5,
+   "y": 813.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1443.0,
+   "y": 1001.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 830.0,
+   "y": 1275.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1568.5,
+   "y": 1329.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1404.0,
+   "y": 1710.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 966.0,
+   "y": 1549.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p611-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2252.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 131
+}

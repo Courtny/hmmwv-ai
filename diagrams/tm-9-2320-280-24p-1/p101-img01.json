@@ -1,0 +1,79 @@
+{
+ "id": "p101-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 101,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 22. Accelerator cable bracket and idle spring",
+ "alt": "Parts plate for figure 22: Accelerator cable bracket and idle spring.",
+ "size_px": [
+  1771,
+  936
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOLT,MACHINE 8-1.25 X 14MM"
+  },
+  {
+   "n": "2",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "3",
+   "label": "SPRING,HELICAL,EXTE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3"
+ ],
+ "rings": [
+  {
+   "x": 350.5,
+   "y": 274.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1465.0,
+   "y": 606.5,
+   "r": 11.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 574.0,
+   "y": 443.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1"
+ ],
+ "svg": "traced/p101-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1771.0,
+  936.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 153
+}

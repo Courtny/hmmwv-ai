@@ -1,0 +1,546 @@
+{
+ "id": "p911-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 911,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 260. Oxygen bottle holddown and bracket,spine board (short) w/straps, R.H.,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 260: Oxygen bottle holddown and bracket,spine board (short) w/straps, R.H.,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1880,
+  1599
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "HANDLE,BOW"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,MACHINE #10-32 X 5/8"
+  },
+  {
+   "n": "3",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "4",
+   "label": "NUT,PLAIN,BLIND RIV #10-32"
+  },
+  {
+   "n": "5",
+   "label": "STRAP,RETAINING"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,MACHINE #10-32 X 1.00"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT #10"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,MACHINE #10-32 X 5/8"
+  },
+  {
+   "n": "9",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "10",
+   "label": "WASHER,LOCK 3/16"
+  },
+  {
+   "n": "11",
+   "label": "WASHER,FLAT #10"
+  },
+  {
+   "n": "12",
+   "label": "BRACKET,ANGLE"
+  },
+  {
+   "n": "13",
+   "label": "NUT,PLAIN,BLIND RIV #10-32"
+  },
+  {
+   "n": "14",
+   "label": "SCREW,MACHINE #10-32 X 7/8"
+  },
+  {
+   "n": "15",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "16",
+   "label": "NUT,LOCK #10-32"
+  },
+  {
+   "n": "17",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "18",
+   "label": "BUMPER,PLASTIC"
+  },
+  {
+   "n": "19",
+   "label": "BUMPER,NONMETALLIC"
+  },
+  {
+   "n": "20",
+   "label": "SCREW,CAP,HEXAGON H #10-32 X 3/4"
+  },
+  {
+   "n": "21",
+   "label": "LOOP,STRAP,FASTENER"
+  },
+  {
+   "n": "22",
+   "label": "NUT,PLAIN,ASSEMBLED #10-32"
+  },
+  {
+   "n": "23",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "24",
+   "label": "BUMPER,PLASTIC"
+  },
+  {
+   "n": "25",
+   "label": "SCREW #10-32 X 3/4"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25"
+ ],
+ "rings": [
+  {
+   "x": 664.0,
+   "y": 538.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1438.5,
+   "y": 578.5,
+   "r": 20.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 341.0,
+   "y": 781.5,
+   "r": 23.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×2, 17×1"
+   ]
+  },
+  {
+   "x": 1313.5,
+   "y": 839.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1743.5,
+   "y": 869.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1346.0,
+   "y": 918.0,
+   "r": 24.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 826.0,
+   "y": 217.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 841.0,
+   "y": 543.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1338.5,
+   "y": 614.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 286.5,
+   "y": 60.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 926.0,
+   "y": 317.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 100.0,
+   "y": 556.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1433.5,
+   "y": 220.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1058.0,
+   "y": 918.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1022.0,
+   "y": 410.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1108.0,
+   "y": 466.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1212.5,
+   "y": 494.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1757.0,
+   "y": 892.5,
+   "r": 23.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 499.5,
+   "y": 1281.0,
+   "r": 25.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1286.0,
+   "y": 540.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1312.5,
+   "y": 588.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1388.5,
+   "y": 597.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1023.0,
+   "y": 484.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1530.0,
+   "y": 538.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 841.5,
+   "y": 657.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1644.0,
+   "y": 763.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1249.0,
+   "y": 819.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1044.5,
+   "y": 739.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 962.0,
+   "y": 733.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 820.5,
+   "y": 843.5,
+   "r": 23.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 777.0,
+   "y": 879.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 551.0,
+   "y": 952.5,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 519.5,
+   "y": 223.0,
+   "r": 25.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 193.0,
+   "y": 1172.5,
+   "r": 25.6,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 296.0,
+   "y": 825.5,
+   "r": 25.6,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '24' on a second pass"
+   ]
+  }
+ ],
+ "missing": [
+  "11",
+  "17",
+  "20",
+  "25"
+ ],
+ "svg": "traced/p911-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1880.0,
+  1599.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 193
+}

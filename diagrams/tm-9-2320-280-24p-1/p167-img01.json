@@ -1,0 +1,363 @@
+{
+ "id": "p167-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 167,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 41. A2 alternator 12 and 24 volt positive battery cables and ground straps",
+ "alt": "Parts plate for figure 41: A2 alternator 12 and 24 volt positive battery cables and ground straps.",
+ "size_px": [
+  1954,
+  2277
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CABLE AND CONDUIT A 12 VOLT POSITIVE MAKE FROM WIRE,P/N M13486/1-9,102 INCHES LONG"
+  },
+  {
+   "n": "2",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "3",
+   "label": ".BOOT,DUST AND MOIST"
+  },
+  {
+   "n": "4",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "5",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "6",
+   "label": "CABLE AND CONDUIT A 24 VOLT POSITIVE 100 AMP,MAKE FROM WIRE,P/N M13486/1- 11,103 INCHES LONG,SERIAL NUMBER 196900 AND BELOW"
+  },
+  {
+   "n": "7",
+   "label": ".TERMINAL,LUG 100 AMP,SERIAL NUMBER 196900 AND BELOW"
+  },
+  {
+   "n": "8",
+   "label": ".BOOT,DUST AND MOIST 100 AMP,SERIAL NUMBER 196900 AND BELOW"
+  },
+  {
+   "n": "9",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "10",
+   "label": ".TERMINAL,LUG 100 AMP,SERIAL NUMBER 196900 AND BELOW"
+  },
+  {
+   "n": "11",
+   "label": "NUT,PLAIN,HEXAGON M10-1.5"
+  },
+  {
+   "n": "12",
+   "label": "WASHER,LOCK M10"
+  },
+  {
+   "n": "13",
+   "label": "WASHER,FLAT M10"
+  },
+  {
+   "n": "14",
+   "label": "CLAMP,LOOP 100 AMP,SERIAL NUMBER 196900 AND BELOW"
+  },
+  {
+   "n": "15",
+   "label": "STRAP,TIEDOWN,ELECT 100 AMP,SERIAL NUMBER 196900 AND BELOW"
+  },
+  {
+   "n": "16",
+   "label": "CABLE ASSEMBLY 100 AMP GROUND,MAKE FROM WIRE,P/N M13486/1-11,11.75 INCHES LONG,SERIAL NUMBER AND 196900 AND BELOW"
+  },
+  {
+   "n": "17",
+   "label": ".TERMINAL,LUG SERIAL NUMBER 196900 AND BELOW"
+  },
+  {
+   "n": "18",
+   "label": ".BAND,MARKER SERIAL NUMBER 196900 AND BELOW"
+  },
+  {
+   "n": "19",
+   "label": ".TERMINAL,LUG SERIAL NUMBER 196900 AND BELOW"
+  },
+  {
+   "n": "20",
+   "label": "STRIP,ELECTRICAL GR 200 AMP GROUND."
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20"
+ ],
+ "rings": [
+  {
+   "x": 560.5,
+   "y": 302.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 186.5,
+   "y": 968.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 459.0,
+   "y": 985.0,
+   "r": 19.6,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 758.5,
+   "y": 967.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1066.5,
+   "y": 993.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1397.0,
+   "y": 1002.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1678.5,
+   "y": 995.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 156.0,
+   "y": 1389.0,
+   "r": 19.6,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 432.0,
+   "y": 1378.0,
+   "r": 24.4,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 731.5,
+   "y": 1351.0,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 925.0,
+   "y": 1347.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1488.5,
+   "y": 1385.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 929.5,
+   "y": 1413.5,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1329.0,
+   "y": 1479.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1330.0,
+   "y": 1525.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 704.0,
+   "y": 1624.0,
+   "r": 24.4,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1053.5,
+   "y": 1364.0,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1478.5,
+   "y": 1540.5,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1665.5,
+   "y": 1377.5,
+   "r": 21.4,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 167.5,
+   "y": 1785.0,
+   "r": 21.4,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 804.5,
+   "y": 864.0,
+   "r": 21.4,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "6",
+  "16"
+ ],
+ "svg": "traced/p167-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1954.0,
+  2277.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 119
+}

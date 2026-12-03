@@ -1,0 +1,396 @@
+{
+ "id": "p661-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 661,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 181. Air lift brackets,front upper control arm brackets,front spring seats,and mounting hardware",
+ "alt": "Parts plate for figure 181: Air lift brackets,front upper control arm brackets,front spring seats,and mounting hardware.",
+ "size_px": [
+  1822,
+  2003
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 1/2"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 4.00"
+  },
+  {
+   "n": "4",
+   "label": "BRACKET,MOUNTING L.H"
+  },
+  {
+   "n": "5",
+   "label": "SPACER,PLATE .060 INCH"
+  },
+  {
+   "n": "6",
+   "label": "BRACKET,VEHICULAR C FRONT"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 3.75"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 1.75"
+  },
+  {
+   "n": "9",
+   "label": "NUT,SELF-LOCKING,HE 1/2-13"
+  },
+  {
+   "n": "10",
+   "label": "SCREW,CAP,HEXAGON H 3/4-10 X 4.00"
+  },
+  {
+   "n": "11",
+   "label": "WASHER,FLAT 3/4"
+  },
+  {
+   "n": "12",
+   "label": "BRACKET,ANGLE"
+  },
+  {
+   "n": "13",
+   "label": "BRACKET,ANGLE"
+  },
+  {
+   "n": "14",
+   "label": "BOLT,MACHINE 1/2-13 X 3.75"
+  },
+  {
+   "n": "15",
+   "label": "SEAT SPRING,VEHICUL L.H. FRONT"
+  },
+  {
+   "n": "16",
+   "label": "NUT,SELF-LOCKING,HE 3/4-10"
+  },
+  {
+   "n": "17",
+   "label": "BRACKET,MOUNTING R.H., USBL EFF 100,000 AND ABOVE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 504.5,
+   "y": 1504.0,
+   "r": 25.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 517.5,
+   "y": 1565.5,
+   "r": 20.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 772.0,
+   "y": 1589.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 791.5,
+   "y": 1590.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1650.0,
+   "y": 128.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1726.5,
+   "y": 374.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 985.5,
+   "y": 438.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 852.0,
+   "y": 1272.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 88.5,
+   "y": 1793.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1070.0,
+   "y": 385.0,
+   "r": 17.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 914.0,
+   "y": 1268.0,
+   "r": 22.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 13×2, 3×1"
+   ]
+  },
+  {
+   "x": 1201.5,
+   "y": 266.5,
+   "r": 16.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1482.5,
+   "y": 236.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 275.0,
+   "y": 1658.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1582.5,
+   "y": 156.0,
+   "r": 17.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 192.5,
+   "y": 1709.5,
+   "r": 16.6,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1768.0,
+   "y": 54.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1793.5,
+   "y": 326.0,
+   "r": 17.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1036.0,
+   "y": 1024.0,
+   "r": 17.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1030.0,
+   "y": 1120.0,
+   "r": 13.6,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 43.0,
+   "y": 1813.0,
+   "r": 17.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 742.5,
+   "y": 1355.5,
+   "r": 22.6,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 4×1, 14×1"
+   ]
+  },
+  {
+   "x": 849.0,
+   "y": 1507.0,
+   "r": 22.0,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 737.5,
+   "y": 1626.5,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 674.5,
+   "y": 1732.0,
+   "r": 22.6,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "10",
+  "11",
+  "12",
+  "13"
+ ],
+ "svg": "traced/p661-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2003.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 135
+}

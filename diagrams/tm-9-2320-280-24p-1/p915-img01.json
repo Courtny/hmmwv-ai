@@ -1,0 +1,320 @@
+{
+ "id": "p915-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 915,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 261. 3-1/2 ton jack storage bracket and related items",
+ "alt": "Parts plate for figure 261: 3-1/2 ton jack storage bracket and related items.",
+ "size_px": [
+  1884,
+  2007
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,PLAIN,WING"
+  },
+  {
+   "n": "2",
+   "label": "SPACER,PLATE"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "4",
+   "label": "STUD,STEPPED THRU"
+  },
+  {
+   "n": "5",
+   "label": "BRACKET,VEHICULAR C"
+  },
+  {
+   "n": "6",
+   "label": "COVER,VEHICULAR COM"
+  },
+  {
+   "n": "7",
+   "label": ".SEAL MAKE FROM SEAL, P/N 68- 412121-1, 81.50 INCHES LONG"
+  },
+  {
+   "n": "8",
+   "label": ".RIVET,BLIND 3/16"
+  },
+  {
+   "n": "9",
+   "label": ".CATCH,CLAMPING LEVER,LOCK-RELEASE."
+  },
+  {
+   "n": "10",
+   "label": ".PLATE,MOUNTING"
+  },
+  {
+   "n": "11",
+   "label": ".NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "12",
+   "label": ".PLATE,MOUNTING"
+  },
+  {
+   "n": "13",
+   "label": ".LEAF,BUTT HINGE"
+  },
+  {
+   "n": "14",
+   "label": ".WASHER,FLAT 1/4"
+  },
+  {
+   "n": "15",
+   "label": ".SCREW,CAP,HEXAGON H 1/4-20 X 5/8"
+  },
+  {
+   "n": "16",
+   "label": "PIN,HOLLOW"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16"
+ ],
+ "rings": [
+  {
+   "x": 360.0,
+   "y": 392.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1772.5,
+   "y": 1663.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 570.0,
+   "y": 506.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 566.5,
+   "y": 653.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 545.0,
+   "y": 701.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 840.0,
+   "y": 639.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 89.5,
+   "y": 103.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 399.0,
+   "y": 1758.0,
+   "r": 20.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 229.5,
+   "y": 78.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1306.5,
+   "y": 1123.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1596.5,
+   "y": 1224.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1611.5,
+   "y": 1326.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1690.5,
+   "y": 1405.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1822.5,
+   "y": 1565.5,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×4, 1×1, 1L×1"
+   ]
+  },
+  {
+   "x": 1793.5,
+   "y": 1763.5,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1802.5,
+   "y": 1872.5,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1767.0,
+   "y": 1922.0,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1569.5,
+   "y": 1923.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 317.5,
+   "y": 1074.0,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p915-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1884.0,
+  2007.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 109
+}

@@ -1,0 +1,174 @@
+{
+ "id": "p639-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 639,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 503. Special tools,geared hub and steering",
+ "alt": "Parts plate for figure 503: Special tools,geared hub and steering.",
+ "size_px": [
+  1822,
+  2158
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "INSERTER,SEAL GEARED HUB INPUT,BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0267"
+  },
+  {
+   "n": "2",
+   "label": "SOCKET,SOCKET WRENC GEARED HUB,BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0267"
+  },
+  {
+   "n": "3",
+   "label": "INSERTER,SEAL GEARED HUB,BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0267."
+  },
+  {
+   "n": "4",
+   "label": "REMOVAL TOOL,TIE RO BALL JOINTS, BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0267"
+  },
+  {
+   "n": "5",
+   "label": "INSTALLER,POWER STE POWER STEERING PUMP PULLEY,BOI: SEE PARA. 5.I PART OF KIT P/N 57K0267"
+  },
+  {
+   "n": "6",
+   "label": "WRENCH,SPANNER PRELOAD BEARING STEERING GEAR,BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0268"
+  },
+  {
+   "n": "7",
+   "label": "INSTALLING AND REMO PITMAN SHAFT BEARING,BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0268"
+  },
+  {
+   "n": "8",
+   "label": "PUNCH,HAND TOOL RACK PISTON STEERING GEAR,BOI: SEE PARA. 5.I, PART OF KIT P/N 57K0268"
+  },
+  {
+   "n": "9",
+   "label": "REMOVER,BEARING BEARING ADJUSTER PLUG,BOI: SEE PARA. 5.I,PART OF KIT P/N 57K0268"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 419.0,
+   "y": 41.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 800.0,
+   "y": 82.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1336.5,
+   "y": 123.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1400.0,
+   "y": 934.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1680.5,
+   "y": 1594.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1202.5,
+   "y": 1648.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 521.0,
+   "y": 1763.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 333.5,
+   "y": 892.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 831.5,
+   "y": 925.0,
+   "r": 17.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p639-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2158.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 52
+}

@@ -1,0 +1,373 @@
+{
+ "id": "p211-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 211,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 388. Winterization kit,control box,filter,and cover assembly",
+ "alt": "Parts plate for figure 388: Winterization kit,control box,filter,and cover assembly.",
+ "size_px": [
+  1894,
+  2185
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE,P/N 9438315,14 INCHES LONG,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "2",
+   "label": "ADAPTER,STRAIGHT,PI PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "3",
+   "label": "NUT,SELF-LOCKING,HE #10-32,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "4",
+   "label": "SPACER,SLEEVE PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "5",
+   "label": "CLAMP,HOSE PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "6",
+   "label": "ELBOW PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "7",
+   "label": "FILTER ELEMENT,FLUI PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,CAP,HEXAGON H #10-32 X 2.00 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,FLAT 1/4,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "10",
+   "label": "NUT,SELF-LOCKING,HE 1/4-28,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "11",
+   "label": "STRAP,TIEDOWN,ELECT PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,CAP,HEXAGON H 1/4-28 X .625 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "13",
+   "label": "SHIELD,HEATER DUCT PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "14",
+   "label": "WASHER,LOCK 1/4,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "15",
+   "label": "BOLT,MACHINE 1/4-28 X .75,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "16",
+   "label": "CONTROL BOX PART OF KIT P/N 5705611."
+  },
+  {
+   "n": "17",
+   "label": "BRACKET,ANGLE PART PF KIT P/N 5705611"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 694.5,
+   "y": 65.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1042.5,
+   "y": 1212.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1298.0,
+   "y": 1608.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1298.5,
+   "y": 1635.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 785.0,
+   "y": 664.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 882.0,
+   "y": 330.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 847.5,
+   "y": 316.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 814.5,
+   "y": 351.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 977.0,
+   "y": 419.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 740.5,
+   "y": 295.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1243.0,
+   "y": 425.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1258.0,
+   "y": 565.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1109.5,
+   "y": 639.5,
+   "r": 16.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1118.0,
+   "y": 729.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1070.0,
+   "y": 765.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 707.0,
+   "y": 1327.5,
+   "r": 16.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '8' on a second pass"
+   ]
+  },
+  {
+   "x": 1195.5,
+   "y": 930.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 888.5,
+   "y": 1308.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1448.0,
+   "y": 1695.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1449.5,
+   "y": 1816.0,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1330.0,
+   "y": 2058.0,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 442.0,
+   "y": 1191.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 730.5,
+   "y": 989.5,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "9",
+  "11"
+ ],
+ "svg": "traced/p211-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1894.0,
+  2185.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 275
+}

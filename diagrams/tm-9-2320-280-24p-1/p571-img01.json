@@ -1,0 +1,211 @@
+{
+ "id": "p571-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 571,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 154. Parking brake rod and related parts",
+ "alt": "Parts plate for figure 154: Parking brake rod and related parts.",
+ "size_px": [
+  1804,
+  2000
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,PLAIN,HEXAGON 5/16-24,USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "2",
+   "label": "ROD,THREADED END USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "3",
+   "label": "BAR,BRAKE CABLE USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,CONVEX 5/16,USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "5",
+   "label": "NUT,SELF-LOCKING,HE 5/16-24,USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "6",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18,USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT 5/16,USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "8",
+   "label": "SPACER,SLEEVE USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "9",
+   "label": "SPRING,HELICAL,EXTE USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "10",
+   "label": "BOLT,MACHINE 5/16-18 X 1.00,USBL EFF 44825 AND ABOVE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 155.5,
+   "y": 643.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 646.5,
+   "y": 1262.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 782.0,
+   "y": 1327.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1408.0,
+   "y": 1697.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1689.0,
+   "y": 1786.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1773.0,
+   "y": 1816.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 971.5,
+   "y": 1890.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 642.5,
+   "y": 1714.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 895.5,
+   "y": 1846.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 826.5,
+   "y": 1804.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 718.0,
+   "y": 1757.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 515.5,
+   "y": 1646.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p571-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1804.0,
+  2000.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 99
+}

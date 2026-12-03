@@ -1,0 +1,198 @@
+{
+ "id": "p205-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 205,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 49. Directional control unit, protective control box,and directional flasher",
+ "alt": "Parts plate for figure 49: Directional control unit, protective control box,and directional flasher.",
+ "size_px": [
+  1806,
+  1938
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CONTROL,DIRECTIONAL PART OF KIT P/N 57K3222"
+  },
+  {
+   "n": "2",
+   "label": ".LAMP,INCANDESCENT"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,TAPPING #6-32 X 3/8 PART OF KIT P/N 57K3222"
+  },
+  {
+   "n": "4",
+   "label": "CONTROL,REMOTE SWIT NSN 6110-01-463-9260 COMES WITH ITEM 2 0N FIGURE 66"
+  },
+  {
+   "n": "5",
+   "label": ".NUT,PLAIN,BLIND RIV"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 1.00"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,MACHINE 1/4-20 X 3/4"
+  },
+  {
+   "n": "8",
+   "label": "FLASHER,THERMAL"
+  },
+  {
+   "n": "9",
+   "label": "NUT,PLAIN,HEXAGON 1/4-20"
+  },
+  {
+   "n": "10",
+   "label": "CONTROL,DIRECTIONAL PART OF KIT P/N 57K3222"
+  },
+  {
+   "n": "11",
+   "label": "SCREW,TAPPING #6-20 X 5/8 PART OF KIT P/N 57K3222"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 563.0,
+   "y": 680.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 608.0,
+   "y": 79.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 883.5,
+   "y": 571.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 903.0,
+   "y": 424.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 3.5,
+   "y": 1822.0,
+   "r": 12.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1002.5,
+   "y": 1084.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 821.5,
+   "y": 1717.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 553.0,
+   "y": 1290.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 327.0,
+   "y": 1362.0,
+   "r": 24.4,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 132.0,
+   "y": 1338.5,
+   "r": 22.0,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×2, 11×1"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "4"
+ ],
+ "svg": "traced/p205-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1806.0,
+  1938.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 107
+}

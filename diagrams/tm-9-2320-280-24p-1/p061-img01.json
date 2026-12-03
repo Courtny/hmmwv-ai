@@ -1,0 +1,201 @@
+{
+ "id": "p061-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 61,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 9. Fuel pump and mounting hardware",
+ "alt": "Parts plate for figure 9: Fuel pump and mounting hardware.",
+ "size_px": [
+  1777,
+  1738
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "PUMP,FUEL,CAM ACTUA"
+  },
+  {
+   "n": "2",
+   "label": ".GASKET"
+  },
+  {
+   "n": "3",
+   "label": "PLATE,FUEL PUMP"
+  },
+  {
+   "n": "4",
+   "label": "GASKET"
+  },
+  {
+   "n": "5",
+   "label": "PIN,STRAIGHT,HEADLE"
+  },
+  {
+   "n": "6",
+   "label": "BOLT,ASSEMBLED WASH 6-1.0 X 13 MM"
+  },
+  {
+   "n": "7",
+   "label": "BOLT,ASSEMBLED WASH 3/8-16 X 1.44"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 40.5,
+   "y": 43.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 799.0,
+   "y": 488.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1660.5,
+   "y": 772.0,
+   "r": 13.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1603.0,
+   "y": 827.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1513.5,
+   "y": 875.0,
+   "r": 12.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 554.0,
+   "y": 985.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 737.0,
+   "y": 825.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1131.5,
+   "y": 695.0,
+   "r": 12.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 904.5,
+   "y": 773.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 822.5,
+   "y": 1333.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 6×3, 19×1"
+   ]
+  },
+  {
+   "x": 925.0,
+   "y": 604.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 265.5,
+   "y": 1507.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "5"
+ ],
+ "svg": "traced/p061-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1777.0,
+  1738.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 95
+}

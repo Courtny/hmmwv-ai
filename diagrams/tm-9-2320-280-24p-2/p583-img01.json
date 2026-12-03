@@ -1,0 +1,461 @@
+{
+ "id": "p583-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 583,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 491. Air conditioner compressor ASSEMBLY,M997 and M997A1 ambulance",
+ "alt": "Parts plate for figure 491: Air conditioner compressor ASSEMBLY,M997 and M997A1 ambulance.",
+ "size_px": [
+  1822,
+  2230
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CLUTCH ASSEMBLY,FRI"
+  },
+  {
+   "n": "2",
+   "label": ".NUT PART OF KIT P/N 9103-9800"
+  },
+  {
+   "n": "3",
+   "label": ".PLATE PART OF KIT P/N 9140-9810"
+  },
+  {
+   "n": "4",
+   "label": ".KEY,MACHINE PART OF KIT P/N 9103- 9800"
+  },
+  {
+   "n": "5",
+   "label": ".RING,SNAP PART OF KIT P/N 9103-9800"
+  },
+  {
+   "n": "6",
+   "label": ".PULLEY PART OF KIT P/N 9140-9810"
+  },
+  {
+   "n": "7",
+   "label": ".RING,SNAP PART OF KIT P/N 9103-9800"
+  },
+  {
+   "n": "8",
+   "label": ".COIL,ELECTRICAL"
+  },
+  {
+   "n": "9",
+   "label": "PLUG,MACHINE THREAD"
+  },
+  {
+   "n": "10",
+   "label": "O-RING"
+  },
+  {
+   "n": "11",
+   "label": "SCREW PART OF KIT P/N 9103-9800"
+  },
+  {
+   "n": "12",
+   "label": "CLAMP PART OF KIT P/N 9103-9800"
+  },
+  {
+   "n": "13",
+   "label": "BODY"
+  },
+  {
+   "n": "14",
+   "label": "SEAL PART OF KIT P/N 5741908"
+  },
+  {
+   "n": "15",
+   "label": "SEAL PART OF KIT P/N 5741908"
+  },
+  {
+   "n": "16",
+   "label": "SEAL PART OF KIT P/N 5741908"
+  },
+  {
+   "n": "17",
+   "label": "RING,RETAINING PART OF KIT P/N 5741908"
+  },
+  {
+   "n": "18",
+   "label": "RING,FELT PART OF KIT P/N 5741908"
+  },
+  {
+   "n": "19",
+   "label": "SHIM PART OF KIT P/N 9103-9800"
+  },
+  {
+   "n": "20",
+   "label": "SHIM PART OF KIT P/N 9103-9800"
+  },
+  {
+   "n": "21",
+   "label": "SHIM PART OF KIT P/N 9103-9800"
+  },
+  {
+   "n": "22",
+   "label": "BOLT,ASSEMBLED WASH"
+  },
+  {
+   "n": "23",
+   "label": "CYLINDER HEAD,DIESE"
+  },
+  {
+   "n": "24",
+   "label": "CAP,PROTECTIVE,DUST"
+  },
+  {
+   "n": "25",
+   "label": "GASKET PART OF KIT P/N 8385-9611"
+  },
+  {
+   "n": "26",
+   "label": "VALVE PLATE,HYDRAUL"
+  },
+  {
+   "n": "27",
+   "label": "GASKET PART OF KIT P/N 8385-9611"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27"
+ ],
+ "rings": [
+  {
+   "x": 427.5,
+   "y": 1284.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 480.5,
+   "y": 99.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 630.0,
+   "y": 84.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 811.0,
+   "y": 218.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 973.0,
+   "y": 403.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1134.0,
+   "y": 388.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1323.5,
+   "y": 582.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1596.0,
+   "y": 938.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1365.0,
+   "y": 1172.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1371.0,
+   "y": 1228.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1095.0,
+   "y": 1005.5,
+   "r": 19.6,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1087.0,
+   "y": 1063.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1039.0,
+   "y": 1150.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 884.0,
+   "y": 1055.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 809.5,
+   "y": 993.5,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 743.0,
+   "y": 959.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 673.5,
+   "y": 898.5,
+   "r": 22.6,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 606.0,
+   "y": 858.0,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 543.5,
+   "y": 814.5,
+   "r": 22.6,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 494.0,
+   "y": 785.0,
+   "r": 24.4,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 437.5,
+   "y": 739.0,
+   "r": 21.4,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1481.0,
+   "y": 1961.0,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1263.0,
+   "y": 1783.0,
+   "r": 24.4,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1189.5,
+   "y": 1695.5,
+   "r": 25.0,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1060.0,
+   "y": 1655.5,
+   "r": 24.4,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 839.0,
+   "y": 1495.5,
+   "r": 24.4,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 609.0,
+   "y": 1355.5,
+   "r": 24.4,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p583-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2230.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 133
+}

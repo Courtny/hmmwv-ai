@@ -1,0 +1,150 @@
+{
+ "id": "p1095-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1095,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 319. Troop area soft top enclosure",
+ "alt": "Parts plate for figure 319: Troop area soft top enclosure.",
+ "size_px": [
+  1915,
+  1674
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "COVER,FITTED,VEHICU GREEN PART OF KIT P/N 12340744"
+  },
+  {
+   "n": "2",
+   "label": ".SOCKET,TURNBUTTON F"
+  },
+  {
+   "n": "3",
+   "label": ".CLINCH PLATE,TURNBU"
+  },
+  {
+   "n": "4",
+   "label": ".MODIFICATION KIT,VE"
+  },
+  {
+   "n": "5",
+   "label": ".STRAP,RETAINING"
+  },
+  {
+   "n": "6",
+   "label": "..BUCKLE"
+  },
+  {
+   "n": "7",
+   "label": ".GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "KIT",
+   "label": "COVER,FITTED,VEHICU WHITE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 77.0,
+   "y": 88.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 209.5,
+   "y": 58.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 269.5,
+   "y": 479.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1734.5,
+   "y": 349.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 330.5,
+   "y": 89.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 759.0,
+   "y": 1509.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 243.0,
+   "y": 1225.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "3",
+  "KIT"
+ ],
+ "svg": "traced/p1095-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1915.0,
+  1674.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 73
+}

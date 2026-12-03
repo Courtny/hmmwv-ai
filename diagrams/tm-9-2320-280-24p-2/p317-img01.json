@@ -1,0 +1,473 @@
+{
+ "id": "p317-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 317,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 416. Communications kit,radio CABLES,AN/VRC-49 and (2) TSEC/KY-57 assemblies",
+ "alt": "Parts plate for figure 416: Communications kit,radio CABLES,AN/VRC-49 and (2) TSEC/KY-57 assemblies.",
+ "size_px": [
+  1850,
+  2034
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CABLE ASSEMBLY,SPEC PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "2",
+   "label": "CABLE ASSEMBLT,RADI PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X 2.00, PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT 3/8,PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "5",
+   "label": "BRACKET,ANTENNA PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "6",
+   "label": "WASHER,FLAT 5/16,PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "7",
+   "label": "BOLT,MACHINE 5/16-18 X 1.00,PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "8",
+   "label": "GROMMET,NONMETALLIC PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "9",
+   "label": "LEAD,ELECTRICAL PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "10",
+   "label": "NUT,SELF-LOCKING,HE 3/8-16,PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "11",
+   "label": "NUT,SELF-LOCKING,HE #10-32,PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,MACHINE #10-32 X .50,PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "13",
+   "label": "WASHER,FLAT 5/16,PART OF KIT P/M PPL-10324"
+  },
+  {
+   "n": "14",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18,PART OF KIT P/N PPL-10323"
+  },
+  {
+   "n": "15",
+   "label": "WASHER,LOCK #10,PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "16",
+   "label": "CLAMP,LOOP PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "17",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "18",
+   "label": "CLAMP,LOOP PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "19",
+   "label": "CLAMP,LOOP PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "20",
+   "label": "WASHER,LOCK 1/4,PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "21",
+   "label": "CLAMP,LOOP PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "22",
+   "label": "CLAMP,LOOP PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "23",
+   "label": "CLAMP,LOOP PART OF KIT P/N PPL10324"
+  },
+  {
+   "n": "24",
+   "label": "GROMMET,NONMETALLIC PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "25",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20,PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "26",
+   "label": "CLAMP,LOOP PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "27",
+   "label": "STRAP,TIEDOWN,ELECT PART OF KIT P/N PPL-10324"
+  },
+  {
+   "n": "28",
+   "label": "SCREW,MACHINE"
+  },
+  {
+   "n": "29",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "30",
+   "label": "NUT,PLAIN,ASSEMBLED"
+  },
+  {
+   "n": "KIT",
+   "label": "TRANSITION KIT,ELEC RADIO RACK ASSEMBLY,AN/VRC-49 RADIO AND TSCE/.. KY-57 ASSEMBLIES"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 1188.0,
+   "y": 418.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 346.5,
+   "y": 1117.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×1, I×1"
+   ]
+  },
+  {
+   "x": 1186.5,
+   "y": 619.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 498.5,
+   "y": 1062.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 508.0,
+   "y": 1114.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 467.0,
+   "y": 1315.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 505.0,
+   "y": 1295.0,
+   "r": 17.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 538.5,
+   "y": 1314.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 496.0,
+   "y": 1611.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 291.0,
+   "y": 1570.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×3, I×1"
+   ]
+  },
+  {
+   "x": 244.5,
+   "y": 1336.5,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 242.0,
+   "y": 1588.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 150.0,
+   "y": 1460.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 149.0,
+   "y": 1273.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 629.0,
+   "y": 1072.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 121.5,
+   "y": 1694.0,
+   "r": 23.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 777.5,
+   "y": 1875.5,
+   "r": 22.6,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 874.0,
+   "y": 1367.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1385.0,
+   "y": 1246.5,
+   "r": 25.6,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1758.5,
+   "y": 1246.0,
+   "r": 22.6,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 618.0,
+   "y": 1369.0,
+   "r": 23.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1118.5,
+   "y": 1361.5,
+   "r": 25.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1031.5,
+   "y": 1844.0,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 532.5,
+   "y": 1894.5,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1530.0,
+   "y": 1686.5,
+   "r": 26.8,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "8",
+  "10",
+  "15",
+  "17",
+  "23",
+  "24",
+  "26",
+  "27",
+  "28",
+  "30",
+  "KIT"
+ ],
+ "svg": "traced/p317-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1850.0,
+  2034.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 186
+}

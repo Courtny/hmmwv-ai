@@ -1,0 +1,244 @@
+{
+ "id": "p907-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 907,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 258. Oxygen bottle mounting, litter bumpers,and litter frame plugs,right HAND,M996 and M996A1 ambulance",
+ "alt": "Parts plate for figure 258: Oxygen bottle mounting, litter bumpers,and litter frame plugs,right HAND,M996 and M996A1 ambulance.",
+ "size_px": [
+  1769,
+  1611
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "PLUG,PROTECTIVE,DUS"
+  },
+  {
+   "n": "2",
+   "label": "NUT,SELF-LOCKING,HE #10-32"
+  },
+  {
+   "n": "3",
+   "label": "BUMPER,NONMETALLIC"
+  },
+  {
+   "n": "4",
+   "label": "LOOP,STRAP FASTENER"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,MACHINE #10-32 X 5/8"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,BLIND RIV #10-32"
+  },
+  {
+   "n": "7",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "8",
+   "label": "BUMPER,PLASTIC"
+  },
+  {
+   "n": "9",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "10",
+   "label": "BUMPER,PLASTIC"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 148.0,
+   "y": 283.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1043.0,
+   "y": 668.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 828.0,
+   "y": 247.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1038.0,
+   "y": 80.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 914.0,
+   "y": 1333.0,
+   "r": 23.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1268.5,
+   "y": 288.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1117.5,
+   "y": 298.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1178.0,
+   "y": 321.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1359.5,
+   "y": 265.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1300.5,
+   "y": 487.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1504.0,
+   "y": 368.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1363.5,
+   "y": 474.0,
+   "r": 13.6,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1557.5,
+   "y": 567.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1240.5,
+   "y": 1194.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1415.5,
+   "y": 783.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p907-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1769.0,
+  1611.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 140
+}

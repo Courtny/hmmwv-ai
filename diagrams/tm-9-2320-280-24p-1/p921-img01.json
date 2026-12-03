@@ -1,0 +1,187 @@
+{
+ "id": "p921-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 921,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 264. Attendent seat stowage HARDWARE,M996 and M996A1 ambulance",
+ "alt": "Parts plate for figure 264: Attendent seat stowage HARDWARE,M996 and M996A1 ambulance.",
+ "size_px": [
+  1796,
+  1452
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,MACHINE #10-32 X .75"
+  },
+  {
+   "n": "3",
+   "label": "LOOP,STRAP FASTENER"
+  },
+  {
+   "n": "4",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "5",
+   "label": "BRACKET,DOUBLE ANGL"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,BLIND RIV #10-32"
+  },
+  {
+   "n": "7",
+   "label": "BRACKET,DOUBLE ANGL"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 717.0,
+   "y": 371.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1024.0,
+   "y": 856.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 996.5,
+   "y": 150.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 984.0,
+   "y": 560.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1094.5,
+   "y": 87.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1111.0,
+   "y": 662.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1331.5,
+   "y": 187.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 540.5,
+   "y": 683.0,
+   "r": 14.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1366.5,
+   "y": 795.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1159.5,
+   "y": 887.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 909.5,
+   "y": 486.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "6"
+ ],
+ "svg": "traced/p921-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1796.0,
+  1452.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 118
+}

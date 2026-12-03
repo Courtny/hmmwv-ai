@@ -1,0 +1,519 @@
+{
+ "id": "p191-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 191,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 44. Starter motor, cable assemblies,and mounting hardware",
+ "alt": "Parts plate for figure 44: Starter motor, cable assemblies,and mounting hardware.",
+ "size_px": [
+  1822,
+  2236
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SPACER,PLATE .080"
+  },
+  {
+   "n": "2",
+   "label": "STARTER,ENGINE,ELEC 24 VOLT"
+  },
+  {
+   "n": "3",
+   "label": ".WASHER,LOCK 3/8"
+  },
+  {
+   "n": "4",
+   "label": ".NUT,PLAIN,HEXAGON 3/8-16"
+  },
+  {
+   "n": "5",
+   "label": ".WASHER,LOCK 1/2"
+  },
+  {
+   "n": "6",
+   "label": ".NUT,PLAIN,HEXAGON 1/2-13"
+  },
+  {
+   "n": "7",
+   "label": "NUT,PLAIN,ASSEMBLED 3/8-16"
+  },
+  {
+   "n": "8",
+   "label": "BRACKET,ANGLE"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "10",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "11",
+   "label": "CLAMP,LOOP NEGATIVE"
+  },
+  {
+   "n": "12",
+   "label": "CABLE ASSEMBLY GROUND,MAKE FROM WIRE, P/N M13486/1-14,31 INCHES LONG"
+  },
+  {
+   "n": "13",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "14",
+   "label": ".INSULATION SLEEVING"
+  },
+  {
+   "n": "15",
+   "label": ".BAND,MARKER RED"
+  },
+  {
+   "n": "16",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "17",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "18",
+   "label": "CABLE ASSEMBLY POSITIVE,MAKE FROM WIRE,P/N M13486/1-14,31 INCHES LONG."
+  },
+  {
+   "n": "19",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "20",
+   "label": ".INSULATION SLEEVING"
+  },
+  {
+   "n": "21",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "22",
+   "label": ".CABLE NIPPLE,ELECTR"
+  },
+  {
+   "n": "23",
+   "label": "LEAD,ELECTRICAL 200 AMP,MAKE FROM WIRE,P/N M13486/1-14,58 INCHES LONG USE WITH 200 AMP ALT"
+  },
+  {
+   "n": "24",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "25",
+   "label": ".INSULATION SLEEVING"
+  },
+  {
+   "n": "26",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "27",
+   "label": ".CABLE NIPPLE,ELECTR"
+  },
+  {
+   "n": "28",
+   "label": "SCREW,TAPPING 1/4-20 X 3/8"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28"
+ ],
+ "rings": [
+  {
+   "x": 991.0,
+   "y": 414.5,
+   "r": 33.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1441.5,
+   "y": 1039.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 40.0,
+   "y": 2183.5,
+   "r": 14.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1197.0,
+   "y": 1250.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1203.0,
+   "y": 1322.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1533.5,
+   "y": 1875.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1542.5,
+   "y": 1951.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 886.5,
+   "y": 301.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '7' on a second pass"
+   ]
+  },
+  {
+   "x": 1672.5,
+   "y": 883.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1575.5,
+   "y": 829.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 760.5,
+   "y": 875.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 282.0,
+   "y": 887.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 387.0,
+   "y": 907.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1203.0,
+   "y": 1077.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 480.0,
+   "y": 914.5,
+   "r": 22.0,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1141.0,
+   "y": 1051.5,
+   "r": 22.0,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1341.0,
+   "y": 1107.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1151.0,
+   "y": 1518.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 784.0,
+   "y": 1754.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 465.0,
+   "y": 1479.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1702.5,
+   "y": 1723.0,
+   "r": 23.8,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1559.0,
+   "y": 1684.5,
+   "r": 25.6,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 759.5,
+   "y": 1511.5,
+   "r": 21.4,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 21×4, 2×2"
+   ]
+  },
+  {
+   "x": 1479.0,
+   "y": 1659.5,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 612.5,
+   "y": 1482.0,
+   "r": 23.8,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 90.5,
+   "y": 1727.5,
+   "r": 25.0,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1356.5,
+   "y": 1995.5,
+   "r": 25.0,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 375.0,
+   "y": 1759.5,
+   "r": 24.4,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1124.5,
+   "y": 1910.0,
+   "r": 25.0,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 229.5,
+   "y": 1745.0,
+   "r": 25.0,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 417.5,
+   "y": 2033.5,
+   "r": 25.0,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "9",
+  "10",
+  "12",
+  "18",
+  "23",
+  "25"
+ ],
+ "svg": "traced/p191-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2236.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 111
+}

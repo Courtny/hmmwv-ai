@@ -1,0 +1,168 @@
+{
+ "id": "p775-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 775,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 218. Litter tray STOWAGE,M997, M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 218: Litter tray STOWAGE,M997, M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1584,
+  1824
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "2",
+   "label": "SPRING,HELICAL,EXTE"
+  },
+  {
+   "n": "3",
+   "label": "SUPPORT,LITTER STWG"
+  },
+  {
+   "n": "4",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,MACHINE #10-32 X .62"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,BLIND RIV #10-32"
+  },
+  {
+   "n": "7",
+   "label": "LOOP,STRAP FASTENER"
+  },
+  {
+   "n": "8",
+   "label": "STRAP,RETAINING"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 947.5,
+   "y": 154.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 974.5,
+   "y": 659.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1162.5,
+   "y": 774.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 585.5,
+   "y": 951.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1213.5,
+   "y": 1089.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1062.0,
+   "y": 1294.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 945.5,
+   "y": 1560.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 887.5,
+   "y": 1439.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 756.0,
+   "y": 1085.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p775-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1584.0,
+  1824.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 66
+}

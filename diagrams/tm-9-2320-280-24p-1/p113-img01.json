@@ -1,0 +1,305 @@
+{
+ "id": "p113-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 113,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 26. Radiator and mounting hardware",
+ "alt": "Parts plate for figure 26: Radiator and mounting hardware.",
+ "size_px": [
+  1772,
+  1613
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "RADIATOR,ENGINE COO"
+  },
+  {
+   "n": "2",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "3",
+   "label": "RETAINER,RADIATOR L.H"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "5",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "6",
+   "label": "NUT,SELF-LOCKING,HE 3/8-16"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X 1.00"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT 1/2"
+  },
+  {
+   "n": "9",
+   "label": "MOUNT,RESILIENT LOWER"
+  },
+  {
+   "n": "10",
+   "label": "WASHER,FLAT 1/2"
+  },
+  {
+   "n": "11",
+   "label": "WASHER,FLAT 1/2"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 2.00"
+  },
+  {
+   "n": "13",
+   "label": "NUT,SELF-LOCKING,HE 1/2-13"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13"
+ ],
+ "rings": [
+  {
+   "x": 454.0,
+   "y": 50.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1208.5,
+   "y": 1211.0,
+   "r": 36.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1103.0,
+   "y": 199.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 571.5,
+   "y": 1490.5,
+   "r": 14.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1425.5,
+   "y": 236.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1535.0,
+   "y": 266.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 931.5,
+   "y": 1200.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1614.5,
+   "y": 278.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1406.5,
+   "y": 1036.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1705.5,
+   "y": 293.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1529.0,
+   "y": 1077.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1141.5,
+   "y": 952.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1077.0,
+   "y": 908.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1093.5,
+   "y": 1049.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1104.5,
+   "y": 1256.0,
+   "r": 35.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 568.5,
+   "y": 837.5,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×3, 1×1"
+   ]
+  },
+  {
+   "x": 1100.5,
+   "y": 1336.0,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×1, 17×1"
+   ]
+  },
+  {
+   "x": 779.5,
+   "y": 1528.5,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 561.5,
+   "y": 748.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p113-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1772.0,
+  1613.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 116
+}

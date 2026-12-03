@@ -1,0 +1,279 @@
+{
+ "id": "p371-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 371,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 433. Cargo barrier extension kit",
+ "alt": "Parts plate for figure 433: Cargo barrier extension kit.",
+ "size_px": [
+  1874,
+  1508
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOLT,SQUARE NECK 5/16-18 X 1.25 PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613."
+  },
+  {
+   "n": "2",
+   "label": "NUT,PLAIN,ASSEMBLED 5/16-18 PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613"
+  },
+  {
+   "n": "3",
+   "label": "BRACKET,MOUNTING GREEN(PAINT TAN OR WHITE IF REQUIRED)PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,TAPPING #8-18 X .50 PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613"
+  },
+  {
+   "n": "5",
+   "label": "WIRE ROPE ASSEMBLY, PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613"
+  },
+  {
+   "n": "6",
+   "label": "STRAP,RETAINING GREEN(PAINT TAN OR WHITE IF REQUIRED)PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613"
+  },
+  {
+   "n": "7",
+   "label": "NUT,SELF-LOCKING,HE 5/16-24 PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT 5/16 PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613"
+  },
+  {
+   "n": "9",
+   "label": "BOLT,MACHINE 5/16-24 X 3/4 PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613"
+  },
+  {
+   "n": "10",
+   "label": "PIN,QUICK RELEASE PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613"
+  },
+  {
+   "n": "11",
+   "label": "BRACKET,MOUNTING GREEN(PAINT TAN OR WHITE IF REQUIRED)PART OF KIT P/N 57K0218 PART OF KIT P/N 57K0222 PART OF KIT P/N 5705613"
+  },
+  {
+   "n": "KIT",
+   "label": "MODIFICATION KIT,VE CARGO BARRIER EXTENSION,GREEN"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 1340.5,
+   "y": 936.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 647.5,
+   "y": 963.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1364.0,
+   "y": 988.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 605.5,
+   "y": 1020.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 340.5,
+   "y": 157.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1354.5,
+   "y": 168.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1458.5,
+   "y": 527.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1423.5,
+   "y": 698.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1435.5,
+   "y": 1020.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1482.5,
+   "y": 1123.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1577.5,
+   "y": 342.0,
+   "r": 22.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1625.0,
+   "y": 360.5,
+   "r": 20.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1222.5,
+   "y": 1087.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1272.5,
+   "y": 1168.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1149.5,
+   "y": 1080.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1324.0,
+   "y": 1244.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 10×5, OL×1"
+   ]
+  },
+  {
+   "x": 121.0,
+   "y": 387.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p371-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1874.0,
+  1508.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 125
+}

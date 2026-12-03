@@ -1,0 +1,198 @@
+{
+ "id": "p425-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 425,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 450. Kit,prime mover,lt. HOWITZER,105 MM L119,AIMIMG post and cable reel stowage",
+ "alt": "Parts plate for figure 450: Kit,prime mover,lt. HOWITZER,105 MM L119,AIMIMG post and cable reel stowage.",
+ "size_px": [
+  1735,
+  1629
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,LOCK #10-32,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT #10,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "3",
+   "label": "LOOP,STRAP,FASTENER PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,MACHINE #10-32 X 5/8,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "5",
+   "label": "STRAP,WEBBING PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,BLIND RIV #10-32,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "7",
+   "label": "STRAP,WEBBING PART OF KIT P/N 57K1628"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 369.0,
+   "y": 1507.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1007.0,
+   "y": 610.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 587.0,
+   "y": 1081.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 373.0,
+   "y": 1448.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1121.0,
+   "y": 303.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1157.0,
+   "y": 208.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1072.5,
+   "y": 830.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1301.5,
+   "y": 44.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1306.0,
+   "y": 395.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 636.5,
+   "y": 1054.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '7' on a second pass"
+   ]
+  },
+  {
+   "x": 757.5,
+   "y": 1414.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 191.5,
+   "y": 1430.5,
+   "r": 13.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p425-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1735.0,
+  1629.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 155
+}

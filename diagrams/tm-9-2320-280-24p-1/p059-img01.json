@@ -1,0 +1,297 @@
+{
+ "id": "p059-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 59,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 8. Air intake and exhaust manifolds",
+ "alt": "Parts plate for figure 8: Air intake and exhaust manifolds.",
+ "size_px": [
+  1566,
+  2276
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WASHER,FLAT 7/16"
+  },
+  {
+   "n": "2",
+   "label": "STUD,SHOULDERED 10-1.5 X 20 X 30 MM"
+  },
+  {
+   "n": "3",
+   "label": "STUD,SHOULDERED 10-1.5 X 17 X 56 MM"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,CAP,HEXAGON H 10-1.5 X 60"
+  },
+  {
+   "n": "5",
+   "label": "BOLT,SELF-LOCKING 10-1.5 X 30 MM"
+  },
+  {
+   "n": "6",
+   "label": "GASKET SET"
+  },
+  {
+   "n": "7",
+   "label": "MANIFOLD,INTAKE"
+  },
+  {
+   "n": "8",
+   "label": ".ADAPTER,STRAIGHT,TU"
+  },
+  {
+   "n": "9",
+   "label": "GASKET"
+  },
+  {
+   "n": "10",
+   "label": "MANIFOLD,EXHAUST R.H"
+  },
+  {
+   "n": "11",
+   "label": "MANIFOLD,EXHAUST"
+  },
+  {
+   "n": "12",
+   "label": "STUD,SHOULDERED L.H.M10 X 1.5 X 30.0"
+  },
+  {
+   "n": "13",
+   "label": "WASHER,FLAT 11MM"
+  },
+  {
+   "n": "14",
+   "label": "SCREW,CAP,SOCKET HE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 588.5,
+   "y": 172.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1216.5,
+   "y": 205.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 715.5,
+   "y": 985.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 340.5,
+   "y": 35.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 596.0,
+   "y": 106.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 932.0,
+   "y": 119.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1218.0,
+   "y": 145.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1003.5,
+   "y": 1008.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 266.0,
+   "y": 1519.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 645.0,
+   "y": 996.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 885.5,
+   "y": 1381.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1330.5,
+   "y": 1456.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 832.5,
+   "y": 1453.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1408.5,
+   "y": 1855.0,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 789.0,
+   "y": 2151.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 241.0,
+   "y": 1835.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 722.0,
+   "y": 2045.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 173.0,
+   "y": 1938.5,
+   "r": 25.6,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p059-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1566.0,
+  2276.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 116
+}
