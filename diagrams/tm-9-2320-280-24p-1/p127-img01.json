@@ -1,0 +1,93 @@
+{
+ "id": "p127-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 127,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 32. Fan assemblies and belts",
+ "alt": "Parts plate for figure 32: Fan assemblies and belts.",
+ "size_px": [
+  1822,
+  2139
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "IMPELLER,FAN,CENTRI"
+  },
+  {
+   "n": "2",
+   "label": "BELTS,V,MATCHED SET"
+  },
+  {
+   "n": "3",
+   "label": "BELT,SERPENTINE ALL WEATHER.(SERIAL NUMBER 196900 AND BELOW)"
+  },
+  {
+   "n": "4",
+   "label": "IMPELLER,FAN,AXIAL"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "rings": [
+  {
+   "x": 492.5,
+   "y": 298.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 901.0,
+   "y": 502.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1410.0,
+   "y": 1537.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 689.5,
+   "y": 1398.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p127-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2139.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 176
+}

@@ -1,0 +1,527 @@
+{
+ "id": "p651-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 651,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 178. Power steering oil cooler, hydro-booster,and fan clutch hydraulic lines and fittings",
+ "alt": "Parts plate for figure 178: Power steering oil cooler, hydro-booster,and fan clutch hydraulic lines and fittings.",
+ "size_px": [
+  1821,
+  2187
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "ELBOW,PIPE TO HOSE"
+  },
+  {
+   "n": "2",
+   "label": "CAP,PROTECTIVE DUST"
+  },
+  {
+   "n": "3",
+   "label": "VALVE,BLEEDER HYDRA"
+  },
+  {
+   "n": "4",
+   "label": "TEE,PIPE"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "6",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "7",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE,P/N 6490610019,27 INCHES LONG, USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "8",
+   "label": "TUBE ASSEMBLY,METAL"
+  },
+  {
+   "n": "9",
+   "label": "CLAMP,HOSE"
+  },
+  {
+   "n": "10",
+   "label": "O-RING"
+  },
+  {
+   "n": "11",
+   "label": "HOSE ASSEMBLY,NONME"
+  },
+  {
+   "n": "12",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE,P/N 6490610019,29 INCHES LONG, USE WITH COOLER P/N 12342142"
+  },
+  {
+   "n": "13",
+   "label": "COOLER,FLUID,TRANSM"
+  },
+  {
+   "n": "14",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "15",
+   "label": "WASHER,LOCK"
+  },
+  {
+   "n": "16",
+   "label": "SCREW,CAP,SOCKET HE"
+  },
+  {
+   "n": "17",
+   "label": "COUPLING HALF,QUICK USE WITH HOSE 12338591-1"
+  },
+  {
+   "n": "18",
+   "label": "HOSE ASSEMBLY,NONME"
+  },
+  {
+   "n": "19",
+   "label": "ELBOW,PIPE TO TUBE"
+  },
+  {
+   "n": "20",
+   "label": "COUPLING,PIPE"
+  },
+  {
+   "n": "21",
+   "label": "STRAP,TIEDOWN,ELECT"
+  },
+  {
+   "n": "22",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "23",
+   "label": "NIPPLE,PIPE USE WITH HOSE P/N P/N 12338591"
+  },
+  {
+   "n": "24",
+   "label": "NUT,SELF-LOCKING,HE"
+  },
+  {
+   "n": "25",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "26",
+   "label": "HOSE ASSEMBLY,NONME"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26"
+ ],
+ "rings": [
+  {
+   "x": 253.5,
+   "y": 123.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 775.5,
+   "y": 140.0,
+   "r": 26.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×1, L×1"
+   ]
+  },
+  {
+   "x": 655.5,
+   "y": 181.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 918.5,
+   "y": 59.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1327.0,
+   "y": 930.0,
+   "r": 24.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 2×2, 12×1"
+   ]
+  },
+  {
+   "x": 958.0,
+   "y": 159.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 943.5,
+   "y": 213.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1177.0,
+   "y": 360.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1178.0,
+   "y": 444.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1305.0,
+   "y": 545.5,
+   "r": 14.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1337.0,
+   "y": 550.0,
+   "r": 16.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1071.5,
+   "y": 710.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 278.0,
+   "y": 392.0,
+   "r": 17.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1145.5,
+   "y": 691.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1479.0,
+   "y": 1524.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1107.5,
+   "y": 1600.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 964.5,
+   "y": 915.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1141.0,
+   "y": 1988.5,
+   "r": 24.4,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 494.5,
+   "y": 1789.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 516.5,
+   "y": 1714.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 552.0,
+   "y": 1646.0,
+   "r": 24.4,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 336.5,
+   "y": 1740.5,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 812.5,
+   "y": 1572.5,
+   "r": 23.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 528.0,
+   "y": 1129.0,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1028.0,
+   "y": 1279.0,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 981.0,
+   "y": 1150.0,
+   "r": 25.6,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 932.0,
+   "y": 1049.5,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 722.0,
+   "y": 1345.5,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 417.5,
+   "y": 1232.0,
+   "r": 26.2,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 421.0,
+   "y": 843.5,
+   "r": 25.6,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 791.0,
+   "y": 713.5,
+   "r": 25.6,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 383.5,
+   "y": 763.5,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 254.0,
+   "y": 654.5,
+   "r": 25.6,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "11",
+  "12"
+ ],
+ "svg": "traced/p651-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1821.0,
+  2187.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 176
+}

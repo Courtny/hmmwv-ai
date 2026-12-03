@@ -1,0 +1,401 @@
+{
+ "id": "p087-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 87,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 354. Data plates,dash panel",
+ "alt": "Parts plate for figure 354: Data plates,dash panel.",
+ "size_px": [
+  1916,
+  2192
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "DECAL"
+  },
+  {
+   "n": "2",
+   "label": "PLATE,INSTRUCTION CAUTION,HIGH INTENSITY NOISE"
+  },
+  {
+   "n": "3",
+   "label": "MARKER,IDENTIFICATI VEHICLE BREAK- IN SERVICE"
+  },
+  {
+   "n": "4",
+   "label": "DECAL HEATER AIR CONTROL"
+  },
+  {
+   "n": "5",
+   "label": "PLATE,INSTRUCTION SEAT BELT RETRACTOR,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "6",
+   "label": "DECAL TIEDOWN DATA"
+  },
+  {
+   "n": "7",
+   "label": "PLATE,INSTRUCTION SERVICE DATA"
+  },
+  {
+   "n": "8",
+   "label": "PLATE,INSTRUCTION OPERATING INSTRUCTION"
+  },
+  {
+   "n": "9",
+   "label": "PLATE,IDENTIFICATIO FIRE EXTINGUISHER"
+  },
+  {
+   "n": "10",
+   "label": "DECAL"
+  },
+  {
+   "n": "11",
+   "label": "SCREW,MACHINE #8-32 X 3/8"
+  },
+  {
+   "n": "12",
+   "label": "PLATE,IDENTIFICATIO NAME PLATE M1097"
+  },
+  {
+   "n": "13",
+   "label": "RIVET,BLIND 1/8 DIA.,.126-.187 GRIP"
+  },
+  {
+   "n": "14",
+   "label": "DECAL DRIVER SEAT ADJUSTMENT"
+  },
+  {
+   "n": "15",
+   "label": "PLATE,IDENTIFICATIO DEEP WATER FORDING"
+  },
+  {
+   "n": "16",
+   "label": "DECAL BARCODE M1123"
+  },
+  {
+   "n": "17",
+   "label": "PLATE,INSTRUCTION IGNITION"
+  },
+  {
+   "n": "18",
+   "label": "DECAL RIFLE,M16"
+  },
+  {
+   "n": "19",
+   "label": "PLATE,INSTRUCTION NEUTRAL START"
+  },
+  {
+   "n": "20",
+   "label": "PLATE,INSTRUCTION STEERING WHEEL LOCKING DEVICE"
+  },
+  {
+   "n": "21",
+   "label": "DECAL SPEEDOMETER"
+  },
+  {
+   "n": "22",
+   "label": "DECAL HAND THROTTLE CONTROL"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "rings": [
+  {
+   "x": 1843.5,
+   "y": 178.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 985.5,
+   "y": 1037.5,
+   "r": 19.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1347.0,
+   "y": 1429.0,
+   "r": 19.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1219.5,
+   "y": 1785.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1270.0,
+   "y": 69.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1810.0,
+   "y": 524.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 791.0,
+   "y": 993.5,
+   "r": 39.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '3' on a second pass"
+   ]
+  },
+  {
+   "x": 1837.0,
+   "y": 648.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1791.0,
+   "y": 713.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1650.0,
+   "y": 1699.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1823.5,
+   "y": 792.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1677.0,
+   "y": 792.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 973.0,
+   "y": 987.5,
+   "r": 37.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1246.5,
+   "y": 1733.5,
+   "r": 19.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1781.0,
+   "y": 877.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1854.5,
+   "y": 999.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1277.5,
+   "y": 1382.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 879.0,
+   "y": 2142.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 722.0,
+   "y": 1231.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 296.5,
+   "y": 1115.0,
+   "r": 22.6,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 672.0,
+   "y": 429.0,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 880.0,
+   "y": 434.5,
+   "r": 25.6,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1024.5,
+   "y": 407.5,
+   "r": 26.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "11",
+  "12",
+  "14",
+  "15",
+  "17",
+  "21"
+ ],
+ "svg": "traced/p087-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1916.0,
+  2192.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 306
+}

@@ -1,0 +1,694 @@
+{
+ "id": "p743-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 743,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 208. Engine access cover assembly,\"a\" pillar insulation,and steering wheel lock",
+ "alt": "Parts plate for figure 208: Engine access cover assembly,\"a\" pillar insulation,and steering wheel lock.",
+ "size_px": [
+  1822,
+  2290
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "LOCK ASSEMBLY,STEER"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X .75"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "4",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "5",
+   "label": "LOCKSPRING,TURNLOCK"
+  },
+  {
+   "n": "6",
+   "label": "RIVET,BLIND 1/8 DIA"
+  },
+  {
+   "n": "7",
+   "label": "NUT,SHEET SPRING"
+  },
+  {
+   "n": "8",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "9",
+   "label": "SCREW,TAPPING 190-16 X 1.00"
+  },
+  {
+   "n": "10",
+   "label": "RIVET,BLIND 1/8 DIA"
+  },
+  {
+   "n": "11",
+   "label": "CATCH,CLAMPING"
+  },
+  {
+   "n": "12",
+   "label": "RIVET,BLIND 1/8 DIA"
+  },
+  {
+   "n": "13",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "14",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 3/4"
+  },
+  {
+   "n": "15",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "16",
+   "label": "BRACE,RADIO RACK"
+  },
+  {
+   "n": "17",
+   "label": "WASHER,RECESSED"
+  },
+  {
+   "n": "18",
+   "label": "INSULATION,COVER,E"
+  },
+  {
+   "n": "19",
+   "label": "HOOD,ENGINE COMPART"
+  },
+  {
+   "n": "20",
+   "label": ".EYELET,TURNLOCK FAS"
+  },
+  {
+   "n": "21",
+   "label": ".WASHER,FLAT 7/16"
+  },
+  {
+   "n": "22",
+   "label": ".STUD,TURNLOCK FASTE"
+  },
+  {
+   "n": "23",
+   "label": ".RIVET,BLIND 3/16 DIA"
+  },
+  {
+   "n": "24",
+   "label": ".STRAP,RETAINING"
+  },
+  {
+   "n": "25",
+   "label": ".SCREW,MACHINE #10-24 X 9/16"
+  },
+  {
+   "n": "26",
+   "label": ".BRACKET,ANGLE #10"
+  },
+  {
+   "n": "27",
+   "label": ".WASHER,FLAT #10"
+  },
+  {
+   "n": "28",
+   "label": ".NUT,PLAIN,HEXAGON #10-24"
+  },
+  {
+   "n": "29",
+   "label": ".NUT,SELF-LOCKING,HE 5/16-18"
+  },
+  {
+   "n": "30",
+   "label": ".SPACER,PLATE"
+  },
+  {
+   "n": "31",
+   "label": ".SEAL ASSEMBLY"
+  },
+  {
+   "n": "32",
+   "label": ".BRACKET,ENGINE ACCE L.H"
+  },
+  {
+   "n": "33",
+   "label": ".LATCH,HOOD,VEHICULA"
+  },
+  {
+   "n": "34",
+   "label": ".SCREW,SHOULDER 5/16-18 X 1.00"
+  },
+  {
+   "n": "35",
+   "label": ".RIVET,BLIND 3/16"
+  },
+  {
+   "n": "36",
+   "label": ".COVER"
+  },
+  {
+   "n": "37",
+   "label": "RIVET 3/16 DIA"
+  },
+  {
+   "n": "38",
+   "label": "STRIKE,ENGINE COVER R.H"
+  },
+  {
+   "n": "39",
+   "label": "RIVET,BLIND 3/16 DIA"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39"
+ ],
+ "rings": [
+  {
+   "x": 487.5,
+   "y": 482.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 131.5,
+   "y": 629.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 509.5,
+   "y": 631.5,
+   "r": 14.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 221.0,
+   "y": 462.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 583.5,
+   "y": 480.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 487.5,
+   "y": 504.5,
+   "r": 14.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 677.5,
+   "y": 435.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 740.0,
+   "y": 464.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 792.5,
+   "y": 414.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 515.0,
+   "y": 809.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1261.5,
+   "y": 186.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 220.5,
+   "y": 1071.5,
+   "r": 15.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1193.0,
+   "y": 437.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 902.5,
+   "y": 534.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1042.0,
+   "y": 458.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1662.0,
+   "y": 1648.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×4, 17×1"
+   ]
+  },
+  {
+   "x": 1210.5,
+   "y": 574.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1731.5,
+   "y": 1687.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1294.0,
+   "y": 704.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1548.5,
+   "y": 522.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1557.5,
+   "y": 605.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1435.0,
+   "y": 975.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 659.0,
+   "y": 1060.0,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 787.0,
+   "y": 1273.5,
+   "r": 25.6,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 959.0,
+   "y": 1156.5,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 853.0,
+   "y": 1299.0,
+   "r": 23.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1013.5,
+   "y": 1176.5,
+   "r": 26.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1331.0,
+   "y": 1522.5,
+   "r": 25.6,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1494.5,
+   "y": 1563.5,
+   "r": 26.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1452.5,
+   "y": 1915.5,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1202.5,
+   "y": 2107.0,
+   "r": 25.0,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1157.0,
+   "y": 2068.5,
+   "r": 25.6,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1089.0,
+   "y": 2051.0,
+   "r": 25.6,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1000.0,
+   "y": 1889.5,
+   "r": 25.6,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 964.5,
+   "y": 1938.5,
+   "r": 25.0,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 891.5,
+   "y": 2081.5,
+   "r": 22.6,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 693.5,
+   "y": 2096.5,
+   "r": 25.0,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 638.0,
+   "y": 2124.5,
+   "r": 24.4,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 391.0,
+   "y": 1964.5,
+   "r": 24.4,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1652.5,
+   "y": 1493.0,
+   "r": 25.0,
+   "text": "37",
+   "n": "37",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 379.0,
+   "y": 748.0,
+   "r": 25.6,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 181.0,
+   "y": 842.0,
+   "r": 25.6,
+   "text": "39",
+   "n": "39",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 39×2, 38×1"
+   ]
+  }
+ ],
+ "missing": [
+  "17",
+  "19",
+  "34",
+  "36"
+ ],
+ "svg": "traced/p743-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2290.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 208
+}

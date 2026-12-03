@@ -1,0 +1,512 @@
+{
+ "id": "p423-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 423,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 449. Kit,prime mover,lt. HOWITZER,105 MM L119,G.D.U. and g.d.u. battery stowage",
+ "alt": "Parts plate for figure 449: Kit,prime mover,lt. HOWITZER,105 MM L119,G.D.U. and g.d.u. battery stowage.",
+ "size_px": [
+  1752,
+  1884
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,MACHINE #10-32 X 1.00,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "2",
+   "label": "NUT,LOCK #10-32,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,FLAT #10,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "4",
+   "label": "LOOP,STRAP,FASTENER PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "5",
+   "label": "STRAP,WEBBING PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,MACHINE #10-32 X 5/8,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,MACHINE #10-32 X 5/8,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT #10,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "9",
+   "label": "STRAP,WEBBING PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "10",
+   "label": "STRAP,WEBBING PART OF KIT P/N 57K1628"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 1505.5,
+   "y": 277.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 691.5,
+   "y": 661.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 477.5,
+   "y": 756.0,
+   "r": 13.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 481.0,
+   "y": 775.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 436.0,
+   "y": 797.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1021.5,
+   "y": 127.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1206.0,
+   "y": 975.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 686.0,
+   "y": 1257.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1134.5,
+   "y": 1547.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 2×1, C×1"
+   ]
+  },
+  {
+   "x": 1098.5,
+   "y": 102.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1595.0,
+   "y": 764.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1183.5,
+   "y": 88.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 893.0,
+   "y": 567.5,
+   "r": 14.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 881.0,
+   "y": 646.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 471.0,
+   "y": 717.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 474.0,
+   "y": 737.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 484.0,
+   "y": 794.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 906.0,
+   "y": 805.5,
+   "r": 14.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 487.0,
+   "y": 814.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 493.0,
+   "y": 853.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 499.5,
+   "y": 893.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 505.5,
+   "y": 933.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 518.0,
+   "y": 1011.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 520.5,
+   "y": 1032.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 951.0,
+   "y": 1344.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 614.5,
+   "y": 1522.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1417.0,
+   "y": 161.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1475.5,
+   "y": 1309.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1532.0,
+   "y": 1578.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 6×1, 9×1"
+   ]
+  },
+  {
+   "x": 1163.5,
+   "y": 1788.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1132.0,
+   "y": 1320.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 7×1, L×1"
+   ]
+  },
+  {
+   "x": 511.0,
+   "y": 1567.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1072.5,
+   "y": 1017.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 673.0,
+   "y": 1182.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1134.0,
+   "y": 1490.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1166.0,
+   "y": 1711.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1583.0,
+   "y": 589.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 547.5,
+   "y": 736.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 851.0,
+   "y": 1742.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p423-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1752.0,
+  1884.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 227
+}

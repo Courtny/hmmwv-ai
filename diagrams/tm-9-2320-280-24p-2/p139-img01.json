@@ -1,0 +1,286 @@
+{
+ "id": "p139-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 139,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 369. Arctic kit,battery box components,insulation,and control box connector",
+ "alt": "Parts plate for figure 369: Arctic kit,battery box components,insulation,and control box connector.",
+ "size_px": [
+  1877,
+  2222
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WASHER,LOCK 1/2,PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "2",
+   "label": "STRAP,TIEDOWN,ELECT PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "3",
+   "label": "PLUG,EXPANSION PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "4",
+   "label": "GROMMET,NONMETALLIC PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "5",
+   "label": "DOOR ASSEMBLY,ARCTI PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "6",
+   "label": "SPACER,PLATE PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "7",
+   "label": "RIVET,BLIND PART OF KIT P/N 5705698."
+  },
+  {
+   "n": "8",
+   "label": "RIVET,BLIND PART OF KIT P/N 5705698."
+  },
+  {
+   "n": "9",
+   "label": "PLATE,MOUNTING PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "10",
+   "label": "NUT,SELF-LOCKING,HE 3/8-16 PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "11",
+   "label": "BRACKET,DOUBLE ANGL RIGHT BODY SIDE RAIL PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "12",
+   "label": "BEZEL,AUTOMOTIVE TR"
+  },
+  {
+   "n": "13",
+   "label": "RETAINER,INTERIOR PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "14",
+   "label": "INSULATION,THERMAL, PART OF KIT P/N 5705698"
+  },
+  {
+   "n": "15",
+   "label": "RIVET,BLIND PART OF KIT P/N 5705698."
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "rings": [
+  {
+   "x": 378.5,
+   "y": 274.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 876.5,
+   "y": 359.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 746.0,
+   "y": 206.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 391.5,
+   "y": 420.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1163.5,
+   "y": 688.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 610.0,
+   "y": 1706.5,
+   "r": 23.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 177.0,
+   "y": 417.5,
+   "r": 25.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1360.5,
+   "y": 691.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 384.0,
+   "y": 1800.5,
+   "r": 23.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1399.0,
+   "y": 64.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1713.0,
+   "y": 299.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1617.0,
+   "y": 515.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1468.0,
+   "y": 2175.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 926.5,
+   "y": 1765.5,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '11' on a second pass"
+   ]
+  },
+  {
+   "x": 978.0,
+   "y": 1615.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 544.0,
+   "y": 1251.0,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "5",
+  "7",
+  "13",
+  "14"
+ ],
+ "svg": "traced/p139-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1877.0,
+  2222.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 268
+}

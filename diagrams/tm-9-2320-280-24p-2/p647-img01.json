@@ -1,0 +1,93 @@
+{
+ "id": "p647-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 647,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 506. Special tools,air conditioner compressor",
+ "alt": "Parts plate for figure 506: Special tools,air conditioner compressor.",
+ "size_px": [
+  1822,
+  2067
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "PULLER,MECHANICAL PART OF KIT P/N J-29642-C"
+  },
+  {
+   "n": "2",
+   "label": "INSERTER AND REMOVE PULLEY BEARING, PART OF IT P/N J-29642-C"
+  },
+  {
+   "n": "3",
+   "label": "GAGE ROD,LIQUID LEV PART OF KIT P/N J-29642-C"
+  },
+  {
+   "n": "4",
+   "label": "PILOT,PULLER PART OF KIT P/N J-29642-C"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "rings": [
+  {
+   "x": 769.5,
+   "y": 738.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1455.5,
+   "y": 903.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1124.0,
+   "y": 1616.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 390.5,
+   "y": 931.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p647-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2067.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 44
+}

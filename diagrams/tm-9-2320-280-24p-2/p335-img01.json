@@ -1,0 +1,229 @@
+{
+ "id": "p335-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 335,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 423. Communications kit,radio rack assembly mounting hardware, AN/VRC-49",
+ "alt": "Parts plate for figure 423: Communications kit,radio rack assembly mounting hardware, AN/VRC-49.",
+ "size_px": [
+  1807,
+  1958
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOLT,MACHINE 5/16-18 X .88 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 5/16 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "3",
+   "label": "BOLT,MACHINE 5/16-18 X 1.125 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "4",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "5",
+   "label": "BRACE,RACK PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "6",
+   "label": "BRACKET,DOUBLE ANGL PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "7",
+   "label": "BOLT,MACHINE 5/16-18 X 1.25 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "8",
+   "label": "BOLT,MACHINE 5/16-18 X 1.00 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "9",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "10",
+   "label": "WASHER,FLAT 1/4 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "11",
+   "label": "BRACKET,MOUNTING PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X .88 PART OF KIT P/N 5596946"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "rings": [
+  {
+   "x": 523.5,
+   "y": 94.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 618.5,
+   "y": 749.5,
+   "r": 21.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×2, 1×1"
+   ]
+  },
+  {
+   "x": 517.0,
+   "y": 191.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1039.0,
+   "y": 710.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1163.0,
+   "y": 732.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1214.0,
+   "y": 1695.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1047.0,
+   "y": 658.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1235.0,
+   "y": 1604.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 834.0,
+   "y": 798.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1220.0,
+   "y": 757.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1365.5,
+   "y": 750.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1758.5,
+   "y": 733.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "svg": "traced/p335-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1807.0,
+  1958.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 263
+}

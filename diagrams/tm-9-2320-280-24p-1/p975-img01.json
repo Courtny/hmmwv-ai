@@ -1,0 +1,335 @@
+{
+ "id": "p975-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 975,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 278. Roof and mounting components",
+ "alt": "Parts plate for figure 278: Roof and mounting components.",
+ "size_px": [
+  1782,
+  1790
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "RIVET,BLIND PART OF KIT P/N 57K0223."
+  },
+  {
+   "n": "2",
+   "label": "CLIP,SPRING TENSION BLAST SHIELD PART OF KIT P/N 57K0223"
+  },
+  {
+   "n": "3",
+   "label": "CUTTER,SPOTWELD PART OF KIT P/N 57K0223"
+  },
+  {
+   "n": "4",
+   "label": "PANEL,BODY,VEHICULA SUPPLEMENTAL ARMOR"
+  },
+  {
+   "n": "5",
+   "label": "LINER,ROOF,VEHICULA REAR,L.H"
+  },
+  {
+   "n": "6",
+   "label": "INSULATION,THERMAL, REAR,R.H"
+  },
+  {
+   "n": "7",
+   "label": "SPACER,SLEEVE"
+  },
+  {
+   "n": "8",
+   "label": "MOUNT,RESILIENT"
+  },
+  {
+   "n": "9",
+   "label": "PLATE,SNUBBER,VEHIC"
+  },
+  {
+   "n": "10",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "11",
+   "label": "STUD,PLAIN 3/8-16 X 3.75"
+  },
+  {
+   "n": "12",
+   "label": "NUT,SELF-LOCKING,HE 3/8-16"
+  },
+  {
+   "n": "13",
+   "label": "PANEL,ROOF,FRONT,L FRONT,L.H"
+  },
+  {
+   "n": "14",
+   "label": "LINER,ROOF,VEHICULA FRONT,R.H"
+  },
+  {
+   "n": "15",
+   "label": "BRACKET,DOUBLE ANGL"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "rings": [
+  {
+   "x": 394.5,
+   "y": 451.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1551.0,
+   "y": 947.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1087.5,
+   "y": 1100.0,
+   "r": 13.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 83.0,
+   "y": 1129.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 988.5,
+   "y": 187.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 716.5,
+   "y": 539.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1092.5,
+   "y": 180.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1204.0,
+   "y": 669.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1705.5,
+   "y": 975.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1544.5,
+   "y": 1162.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1053.0,
+   "y": 1355.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 803.5,
+   "y": 1170.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1076.5,
+   "y": 1472.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 805.5,
+   "y": 1120.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1063.5,
+   "y": 1544.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1043.5,
+   "y": 1608.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1036.5,
+   "y": 1696.0,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 843.0,
+   "y": 1618.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 583.5,
+   "y": 1450.5,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 491.5,
+   "y": 1208.0,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 777.0,
+   "y": 1070.0,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p975-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1782.0,
+  1790.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 107
+}

@@ -1,0 +1,315 @@
+{
+ "id": "p1057-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1057,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 304. NBC piping for #4 & 5 HEATERS,M996 and M996A1 ambulance",
+ "alt": "Parts plate for figure 304: NBC piping for #4 & 5 HEATERS,M996 and M996A1 ambulance.",
+ "size_px": [
+  1751,
+  1541
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "ELBOW,TUBE"
+  },
+  {
+   "n": "2",
+   "label": "CLAMP,HOSE"
+  },
+  {
+   "n": "3",
+   "label": "CONNECTOR,TUBING,ST"
+  },
+  {
+   "n": "4",
+   "label": "TUBING,NONMETALLIC MAKE FROM PIPE, P/N D1785,8.75 INCHES LONG"
+  },
+  {
+   "n": "5",
+   "label": "RETAINER,ASSEMBLY"
+  },
+  {
+   "n": "6",
+   "label": "BUSHING,NONMETALLIC"
+  },
+  {
+   "n": "7",
+   "label": "NUT,SELF-LOCKING,AS 1/4-20"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "9",
+   "label": "SCREW,CAP,HEXAGON H #10-32 X 3/4"
+  },
+  {
+   "n": "10",
+   "label": "TUBING,PCV MAKE FROM PIPE, P/N D1785, 1.62 INCHES LONG"
+  },
+  {
+   "n": "11",
+   "label": "TEE,PIPE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 125.0,
+   "y": 66.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 389.5,
+   "y": 104.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 682.5,
+   "y": 270.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 283.5,
+   "y": 1189.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 616.5,
+   "y": 1297.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 547.0,
+   "y": 178.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 438.5,
+   "y": 1232.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 438.0,
+   "y": 563.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1269.0,
+   "y": 1087.5,
+   "r": 11.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 729.5,
+   "y": 708.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 923.5,
+   "y": 775.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1238.5,
+   "y": 801.5,
+   "r": 14.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1224.5,
+   "y": 820.5,
+   "r": 13.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1122.5,
+   "y": 899.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1185.0,
+   "y": 1028.0,
+   "r": 23.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1208.0,
+   "y": 1324.5,
+   "r": 13.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 540.5,
+   "y": 949.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 405.0,
+   "y": 907.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 71.0,
+   "y": 360.0,
+   "r": 24.4,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 48.0,
+   "y": 746.5,
+   "r": 24.4,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 56.0,
+   "y": 585.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p1057-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1751.0,
+  1541.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 165
+}

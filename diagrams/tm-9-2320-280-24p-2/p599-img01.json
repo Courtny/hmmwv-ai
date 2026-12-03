@@ -1,0 +1,173 @@
+{
+ "id": "p599-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 599,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 497. Evaporator blower motor assembly COVERS,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 497: Evaporator blower motor assembly COVERS,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1775,
+  1584
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,TAPPING,THREA #10-16 X 1/2"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,LOCK #10"
+  },
+  {
+   "n": "3",
+   "label": "COVER,ACCESS"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 3/4"
+  },
+  {
+   "n": "6",
+   "label": "COVER PLATE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 1683.0,
+   "y": 332.5,
+   "r": 31.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1736.0,
+   "y": 475.5,
+   "r": 31.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 31.5,
+   "y": 937.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×1, L×1"
+   ]
+  },
+  {
+   "x": 1554.5,
+   "y": 373.0,
+   "r": 14.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 164.0,
+   "y": 867.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 2×1, Z×1"
+   ]
+  },
+  {
+   "x": 892.5,
+   "y": 155.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1320.0,
+   "y": 809.0,
+   "r": 12.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1645.0,
+   "y": 1186.5,
+   "r": 11.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 741.5,
+   "y": 1279.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 599.0,
+   "y": 1351.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "6"
+ ],
+ "svg": "traced/p599-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1775.0,
+  1584.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 158
+}

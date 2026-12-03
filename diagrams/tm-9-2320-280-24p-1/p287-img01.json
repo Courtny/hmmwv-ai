@@ -1,0 +1,68 @@
+{
+ "id": "p287-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 287,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 78. A2 transmission wiring harness",
+ "alt": "Parts plate for figure 78: A2 transmission wiring harness.",
+ "size_px": [
+  1643,
+  998
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WIRING HARNESS,BRAN 1997,98,99,00, 01"
+  },
+  {
+   "n": "2",
+   "label": "SEAL,SPEEDOMETER"
+  },
+  {
+   "n": "3",
+   "label": "CLIP,SPRING TENSION"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3"
+ ],
+ "rings": [
+  {
+   "x": 1409.5,
+   "y": 79.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1565.0,
+   "y": 454.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "3"
+ ],
+ "svg": "traced/p287-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1643.0,
+  998.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 47
+}

@@ -1,0 +1,46 @@
+{
+ "id": "p302-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 302,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 82. Body wiring harness, ambulance (sheet 1 of 2)",
+ "alt": "Parts plate for figure 82: Body wiring harness, ambulance.",
+ "size_px": [
+  1822,
+  1805
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CABLE ASSEMBLY,POWE"
+  }
+ ],
+ "expected": [
+  "1"
+ ],
+ "rings": [
+  {
+   "x": 139.5,
+   "y": 1183.5,
+   "r": 16.0,
+   "text": "O",
+   "n": "1",
+   "confidence": 0.4,
+   "notes": [
+    "OCR read 'O', not in the key",
+    "only unmatched ring, paired with the only missing label"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p302-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1805.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 133
+}

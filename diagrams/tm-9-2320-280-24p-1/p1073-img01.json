@@ -1,0 +1,196 @@
+{
+ "id": "p1073-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1073,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 312. NBC heater and mounting HARDWARE,M996 and M996A1 ambulance",
+ "alt": "Parts plate for figure 312: NBC heater and mounting HARDWARE,M996 and M996A1 ambulance.",
+ "size_px": [
+  1770,
+  2152
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 1.00"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "3",
+   "label": "ROPE,WIRE MAKE FROM ROPE,WIRE,P/N MIL-W-83240/2-002,14 INCHES LONG"
+  },
+  {
+   "n": "4",
+   "label": "HEATER,AIR,ELECTRIC"
+  },
+  {
+   "n": "5",
+   "label": ".LIGHT,INDICATOR"
+  },
+  {
+   "n": "6",
+   "label": "FERRULE,WIRE ROPE"
+  },
+  {
+   "n": "7",
+   "label": "CONNECTOR,ORIFICE A"
+  },
+  {
+   "n": "8",
+   "label": "COUPLING HALF,QUICK"
+  },
+  {
+   "n": "9",
+   "label": "ADAPTER,STRAIGHT,PI"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 1280.0,
+   "y": 806.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1121.5,
+   "y": 597.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1541.5,
+   "y": 914.5,
+   "r": 25.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1641.0,
+   "y": 1310.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 72.5,
+   "y": 120.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 185.5,
+   "y": 120.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 439.5,
+   "y": 1445.0,
+   "r": 19.6,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 591.5,
+   "y": 2050.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 348.0,
+   "y": 1641.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 713.0,
+   "y": 1553.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 652.5,
+   "y": 1093.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p1073-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1770.0,
+  2152.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 63
+}

@@ -1,0 +1,198 @@
+{
+ "id": "p823-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 823,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 233. Protective padding on \"b\" pillar cover for armored vehicles",
+ "alt": "Parts plate for figure 233: Protective padding on \"b\" pillar cover for armored vehicles.",
+ "size_px": [
+  1636,
+  1567
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,MACHINE 5/16 X 1.00"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 5/16"
+  },
+  {
+   "n": "3",
+   "label": "PAD,CUSHIONING RIGHT"
+  },
+  {
+   "n": "4",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20 (TOW CARRIER)"
+  },
+  {
+   "n": "5",
+   "label": "WASHER,FLAT 1/4 (TOW CARRIER)"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 0.75 (TOW CARRIER)"
+  },
+  {
+   "n": "7",
+   "label": "BEZEL,AUTOMOTIVE TR LEFT 11.13 INCHES LONG"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "rings": [
+  {
+   "x": 894.5,
+   "y": 161.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 997.5,
+   "y": 174.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 627.5,
+   "y": 415.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1166.5,
+   "y": 156.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 652.0,
+   "y": 555.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1069.5,
+   "y": 817.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 749.5,
+   "y": 850.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 509.5,
+   "y": 570.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1428.0,
+   "y": 729.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 943.5,
+   "y": 876.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 398.5,
+   "y": 574.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1578.5,
+   "y": 721.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "7"
+ ],
+ "svg": "traced/p823-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1636.0,
+  1567.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 92
+}

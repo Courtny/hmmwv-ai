@@ -1,0 +1,327 @@
+{
+ "id": "p601-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 601,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 498. Evaporator blower motor ASSEMBLY,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 498: Evaporator blower motor ASSEMBLY,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1815,
+  2084
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SEAL,NONMETALLIC ST"
+  },
+  {
+   "n": "2",
+   "label": "CLIP,SPRING TENSION"
+  },
+  {
+   "n": "3",
+   "label": "RIVET,SOLID"
+  },
+  {
+   "n": "4",
+   "label": "BLOWER ASSEMBLY,AIR"
+  },
+  {
+   "n": "5",
+   "label": ".HOUSING BLOWER"
+  },
+  {
+   "n": "6",
+   "label": ".RESISTOR ASSEMBLY"
+  },
+  {
+   "n": "7",
+   "label": ".SCREW,TAPPING,THREA #10-16 X 1/2"
+  },
+  {
+   "n": "8",
+   "label": ".SCREW,CAP,HEXAGON H 1/4-20 X 3/4"
+  },
+  {
+   "n": "9",
+   "label": ".HUB,FAN CLUTCH"
+  },
+  {
+   "n": "10",
+   "label": ".NUT,PLAIN,HEXAGON #10-32"
+  },
+  {
+   "n": "11",
+   "label": ".WASHER,LOCK #10"
+  },
+  {
+   "n": "12",
+   "label": ".BRACKET,MOUNTING"
+  },
+  {
+   "n": "13",
+   "label": ".GASKET"
+  },
+  {
+   "n": "14",
+   "label": ".MOTOR,DIRECT CURREN"
+  },
+  {
+   "n": "15",
+   "label": "RIVET,BLIND"
+  },
+  {
+   "n": "16",
+   "label": "BRACKET,ANGLE"
+  },
+  {
+   "n": "17",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X .75"
+  },
+  {
+   "n": "18",
+   "label": "WASHER,LOCK 1/4"
+  },
+  {
+   "n": "19",
+   "label": "PLUSNUT 1/4-20"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 175.0,
+   "y": 1053.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1672.5,
+   "y": 1416.0,
+   "r": 13.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1323.0,
+   "y": 922.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1119.5,
+   "y": 1499.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 979.5,
+   "y": 1307.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 770.0,
+   "y": 1314.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 517.5,
+   "y": 1867.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 682.0,
+   "y": 1419.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 917.5,
+   "y": 1612.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 823.0,
+   "y": 1652.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 763.0,
+   "y": 1689.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×2, 17×1"
+   ]
+  },
+  {
+   "x": 654.0,
+   "y": 1792.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 412.0,
+   "y": 1612.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 409.5,
+   "y": 1890.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1722.0,
+   "y": 1045.0,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1720.5,
+   "y": 1227.0,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1750.5,
+   "y": 1373.0,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1742.0,
+   "y": 1818.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "2",
+  "4",
+  "18"
+ ],
+ "svg": "traced/p601-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1815.0,
+  2084.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 163
+}

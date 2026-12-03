@@ -1,0 +1,56 @@
+{
+ "id": "p617-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 617,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 168. Tires",
+ "alt": "Parts plate for figure 168: Tires.",
+ "size_px": [
+  1799,
+  1342
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "TIRE,PNEUMATIC BIAS,36 X 12.50 X 16.50"
+  }
+ ],
+ "expected": [
+  "1"
+ ],
+ "rings": [
+  {
+   "x": 1339.5,
+   "y": 51.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 336.0,
+   "y": 105.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p617-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1799.0,
+  1342.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 150
+}

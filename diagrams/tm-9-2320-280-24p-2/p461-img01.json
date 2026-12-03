@@ -1,0 +1,112 @@
+{
+ "id": "p461-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 461,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 459. Modification kit,sun visor",
+ "alt": "Parts plate for figure 459: Modification kit,sun visor.",
+ "size_px": [
+  1565,
+  1060
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,PLAIN,BLIND RIV 1/4-20 PART OF KIT P/N 57K3209"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,LOCK 1/4 PART OF KIT P/N 57K3209"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 PART OF KIT P/N 57K3209"
+  },
+  {
+   "n": "4",
+   "label": "VISOR,SUN,VEHICLE PART OF KIT P/N 57K3209"
+  },
+  {
+   "n": "KIT",
+   "label": "VISOR,SUN,VEHICLE................... NUT,PLAIN,BLIND RIV( 8) 459-1 SCREW,CAP,HEXAGON H( 8) 459-3 VISOR,SUN,VEHICLE ( 2) 459-4 WASHER,LOCK ( 8) 459-2"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 614.0,
+   "y": 80.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 425.5,
+   "y": 698.5,
+   "r": 10.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 776.5,
+   "y": 288.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 861.5,
+   "y": 299.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1478.5,
+   "y": 602.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p461-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1565.0,
+  1060.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 64
+}

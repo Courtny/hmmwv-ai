@@ -1,0 +1,110 @@
+{
+ "id": "p649-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 649,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 507. Special tools,air conditioner compressor",
+ "alt": "Parts plate for figure 507: Special tools,air conditioner compressor.",
+ "size_px": [
+  1822,
+  1716
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "PLIERS,RETAINING RI INTERNAL SNAP- RING,SMALL,PART OF KIT P/N J-29642-C"
+  },
+  {
+   "n": "2",
+   "label": "REMOVER,SEAL SEAT,PART OF KIT P/N J-29642-C"
+  },
+  {
+   "n": "3",
+   "label": "INSERTER AND REMOVE SEAL,PART OF KIT P/N J-29642-C"
+  },
+  {
+   "n": "4",
+   "label": "INSERTER AND REMOVE SEAL,PART OF KIT P/N J-29642-C"
+  },
+  {
+   "n": "5",
+   "label": "PLIERS,RETAINING RI EXTERNAL SNAP- RING,PART OF KIT P/N J-29642-C"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 348.0,
+   "y": 88.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1499.0,
+   "y": 67.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1557.5,
+   "y": 889.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 961.5,
+   "y": 1304.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 367.5,
+   "y": 745.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p649-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1716.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 60
+}

@@ -1,0 +1,305 @@
+{
+ "id": "p745-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 745,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 209. Cargo bulkhead and mounting hardware",
+ "alt": "Parts plate for figure 209: Cargo bulkhead and mounting hardware.",
+ "size_px": [
+  1811,
+  1651
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,PLAIN,PLATE 1/4-20,GREEN, (PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "2",
+   "label": "BRACKET,ANGLE L.H.,GREEN,(PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,FLAT 5/16,GREEN,(PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,LOCK 5/16,GREEN,(PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "5",
+   "label": "NUT,PLAIN,HEXAGON 5/16-18,GREEN, (PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 7/8, GREEN,(PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "7",
+   "label": "CARGO BULKHEAD ASSE GREEN,(PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "8",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18,GREEN, (PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,FLAT 5/16,GREEN,(PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "10",
+   "label": "RUBBER STRIP MAKE FROM RUBBER,P/N 12340721,1.25 INCHES LONG PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "11",
+   "label": "SUPPORT,PILLAR VEHI GREEN,(PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "12",
+   "label": "BOLT,MACHINE 5/16-18 X 1.00,GREEN, (PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "13",
+   "label": "WASHER,FLAT 1/2,GREEN,(PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "14",
+   "label": "WASHER,LOCK 1/2,GREEN,(PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "15",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 1.50, GREEN,(PAINT TAN OR WHITE IF REQUIRED) PART OF KIT P/N 12338119 PART OF KIT P/N 57K0221 PART OF KIT P/N 57K0217"
+  },
+  {
+   "n": "16",
+   "label": "BOLT,MACHINE 5/16-18 X 2.50,GREEN, (PAINT TAN OR WHITE IF REQUIRED)"
+  },
+  {
+   "n": "KIT",
+   "label": "PANEL,BODY,VEHICULA GREEN"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 515.5,
+   "y": 124.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 630.0,
+   "y": 117.0,
+   "r": 17.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 338.0,
+   "y": 575.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1355.0,
+   "y": 1530.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 667.0,
+   "y": 109.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 711.0,
+   "y": 98.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 809.5,
+   "y": 311.0,
+   "r": 17.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1093.0,
+   "y": 531.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1548.5,
+   "y": 562.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1549.5,
+   "y": 602.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1674.0,
+   "y": 1234.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1558.5,
+   "y": 1315.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1540.0,
+   "y": 1550.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1269.0,
+   "y": 1335.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1269.5,
+   "y": 1288.0,
+   "r": 22.6,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1269.5,
+   "y": 1203.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 269.5,
+   "y": 578.5,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 16×2, L6×1"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "KIT"
+ ],
+ "svg": "traced/p745-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1811.0,
+  1651.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 77
+}

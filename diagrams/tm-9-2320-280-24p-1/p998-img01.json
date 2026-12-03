@@ -1,0 +1,392 @@
+{
+ "id": "p998-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 998,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 282. TOW electrical cables and mounting hardware (sheet 1 of 2)",
+ "alt": "Parts plate for figure 282: TOW electrical cables and mounting hardware.",
+ "size_px": [
+  1836,
+  2131
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WIRING HARNESS,BRAN USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,MACHINE #10-32 X 1/2"
+  },
+  {
+   "n": "3",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "4",
+   "label": "NUT,PLAIN,ASSEMBLED #10-32"
+  },
+  {
+   "n": "5",
+   "label": "CLAMP,LOOP USBL EFF 100,000 AND ABOVE"
+  },
+  {
+   "n": "6",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "7",
+   "label": "NUT,PLAIN,ASSEMBLED 5/16-18"
+  },
+  {
+   "n": "8",
+   "label": "BATTERY PWR SOURCE"
+  },
+  {
+   "n": "9",
+   "label": "CABLE ASSEMBLY,POWE"
+  },
+  {
+   "n": "10",
+   "label": "STRAP,TIEDOWN,ELECT"
+  },
+  {
+   "n": "11",
+   "label": "BRACKET,DOUBLE ANGL"
+  },
+  {
+   "n": "12",
+   "label": "RIVET,BLIND 3/8"
+  },
+  {
+   "n": "13",
+   "label": "COVER,ELECTRICAL CO"
+  },
+  {
+   "n": "14",
+   "label": "SCREW,MACHINE #8-32 X 3/4,USBL EFF 100,000 AND ABOVE"
+  },
+  {
+   "n": "15",
+   "label": "WASHER,LOCK #4,USBL EFF 1 THRU 99, 999"
+  },
+  {
+   "n": "16",
+   "label": "NUT,PLAIN,ASSEMBLED #8-32,USBL EFF 100,000 AND ABOVE"
+  },
+  {
+   "n": "17",
+   "label": "CLAMP,LOOP"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 580.0,
+   "y": 240.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1448.5,
+   "y": 268.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1277.5,
+   "y": 1069.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1282.0,
+   "y": 1134.5,
+   "r": 28.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 145.5,
+   "y": 1956.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 483.0,
+   "y": 1638.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 232.5,
+   "y": 1648.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1700.5,
+   "y": 1653.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 287.0,
+   "y": 1909.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 497.5,
+   "y": 1989.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 225.0,
+   "y": 1996.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1693.0,
+   "y": 2002.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 780.0,
+   "y": 1630.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 766.0,
+   "y": 1992.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1052.0,
+   "y": 1168.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1396.5,
+   "y": 980.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1410.5,
+   "y": 1497.5,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1354.5,
+   "y": 1704.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1413.0,
+   "y": 1720.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1375.5,
+   "y": 1877.5,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1068.0,
+   "y": 1778.0,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1234.5,
+   "y": 1913.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1048.5,
+   "y": 1605.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1102.5,
+   "y": 1554.0,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1745.0,
+   "y": 1915.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "5"
+ ],
+ "svg": "traced/p998-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1836.0,
+  2131.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 177
+}

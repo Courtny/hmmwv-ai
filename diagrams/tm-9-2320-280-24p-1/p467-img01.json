@@ -1,0 +1,90 @@
+{
+ "id": "p467-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 467,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 126. Transfer case,w/container",
+ "alt": "Parts plate for figure 126: Transfer case,w/container.",
+ "size_px": [
+  1822,
+  2164
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "TRANSFER TRANSMISSI 12447125,W/ CONTAINER"
+  },
+  {
+   "n": "2",
+   "label": ".TRANSFER TRANSMISSI"
+  },
+  {
+   "n": "3",
+   "label": ".SHIPPING AND STORAG"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3"
+ ],
+ "rings": [
+  {
+   "x": 510.0,
+   "y": 895.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1209.5,
+   "y": 1437.0,
+   "r": 22.6,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1366.0,
+   "y": 314.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1333.0,
+   "y": 1193.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1"
+ ],
+ "svg": "traced/p467-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2164.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 117
+}

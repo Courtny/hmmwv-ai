@@ -80,7 +80,7 @@ def diagram(tm: str, fig_id: str, reviewed: dict, figure: dict, credit: str) -> 
         "parts": parts,
         "alt": figure.get("alt") or figure.get("caption") or "",
         "page": figure.get("printed_page"),
-        "credit": f"{credit}, page {figure.get('printed_page')}",
+        "credit": f"{credit}, page {figure['printed_page']}" if figure.get("printed_page") else f"{credit}, PDF page {figure.get('page')}",
     }
 
 

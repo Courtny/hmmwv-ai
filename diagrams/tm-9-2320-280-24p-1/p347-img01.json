@@ -1,0 +1,304 @@
+{
+ "id": "p347-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 347,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 93. Heating/vent harness ASSEMBLY,M996 and M996A1 ambulance (sheet 2 of 2)",
+ "alt": "Parts plate for figure 93: Heating/vent harness ASSEMBLY,M996 and M996A1 ambulance.",
+ "size_px": [
+  1822,
+  2037
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WIRING HARNESS"
+  },
+  {
+   "n": "2",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "3",
+   "label": ".INSULATION SLEEVING BLACK,(14 AWG),MAKE FROM INSULATION SLEEVING, P/N ,M23053/4-302-0,0.75 INCHES LONG"
+  },
+  {
+   "n": "4",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "5",
+   "label": ".INSULATION SLEEVING BLACK,(14-AWG) MAKE FROM INSULATION SLEEVING,P/N M23053/4-303-0,0.75 INCHES LONG"
+  },
+  {
+   "n": "6",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "7",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "8",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "9",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "10",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "11",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "12",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "13",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "14",
+   "label": ".TERMINAL,QUICK DISC"
+  },
+  {
+   "n": "15",
+   "label": ".TERMINAL,QUICK DISC"
+  },
+  {
+   "n": "16",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X .75"
+  },
+  {
+   "n": "17",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "18",
+   "label": "WASHER,LOCK 1/4"
+  },
+  {
+   "n": "19",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "20",
+   "label": "NUT #10-32"
+  },
+  {
+   "n": "21",
+   "label": "SCREW,MACHINE #10-32 X .75"
+  },
+  {
+   "n": "22",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "23",
+   "label": "RETAINER,ASSEMBLY"
+  },
+  {
+   "n": "24",
+   "label": "BUSHING,NONMETALLIC"
+  },
+  {
+   "n": "25",
+   "label": "WASHER,FLAT 7/32"
+  },
+  {
+   "n": "26",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "27",
+   "label": "CLAMP,LOOP"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27"
+ ],
+ "rings": [
+  {
+   "x": 301.0,
+   "y": 1387.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1484.0,
+   "y": 1428.0,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 339.0,
+   "y": 1614.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 440.5,
+   "y": 1405.0,
+   "r": 22.6,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 595.0,
+   "y": 1616.0,
+   "r": 25.6,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 859.0,
+   "y": 1627.0,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 446.0,
+   "y": 1770.5,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 937.0,
+   "y": 1415.5,
+   "r": 24.4,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1071.0,
+   "y": 1602.0,
+   "r": 24.4,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1366.5,
+   "y": 1624.5,
+   "r": 23.8,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 190.0,
+   "y": 1755.0,
+   "r": 24.4,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "18",
+  "21",
+  "24"
+ ],
+ "svg": "traced/p347-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2037.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 160
+}

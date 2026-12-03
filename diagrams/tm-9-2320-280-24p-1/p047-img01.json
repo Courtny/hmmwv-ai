@@ -1,0 +1,137 @@
+{
+ "id": "p047-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 47,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 3. Engine oil dipstick and tube assembly",
+ "alt": "Parts plate for figure 3: Engine oil dipstick and tube assembly.",
+ "size_px": [
+  1688,
+  2098
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,ASSEMBLED WAS 4.2-1.41 X 13MM"
+  },
+  {
+   "n": "2",
+   "label": "TUBE ASSEMBLY,METAL"
+  },
+  {
+   "n": "3",
+   "label": ".O-RING"
+  },
+  {
+   "n": "4",
+   "label": "GAGE ROD-CAP,LIQUID"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "rings": [
+  {
+   "x": 918.5,
+   "y": 638.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 484.0,
+   "y": 1197.5,
+   "r": 14.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 133.0,
+   "y": 86.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1187.5,
+   "y": 670.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1019.0,
+   "y": 1456.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1572.0,
+   "y": 850.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 486.0,
+   "y": 1217.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 823.5,
+   "y": 1770.5,
+   "r": 11.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p047-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1688.0,
+  2098.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 158
+}

@@ -1,0 +1,450 @@
+{
+ "id": "p629-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 629,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 172. Power steering gear assembly",
+ "alt": "Parts plate for figure 172: Power steering gear assembly.",
+ "size_px": [
+  1822,
+  2259
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,SELF-LOCKING,SI"
+  },
+  {
+   "n": "2",
+   "label": "COVER,ASSEMBLY"
+  },
+  {
+   "n": "3",
+   "label": "SEAL KIT PART OF KIT P/N 57K0239 PART OF KIT P/N 57K3489"
+  },
+  {
+   "n": "4",
+   "label": "GEARSHAFT,SPUR USE WITH P/N 12339896"
+  },
+  {
+   "n": "5",
+   "label": "HOUSING,STEERING"
+  },
+  {
+   "n": "6",
+   "label": "PARTS KIT,SAFETY RE PART OF KIT P/N 57K0242"
+  },
+  {
+   "n": "7",
+   "label": "BEARING ASSEMBLY PART OF KIT P/N 57K0242"
+  },
+  {
+   "n": "8",
+   "label": "PARTS KIT,LINEAR AC PART OF KIT P/N 57K0242"
+  },
+  {
+   "n": "9",
+   "label": ".PARTS KIT,STEERING PART OF KIT P/N 57K0240"
+  },
+  {
+   "n": "10",
+   "label": "NUT,ADJUST PLUG LOC"
+  },
+  {
+   "n": "11",
+   "label": "PARTS KIT,STEERING PART OF KIT P/N 57K0242"
+  },
+  {
+   "n": "12",
+   "label": ".PARTS KIT,SEAL REPL PART OF KIT P/N 57K0241"
+  },
+  {
+   "n": "13",
+   "label": "PARTS KIT,STEERING PART OF KIT P/N 57K0241"
+  },
+  {
+   "n": "14",
+   "label": "BODY,VALVE PART OF KIT P/N 7846626"
+  },
+  {
+   "n": "15",
+   "label": "VALVE,LINEAR,DIRECT PART OF KIT P/N 7846626"
+  },
+  {
+   "n": "16",
+   "label": "SHAFT,STEERING COLU PART OF KIT P/N 7846626"
+  },
+  {
+   "n": "17",
+   "label": "NUT,PLAIN,HEXAGON"
+  },
+  {
+   "n": "18",
+   "label": "WASHER,LOCK 7/8"
+  },
+  {
+   "n": "19",
+   "label": "SEAL,PITMAN SHAFT PART OF KIT P/N 57K0239 USE WITH P/N 12339896"
+  },
+  {
+   "n": "20",
+   "label": "BEARING,ROLLER,NEED"
+  },
+  {
+   "n": "21",
+   "label": "PARTS KIT,STEERING PART OF KIT P/N 57K0240"
+  },
+  {
+   "n": "22",
+   "label": "CAP-PLUG,PROTECTIVE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "rings": [
+  {
+   "x": 831.0,
+   "y": 145.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 735.5,
+   "y": 850.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 986.5,
+   "y": 162.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1150.0,
+   "y": 244.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1068.5,
+   "y": 517.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1032.5,
+   "y": 694.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1192.0,
+   "y": 667.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1289.5,
+   "y": 621.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 56.5,
+   "y": 67.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 156.5,
+   "y": 69.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 498.5,
+   "y": 900.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1719.0,
+   "y": 1635.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 263.0,
+   "y": 67.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×4, 1×1, 17×1"
+   ]
+  },
+  {
+   "x": 369.0,
+   "y": 70.5,
+   "r": 24.4,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1544.5,
+   "y": 1685.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 896.0,
+   "y": 1934.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 580.0,
+   "y": 1941.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 195.5,
+   "y": 2058.5,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 659.5,
+   "y": 1937.0,
+   "r": 25.0,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 501.0,
+   "y": 1985.0,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 339.5,
+   "y": 2022.5,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 16×5, L6×1"
+   ]
+  },
+  {
+   "x": 811.0,
+   "y": 1538.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 791.0,
+   "y": 1450.0,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 745.0,
+   "y": 1268.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 814.5,
+   "y": 1092.0,
+   "r": 25.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 407.0,
+   "y": 1206.0,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 165.5,
+   "y": 1296.5,
+   "r": 21.4,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 317.0,
+   "y": 1275.5,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p629-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2259.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 141
+}

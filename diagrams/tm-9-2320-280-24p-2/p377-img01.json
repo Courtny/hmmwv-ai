@@ -1,0 +1,263 @@
+{
+ "id": "p377-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 377,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 435. Slave receptacle with power cable assembly kit",
+ "alt": "Parts plate for figure 435: Slave receptacle with power cable assembly kit.",
+ "size_px": [
+  1790,
+  2215
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CABLE ASSEMBLY,POWE USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705624."
+  },
+  {
+   "n": "2",
+   "label": "NUT,PLAIN,ASSEMBLED 7/16-24,USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705624"
+  },
+  {
+   "n": "3",
+   "label": "NUT,PLAIN,ASSEMBLED 5/16-18,USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705624"
+  },
+  {
+   "n": "4",
+   "label": "WIRING HARNESS,BRAN USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705624."
+  },
+  {
+   "n": "5",
+   "label": "NUT,PLAIN,ASSEMBLED 8-32,USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705624"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN ,ASSEMBLED #10-32,USBL EFF 1 THRU 99,999,PART OF KIT P/N 5705624"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,LOCK 1/2,USBL EFF 1 THRU 99, 999 PART OF KIT P/N 5705624"
+  },
+  {
+   "n": "8",
+   "label": "STRAP,TIEDOWN,ELECT USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705624."
+  },
+  {
+   "n": "9",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 3.00, USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705624"
+  },
+  {
+   "n": "10",
+   "label": "WASHER,LOCK 3/8,USBL EFF 1 THRU 99, 999 PART OF KIT P/N 5705624"
+  },
+  {
+   "n": "KIT",
+   "label": "ELECTRICAL KIT,SHOP SLAVE RECEPTACLE WITH POWER CABLE ASSEMBLY,USBL EFF 1 THRU 99,999"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 1546.0,
+   "y": 652.5,
+   "r": 14.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1151.5,
+   "y": 2037.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 807.5,
+   "y": 583.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1283.0,
+   "y": 67.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1183.5,
+   "y": 429.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1698.5,
+   "y": 692.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 689.5,
+   "y": 2015.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1453.0,
+   "y": 880.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 625.0,
+   "y": 1994.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1559.0,
+   "y": 868.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1213.0,
+   "y": 1256.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1512.0,
+   "y": 1323.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1294.0,
+   "y": 1782.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 904.0,
+   "y": 2078.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 883.0,
+   "y": 1621.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×2, 6×1"
+   ]
+  },
+  {
+   "x": 876.0,
+   "y": 1426.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p377-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1790.0,
+  2215.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 295
+}

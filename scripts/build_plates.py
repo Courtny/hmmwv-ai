@@ -10,9 +10,15 @@ Reads:  data/manuals/<tm>.json          (scripts/import_manual.py)
 Writes: data/manuals/<tm>-plates.json
 
 Usage:  .venv/bin/python scripts/build_plates.py tm-9-2815-237-34p
+        .venv/bin/python scripts/build_plates.py tm-9-2320-280-24p-1 --max-missing 0.25
+
+--max-missing F publishes a plate whose detected callouts are all confirmed but which misses up to
+F of its key (used for the figure/item RPSTLs, whose plates were not reviewed one by one); the
+items without a callout are listed in the plate's notes.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -24,7 +30,11 @@ from tmdiagrams.capture import manual_number  # noqa: E402
 
 
 def main() -> None:
-    tm = sys.argv[1]
+    ap = argparse.ArgumentParser()
+    ap.add_argument("tm")
+    ap.add_argument("--max-missing", type=float, default=0.0)
+    a = ap.parse_args()
+    tm = a.tm
     data = json.loads((ROOT / "data" / "manuals" / f"{tm}.json").read_text())
     credit = f"US Army technical manual {manual_number(tm)}"
     plates, skipped = [], []
@@ -37,7 +47,8 @@ def main() -> None:
         if parts_figs is not None and fid not in parts_figs:
             continue
         unsure = [r for r in reviewed["rings"] if r.get("confidence", 0) < 0.95]
-        if unsure or reviewed.get("missing"):
+        missing = reviewed.get("missing") or []
+        if unsure or len(missing) > a.max_missing * len(reviewed["key"]):
             skipped.append(f"{fid} (review not finished)")
             continue
         d = diagram(tm, fid, reviewed, data["figures"].get(fid, {}), credit)
@@ -47,7 +58,10 @@ def main() -> None:
         # Keep every key entry, also items the plate names only in a bracket, so the list matches.
         labels = {str(c["n"]): c.get("label") for c in reviewed["key"]}
         d["parts"] = [{"n": n, "name": labels[n] or f"Item {n}"} for n in labels]
-        d["notes"] = reviewed.get("review_notes") or []
+        d["notes"] = list(reviewed.get("review_notes") or [])
+        if missing:
+            items = ", ".join(missing)
+            d["notes"].append(f"No callout was found on the plate for item{'s' if len(missing) > 1 else ''} {items}.")
         plates.append(d)
     out = ROOT / "data" / "manuals" / f"{tm}-plates.json"
     out.write_text(json.dumps({"manual": tm, "plates": plates}, indent=1) + "\n")

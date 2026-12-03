@@ -1,0 +1,413 @@
+{
+ "id": "p037-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 37,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 334. Heater fuel lines,filter to TANK,M996,M996A1,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 334: Heater fuel lines,filter to TANK,M996,M996A1,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1763,
+  1972
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "PUMP,FUEL,ELECTRICA"
+  },
+  {
+   "n": "2",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "3",
+   "label": "BRACKET,DOUBLE ANGL"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "5",
+   "label": "NUT,SELF-LOCKING,HE 1/4 X 20"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 1.00"
+  },
+  {
+   "n": "7",
+   "label": "ELBOW,PIPE TO TUBE"
+  },
+  {
+   "n": "8",
+   "label": "TUBE ASSEMBLY,METAL"
+  },
+  {
+   "n": "9",
+   "label": "ELBOW,PIPE TO TUBE 90 DEGREE"
+  },
+  {
+   "n": "10",
+   "label": "TUBE ASSEMBLY,METAL"
+  },
+  {
+   "n": "11",
+   "label": "ADAPTER,STRAIGHT,PI"
+  },
+  {
+   "n": "12",
+   "label": "COUPLING,PIPE"
+  },
+  {
+   "n": "13",
+   "label": "TUBE ASSEMBLY,METAL"
+  },
+  {
+   "n": "14",
+   "label": "TUBE ASSEMBLY,METAL"
+  },
+  {
+   "n": "15",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "16",
+   "label": "CLAMP,HOSE"
+  },
+  {
+   "n": "17",
+   "label": "HOSE MAKE FROM HOSE,P/N 9438315, 2.80 INCHES LONG"
+  },
+  {
+   "n": "18",
+   "label": "TUBE ASSEMBLY,METAL"
+  },
+  {
+   "n": "19",
+   "label": "ADAPTER,STRAIGHT,PI"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 1039.0,
+   "y": 221.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1226.5,
+   "y": 243.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1163.5,
+   "y": 91.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1604.5,
+   "y": 242.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1565.0,
+   "y": 674.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1679.5,
+   "y": 56.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1502.0,
+   "y": 721.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1229.0,
+   "y": 744.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1288.5,
+   "y": 122.0,
+   "r": 14.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1221.0,
+   "y": 1056.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 692.0,
+   "y": 1582.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 630.0,
+   "y": 1329.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1357.0,
+   "y": 1352.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1154.0,
+   "y": 1292.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1361.0,
+   "y": 1745.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 823.5,
+   "y": 1178.0,
+   "r": 22.6,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 154.0,
+   "y": 1309.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 517.0,
+   "y": 977.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 300.5,
+   "y": 1186.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 405.0,
+   "y": 1043.5,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 725.0,
+   "y": 755.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 575.5,
+   "y": 899.0,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 662.0,
+   "y": 836.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1034.5,
+   "y": 1252.0,
+   "r": 20.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 840.0,
+   "y": 669.0,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 950.0,
+   "y": 554.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "11"
+ ],
+ "svg": "traced/p037-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1763.0,
+  1972.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 80
+}

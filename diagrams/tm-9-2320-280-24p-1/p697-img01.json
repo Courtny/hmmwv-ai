@@ -1,0 +1,35 @@
+{
+ "id": "p697-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 697,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 192. Springs,front and rear",
+ "alt": "Parts plate for figure 192: Springs,front and rear.",
+ "size_px": [
+  1454,
+  1551
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SPRING,HELICAL,COMP REAR"
+  }
+ ],
+ "expected": [
+  "1"
+ ],
+ "rings": [],
+ "missing": [
+  "1"
+ ],
+ "svg": "traced/p697-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1454.0,
+  1551.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 77
+}

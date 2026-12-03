@@ -106,7 +106,7 @@ function PlateBlock({ m, id }: { m: Manual; id: string }) {
   const f = m.data.figures[id], plate = plateFor(m.id, id)!;
   return (
     <PartsPlate plate={plate} src={`/diagrams/${plate.file}`} title={f?.caption ?? id}
-      subtitle={`${m.number} · page ${f?.printed_page ?? plate.page}`}>
+      subtitle={`${m.number} · ${f?.printed_page ?? plate.page ? `page ${f?.printed_page ?? plate.page}` : `PDF page ${f?.page}`}`}>
       <span className="mono">{id} · traced from {credit(m, f?.printed_page ?? null)} · <a href={`/${f?.image}`}>Original scan</a></span>
       {f?.alt && <span>{show(f.alt)}</span>}
     </PartsPlate>

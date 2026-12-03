@@ -1,0 +1,224 @@
+{
+ "id": "p294-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 294,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 80. Hood wiring harness (sheet 1 of 2)",
+ "alt": "Parts plate for figure 80: Hood wiring harness.",
+ "size_px": [
+  1927,
+  2130
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WIRING HARNESS,BRAN"
+  },
+  {
+   "n": "2",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "3",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "4",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "5",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "6",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "7",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "8",
+   "label": ".NUT,SLEEVE"
+  },
+  {
+   "n": "9",
+   "label": ".BUSHING,NONMETALLIC"
+  },
+  {
+   "n": "10",
+   "label": ".NUT,BUSHING RETAINE"
+  },
+  {
+   "n": "11",
+   "label": "FASTENER,SPRING TEN"
+  },
+  {
+   "n": "12",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "13",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 7/8"
+  },
+  {
+   "n": "14",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "15",
+   "label": "SHIELD,EXPANSION 1/4-20"
+  },
+  {
+   "n": "16",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "17",
+   "label": "GROMMET,NONMETALLIC"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 1565.5,
+   "y": 1665.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 136.0,
+   "y": 1700.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 412.0,
+   "y": 1694.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 720.0,
+   "y": 1668.5,
+   "r": 16.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 992.5,
+   "y": 1703.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1294.0,
+   "y": 1690.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1556.0,
+   "y": 1721.0,
+   "r": 17.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1564.5,
+   "y": 1825.0,
+   "r": 17.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1546.5,
+   "y": 1900.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 10×4, 1O×2"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "7",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "svg": "traced/p294-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1927.0,
+  2130.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 154
+}

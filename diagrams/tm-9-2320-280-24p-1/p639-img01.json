@@ -1,0 +1,191 @@
+{
+ "id": "p639-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 639,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 175. Power steering pump,pulley, and mounting hardware",
+ "alt": "Parts plate for figure 175: Power steering pump,pulley, and mounting hardware.",
+ "size_px": [
+  1815,
+  1572
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "PUMP ASSEMBLY,POWER"
+  },
+  {
+   "n": "2",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "3",
+   "label": "PULLEY,GROOVE"
+  },
+  {
+   "n": "4",
+   "label": "FLANGE,PULLEY"
+  },
+  {
+   "n": "5",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,LOCK"
+  },
+  {
+   "n": "9",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "10",
+   "label": "BOLT,MACHINE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 412.5,
+   "y": 546.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×2, 7×2"
+   ]
+  },
+  {
+   "x": 1286.5,
+   "y": 663.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1385.5,
+   "y": 785.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1624.5,
+   "y": 892.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1673.0,
+   "y": 1033.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1753.5,
+   "y": 1091.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1632.0,
+   "y": 1498.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1544.0,
+   "y": 1466.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1476.5,
+   "y": 1434.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×2, 6×1"
+   ]
+  },
+  {
+   "x": 945.5,
+   "y": 1270.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p639-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1815.0,
+  1572.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 86
+}

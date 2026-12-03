@@ -1,0 +1,335 @@
+{
+ "id": "p809-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 809,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 228. Insulation floorboard,front and rear",
+ "alt": "Parts plate for figure 228: Insulation floorboard,front and rear.",
+ "size_px": [
+  1804,
+  1294
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "INSULATION PANEL,VE TUNNEL,FRONT"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,TAPPING THREA #10-16 X 1.00"
+  },
+  {
+   "n": "3",
+   "label": "INSULATION PANEL,VE TUNNEL,FRONT"
+  },
+  {
+   "n": "4",
+   "label": "INSULATION PANEL,VE TUNNEL,FRONT"
+  },
+  {
+   "n": "5",
+   "label": "INSULATION PANEL,VE TUNNEL,REAR"
+  },
+  {
+   "n": "6",
+   "label": "INSULATION,PANEL FRONT"
+  },
+  {
+   "n": "7",
+   "label": "INSULATION PANEL,VE TUNNEL,REAR"
+  },
+  {
+   "n": "8",
+   "label": "INSULATION PANEL,VE TUNNEL,REAR"
+  },
+  {
+   "n": "9",
+   "label": "INSULATION PANEL,VE TUNNEL,FRONT"
+  },
+  {
+   "n": "10",
+   "label": "PANEL,BODY,VEHICULA TUNNEL,REAR"
+  },
+  {
+   "n": "11",
+   "label": "NUT,PLAIN,BLIND,RIV 1/4"
+  },
+  {
+   "n": "12",
+   "label": "STRAP,RETAINING"
+  },
+  {
+   "n": "13",
+   "label": "LOOP,STRAP,FASTENER"
+  },
+  {
+   "n": "14",
+   "label": "WASHER,LOCK 1/4"
+  },
+  {
+   "n": "15",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 1.25"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "rings": [
+  {
+   "x": 608.0,
+   "y": 191.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 744.5,
+   "y": 427.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 397.0,
+   "y": 686.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 917.5,
+   "y": 130.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 760.0,
+   "y": 143.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 865.5,
+   "y": 274.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 252.0,
+   "y": 533.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1303.5,
+   "y": 631.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 987.0,
+   "y": 345.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1244.5,
+   "y": 70.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1589.5,
+   "y": 277.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1342.5,
+   "y": 720.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1629.5,
+   "y": 887.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 936.0,
+   "y": 1185.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 65.0,
+   "y": 1080.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 73.0,
+   "y": 674.0,
+   "r": 24.4,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 303.5,
+   "y": 460.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 269.0,
+   "y": 385.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 357.0,
+   "y": 256.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 366.5,
+   "y": 206.0,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 373.5,
+   "y": 158.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p809-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1804.0,
+  1294.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 87
+}

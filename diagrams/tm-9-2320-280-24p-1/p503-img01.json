@@ -1,0 +1,506 @@
+{
+ "id": "p503-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 503,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 137. Rear propeller shaft assemblies",
+ "alt": "Parts plate for figure 137: Rear propeller shaft assemblies.",
+ "size_px": [
+  1925,
+  2100
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,PLAIN,HEXAGON 5/16-24"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,LOCK 5/16"
+  },
+  {
+   "n": "3",
+   "label": "BOLT,U 5/16-24"
+  },
+  {
+   "n": "4",
+   "label": "PROPELLER SHAFT USBL EFF 1 THRU 44824"
+  },
+  {
+   "n": "5",
+   "label": ".RING,RETAINING PART OF KIT P/N 5- 213X"
+  },
+  {
+   "n": "6",
+   "label": ".BEARING RACE PART OF KIT P/N 5-213X"
+  },
+  {
+   "n": "7",
+   "label": ".CROSS ASSEMBLY PART OF KIT P/N 5- 213X"
+  },
+  {
+   "n": "8",
+   "label": ".FITTING,LUBRICATION"
+  },
+  {
+   "n": "9",
+   "label": ".YOKE,UNIVERSAL JOIN"
+  },
+  {
+   "n": "10",
+   "label": ".CAP,PROTECTIVE,DUST"
+  },
+  {
+   "n": "11",
+   "label": ".FITTING,LUBRICATION"
+  },
+  {
+   "n": "12",
+   "label": ".PROPELLER SHAFT WIT USBL EFF 1 THRU 44824"
+  },
+  {
+   "n": "13",
+   "label": "STRAP,RETAINING USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "14",
+   "label": "BOLT,SELF-LOCKING USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "15",
+   "label": "BOLT,MACHINE USBL EFF 1 THRU 44824."
+  },
+  {
+   "n": "16",
+   "label": "WASHER,LOCK 7/16,USBL EFF 1 THRU 44824"
+  },
+  {
+   "n": "17",
+   "label": "YOKE,UNIVERSAL JOIN USBL EFF 1 THRU 44824"
+  },
+  {
+   "n": "18",
+   "label": "PROPELLER SHAFT USE WITH T-CASE P/N 5937387 AND 12332643-1"
+  },
+  {
+   "n": "19",
+   "label": ".YOKE,UNIVERSAL JOIN"
+  },
+  {
+   "n": "20",
+   "label": ".BEARING RACE PART OF KIT P/N 5-213X"
+  },
+  {
+   "n": "21",
+   "label": ".CROSS ASSEMBLY PART OF KIT P/N 5-213X"
+  },
+  {
+   "n": "22",
+   "label": ".RING,RETAINING PART OF KIT P/N 5-213X"
+  },
+  {
+   "n": "23",
+   "label": ".FITTING,LUBRICATION"
+  },
+  {
+   "n": "24",
+   "label": ".SHAFT"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "rings": [
+  {
+   "x": 358.5,
+   "y": 253.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 340.5,
+   "y": 946.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 340.5,
+   "y": 1721.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 424.0,
+   "y": 278.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 977.0,
+   "y": 314.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 378.0,
+   "y": 720.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1371.5,
+   "y": 1215.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 577.0,
+   "y": 397.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1616.0,
+   "y": 890.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 698.0,
+   "y": 505.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1628.5,
+   "y": 941.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 364.5,
+   "y": 613.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1333.5,
+   "y": 1110.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 869.0,
+   "y": 621.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1032.0,
+   "y": 700.0,
+   "r": 24.4,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 791.0,
+   "y": 932.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×4, 1×1"
+   ]
+  },
+  {
+   "x": 1348.0,
+   "y": 826.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1444.0,
+   "y": 668.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1539.5,
+   "y": 1478.5,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1571.0,
+   "y": 530.5,
+   "r": 24.4,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1453.0,
+   "y": 1444.5,
+   "r": 24.4,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1764.0,
+   "y": 959.5,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1829.0,
+   "y": 999.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1826.5,
+   "y": 1382.5,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 639.5,
+   "y": 1386.0,
+   "r": 22.6,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 853.0,
+   "y": 1493.0,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1505.5,
+   "y": 1995.0,
+   "r": 21.4,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 606.0,
+   "y": 1742.0,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1199.5,
+   "y": 2071.5,
+   "r": 25.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 557.5,
+   "y": 1666.0,
+   "r": 25.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1160.5,
+   "y": 1981.5,
+   "r": 25.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 997.5,
+   "y": 1858.5,
+   "r": 25.0,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "4",
+  "18",
+  "20"
+ ],
+ "svg": "traced/p503-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1925.0,
+  2100.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 109
+}

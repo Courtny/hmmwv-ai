@@ -1,0 +1,224 @@
+{
+ "id": "p055-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 55,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 6. Oil filter,adapter,and oil line fittings",
+ "alt": "Parts plate for figure 6: Oil filter,adapter,and oil line fittings.",
+ "size_px": [
+  1717,
+  2086
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "ELBOW,PIPE"
+  },
+  {
+   "n": "2",
+   "label": "O-RING"
+  },
+  {
+   "n": "3",
+   "label": "GASKET"
+  },
+  {
+   "n": "4",
+   "label": "BOLT,FLUID PASSAGE"
+  },
+  {
+   "n": "5",
+   "label": "BRACKET,FILTER MOUN"
+  },
+  {
+   "n": "6",
+   "label": "REDUCER,BOSS"
+  },
+  {
+   "n": "7",
+   "label": "FILTER ELEMENT,FLUI"
+  },
+  {
+   "n": "8",
+   "label": "O-RING"
+  },
+  {
+   "n": "9",
+   "label": "ADAPTER,STRAIGHT,PI 3/8-5/8"
+  },
+  {
+   "n": "10",
+   "label": "ELBOW,PIPE TO TUBE 3/8-5/8"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 1365.5,
+   "y": 244.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1209.5,
+   "y": 1675.5,
+   "r": 16.6,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1247.5,
+   "y": 1772.0,
+   "r": 17.2,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1238.0,
+   "y": 1889.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 878.5,
+   "y": 1767.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 892.5,
+   "y": 390.5,
+   "r": 14.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1473.0,
+   "y": 672.0,
+   "r": 12.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1608.5,
+   "y": 854.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1233.0,
+   "y": 895.5,
+   "r": 14.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 381.0,
+   "y": 1992.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 853.0,
+   "y": 1333.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 766.0,
+   "y": 1333.5,
+   "r": 16.6,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 578.0,
+   "y": 1290.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "6"
+ ],
+ "svg": "traced/p055-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1717.0,
+  2086.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 131
+}

@@ -1,0 +1,208 @@
+{
+ "id": "p659-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 659,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 512. Pinion setting kit",
+ "alt": "Parts plate for figure 512: Pinion setting kit.",
+ "size_px": [
+  1822,
+  2037
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BLOCK,RECTANGULAR GAUGE,BOI: SEE PARA. 5.I,PART OF KIT P/N 57K3229"
+  },
+  {
+   "n": "2",
+   "label": "BLOCK,AXLE PINION BOI: SEE PARA. 5.I. PART OF KIT P/N J-39524"
+  },
+  {
+   "n": "3",
+   "label": "STUD ASSEMBLY BOI: SEE PARA.5.I. PART OF KIT P/N J-39524"
+  },
+  {
+   "n": "4",
+   "label": "NUT,PLAIN,HEXAGON 1/2-13,BOI: SEE PARA. 5.I,PART OF KIT P/N 57K3229"
+  },
+  {
+   "n": "5",
+   "label": "PILOT WASHER BOI: SEE PARA.5.I. PART OF KIT P/N J-39524"
+  },
+  {
+   "n": "6",
+   "label": "AXLE PINION ARBOR BOI:SEE PARA.5.I. PART OF KIT P/N J-39524"
+  },
+  {
+   "n": "7",
+   "label": "SIDE BEARING DISC,A BOI SEE PARA.5.I. PART OF KIT P/N J-39524"
+  },
+  {
+   "n": "8",
+   "label": "CASE,TOOL AND ACCES BOI: SEE PARA 5.I, PART OF KIT P/N J-39524"
+  },
+  {
+   "n": "9",
+   "label": "PILOT WASHER BOI: SEE PARA. 5.I PART OF KIT P/N J-39524"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 90.5,
+   "y": 387.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 537.5,
+   "y": 526.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 587.0,
+   "y": 269.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 138.5,
+   "y": 575.0,
+   "r": 22.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 855.5,
+   "y": 267.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1706.0,
+   "y": 57.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1092.0,
+   "y": 1783.5,
+   "r": 14.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1706.0,
+   "y": 362.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1456.5,
+   "y": 1114.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1656.5,
+   "y": 1498.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1625.0,
+   "y": 1711.5,
+   "r": 33.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 529.0,
+   "y": 892.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "9"
+ ],
+ "svg": "traced/p659-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2037.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 151
+}

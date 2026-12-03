@@ -1,0 +1,240 @@
+{
+ "id": "p525-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 525,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 477. Power steering pump HOSES-400 amp alternator kit",
+ "alt": "Parts plate for figure 477: Power steering pump HOSES-400 amp alternator kit.",
+ "size_px": [
+  1891,
+  1491
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,TAPPING PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "2",
+   "label": "HOSE,NONMETALLIC MAKE FRON HOSE,P/N 6490610019,51 INCHES LONG PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "3",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE,P/N 6490610019,37 INCHES LONG PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "4",
+   "label": "CLAMP,HOSE PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "5",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20 PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,ASSEMBLED #10-32 PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "7",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,CAP,HEXAGON H #10-32X3/4 PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "9",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K0273"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 521.5,
+   "y": 78.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 131.5,
+   "y": 615.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 829.5,
+   "y": 155.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1159.0,
+   "y": 1285.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 773.5,
+   "y": 383.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1073.0,
+   "y": 921.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 864.5,
+   "y": 356.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1425.5,
+   "y": 490.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1269.5,
+   "y": 796.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 802.5,
+   "y": 692.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 503.0,
+   "y": 773.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 944.0,
+   "y": 1142.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 577.5,
+   "y": 1279.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 522.0,
+   "y": 1188.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 428.5,
+   "y": 637.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p525-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1891.0,
+  1491.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 134
+}

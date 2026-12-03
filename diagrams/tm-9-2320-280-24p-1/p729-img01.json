@@ -1,0 +1,302 @@
+{
+ "id": "p729-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 729,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 204. Hood assembly ballistic grilles and related parts",
+ "alt": "Parts plate for figure 204: Hood assembly ballistic grilles and related parts.",
+ "size_px": [
+  1761,
+  1634
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 1.00"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "3",
+   "label": "GRILLE,METAL BASIC ARMOR"
+  },
+  {
+   "n": "4",
+   "label": "SPACER,PLATE CENTER,BASIC ARMOR"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 1.125."
+  },
+  {
+   "n": "6",
+   "label": "BOLT,MACHINE 5/16-18 X 1.00"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "8",
+   "label": "GRILLE,METAL FRONT,BASIC ARMOR"
+  },
+  {
+   "n": "9",
+   "label": "NUT,PLAIN,HEXAGON 5/16-18"
+  },
+  {
+   "n": "10",
+   "label": "BOLT,SQUARE NECK 5/16-18 X 1.8"
+  },
+  {
+   "n": "11",
+   "label": "SHIELD,HOOD,VEHICUL R.H"
+  },
+  {
+   "n": "12",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "13",
+   "label": "SHIELD,EXPANSION"
+  },
+  {
+   "n": "14",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 198.5,
+   "y": 48.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1433.0,
+   "y": 1064.0,
+   "r": 20.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1377.0,
+   "y": 1107.5,
+   "r": 14.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 458.5,
+   "y": 1445.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 270.5,
+   "y": 87.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1422.0,
+   "y": 1092.0,
+   "r": 13.6,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 469.5,
+   "y": 71.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1219.0,
+   "y": 54.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1545.5,
+   "y": 486.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1650.5,
+   "y": 1241.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1367.5,
+   "y": 679.0,
+   "r": 16.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 7×2, 6×1"
+   ]
+  },
+  {
+   "x": 1662.0,
+   "y": 1295.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1457.0,
+   "y": 1335.0,
+   "r": 19.6,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1312.5,
+   "y": 1277.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 743.0,
+   "y": 1465.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 10×4, 0×1"
+   ]
+  },
+  {
+   "x": 338.0,
+   "y": 1227.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 691.0,
+   "y": 959.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 930.0,
+   "y": 1032.0,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "11"
+ ],
+ "svg": "traced/p729-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1761.0,
+  1634.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 289
+}

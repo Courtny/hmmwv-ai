@@ -1,0 +1,411 @@
+{
+ "id": "p579-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 579,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 157. Rear parking brake and caliper assembly",
+ "alt": "Parts plate for figure 157: Rear parking brake and caliper assembly.",
+ "size_px": [
+  1892,
+  2247
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "2",
+   "label": "CAP,PROTECTIVE,DUST"
+  },
+  {
+   "n": "3",
+   "label": "SPRING,HELICAL,EXTE REAR,L.H"
+  },
+  {
+   "n": "4",
+   "label": "ARM,LEVER,BRAKE REAR, L.H"
+  },
+  {
+   "n": "5",
+   "label": "CALIPER ASSEMBLY,DI REAR, L.H"
+  },
+  {
+   "n": "6",
+   "label": ".SEAL,ACTUATOR SHAFT PART OF KIT P/N 57K3512"
+  },
+  {
+   "n": "7",
+   "label": ".O-RING,ANTI-ROTATIO PART OF KIT P/N 57K3512"
+  },
+  {
+   "n": "8",
+   "label": ".O-RING,PIN RETAININ PART OF KIT P/N 57K3512"
+  },
+  {
+   "n": "9",
+   "label": ".BLEEDER VALVE,HYDRA REAR,USBL EFF 44825 AND ABOVE"
+  },
+  {
+   "n": "10",
+   "label": ".CAP-PLUG,PROTECTIVE REAR"
+  },
+  {
+   "n": "11",
+   "label": ".O-RING,ACTUATOR SHA PART OF KIT P/N 57K3512"
+  },
+  {
+   "n": "12",
+   "label": ".GASKET PART OF KIT P/N 57K3512"
+  },
+  {
+   "n": "13",
+   "label": ".O-RING,THRUST SCREW PART OF KIT P/N 57K3512"
+  },
+  {
+   "n": "14",
+   "label": ".BOOT, VEHICULAR COM PART OF KIT P/N 57K3512"
+  },
+  {
+   "n": "15",
+   "label": ".CAP,PISTON PART OF KIT P/N 57K3512."
+  },
+  {
+   "n": "16",
+   "label": "DISK BRAKE SHOE USBL EFF 44825 AND ABOVE PART OF KIT P/N 57K0262"
+  },
+  {
+   "n": "17",
+   "label": "SETSCREW"
+  },
+  {
+   "n": "18",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "19",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "20",
+   "label": "YOKE,DISC BRAKE REAR"
+  },
+  {
+   "n": "21",
+   "label": "SCREW,CAP,HEXAGON H 5/8-11 X 1.50"
+  },
+  {
+   "n": "22",
+   "label": "ADAPTER,BRAKE VALVE REAR L.H. AND R.H"
+  },
+  {
+   "n": "23",
+   "label": "ROTOR,DISC BRAKE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23"
+ ],
+ "rings": [
+  {
+   "x": 58.0,
+   "y": 2202.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 170.0,
+   "y": 1049.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 284.0,
+   "y": 990.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 405.5,
+   "y": 935.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 111.5,
+   "y": 106.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 249.5,
+   "y": 77.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 592.0,
+   "y": 1100.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 983.0,
+   "y": 1092.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1096.5,
+   "y": 1135.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1147.0,
+   "y": 970.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1297.5,
+   "y": 887.5,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1037.0,
+   "y": 1886.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 775.5,
+   "y": 2058.0,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 595.5,
+   "y": 2174.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 402.0,
+   "y": 1951.0,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 757.5,
+   "y": 402.0,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1033.0,
+   "y": 537.0,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1438.5,
+   "y": 1469.0,
+   "r": 20.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 17×2, 11×1"
+   ]
+  },
+  {
+   "x": 1087.5,
+   "y": 435.5,
+   "r": 22.6,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1156.0,
+   "y": 397.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1258.5,
+   "y": 356.5,
+   "r": 25.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1509.0,
+   "y": 200.0,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1709.5,
+   "y": 663.5,
+   "r": 25.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1708.0,
+   "y": 831.0,
+   "r": 24.4,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "11"
+ ],
+ "svg": "traced/p579-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1892.0,
+  2247.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 183
+}

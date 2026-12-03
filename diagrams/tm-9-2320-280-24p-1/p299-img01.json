@@ -1,0 +1,155 @@
+{
+ "id": "p299-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 299,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 81. Body wiring harness and fuel tank jumper assembly (sheet 2 of 2)",
+ "alt": "Parts plate for figure 81: Body wiring harness and fuel tank jumper assembly.",
+ "size_px": [
+  1822,
+  1952
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WIRING HARNESS,BRAN"
+  },
+  {
+   "n": "2",
+   "label": "CABLE ASSEMBLY,SPEC"
+  },
+  {
+   "n": "3",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "4",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "5",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "6",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "7",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "8",
+   "label": "WIRING HARNESS USE WITH TRANSFER ASSEMBLY P/N 5937387"
+  },
+  {
+   "n": "9",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "10",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "11",
+   "label": ".STRAP,TIEDOWN,ELECT"
+  },
+  {
+   "n": "12",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "13",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "14",
+   "label": "LEAD,ELECTRICAL TALL LAMP GROUND"
+  },
+  {
+   "n": "15",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "16",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "17",
+   "label": ".WIRE,ELECTRICAL"
+  },
+  {
+   "n": "18",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "19",
+   "label": "CABLE ASSEMBLY,POWE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19"
+ ],
+ "rings": [
+  {
+   "x": 638.5,
+   "y": 246.5,
+   "r": 22.6,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 19×5, 9×1"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18"
+ ],
+ "svg": "traced/p299-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1952.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 190
+}

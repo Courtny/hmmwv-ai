@@ -1,0 +1,566 @@
+{
+ "id": "p453-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 453,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 122. Transmission oil pump",
+ "alt": "Parts plate for figure 122: Transmission oil pump.",
+ "size_px": [
+  1823,
+  2339
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOLT,MACHINE PART OF KIT P/N 24205251 PART OF KIT P/N 24202111 PART OF KIT P/N 24204441 PART OF KIT P/N 24210955 PART OF KIT P/N 24210954"
+  },
+  {
+   "n": "2",
+   "label": "SEAL,PLAIN"
+  },
+  {
+   "n": "3",
+   "label": "PUMP,ROTARY 1995,96"
+  },
+  {
+   "n": "4",
+   "label": ".SEAL,PLAIN PART OF KIT P/N 24202111, PART OF KIT P/N 24204441"
+  },
+  {
+   "n": "5",
+   "label": ".BODY,OIL PUMP 1995,96"
+  },
+  {
+   "n": "6",
+   "label": ".SEAL,PLAIN ENCASED 1995,96"
+  },
+  {
+   "n": "7",
+   "label": ".GEAR 1995,96"
+  },
+  {
+   "n": "8",
+   "label": ".GEAR"
+  },
+  {
+   "n": "9",
+   "label": "COVER ASSEMBLY,TRAN 1995,96"
+  },
+  {
+   "n": "10",
+   "label": ".PIN,STRAIGHT,HEADLE"
+  },
+  {
+   "n": "11",
+   "label": ".PLUG,EXPANSION"
+  },
+  {
+   "n": "12",
+   "label": ".SPRING,HELICAL,COMP"
+  },
+  {
+   "n": "13",
+   "label": ".VALVE,LINEAR,DIRECT"
+  },
+  {
+   "n": "14",
+   "label": ".PIN,STRAIGHT,HEADLE"
+  },
+  {
+   "n": "15",
+   "label": ".SPRING,HELICAL,COMP"
+  },
+  {
+   "n": "16",
+   "label": ".SLIDE,DIRECTIONAL C"
+  },
+  {
+   "n": "17",
+   "label": ".COVER,PUMP 1995,96"
+  },
+  {
+   "n": "18",
+   "label": ".SPRING,HELICAL,COMP"
+  },
+  {
+   "n": "19",
+   "label": ".BEARING,WASHER,THRU"
+  },
+  {
+   "n": "20",
+   "label": ".VALVE,LINEAR,DIRECT"
+  },
+  {
+   "n": "21",
+   "label": ".SEAT,HELICAL COMPRE"
+  },
+  {
+   "n": "22",
+   "label": ".RING,RETAINING"
+  },
+  {
+   "n": "23",
+   "label": ".SPRING,HELICAL,COMP"
+  },
+  {
+   "n": "24",
+   "label": ".SLIDE,DIRECTIONAL C"
+  },
+  {
+   "n": "25",
+   "label": ".PLUG,TRANSMISSION O"
+  },
+  {
+   "n": "26",
+   "label": ".RING REDUCTION,GEAR"
+  },
+  {
+   "n": "27",
+   "label": ".VALVE,LINEAR,DIRECT"
+  },
+  {
+   "n": "28",
+   "label": ".SPRING,HELICAL,COMP"
+  },
+  {
+   "n": "29",
+   "label": ".PLUG,TRANSMISSION V"
+  },
+  {
+   "n": "30",
+   "label": "GASKET PART OF KIT P/N 24205251,PART OF KIT P/N 24202111"
+  },
+  {
+   "n": "31",
+   "label": "BEARING,WASHER,THRU .059"
+  },
+  {
+   "n": "32",
+   "label": "O-RING 1995,96,97 PART OF KIT P/N 24204441 PART OF KIT P/N 24205251 PART OF KIT P/N 24210954"
+  },
+  {
+   "n": "33",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "34",
+   "label": "SHIELD,VENT"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34"
+ ],
+ "rings": [
+  {
+   "x": 378.5,
+   "y": 413.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 487.0,
+   "y": 329.5,
+   "r": 19.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 675.0,
+   "y": 151.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 997.5,
+   "y": 126.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 707.0,
+   "y": 1945.5,
+   "r": 19.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 526.0,
+   "y": 2014.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 818.0,
+   "y": 1721.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1030.0,
+   "y": 1905.0,
+   "r": 24.4,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 520.5,
+   "y": 1187.0,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 612.5,
+   "y": 1255.5,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 772.0,
+   "y": 1004.5,
+   "r": 24.4,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 816.0,
+   "y": 887.0,
+   "r": 24.4,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1033.5,
+   "y": 992.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1072.5,
+   "y": 1128.0,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1223.0,
+   "y": 1181.5,
+   "r": 24.4,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1575.5,
+   "y": 1790.0,
+   "r": 21.4,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1587.5,
+   "y": 1866.0,
+   "r": 21.4,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1612.5,
+   "y": 1975.0,
+   "r": 23.8,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1628.5,
+   "y": 2109.0,
+   "r": 21.4,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1634.0,
+   "y": 2223.0,
+   "r": 23.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1069.5,
+   "y": 2215.0,
+   "r": 23.8,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1059.0,
+   "y": 2041.5,
+   "r": 24.4,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1028.0,
+   "y": 1972.0,
+   "r": 23.2,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 794.5,
+   "y": 2231.5,
+   "r": 23.8,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 792.5,
+   "y": 2294.0,
+   "r": 23.8,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 801.5,
+   "y": 2084.0,
+   "r": 23.8,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 792.5,
+   "y": 1951.5,
+   "r": 23.8,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 788.5,
+   "y": 1863.5,
+   "r": 23.8,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1508.5,
+   "y": 173.5,
+   "r": 23.8,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1372.0,
+   "y": 1246.5,
+   "r": 20.8,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1487.0,
+   "y": 1216.0,
+   "r": 23.2,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1750.0,
+   "y": 1722.0,
+   "r": 22.0,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1640.0,
+   "y": 1758.0,
+   "r": 24.4,
+   "text": "34",
+   "n": "34",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "3",
+  "9"
+ ],
+ "svg": "traced/p453-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1823.0,
+  2339.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 203
+}

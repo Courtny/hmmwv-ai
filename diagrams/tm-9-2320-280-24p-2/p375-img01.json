@@ -1,0 +1,162 @@
+{
+ "id": "p375-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 375,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 434. Slave receptacle kit",
+ "alt": "Parts plate for figure 434: Slave receptacle kit.",
+ "size_px": [
+  1822,
+  2210
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "CABLE ASSEMBLY,POWE USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705623"
+  },
+  {
+   "n": "2",
+   "label": "NUT,PLAIN,ASSEMBLED PART OF KIT P/N 5705623"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,LOCK PART OF KIT P/N 5705623."
+  },
+  {
+   "n": "4",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 3.00, USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705623"
+  },
+  {
+   "n": "5",
+   "label": "WASHER,LOCK USBL EFF 1 THRU 99,999 PART OF KIT P/N 5705623"
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,TERMINAL, USBL EFF 1 THRU 99,999"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 1004.0,
+   "y": 155.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 955.5,
+   "y": 489.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 626.5,
+   "y": 1636.5,
+   "r": 20.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1396.5,
+   "y": 500.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1518.5,
+   "y": 1263.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1475.5,
+   "y": 1504.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1414.5,
+   "y": 1928.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 906.5,
+   "y": 1769.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 854.0,
+   "y": 1580.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p375-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2210.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 121
+}

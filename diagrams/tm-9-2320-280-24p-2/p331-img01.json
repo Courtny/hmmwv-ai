@@ -1,0 +1,285 @@
+{
+ "id": "p331-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 331,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 421. Communications kit,radio rack assembly mounting hardware, AN/VRC-47",
+ "alt": "Parts plate for figure 421: Communications kit,radio rack assembly mounting hardware, AN/VRC-47.",
+ "size_px": [
+  1819,
+  2116
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOLT,MACHINE 5/16-18 X .88 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 5/16 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X .88 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT 1/4 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "5",
+   "label": "BRACKET,MOUNTING PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "6",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "7",
+   "label": "BOLT,MACHINE 5/16-18 X 1.125 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "8",
+   "label": "BOLT,MACHINE 5/16-18 X 1.00 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "9",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18 PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "10",
+   "label": "BRACKET,ANGLE PART OF KIT P/N 5596946"
+  },
+  {
+   "n": "11",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X .75 PART OF KIT P/N 5596946"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 404.0,
+   "y": 44.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 901.5,
+   "y": 1475.0,
+   "r": 32.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 572.0,
+   "y": 115.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1684.5,
+   "y": 1214.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 798.5,
+   "y": 1309.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1539.0,
+   "y": 1350.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1392.0,
+   "y": 1840.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 824.0,
+   "y": 660.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 811.0,
+   "y": 922.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 298.0,
+   "y": 1119.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 984.0,
+   "y": 773.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 810.5,
+   "y": 1003.5,
+   "r": 19.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1683.5,
+   "y": 1152.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1528.0,
+   "y": 1273.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 400.0,
+   "y": 1474.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1389.0,
+   "y": 1764.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 806.5,
+   "y": 1375.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 141.0,
+   "y": 1060.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×3, 17×1"
+   ]
+  }
+ ],
+ "missing": [
+  "10"
+ ],
+ "svg": "traced/p331-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1819.0,
+  2116.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 269
+}

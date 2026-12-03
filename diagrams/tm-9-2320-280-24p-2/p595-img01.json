@@ -1,0 +1,543 @@
+{
+ "id": "p595-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 595,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 496. Air conditioning evaporator and mounting HARDWARE,M997,M997A1, and M997A2 ambulance",
+ "alt": "Parts plate for figure 496: Air conditioning evaporator and mounting HARDWARE,M997,M997A1, and M997A2 ambulance.",
+ "size_px": [
+  1805,
+  2157
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "EVAPORATOR COIL,REF"
+  },
+  {
+   "n": "2",
+   "label": "EVAPORATOR,AIR COND"
+  },
+  {
+   "n": "3",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "4",
+   "label": "BUSHING,SLEEVE"
+  },
+  {
+   "n": "5",
+   "label": "COVER,ACCESS"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,CAP 1/4-20"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,LOCK 1/4"
+  },
+  {
+   "n": "9",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 3/4"
+  },
+  {
+   "n": "10",
+   "label": "VALVE,EXPANSION"
+  },
+  {
+   "n": "11",
+   "label": "O-RING"
+  },
+  {
+   "n": "12",
+   "label": "SEAL,NONMETALLIC ST LOWER RIGHT"
+  },
+  {
+   "n": "13",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 1/2"
+  },
+  {
+   "n": "14",
+   "label": "O-RING"
+  },
+  {
+   "n": "15",
+   "label": "CLAMP,HOSE"
+  },
+  {
+   "n": "16",
+   "label": "O-RING"
+  },
+  {
+   "n": "17",
+   "label": "TUBE UPPER"
+  },
+  {
+   "n": "18",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "19",
+   "label": "INDICATOR,SIGHT,LIQ"
+  },
+  {
+   "n": "20",
+   "label": "TUBE ASSEMBLY,METAL LOWER"
+  },
+  {
+   "n": "21",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "22",
+   "label": "HOSE,NONMETALLIC .82 INCHES LONG"
+  },
+  {
+   "n": "23",
+   "label": "ELBOW,HOSE"
+  },
+  {
+   "n": "24",
+   "label": "HOSE ASSEMBLY,DRAIN"
+  },
+  {
+   "n": "25",
+   "label": "CLAMP,HOSE"
+  },
+  {
+   "n": "26",
+   "label": "SCREW,TAPPING,THREA"
+  },
+  {
+   "n": "27",
+   "label": "PAN,TRUCK"
+  },
+  {
+   "n": "28",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "29",
+   "label": "SPACER,SLEEVE"
+  },
+  {
+   "n": "30",
+   "label": "SWITCH,PRESSURE"
+  },
+  {
+   "n": "31",
+   "label": "VALVE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31"
+ ],
+ "rings": [
+  {
+   "x": 585.5,
+   "y": 340.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 882.0,
+   "y": 99.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 997.0,
+   "y": 63.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1471.5,
+   "y": 139.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1610.0,
+   "y": 113.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1569.0,
+   "y": 513.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1500.0,
+   "y": 790.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1266.0,
+   "y": 532.5,
+   "r": 14.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1361.5,
+   "y": 873.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1064.5,
+   "y": 851.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 999.5,
+   "y": 833.5,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 929.0,
+   "y": 856.0,
+   "r": 24.4,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 895.5,
+   "y": 954.5,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1264.5,
+   "y": 1228.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1136.0,
+   "y": 1903.5,
+   "r": 24.4,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 931.0,
+   "y": 1136.0,
+   "r": 24.4,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 894.5,
+   "y": 1249.0,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1360.5,
+   "y": 1516.0,
+   "r": 25.0,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1371.5,
+   "y": 1664.5,
+   "r": 25.0,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 16×5, L6×1"
+   ]
+  },
+  {
+   "x": 1144.0,
+   "y": 1261.0,
+   "r": 24.4,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1367.0,
+   "y": 1267.5,
+   "r": 24.4,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1019.5,
+   "y": 1986.5,
+   "r": 23.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1393.5,
+   "y": 1600.0,
+   "r": 25.0,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1341.0,
+   "y": 1825.5,
+   "r": 26.8,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 646.0,
+   "y": 2025.0,
+   "r": 23.2,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 511.0,
+   "y": 1994.5,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 194.0,
+   "y": 1306.0,
+   "r": 26.8,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 293.0,
+   "y": 1229.0,
+   "r": 26.8,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 574.0,
+   "y": 1249.5,
+   "r": 26.8,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 639.0,
+   "y": 1234.0,
+   "r": 26.8,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 204.0,
+   "y": 1026.5,
+   "r": 26.8,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 117.5,
+   "y": 950.5,
+   "r": 22.6,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 31×5, 3×1"
+   ]
+  }
+ ],
+ "missing": [
+  "8",
+  "23",
+  "24",
+  "25"
+ ],
+ "svg": "traced/p595-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1805.0,
+  2157.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 165
+}

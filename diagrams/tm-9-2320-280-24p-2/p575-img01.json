@@ -1,0 +1,432 @@
+{
+ "id": "p575-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 575,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 488. Speedometer,speedometer drive,and related parts",
+ "alt": "Parts plate for figure 488: Speedometer,speedometer drive,and related parts.",
+ "size_px": [
+  1904,
+  1972
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "ADAPTER,SPEEDOMETER"
+  },
+  {
+   "n": "2",
+   "label": "SHAFT ASSEMBLY,FLEX"
+  },
+  {
+   "n": "3",
+   "label": ".O-RING"
+  },
+  {
+   "n": "4",
+   "label": ".O-RING"
+  },
+  {
+   "n": "5",
+   "label": "STRAP,TIEDOWN,ELECT"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON H #10-32 X 1/2"
+  },
+  {
+   "n": "7",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "8",
+   "label": "BRACKET,ANGLE"
+  },
+  {
+   "n": "9",
+   "label": "NUT,PLAIN,ASSEMBLED #10-32"
+  },
+  {
+   "n": "10",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "11",
+   "label": "SPEEDOMETER"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,TAPPING #10-24 X 3/8"
+  },
+  {
+   "n": "13",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "14",
+   "label": "BRACKET"
+  },
+  {
+   "n": "15",
+   "label": "WASHER,FLAT 10MM"
+  },
+  {
+   "n": "16",
+   "label": "NUT,PLAIN,HEXAGON 10M-1.5"
+  },
+  {
+   "n": "17",
+   "label": "GEARSHAFT,HELICAL"
+  },
+  {
+   "n": "18",
+   "label": "O-RING"
+  },
+  {
+   "n": "19",
+   "label": "ADAPTER,SPEEDOMETER"
+  },
+  {
+   "n": "20",
+   "label": "RETAINER,PACKING"
+  },
+  {
+   "n": "21",
+   "label": "SEAL"
+  },
+  {
+   "n": "22",
+   "label": "STRAP,RETAINING"
+  },
+  {
+   "n": "23",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "24",
+   "label": "PIN,SHOULDER,HEADLE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "rings": [
+  {
+   "x": 392.5,
+   "y": 325.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1349.5,
+   "y": 1047.5,
+   "r": 20.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×2, 1×1"
+   ]
+  },
+  {
+   "x": 484.0,
+   "y": 553.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 209.5,
+   "y": 519.0,
+   "r": 25.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 4×3, 24×3"
+   ]
+  },
+  {
+   "x": 1491.5,
+   "y": 747.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1775.5,
+   "y": 775.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1537.0,
+   "y": 1055.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1782.0,
+   "y": 1158.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1673.5,
+   "y": 1168.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1572.0,
+   "y": 1487.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1178.0,
+   "y": 1155.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1478.0,
+   "y": 1486.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1353.5,
+   "y": 1312.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1276.5,
+   "y": 1003.0,
+   "r": 22.6,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1089.5,
+   "y": 911.0,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 921.0,
+   "y": 789.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 684.0,
+   "y": 1063.5,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 801.5,
+   "y": 1117.5,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 448.0,
+   "y": 1125.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 461.0,
+   "y": 978.0,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 444.0,
+   "y": 897.0,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 19×5, 9×1"
+   ]
+  },
+  {
+   "x": 426.0,
+   "y": 783.5,
+   "r": 24.4,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 437.0,
+   "y": 727.0,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 105.5,
+   "y": 648.0,
+   "r": 25.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 122.0,
+   "y": 564.0,
+   "r": 24.4,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "2",
+  "11",
+  "24"
+ ],
+ "svg": "traced/p575-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1904.0,
+  1972.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 137
+}

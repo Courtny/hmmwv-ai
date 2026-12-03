@@ -1,0 +1,45 @@
+{
+ "id": "p063-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 63,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 344. Air intake FILTER,M996 and M996A1 ambulance",
+ "alt": "Parts plate for figure 344: Air intake FILTER,M996 and M996A1 ambulance.",
+ "size_px": [
+  1822,
+  733
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "FILTER ELEMENT,AIR"
+  }
+ ],
+ "expected": [
+  "1"
+ ],
+ "rings": [
+  {
+   "x": 270.0,
+   "y": 64.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p063-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  733.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 171
+}

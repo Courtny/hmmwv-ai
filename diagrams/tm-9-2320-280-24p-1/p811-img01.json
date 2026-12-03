@@ -1,0 +1,109 @@
+{
+ "id": "p811-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 811,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 229. Floor mat cover and related HARDWARE,M996,M996A1,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 229: Floor mat cover and related HARDWARE,M996,M996A1,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1822,
+  1478
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "MAT,FLOOR"
+  },
+  {
+   "n": "2",
+   "label": "RIVET,BLIND 1/8"
+  },
+  {
+   "n": "3",
+   "label": "MAT,FLOOR"
+  },
+  {
+   "n": "4",
+   "label": "PROTECTOR,ELECTRICA"
+  },
+  {
+   "n": "5",
+   "label": "RIVET,BLIND 3/16"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 480.5,
+   "y": 704.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 635.5,
+   "y": 704.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 921.0,
+   "y": 631.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1376.0,
+   "y": 461.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1547.0,
+   "y": 347.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p811-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1478.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 142
+}

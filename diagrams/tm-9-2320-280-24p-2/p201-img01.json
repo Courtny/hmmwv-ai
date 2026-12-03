@@ -1,0 +1,173 @@
+{
+ "id": "p201-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 201,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 383. Cargo floor cover and harness assembly",
+ "alt": "Parts plate for figure 383: Cargo floor cover and harness assembly.",
+ "size_px": [
+  1870,
+  1755
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "FLOOR COVER ASSEMBL PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,WOOD #10 X .75 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "3",
+   "label": "MOLDING,METAL PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "4",
+   "label": "MOLDING,METAL PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,MACHINE 3/8-16 X 2.25 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "6",
+   "label": "FLOOR COVER ASSEMBL PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "7",
+   "label": "NUT,PLAIN,BLIND RIV 3/8-16 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "8",
+   "label": "NUT,PLAIN,PLATE PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "9",
+   "label": "CABLE ASSEMBLY,SPEC PART OF KIT P/N 5705611"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 214.5,
+   "y": 216.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 457.5,
+   "y": 62.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 632.5,
+   "y": 120.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 917.5,
+   "y": 112.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1191.0,
+   "y": 243.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1598.0,
+   "y": 454.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1197.0,
+   "y": 683.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 803.0,
+   "y": 1195.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 287.0,
+   "y": 1210.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p201-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1870.0,
+  1755.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 115
+}

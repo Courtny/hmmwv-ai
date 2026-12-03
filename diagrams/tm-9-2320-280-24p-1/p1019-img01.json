@@ -1,0 +1,612 @@
+{
+ "id": "p1019-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1019,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 288. Litter tray extension ASSEMBLY,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 288: Litter tray extension ASSEMBLY,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1762,
+  2181
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "EXTENSION ASSEMBLY,"
+  },
+  {
+   "n": "2",
+   "label": ".TRAY ASSEMBLY R.H"
+  },
+  {
+   "n": "3",
+   "label": "..RIVET,BLIND 3/16 X 7/16"
+  },
+  {
+   "n": "4",
+   "label": "..RIVET,SOLID 3/16 X 5/16"
+  },
+  {
+   "n": "5",
+   "label": "..RAIL SKID,EXTENSION"
+  },
+  {
+   "n": "6",
+   "label": "..SCREW,CAP,HEXAGON H 3/8-16 X 4.00"
+  },
+  {
+   "n": "7",
+   "label": "..WASHER,FLAT 3/8"
+  },
+  {
+   "n": "8",
+   "label": "..TUBE,METALLIC"
+  },
+  {
+   "n": "9",
+   "label": "..RIVET,SOLID 3/16 X 3/8"
+  },
+  {
+   "n": "10",
+   "label": "..SCREW,CAP,HEXAGON H 3/8-16 X 3.50"
+  },
+  {
+   "n": "11",
+   "label": "..TUBE,METALLIC"
+  },
+  {
+   "n": "12",
+   "label": "..FRAME SECTION,STRUC"
+  },
+  {
+   "n": "13",
+   "label": "..NUT,SELF-LOCKING,HE 3/8-16"
+  },
+  {
+   "n": "14",
+   "label": "..FRAME SECTION,STRUC R.H"
+  },
+  {
+   "n": "15",
+   "label": "..LEG,STOP"
+  },
+  {
+   "n": "16",
+   "label": "..FRAME SECTION,STRUC"
+  },
+  {
+   "n": "17",
+   "label": "..RIVET,SOLID 5/16 X 1.00"
+  },
+  {
+   "n": "18",
+   "label": "..BRACKET,ANGLE R.H"
+  },
+  {
+   "n": "19",
+   "label": ".WASHER,FLAT 1/4"
+  },
+  {
+   "n": "20",
+   "label": ".NUT,SELF-LOCKING,HE 5/16-18"
+  },
+  {
+   "n": "21",
+   "label": ".WASHER,FLAT 5/16"
+  },
+  {
+   "n": "22",
+   "label": ".NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "23",
+   "label": ".SCREW,CAP,HEXAGON H LOWER ARM,5/ 16-18 X 1.50"
+  },
+  {
+   "n": "24",
+   "label": ".SCREW,CAP,HEXAGON H 1/4-20 X 1.00."
+  },
+  {
+   "n": "25",
+   "label": ".STRAP ASSEMBLY"
+  },
+  {
+   "n": "26",
+   "label": ".BOLT,MACHINE UPPER ARM,5/16 18 X 1.125"
+  },
+  {
+   "n": "27",
+   "label": ".ARM ASSEMBLY,RAIL"
+  },
+  {
+   "n": "28",
+   "label": "..LOCKING ARM,EXTENSI"
+  },
+  {
+   "n": "29",
+   "label": "..WASHER,FLAT 1/4"
+  },
+  {
+   "n": "30",
+   "label": "..NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "31",
+   "label": "..BRACKET,DOUBLE ANGL"
+  },
+  {
+   "n": "32",
+   "label": "..SCREW,CAP,HEXAGON H 1/4-20 X 1.25"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32"
+ ],
+ "rings": [
+  {
+   "x": 34.5,
+   "y": 114.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 471.5,
+   "y": 515.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 765.0,
+   "y": 683.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 911.5,
+   "y": 954.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1272.0,
+   "y": 1240.0,
+   "r": 17.2,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1293.0,
+   "y": 1384.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 994.0,
+   "y": 1398.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1213.0,
+   "y": 1739.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1054.5,
+   "y": 1846.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1257.5,
+   "y": 1486.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1292.5,
+   "y": 1570.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1275.5,
+   "y": 1715.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1329.0,
+   "y": 1997.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×2, 11×2"
+   ]
+  },
+  {
+   "x": 1282.5,
+   "y": 2073.0,
+   "r": 22.6,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 927.5,
+   "y": 1441.0,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 962.0,
+   "y": 1887.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1038.0,
+   "y": 1652.0,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 929.5,
+   "y": 1559.5,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 567.5,
+   "y": 1061.5,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 249.5,
+   "y": 895.0,
+   "r": 22.6,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 17×4, 7×1, L7×1"
+   ]
+  },
+  {
+   "x": 305.0,
+   "y": 818.5,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 324.0,
+   "y": 1484.0,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1545.5,
+   "y": 1880.5,
+   "r": 23.8,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1692.0,
+   "y": 1890.5,
+   "r": 25.6,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1526.5,
+   "y": 2072.0,
+   "r": 22.6,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 434.5,
+   "y": 2097.5,
+   "r": 21.4,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1637.5,
+   "y": 2098.0,
+   "r": 25.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 838.5,
+   "y": 1768.0,
+   "r": 25.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 315.5,
+   "y": 2049.0,
+   "r": 25.0,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 410.5,
+   "y": 1757.0,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 234.5,
+   "y": 1431.0,
+   "r": 25.0,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 709.5,
+   "y": 90.0,
+   "r": 25.0,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 704.5,
+   "y": 1348.0,
+   "r": 25.0,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 422.0,
+   "y": 1478.5,
+   "r": 25.6,
+   "text": "28",
+   "n": "28",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 702.0,
+   "y": 1489.0,
+   "r": 25.6,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 774.5,
+   "y": 1509.0,
+   "r": 26.2,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 548.5,
+   "y": 1578.5,
+   "r": 22.6,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 481.5,
+   "y": 1386.0,
+   "r": 25.0,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "2",
+  "27"
+ ],
+ "svg": "traced/p1019-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1762.0,
+  2181.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 122
+}

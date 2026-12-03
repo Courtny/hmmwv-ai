@@ -1,0 +1,95 @@
+{
+ "id": "p427-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 427,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 451. Kit,prime mover,lt. HOWITZER,105 MM L119,PIONEER tool stowage tray hardware and parking brake hardware",
+ "alt": "Parts plate for figure 451: Kit,prime mover,lt. HOWITZER,105 MM L119,PIONEER tool stowage tray hardware and parking brake hardware.",
+ "size_px": [
+  1822,
+  1911
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BUMPER,NONMETALLIC PIONEER TOOL TRAY,STOP,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,LOCK 1/4,PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,MACHINE PART OF KIT P/N 57K1628"
+  },
+  {
+   "n": "KIT",
+   "label": "MODIFICATION KIT,VE PRIME MOVER,LT. HOWITZER 105 MM L119"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 1538.5,
+   "y": 1716.0,
+   "r": 28.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 343.0,
+   "y": 1753.5,
+   "r": 27.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1511.5,
+   "y": 638.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 705.0,
+   "y": 1848.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p427-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1911.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 322
+}

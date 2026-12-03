@@ -1,0 +1,175 @@
+{
+ "id": "p637-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 637,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 502. Special tools,axle differential",
+ "alt": "Parts plate for figure 502: Special tools,axle differential.",
+ "size_px": [
+  1822,
+  2168
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "REMOVER,BEARING AND BOI: SEE PARA. 5.I PART OF KIT P/N 57K0266"
+  },
+  {
+   "n": "2",
+   "label": "INSERTER,BEARING AN BOI: SEE PARA. 5.I PART OF KIT P/N 57K0266"
+  },
+  {
+   "n": "3",
+   "label": "DRIVE TOOL,SEAL BOI: SEE PARA 5.I PART OF KIT P/N 57K0268"
+  },
+  {
+   "n": "4",
+   "label": "INSERTER,BEARING AN BOI: SEE PARA. 5.I PART OF KIT P/N 57K0268"
+  },
+  {
+   "n": "5",
+   "label": "ADAPTER,AXLE FIXTUR PART OF KIT P/N 57K0266"
+  },
+  {
+   "n": "6",
+   "label": "SPREADER,AXLE HOUSI PART OF KIT P/N 57K0266"
+  },
+  {
+   "n": "7",
+   "label": "TOOL KIT,PINION SETTING GAUGE,BOI: SEE PARA. 5.I,PART OF KIT P/N 57K0266"
+  },
+  {
+   "n": "8",
+   "label": "INSERTER,BEARING AN PART OF KIT P/N 57K0266"
+  },
+  {
+   "n": "9",
+   "label": "REMOVER,BEARING AND PART OF KIT P/N 57K0266"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 524.0,
+   "y": 240.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 953.0,
+   "y": 87.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1474.5,
+   "y": 89.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1206.0,
+   "y": 852.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1641.5,
+   "y": 1625.0,
+   "r": 16.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 668.5,
+   "y": 1658.0,
+   "r": 16.0,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 512.5,
+   "y": 1085.0,
+   "r": 16.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 614.0,
+   "y": 556.0,
+   "r": 16.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 968.5,
+   "y": 475.0,
+   "r": 16.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×3, G×1"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p637-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2168.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 55
+}

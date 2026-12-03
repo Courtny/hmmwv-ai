@@ -1,0 +1,346 @@
+{
+ "id": "p1049-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1049,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 300. Patient compartment heater and A/C DUCTS,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 300: Patient compartment heater and A/C DUCTS,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1765,
+  2159
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "PANEL,BODY,VEHICULA"
+  },
+  {
+   "n": "2",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "3",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "4",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "5",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "6",
+   "label": "HOSE,AIR DUCT"
+  },
+  {
+   "n": "7",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "8",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "9",
+   "label": "SHIELD,HEATER DUCT"
+  },
+  {
+   "n": "10",
+   "label": "NUT,SHEET SPRING #8-32"
+  },
+  {
+   "n": "11",
+   "label": "PIPE,AIR CONDITIONI"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,MACHINE #8-32 X .50"
+  },
+  {
+   "n": "13",
+   "label": "WASHER,FLAT #8"
+  },
+  {
+   "n": "14",
+   "label": "SPACER,PLATE"
+  },
+  {
+   "n": "15",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "16",
+   "label": "VENTILATOR,AIR CIRC"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16"
+ ],
+ "rings": [
+  {
+   "x": 1199.5,
+   "y": 881.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1094.5,
+   "y": 186.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 645.0,
+   "y": 1229.5,
+   "r": 15.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1172.5,
+   "y": 119.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1347.0,
+   "y": 54.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 701.5,
+   "y": 1320.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1298.0,
+   "y": 522.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1214.5,
+   "y": 1112.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1243.5,
+   "y": 669.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 682.0,
+   "y": 1150.5,
+   "r": 15.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 849.0,
+   "y": 355.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1113.0,
+   "y": 995.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 564.0,
+   "y": 1364.0,
+   "r": 13.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1175.5,
+   "y": 1465.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 433.5,
+   "y": 2001.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1174.0,
+   "y": 1309.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1200.0,
+   "y": 1370.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 959.5,
+   "y": 1868.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 344.5,
+   "y": 1811.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 12×3, 2×2"
+   ]
+  },
+  {
+   "x": 680.5,
+   "y": 893.0,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 376.5,
+   "y": 754.5,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '16' on a second pass"
+   ]
+  }
+ ],
+ "missing": [
+  "11",
+  "13",
+  "14"
+ ],
+ "svg": "traced/p1049-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1765.0,
+  2159.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 166
+}

@@ -1,0 +1,288 @@
+{
+ "id": "p1061-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1061,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 306. NBC piping for #6 & 7 HEATERS,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 306: NBC piping for #6 & 7 HEATERS,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1674,
+  1613
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "ELBOW,TUBE"
+  },
+  {
+   "n": "2",
+   "label": "PIPE,STRAIGHT,PVC MAKE FROM PIPE,P/N D1785,15.88 INCHES LONG"
+  },
+  {
+   "n": "3",
+   "label": "TEE,PIPE 2.50"
+  },
+  {
+   "n": "4",
+   "label": "CLAMP,HOSE"
+  },
+  {
+   "n": "5",
+   "label": "CONNECTOR,TUBING,ST"
+  },
+  {
+   "n": "6",
+   "label": "COUPLING,PIPE 1.66 INCHES LONG"
+  },
+  {
+   "n": "7",
+   "label": "PIPE,STRAIGHT,PVC MAKE FROM PIPE,P/N D1785,30.72 INCHES LONG"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,TAPPING"
+  },
+  {
+   "n": "9",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "10",
+   "label": "PIPE,STRAIGHT,PVC MAKE FROM PIPE,P/N D1785,31.38 INCHES LONG"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 483.0,
+   "y": 61.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 500.5,
+   "y": 1343.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 662.5,
+   "y": 231.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 790.0,
+   "y": 357.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 891.0,
+   "y": 451.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 602.0,
+   "y": 571.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1061.0,
+   "y": 618.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 606.0,
+   "y": 778.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1336.0,
+   "y": 1239.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 973.0,
+   "y": 535.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 599.5,
+   "y": 678.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1337.0,
+   "y": 1341.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1163.0,
+   "y": 726.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1367.5,
+   "y": 919.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 268.0,
+   "y": 443.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 266.5,
+   "y": 1143.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 177.0,
+   "y": 161.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 222.5,
+   "y": 852.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 254.0,
+   "y": 566.0,
+   "r": 24.4,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p1061-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1674.0,
+  1613.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 50
+}

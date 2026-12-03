@@ -1,0 +1,403 @@
+{
+ "id": "p277-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 277,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 403. Troop seat assembly,left and right",
+ "alt": "Parts plate for figure 403: Troop seat assembly,left and right.",
+ "size_px": [
+  1822,
+  1673
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "RETAINER ASSEMBLY,B USE ON L.H. SIDE RACK ASSY"
+  },
+  {
+   "n": "2",
+   "label": "BOARD SEAT"
+  },
+  {
+   "n": "3",
+   "label": "NUT,PLAIN ASSEMBLED 5/16-18"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT 5/16"
+  },
+  {
+   "n": "5",
+   "label": "RETAINER,BOW,VEHICU"
+  },
+  {
+   "n": "6",
+   "label": "RETAINER ASSEMBLY,B USE ON R.H. SIDE RACK ASSY"
+  },
+  {
+   "n": "7",
+   "label": "CHANNEL ASSEMBLY R.H"
+  },
+  {
+   "n": "8",
+   "label": "PIN,COTTER 3/32 X 1.00"
+  },
+  {
+   "n": "9",
+   "label": "PIN,STRAIGHT,HEADED 3/8 X 2.00"
+  },
+  {
+   "n": "10",
+   "label": "BOLT,SQUARE NECK 5/16-18 X 1.75"
+  },
+  {
+   "n": "11",
+   "label": "PIN,QUICK RELEASE"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,TAPPING #8-18 X 1/2"
+  },
+  {
+   "n": "13",
+   "label": "BOLT,SQUARE NECK 5/16-18 X 1.50"
+  },
+  {
+   "n": "14",
+   "label": "BOARD SEAT"
+  },
+  {
+   "n": "15",
+   "label": "SEAT,VEHICULAR"
+  },
+  {
+   "n": "16",
+   "label": "CHANNEL ASSEMBLY L.H"
+  },
+  {
+   "n": "17",
+   "label": "BUMPER,NONMETALLIC"
+  },
+  {
+   "n": "18",
+   "label": "SUPPORT,SEAT,VEHICU REAR"
+  },
+  {
+   "n": "19",
+   "label": "BUMPER,NONMETALLIC"
+  },
+  {
+   "n": "20",
+   "label": "SPACER"
+  },
+  {
+   "n": "21",
+   "label": "RETAINER ASSEMBLY,B L.H"
+  },
+  {
+   "n": "22",
+   "label": "RETAINER,BOW,VEHICU"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22"
+ ],
+ "rings": [
+  {
+   "x": 273.5,
+   "y": 239.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 910.5,
+   "y": 89.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 474.0,
+   "y": 261.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 550.5,
+   "y": 153.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1202.5,
+   "y": 1200.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 594.0,
+   "y": 184.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 641.0,
+   "y": 213.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 916.0,
+   "y": 275.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 937.5,
+   "y": 516.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1012.0,
+   "y": 734.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1188.0,
+   "y": 703.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1275.5,
+   "y": 540.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1405.5,
+   "y": 767.5,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1403.0,
+   "y": 950.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1626.5,
+   "y": 1008.5,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1503.5,
+   "y": 1440.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1113.5,
+   "y": 1290.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1036.0,
+   "y": 1203.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 670.0,
+   "y": 1492.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 521.5,
+   "y": 1141.0,
+   "r": 22.6,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 621.0,
+   "y": 879.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 691.5,
+   "y": 677.0,
+   "r": 25.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 81.0,
+   "y": 766.0,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 92.5,
+   "y": 574.0,
+   "r": 25.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p277-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1673.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 100
+}

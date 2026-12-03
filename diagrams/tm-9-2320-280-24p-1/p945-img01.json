@@ -1,0 +1,496 @@
+{
+ "id": "p945-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 945,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 271. Cargo shell assemblies",
+ "alt": "Parts plate for figure 271: Cargo shell assemblies.",
+ "size_px": [
+  1783,
+  1932
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SHELL,CARGO,VEHICUL BASIC ARMOR, L.H"
+  },
+  {
+   "n": "2",
+   "label": ".SCREW,MACHINE 1/2-20 X 3.00"
+  },
+  {
+   "n": "3",
+   "label": ".RETAINER,HELICAL CO"
+  },
+  {
+   "n": "4",
+   "label": ".SPRING,HELICAL,COMP"
+  },
+  {
+   "n": "5",
+   "label": ".NUT 1/2-20"
+  },
+  {
+   "n": "6",
+   "label": ".RETAINER,HELICAL CO"
+  },
+  {
+   "n": "7",
+   "label": ".CARGO SHELL L.H"
+  },
+  {
+   "n": "8",
+   "label": ".WASHER,FLAT 1/4"
+  },
+  {
+   "n": "9",
+   "label": ".NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "10",
+   "label": ".WASHER,FLAT 7/16"
+  },
+  {
+   "n": "11",
+   "label": ".PIN,SHOULDER,HEADLE"
+  },
+  {
+   "n": "12",
+   "label": ".NUT,SELF-LOCKING,HE 7/16-14"
+  },
+  {
+   "n": "13",
+   "label": ".SPACER,PLATE"
+  },
+  {
+   "n": "14",
+   "label": ".WEDGE,DOOR DOVETAIL"
+  },
+  {
+   "n": "15",
+   "label": ".SCREW,MACHINE 1/4-20 X 3/4"
+  },
+  {
+   "n": "16",
+   "label": ".WASHER,LOCK 1/2"
+  },
+  {
+   "n": "17",
+   "label": ".WASHER,FLAT 1/2"
+  },
+  {
+   "n": "18",
+   "label": "SHELL,CARGO,VEHICUL BASIC ARMOR, R.H"
+  },
+  {
+   "n": "19",
+   "label": ".SCREW,MACHINE 1/2-20 X 3.00"
+  },
+  {
+   "n": "20",
+   "label": ".RETAINER,HELICAL CO"
+  },
+  {
+   "n": "21",
+   "label": ".SPRING,HELICAL,COMP"
+  },
+  {
+   "n": "22",
+   "label": ".NUT 1/2-20"
+  },
+  {
+   "n": "23",
+   "label": ".RETAINER,HELICAL CO"
+  },
+  {
+   "n": "24",
+   "label": ".PIN,SHOULDER,HEADLE FRONT"
+  },
+  {
+   "n": "25",
+   "label": ".WASHER,FLAT 7/16"
+  },
+  {
+   "n": "26",
+   "label": ".CARGO SHELL R.H"
+  },
+  {
+   "n": "27",
+   "label": ".NUT,SELF-LOCKING,HE 7/16-14"
+  },
+  {
+   "n": "28",
+   "label": ".WASHER,LOCK 1/2"
+  },
+  {
+   "n": "29",
+   "label": ".WASHER,FLAT 1/2"
+  },
+  {
+   "n": "30",
+   "label": "STRAP,WEBBING"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30"
+ ],
+ "rings": [
+  {
+   "x": 473.5,
+   "y": 455.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 493.0,
+   "y": 556.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 512.5,
+   "y": 628.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 516.5,
+   "y": 692.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 400.5,
+   "y": 1190.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 532.0,
+   "y": 740.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 674.0,
+   "y": 634.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 791.5,
+   "y": 602.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 829.5,
+   "y": 582.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 918.0,
+   "y": 695.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 846.0,
+   "y": 948.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 996.0,
+   "y": 700.5,
+   "r": 19.6,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×3, 17×2"
+   ]
+  },
+  {
+   "x": 795.0,
+   "y": 937.5,
+   "r": 22.0,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1112.0,
+   "y": 960.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1058.5,
+   "y": 988.0,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 982.5,
+   "y": 1026.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 389.5,
+   "y": 1145.5,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1136.0,
+   "y": 1097.0,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 19×5, 9×1"
+   ]
+  },
+  {
+   "x": 1166.0,
+   "y": 1182.5,
+   "r": 25.6,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1193.5,
+   "y": 1254.0,
+   "r": 22.6,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1199.5,
+   "y": 1316.0,
+   "r": 26.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1218.0,
+   "y": 1361.5,
+   "r": 25.6,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1397.5,
+   "y": 1105.0,
+   "r": 26.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1471.5,
+   "y": 1107.5,
+   "r": 25.0,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1511.0,
+   "y": 1779.5,
+   "r": 24.4,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1604.5,
+   "y": 1137.0,
+   "r": 26.2,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1605.0,
+   "y": 1797.5,
+   "r": 25.6,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 27×5, 2×1"
+   ]
+  },
+  {
+   "x": 817.5,
+   "y": 1382.0,
+   "r": 26.2,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "17",
+  "18",
+  "28",
+  "29"
+ ],
+ "svg": "traced/p945-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1783.0,
+  1932.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 87
+}

@@ -1,0 +1,263 @@
+{
+ "id": "p201-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 201,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 47. Instrument cluster assembly",
+ "alt": "Parts plate for figure 47: Instrument cluster assembly.",
+ "size_px": [
+  1862,
+  1958
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "LIGHT,INDICATOR"
+  },
+  {
+   "n": "2",
+   "label": "LAMP,INCANDESCENT CLEAR"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,TAPPING"
+  },
+  {
+   "n": "4",
+   "label": "LIGHT,INDICATOR"
+  },
+  {
+   "n": "5",
+   "label": "GASKET"
+  },
+  {
+   "n": "6",
+   "label": "PANEL,VEHICULAR OPE"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,MACHINE #8-32 X 3/8"
+  },
+  {
+   "n": "8",
+   "label": "PANEL,VEHICULAR OPE"
+  },
+  {
+   "n": "9",
+   "label": "INDICATOR,TEMPERATU"
+  },
+  {
+   "n": "10",
+   "label": "METER,ARBITRARY SCA"
+  },
+  {
+   "n": "11",
+   "label": "GAGE,PRESSURE,DIAL"
+  },
+  {
+   "n": "12",
+   "label": "INDICATOR,LIQUID QU"
+  },
+  {
+   "n": "13",
+   "label": "LENS,LIGHT"
+  },
+  {
+   "n": "14",
+   "label": "PACKING,PREFORMED"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14"
+ ],
+ "rings": [
+  {
+   "x": 1738.0,
+   "y": 488.0,
+   "r": 13.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 480.5,
+   "y": 492.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1832.5,
+   "y": 1759.5,
+   "r": 20.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×2, 17×2, 1×1"
+   ]
+  },
+  {
+   "x": 610.5,
+   "y": 557.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 652.0,
+   "y": 420.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1498.0,
+   "y": 447.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1632.0,
+   "y": 528.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1405.5,
+   "y": 668.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 952.5,
+   "y": 395.5,
+   "r": 14.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '8' on a second pass"
+   ]
+  },
+  {
+   "x": 1379.5,
+   "y": 1122.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1763.5,
+   "y": 1352.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×2, 6×1"
+   ]
+  },
+  {
+   "x": 1775.5,
+   "y": 1611.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 10×3, 01×1"
+   ]
+  },
+  {
+   "x": 1535.5,
+   "y": 1767.5,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 12×4, 112×1"
+   ]
+  },
+  {
+   "x": 1549.0,
+   "y": 1696.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 13×5, 3×1"
+   ]
+  }
+ ],
+ "missing": [
+  "7",
+  "11",
+  "14"
+ ],
+ "svg": "traced/p201-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1862.0,
+  1958.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 147
+}

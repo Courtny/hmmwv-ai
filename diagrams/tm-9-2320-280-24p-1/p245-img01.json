@@ -1,0 +1,450 @@
+{
+ "id": "p245-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 245,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 65. Blackout,dome,and spotlight M996,M996A1,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 65: Blackout,dome,and spotlight M996,M996A1,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1817,
+  2166
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "MOLDING,METAL"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,CAP,HEXAGON H #10-32 X 3/4"
+  },
+  {
+   "n": "3",
+   "label": "LIGHT,MARKER,CLEARA"
+  },
+  {
+   "n": "4",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "5",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "6",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "7",
+   "label": ".GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "8",
+   "label": ".SCREW,MACHINE #6-32 X 3/4"
+  },
+  {
+   "n": "9",
+   "label": ".LENS,LIGHT"
+  },
+  {
+   "n": "10",
+   "label": ".LAMP,INCANDESCENT 15 CANDLE POWER."
+  },
+  {
+   "n": "11",
+   "label": ".BASE,LAMPHOLDER"
+  },
+  {
+   "n": "12",
+   "label": "LIGHT,DOME"
+  },
+  {
+   "n": "13",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "14",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "15",
+   "label": ".SCREW,MACHINE #6-32 X 3/4"
+  },
+  {
+   "n": "16",
+   "label": ".LAMP,INCANDESCENT"
+  },
+  {
+   "n": "17",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "18",
+   "label": "RIVET,BLIND 1/8"
+  },
+  {
+   "n": "19",
+   "label": "SCREW,MACHINE #10-32 X 5/8"
+  },
+  {
+   "n": "20",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "21",
+   "label": "NUT #10-32"
+  },
+  {
+   "n": "22",
+   "label": "STAND,LIGHT"
+  },
+  {
+   "n": "23",
+   "label": "SCREW,MACHINE #10-32 X 1.00"
+  },
+  {
+   "n": "24",
+   "label": "SPOTLIGHT"
+  },
+  {
+   "n": "25",
+   "label": ".LAMP,INCANDESCENT 15 CANDLE POWER."
+  },
+  {
+   "n": "26",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "27",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27"
+ ],
+ "rings": [
+  {
+   "x": 635.0,
+   "y": 849.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1420.5,
+   "y": 1272.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 867.5,
+   "y": 1215.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1363.0,
+   "y": 1299.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1311.0,
+   "y": 1381.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1194.0,
+   "y": 1424.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 7×3, 8×1"
+   ]
+  },
+  {
+   "x": 1666.5,
+   "y": 1646.0,
+   "r": 15.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1121.5,
+   "y": 1757.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 81.5,
+   "y": 2087.0,
+   "r": 16.6,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 945.5,
+   "y": 1332.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 959.0,
+   "y": 1103.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×5, 17×1"
+   ]
+  },
+  {
+   "x": 1681.0,
+   "y": 1330.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1475.5,
+   "y": 1381.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1652.5,
+   "y": 1447.0,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1637.5,
+   "y": 1811.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1459.0,
+   "y": 1281.0,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 17×5, 1×1"
+   ]
+  },
+  {
+   "x": 792.0,
+   "y": 1310.0,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1272.5,
+   "y": 1603.0,
+   "r": 23.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 738.0,
+   "y": 1231.0,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 465.5,
+   "y": 1162.5,
+   "r": 26.2,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 315.5,
+   "y": 1177.0,
+   "r": 22.6,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 477.0,
+   "y": 1402.5,
+   "r": 25.6,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 702.0,
+   "y": 1439.0,
+   "r": 25.6,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 779.5,
+   "y": 1634.5,
+   "r": 26.2,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 267.5,
+   "y": 890.5,
+   "r": 25.0,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "3",
+  "4",
+  "9",
+  "12",
+  "16",
+  "24",
+  "27"
+ ],
+ "svg": "traced/p245-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1817.0,
+  2166.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 215
+}

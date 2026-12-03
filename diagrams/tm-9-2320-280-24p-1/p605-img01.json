@@ -1,0 +1,93 @@
+{
+ "id": "p605-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 605,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 164. Hydro-booster",
+ "alt": "Parts plate for figure 164: Hydro-booster.",
+ "size_px": [
+  1652,
+  1177
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BRAKE BOOSTER ASSEM"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,LOCK 3/8"
+  },
+  {
+   "n": "4",
+   "label": "NUT,SELF-LOCKING,HE 3/8-16"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "rings": [
+  {
+   "x": 412.5,
+   "y": 32.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1415.5,
+   "y": 848.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1480.5,
+   "y": 878.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1535.0,
+   "y": 905.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p605-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1652.0,
+  1177.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 42
+}

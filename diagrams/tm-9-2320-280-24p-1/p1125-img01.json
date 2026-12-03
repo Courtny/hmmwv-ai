@@ -1,0 +1,288 @@
+{
+ "id": "p1125-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1125,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 326. Ambulance soft top enclosure,rear bow,and mounting components",
+ "alt": "Parts plate for figure 326: Ambulance soft top enclosure,rear bow,and mounting components.",
+ "size_px": [
+  1646,
+  2100
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOW,VEHICULAR TOP"
+  },
+  {
+   "n": "2",
+   "label": ".SCREW,CAP,SOCKET HE 1/4-20 X 3/4"
+  },
+  {
+   "n": "3",
+   "label": ".STRAP,WEBBING"
+  },
+  {
+   "n": "4",
+   "label": "..BUCKLE"
+  },
+  {
+   "n": "5",
+   "label": "SCREW #10-32 X 5/8"
+  },
+  {
+   "n": "6",
+   "label": "HANDLE,BOW"
+  },
+  {
+   "n": "7",
+   "label": "NUT,SELF-LOCKING,HE #10-32"
+  },
+  {
+   "n": "8",
+   "label": "PIN,GROOVED,HEADED 1/4 X 1.515"
+  },
+  {
+   "n": "9",
+   "label": "STRAP,RETAINING"
+  },
+  {
+   "n": "10",
+   "label": "RING,RETAINING"
+  },
+  {
+   "n": "11",
+   "label": "WASHER,FLAT 1/4"
+  },
+  {
+   "n": "12",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20"
+  },
+  {
+   "n": "13",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 7/8"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13"
+ ],
+ "rings": [
+  {
+   "x": 34.0,
+   "y": 96.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 171.0,
+   "y": 70.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 948.5,
+   "y": 418.0,
+   "r": 14.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1072.0,
+   "y": 436.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 338.0,
+   "y": 66.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 413.5,
+   "y": 63.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1345.0,
+   "y": 887.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 567.5,
+   "y": 1006.0,
+   "r": 12.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 559.5,
+   "y": 1022.5,
+   "r": 11.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 544.0,
+   "y": 1055.0,
+   "r": 12.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 536.0,
+   "y": 1072.0,
+   "r": 12.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1153.0,
+   "y": 1076.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 488.5,
+   "y": 1170.5,
+   "r": 11.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 490.0,
+   "y": 1267.5,
+   "r": 11.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 631.0,
+   "y": 1790.0,
+   "r": 12.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 581.0,
+   "y": 1889.5,
+   "r": 13.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 997.0,
+   "y": 1206.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "6",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13"
+ ],
+ "svg": "traced/p1125-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1646.0,
+  2100.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 134
+}

@@ -1,0 +1,321 @@
+{
+ "id": "p215-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 215,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 390. Step assembly,support assembly,and mounting hardware",
+ "alt": "Parts plate for figure 390: Step assembly,support assembly,and mounting hardware.",
+ "size_px": [
+  1821,
+  2082
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SUPPORT ASSEMBLY,BO PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "2",
+   "label": "SCREW,CAP,HEXAGON H 1/2-20 X 1.50, PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,FLAT 1/2 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "4",
+   "label": "NUT,SELF-LOCKING,CA 1/2-20 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "5",
+   "label": "NUT,SELF-LOCKING,HE 5/16-18 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "6",
+   "label": "BOLT,MACHINE 5/16-18 X 1.25 PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,MACHINE 3/8-24 X 1.25,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT 3/8,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "9",
+   "label": "NUT,SELF-LOCKING,HE 3/8-24,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "10",
+   "label": "LADDER,VEHICLE BOAR PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "11",
+   "label": "PIN,STRAIGHT,HEADER 7/16 X .531, PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "12",
+   "label": "PLATE,MOUNTING PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "13",
+   "label": "SCREW,WOOD #10 X .75,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "14",
+   "label": "PIN,COTTER 1/16,PART OF KIT P/N 5705611"
+  },
+  {
+   "n": "15",
+   "label": "SCREW,CAP,HEXAGON H 3/8-24 X 2.00, PART OF KIT P/N 5705611"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "rings": [
+  {
+   "x": 282.0,
+   "y": 89.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 403.0,
+   "y": 1474.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 749.0,
+   "y": 370.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 756.0,
+   "y": 125.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 920.0,
+   "y": 62.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 388.5,
+   "y": 699.5,
+   "r": 11.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '4' on a second pass"
+   ]
+  },
+  {
+   "x": 1079.5,
+   "y": 67.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '5' on a second pass"
+   ]
+  },
+  {
+   "x": 740.0,
+   "y": 799.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1035.5,
+   "y": 1212.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 648.0,
+   "y": 617.5,
+   "r": 11.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1246.0,
+   "y": 1367.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 323.0,
+   "y": 1549.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 532.0,
+   "y": 1480.5,
+   "r": 20.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 311.0,
+   "y": 1654.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1148.5,
+   "y": 2004.5,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 773.5,
+   "y": 1672.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '11' on a second pass"
+   ]
+  },
+  {
+   "x": 754.0,
+   "y": 1364.5,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '12' on a second pass"
+   ]
+  },
+  {
+   "x": 685.5,
+   "y": 1257.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 511.0,
+   "y": 1947.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "15"
+ ],
+ "svg": "traced/p215-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1821.0,
+  2082.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 282
+}

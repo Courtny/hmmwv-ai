@@ -1,0 +1,95 @@
+{
+ "id": "p101-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 101,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 358. Data plates,winch",
+ "alt": "Parts plate for figure 358: Data plates,winch.",
+ "size_px": [
+  1544,
+  1727
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "MARKER,IDENTIFICATI"
+  },
+  {
+   "n": "2",
+   "label": "PLATE,INSTRUCTION"
+  },
+  {
+   "n": "3",
+   "label": "PLATE,INSTRUCTION"
+  },
+  {
+   "n": "4",
+   "label": "DECAL WINCH OPERATION, USBL EFF 1 THRU 99,999"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "rings": [
+  {
+   "x": 1004.0,
+   "y": 144.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1006.0,
+   "y": 1001.5,
+   "r": 12.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1452.5,
+   "y": 390.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 352.5,
+   "y": 503.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1"
+ ],
+ "svg": "traced/p101-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1544.0,
+  1727.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 152
+}

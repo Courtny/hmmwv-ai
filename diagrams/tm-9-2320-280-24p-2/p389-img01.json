@@ -1,0 +1,412 @@
+{
+ "id": "p389-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 389,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 438. KIT,S250 shelter mounting components",
+ "alt": "Parts plate for figure 438: KIT,S250 shelter mounting components.",
+ "size_px": [
+  1819,
+  1908
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SUPPORT ASSEMBLY,MO PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,FLAT 1/2,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "4",
+   "label": "BOLT,MACHINE 1/2-13 X 1.50,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "5",
+   "label": "BOLT,MACHINE 1/2-13 X 2.25,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON 1/2-13 X 1.75 PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X 1.375,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,FLAT 3/8,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "9",
+   "label": "NUT,SELF-LOCKING,HE 3/8-16,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "10",
+   "label": "BRACKET,MOUNTING PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "11",
+   "label": "NUT,SELF-LOCKING,HE 1/2-13,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "12",
+   "label": "BOLT,SELF-LOCKING 1/2-13 X 2.50, PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "13",
+   "label": "WASHER,LOCK 1/2,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "14",
+   "label": "SPACER,PLATE PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "15",
+   "label": "PLATE,REINFORCEMENT PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "16",
+   "label": "SPACER,PLATE 0.09,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "17",
+   "label": "BOLT,MACHINE 7/16-14 X 2.50,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "18",
+   "label": "WASHER,LOCK 29/64,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "19",
+   "label": "WASHER,FLAT 7/16,PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "20",
+   "label": "BRACKET,MOUNTING PART OF KIT P/N 57K3542"
+  },
+  {
+   "n": "21",
+   "label": "PLATE,REINFORCEMENT B-BEAM,PART OF KIT P/N 57K3542"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "rings": [
+  {
+   "x": 1621.5,
+   "y": 1239.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1074.0,
+   "y": 1761.0,
+   "r": 20.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×1, 11×1"
+   ]
+  },
+  {
+   "x": 746.5,
+   "y": 261.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 479.5,
+   "y": 343.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 900.5,
+   "y": 206.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 883.5,
+   "y": 328.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1067.0,
+   "y": 371.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 861.5,
+   "y": 1075.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 925.0,
+   "y": 1592.0,
+   "r": 19.6,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 663.5,
+   "y": 88.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1014.0,
+   "y": 225.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1050.5,
+   "y": 693.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1582.0,
+   "y": 1099.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1032.0,
+   "y": 290.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1317.5,
+   "y": 454.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1413.5,
+   "y": 578.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1764.5,
+   "y": 849.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1218.5,
+   "y": 566.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1468.5,
+   "y": 617.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1686.5,
+   "y": 829.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1329.0,
+   "y": 1297.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1318.0,
+   "y": 1593.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×1, 6×1"
+   ]
+  },
+  {
+   "x": 1702.5,
+   "y": 1016.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1182.5,
+   "y": 1211.5,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "10",
+  "12",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "svg": "traced/p389-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1819.0,
+  1908.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 228
+}

@@ -1,0 +1,477 @@
+{
+ "id": "p917-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 917,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 262. I.V. bag straps and hooks, oxygen bottle stowage,and spine board strap ASSEMBLIES,M996,M996A1, M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 262: I.V. bag straps and hooks, oxygen bottle stowage,and spine board strap ASSEMBLIES,M996,M996A1, M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1832,
+  2033
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "2",
+   "label": "LOOP,STRAP FASTENER"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,MACHINE #10-32 X .75"
+  },
+  {
+   "n": "4",
+   "label": "NUT,PLAIN,BLIND RIV 1/4-20"
+  },
+  {
+   "n": "5",
+   "label": "BOLT,EYE 1/4-20 X .75"
+  },
+  {
+   "n": "6",
+   "label": "SNAP HOOK"
+  },
+  {
+   "n": "7",
+   "label": "NUT,PLAIN,BLIND RIV #10-32"
+  },
+  {
+   "n": "8",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "9",
+   "label": "SCREW,MACHINE #10-32 X .75"
+  },
+  {
+   "n": "10",
+   "label": "HANDLE,BOW"
+  },
+  {
+   "n": "11",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "12",
+   "label": "NUT,SELF-LOCKING,HE #10-32"
+  },
+  {
+   "n": "13",
+   "label": "SCREW,MACHINE #10-32 X 5/8"
+  },
+  {
+   "n": "14",
+   "label": "BUMPER,NONMETALLIC"
+  },
+  {
+   "n": "15",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "16",
+   "label": "NUT,PLAIN,BLIND RIV #10-32"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16"
+ ],
+ "rings": [
+  {
+   "x": 1492.5,
+   "y": 1457.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1616.5,
+   "y": 1623.0,
+   "r": 14.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 688.5,
+   "y": 249.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 467.5,
+   "y": 726.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 671.5,
+   "y": 356.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 588.5,
+   "y": 745.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 843.5,
+   "y": 256.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1129.5,
+   "y": 1652.5,
+   "r": 23.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 14×2, 4×2"
+   ]
+  },
+  {
+   "x": 902.5,
+   "y": 286.0,
+   "r": 17.2,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 979.0,
+   "y": 310.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 665.5,
+   "y": 540.0,
+   "r": 14.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 6×1, C×1"
+   ]
+  },
+  {
+   "x": 732.0,
+   "y": 416.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 673.5,
+   "y": 451.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1534.0,
+   "y": 1350.5,
+   "r": 11.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 642.5,
+   "y": 1798.0,
+   "r": 20.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 911.5,
+   "y": 516.0,
+   "r": 41.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 845.5,
+   "y": 756.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1679.0,
+   "y": 677.0,
+   "r": 17.2,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 906.0,
+   "y": 742.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1217.0,
+   "y": 825.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 798.0,
+   "y": 854.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 563.5,
+   "y": 1175.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 507.0,
+   "y": 962.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 918.0,
+   "y": 1031.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 540.0,
+   "y": 1261.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1245.5,
+   "y": 932.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1132.5,
+   "y": 1166.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1765.0,
+   "y": 1220.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1752.0,
+   "y": 962.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1492.0,
+   "y": 967.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 848.5,
+   "y": 1262.0,
+   "r": 22.6,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 553.5,
+   "y": 1072.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 439.0,
+   "y": 1028.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "14"
+ ],
+ "svg": "traced/p917-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1832.0,
+  2033.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 281
+}

@@ -1,0 +1,282 @@
+{
+ "id": "p411-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 411,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 111. Forward clutch",
+ "alt": "Parts plate for figure 111: Forward clutch.",
+ "size_px": [
+  1822,
+  1908
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SHAFT,STRAIGHT"
+  },
+  {
+   "n": "2",
+   "label": "PARTS KIT,CLUTCH,HO"
+  },
+  {
+   "n": "3",
+   "label": "SEAL,CENTER PART OF KIT P/N 8623917 PART OF KIT P/N 24204440"
+  },
+  {
+   "n": "4",
+   "label": "SEAL,OUTER PART OF KIT P/N 8623917 PART OF KIT P/N 24204440"
+  },
+  {
+   "n": "5",
+   "label": "SEAL,INNER PART OF KIT P/N 8623917 PART OF KIT P/N 24204440"
+  },
+  {
+   "n": "6",
+   "label": "PARTS KIT,TRANSMISS PART OF KIT P/N 8627989"
+  },
+  {
+   "n": "7",
+   "label": "SPRING,HELICAL,COMP"
+  },
+  {
+   "n": "8",
+   "label": "PLATE,RETAINING,BEA"
+  },
+  {
+   "n": "9",
+   "label": "RING,RETAINING 1.630 X .062"
+  },
+  {
+   "n": "10",
+   "label": "DISK,CLUTCH,VEHICUL PART OF KIT P/N 8627989"
+  },
+  {
+   "n": "11",
+   "label": "RING,RETAINING 6.24 OD X .062"
+  },
+  {
+   "n": "12",
+   "label": "HUB,CLUTCH,DRIVING"
+  },
+  {
+   "n": "13",
+   "label": "BEARING,WASHER,THRU"
+  },
+  {
+   "n": "14",
+   "label": "GEAR,SPUR"
+  },
+  {
+   "n": "15",
+   "label": "BEARING,WASHER,THRU"
+  },
+  {
+   "n": "16",
+   "label": "DISK,CLUTCH PART OF KIT P/N 24204440"
+  },
+  {
+   "n": "17",
+   "label": "DISK,CLUTCH .0713"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 361.5,
+   "y": 806.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 597.0,
+   "y": 587.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 778.5,
+   "y": 606.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 857.5,
+   "y": 508.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 972.5,
+   "y": 531.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1050.0,
+   "y": 435.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1139.5,
+   "y": 443.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1216.5,
+   "y": 412.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1310.0,
+   "y": 412.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1413.5,
+   "y": 323.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1533.5,
+   "y": 1421.5,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1286.5,
+   "y": 1519.5,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1127.0,
+   "y": 1491.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1014.5,
+   "y": 1600.0,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 865.5,
+   "y": 1610.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "16",
+  "17"
+ ],
+ "svg": "traced/p411-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1908.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 129
+}

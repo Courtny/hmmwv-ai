@@ -1,0 +1,526 @@
+{
+ "id": "p953-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 953,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 273. Weapon station tray assembly,reinforcement tube,and related components",
+ "alt": "Parts plate for figure 273: Weapon station tray assembly,reinforcement tube,and related components.",
+ "size_px": [
+  1776,
+  2035
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X 2.75"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X 1.50"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X 2.00"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X 2.50"
+  },
+  {
+   "n": "6",
+   "label": "TRAY,WEAPON,VEHICUL"
+  },
+  {
+   "n": "7",
+   "label": ".BOLT,MACHINE 5/16-18 X 7/8"
+  },
+  {
+   "n": "8",
+   "label": ".WASHER,FLAT 5/16"
+  },
+  {
+   "n": "9",
+   "label": ".WASHER,SPRING TENSI 5/16"
+  },
+  {
+   "n": "10",
+   "label": ".LEVER,MANUAL CONTRO"
+  },
+  {
+   "n": "11",
+   "label": ".SCREW,MACHINE #8-32 X 5/8"
+  },
+  {
+   "n": "12",
+   "label": ".BUMPER,NONMETALLIC"
+  },
+  {
+   "n": "13",
+   "label": ".WASHER,FLAT #8"
+  },
+  {
+   "n": "14",
+   "label": ".NUT,SELF-LOCKING,EX #8-32"
+  },
+  {
+   "n": "15",
+   "label": ".TRAY ASSEMBLY,WEAPO"
+  },
+  {
+   "n": "16",
+   "label": ".NUT,SELF-LOCKING,HE 5/16-24"
+  },
+  {
+   "n": "17",
+   "label": ".WASHER,FLAT 5/16"
+  },
+  {
+   "n": "18",
+   "label": ".HANDLE,BOW"
+  },
+  {
+   "n": "19",
+   "label": ".BOLT,MACHINE 5/16-18 X .625"
+  },
+  {
+   "n": "20",
+   "label": ".SEAL,NONMETALLIC SP"
+  },
+  {
+   "n": "21",
+   "label": "TRIM,EDGE 15.39-15.65 INCHES LONG"
+  },
+  {
+   "n": "22",
+   "label": "NUT,SELF-LOCKING,HE 3/8-16"
+  },
+  {
+   "n": "23",
+   "label": "TUBE ASSEMBLY,WEAPO"
+  },
+  {
+   "n": "24",
+   "label": "SPACER,SPECIAL SHAP"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "rings": [
+  {
+   "x": 202.0,
+   "y": 378.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1092.5,
+   "y": 432.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 429.5,
+   "y": 442.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 2×3, 22×1"
+   ]
+  },
+  {
+   "x": 609.5,
+   "y": 470.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1363.5,
+   "y": 480.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1316.5,
+   "y": 1522.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 854.5,
+   "y": 1546.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1086.0,
+   "y": 1771.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 120.5,
+   "y": 1862.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 849.5,
+   "y": 398.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1310.5,
+   "y": 337.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1351.0,
+   "y": 399.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1572.0,
+   "y": 517.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1557.5,
+   "y": 616.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1584.5,
+   "y": 971.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1564.0,
+   "y": 712.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1578.5,
+   "y": 903.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1667.5,
+   "y": 763.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1693.0,
+   "y": 1036.0,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1702.5,
+   "y": 1201.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1713.0,
+   "y": 1420.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1494.0,
+   "y": 1633.5,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1416.5,
+   "y": 1526.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 465.0,
+   "y": 1538.0,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 482.0,
+   "y": 1469.5,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 168.5,
+   "y": 1075.5,
+   "r": 23.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 436.0,
+   "y": 802.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 515.5,
+   "y": 863.0,
+   "r": 25.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 637.5,
+   "y": 883.0,
+   "r": 23.8,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 876.0,
+   "y": 1688.0,
+   "r": 25.6,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1348.0,
+   "y": 1730.5,
+   "r": 25.6,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 267.5,
+   "y": 1918.0,
+   "r": 26.2,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 687.5,
+   "y": 1958.0,
+   "r": 26.2,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 584.5,
+   "y": 1571.0,
+   "r": 26.2,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "6"
+ ],
+ "svg": "traced/p953-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1776.0,
+  2035.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 127
+}

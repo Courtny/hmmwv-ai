@@ -1,0 +1,61 @@
+{
+ "id": "p633-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 633,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 173. Power steering pump support bracket",
+ "alt": "Parts plate for figure 173: Power steering pump support bracket.",
+ "size_px": [
+  1665,
+  1221
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,PLAIN,HEXAGON 10-1.5 MM"
+  },
+  {
+   "n": "2",
+   "label": "BRACKET,VEHICULAR C FRONT"
+  }
+ ],
+ "expected": [
+  "1",
+  "2"
+ ],
+ "rings": [
+  {
+   "x": 101.5,
+   "y": 671.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 260.5,
+   "y": 601.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p633-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1665.0,
+  1221.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 152
+}

@@ -1,0 +1,164 @@
+{
+ "id": "p527-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 527,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 478. Speedometer cable assembly- 400 amp alternator kit",
+ "alt": "Parts plate for figure 478: Speedometer cable assembly- 400 amp alternator kit.",
+ "size_px": [
+  1681,
+  1114
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SHAFT ASSEMBLY,FLEX PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "2",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "3",
+   "label": "NUT,SELF-LOCKING,HE 1/4-20 PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,CAP,HEXAGON H 1/4-20 X 3/4 PART OF KIT P/N 57K0273"
+  },
+  {
+   "n": "5",
+   "label": "PLUG,VENT PART OF KIT P/N 57K0273"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 856.0,
+   "y": 100.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 746.0,
+   "y": 212.5,
+   "r": 14.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1473.5,
+   "y": 457.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 375.0,
+   "y": 658.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 828.0,
+   "y": 946.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1556.0,
+   "y": 447.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 279.0,
+   "y": 659.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 721.0,
+   "y": 949.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1207.5,
+   "y": 800.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 664.0,
+   "y": 396.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p527-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1681.0,
+  1114.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 88
+}

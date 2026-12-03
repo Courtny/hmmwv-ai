@@ -1,0 +1,207 @@
+{
+ "id": "p103-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 103,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 359. Data plates,tow carrier",
+ "alt": "Parts plate for figure 359: Data plates,tow carrier.",
+ "size_px": [
+  1822,
+  1889
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "MARKER,IDENTIFICATI TELEPHONE STOWAGE"
+  },
+  {
+   "n": "2",
+   "label": "MARKER,IDENTIFICATI COMBAT RATIONS STOWAGE"
+  },
+  {
+   "n": "3",
+   "label": "MARKER,IDENTIFICATI M-16 AMMUNITION STOWAGE"
+  },
+  {
+   "n": "4",
+   "label": "MARKER,IDENTIFICATI MGS BATTERY STOWAGE"
+  },
+  {
+   "n": "5",
+   "label": "MARKER,IDENTIFICATI CBR OVERGARMENTS STOWAGE"
+  },
+  {
+   "n": "6",
+   "label": "MARKER,IDENTIFICATI CHEMICAL MASK STOWAGE"
+  },
+  {
+   "n": "7",
+   "label": "MARKER,IDENTIFICATI NOSE END MISSILE RACK"
+  },
+  {
+   "n": "8",
+   "label": "MARKER,IDENTIFICATI WATER CAN STOWAGE"
+  },
+  {
+   "n": "9",
+   "label": "MARKER,IDENTIFICATI FUEL CAN"
+  },
+  {
+   "n": "10",
+   "label": "MARKER,IDENTIFICATI CABLE REEL STOWAGE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 426.5,
+   "y": 669.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1201.0,
+   "y": 901.5,
+   "r": 25.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 838.5,
+   "y": 85.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 965.5,
+   "y": 167.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 2×1, Z×1"
+   ]
+  },
+  {
+   "x": 1158.0,
+   "y": 306.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1370.5,
+   "y": 421.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 961.5,
+   "y": 777.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 200.5,
+   "y": 1595.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 623.5,
+   "y": 579.0,
+   "r": 14.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 828.0,
+   "y": 935.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 406.5,
+   "y": 299.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 10×2, OL×1"
+   ]
+  }
+ ],
+ "missing": [
+  "5",
+  "6",
+  "9"
+ ],
+ "svg": "traced/p103-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1889.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 217
+}

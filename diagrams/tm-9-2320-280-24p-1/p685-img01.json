@@ -1,0 +1,831 @@
+{
+ "id": "p685-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 685,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 188. Rear bumper and lifting shackle",
+ "alt": "Parts plate for figure 188: Rear bumper and lifting shackle.",
+ "size_px": [
+  1895,
+  2251
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 3.75"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 1/2"
+  },
+  {
+   "n": "3",
+   "label": "BRACKET,MOUNTING INNER"
+  },
+  {
+   "n": "4",
+   "label": "BRACE ASSEMBLY,BUMP OUTER"
+  },
+  {
+   "n": "5",
+   "label": "NUT,SELF-LOCKING,HE 1/2-13"
+  },
+  {
+   "n": "6",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 3.00"
+  },
+  {
+   "n": "7",
+   "label": "BUMPER,VEHICULAR"
+  },
+  {
+   "n": "8",
+   "label": "BRACKET,VEHICULAR C"
+  },
+  {
+   "n": "9",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 3.25"
+  },
+  {
+   "n": "10",
+   "label": "CONNECTOR,ROD END"
+  },
+  {
+   "n": "11",
+   "label": "SCREW,CAP,HEXAGON H 5/8-18 X 5.50"
+  },
+  {
+   "n": "12",
+   "label": "SHACKLE"
+  },
+  {
+   "n": "13",
+   "label": "PIN,COTTER 1/8 X 1.25"
+  },
+  {
+   "n": "14",
+   "label": "NUT,PLAIN,SLOTTED,H 5/8-18"
+  },
+  {
+   "n": "15",
+   "label": "WASHER,SPRING TENSI 49/64 I.D"
+  },
+  {
+   "n": "16",
+   "label": "BRACKET,MOUNTING OUTER,L.H"
+  },
+  {
+   "n": "17",
+   "label": "WASHER,FLAT 3/4"
+  },
+  {
+   "n": "18",
+   "label": "NUT,PLAIN,CASTELLAT 3/4-20"
+  },
+  {
+   "n": "19",
+   "label": "PIN,COTTER 3/32 X 1/2"
+  },
+  {
+   "n": "20",
+   "label": "SPACER,PLATE"
+  },
+  {
+   "n": "21",
+   "label": "BRACKET,MOUNTING INNER"
+  },
+  {
+   "n": "22",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 4.25"
+  },
+  {
+   "n": "23",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "24",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "25",
+   "label": "PINTLE CHANNEL"
+  },
+  {
+   "n": "26",
+   "label": "BRACKET,MOUNTING R.H"
+  },
+  {
+   "n": "27",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "28",
+   "label": "NUT,SELF-LOCKING"
+  },
+  {
+   "n": "29",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "30",
+   "label": "BRACKET,MOUNTING L.H"
+  },
+  {
+   "n": "31",
+   "label": "CONNECTOR,ROD END"
+  },
+  {
+   "n": "32",
+   "label": "NUT,SELF-LOCKING,HE"
+  },
+  {
+   "n": "33",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "34",
+   "label": "NUT,PLAIN,SLOTTED,H"
+  },
+  {
+   "n": "35",
+   "label": "PIN,COTTER"
+  },
+  {
+   "n": "36",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "37",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "38",
+   "label": "NUT,SELF-LOCKING,HE"
+  },
+  {
+   "n": "39",
+   "label": "BOLT,MACHINE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39"
+ ],
+ "rings": [
+  {
+   "x": 507.5,
+   "y": 224.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 735.5,
+   "y": 1882.5,
+   "r": 20.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1211.0,
+   "y": 58.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1478.5,
+   "y": 128.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 598.5,
+   "y": 176.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1801.0,
+   "y": 442.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 922.0,
+   "y": 521.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 333.5,
+   "y": 560.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 219.0,
+   "y": 888.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1220.5,
+   "y": 958.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 746.5,
+   "y": 1275.5,
+   "r": 25.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 738.0,
+   "y": 135.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1115.5,
+   "y": 90.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '4' on a second pass"
+   ]
+  },
+  {
+   "x": 1350.5,
+   "y": 43.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 265.0,
+   "y": 509.5,
+   "r": 19.0,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 164.0,
+   "y": 770.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1554.5,
+   "y": 958.0,
+   "r": 20.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 5×1, S×1"
+   ]
+  },
+  {
+   "x": 1760.5,
+   "y": 720.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1421.5,
+   "y": 818.5,
+   "r": 19.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1109.5,
+   "y": 420.0,
+   "r": 13.6,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1161.0,
+   "y": 866.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1295.5,
+   "y": 1055.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 577.0,
+   "y": 1742.0,
+   "r": 12.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 815.0,
+   "y": 1096.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 684.5,
+   "y": 1028.0,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '11' on a second pass"
+   ]
+  },
+  {
+   "x": 450.5,
+   "y": 1202.0,
+   "r": 22.6,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 297.0,
+   "y": 1091.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 248.0,
+   "y": 989.0,
+   "r": 23.2,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 393.5,
+   "y": 870.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 283.5,
+   "y": 901.5,
+   "r": 22.6,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 111.5,
+   "y": 778.5,
+   "r": 22.6,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 60.0,
+   "y": 733.5,
+   "r": 23.2,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 59.0,
+   "y": 535.5,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 19×3, 18×1"
+   ]
+  },
+  {
+   "x": 984.0,
+   "y": 495.0,
+   "r": 24.4,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 512.5,
+   "y": 1269.0,
+   "r": 25.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1198.5,
+   "y": 1273.0,
+   "r": 23.8,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 433.5,
+   "y": 1657.5,
+   "r": 25.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1257.5,
+   "y": 1891.5,
+   "r": 25.0,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 768.5,
+   "y": 2201.0,
+   "r": 23.8,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '23' on a second pass"
+   ]
+  },
+  {
+   "x": 1311.0,
+   "y": 1306.0,
+   "r": 25.6,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1446.0,
+   "y": 1409.5,
+   "r": 24.4,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1459.5,
+   "y": 1662.0,
+   "r": 25.0,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1330.5,
+   "y": 1872.0,
+   "r": 25.0,
+   "text": "27",
+   "n": "27",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 27×3, A7×1"
+   ]
+  },
+  {
+   "x": 821.5,
+   "y": 1715.5,
+   "r": 25.0,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '29' on a second pass"
+   ]
+  },
+  {
+   "x": 539.5,
+   "y": 2006.0,
+   "r": 25.0,
+   "text": "29",
+   "n": "29",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1111.0,
+   "y": 2011.0,
+   "r": 25.6,
+   "text": "30",
+   "n": "30",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 981.0,
+   "y": 2093.0,
+   "r": 22.0,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 365.5,
+   "y": 1728.5,
+   "r": 25.0,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 535.5,
+   "y": 2130.5,
+   "r": 25.0,
+   "text": "32",
+   "n": "32",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 559.0,
+   "y": 2060.0,
+   "r": 24.4,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 420.5,
+   "y": 1853.5,
+   "r": 25.0,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 363.0,
+   "y": 1375.0,
+   "r": 25.6,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 789.5,
+   "y": 1353.5,
+   "r": 25.0,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 935.5,
+   "y": 1567.0,
+   "r": 25.0,
+   "text": "39",
+   "n": "39",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "20",
+  "21",
+  "28",
+  "34",
+  "37"
+ ],
+ "svg": "traced/p685-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1895.0,
+  2251.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 201
+}

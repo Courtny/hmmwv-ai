@@ -1,0 +1,110 @@
+{
+ "id": "p651-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 651,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 508. Special tools,air conditioner compressor",
+ "alt": "Parts plate for figure 508: Special tools,air conditioner compressor.",
+ "size_px": [
+  1822,
+  1668
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "INSTALLATION TOOL,R SEAL/SEAT,PART OF KIT P/N J-29642-C"
+  },
+  {
+   "n": "2",
+   "label": "INSERTER,PREFORMED SNAP-RING,PART OF KIT P/N J-29642-C"
+  },
+  {
+   "n": "3",
+   "label": "INSTALLER,SEAL SEAT,PART OF KIT P/N J-29642-C"
+  },
+  {
+   "n": "4",
+   "label": "PICK,MINIATURE O-RING AND SEAL,PART OF KIT P/N J-29642-C"
+  },
+  {
+   "n": "5",
+   "label": "REMOVER,SEAL PART OF KIT P/N J-29642-C"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "rings": [
+  {
+   "x": 517.0,
+   "y": 40.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1435.5,
+   "y": 220.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1498.5,
+   "y": 789.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 987.5,
+   "y": 1284.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 463.5,
+   "y": 779.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p651-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1668.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 44
+}

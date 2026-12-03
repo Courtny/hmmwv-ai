@@ -1,0 +1,273 @@
+{
+ "id": "p1039-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1039,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 295. Two and four litter ambulance body mounting hardware and SEALS,M996,M996A1,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 295: Two and four litter ambulance body mounting hardware and SEALS,M996,M996A1,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1771,
+  1591
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "RIVET,BLIND WHEELHOUSE SEAL,3/16"
+  },
+  {
+   "n": "2",
+   "label": "BRACKET,ANGLE"
+  },
+  {
+   "n": "3",
+   "label": "GASKET"
+  },
+  {
+   "n": "4",
+   "label": "EXTENSION,WINDSHIEL R.H"
+  },
+  {
+   "n": "5",
+   "label": "BRACKET,VEHICULAR C L.H"
+  },
+  {
+   "n": "6",
+   "label": "SEAL"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT 1/2"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,CAP,HEXAGON H 1/2-13 X 2.00"
+  },
+  {
+   "n": "9",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "10",
+   "label": "NUT,PLAIN,HEXAGON 5/16-18"
+  },
+  {
+   "n": "11",
+   "label": "BRACKET,MOUNTING"
+  },
+  {
+   "n": "12",
+   "label": "BUMPER,SPECIAL"
+  },
+  {
+   "n": "13",
+   "label": "WASHER,FLAT 5/16"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13"
+ ],
+ "rings": [
+  {
+   "x": 1545.5,
+   "y": 588.0,
+   "r": 35.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1072.5,
+   "y": 1051.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 556.5,
+   "y": 1208.5,
+   "r": 19.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 962.0,
+   "y": 1256.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 663.0,
+   "y": 1190.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1266.0,
+   "y": 1008.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1591.0,
+   "y": 1103.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1582.0,
+   "y": 1000.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1423.5,
+   "y": 963.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1392.5,
+   "y": 798.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1445.5,
+   "y": 892.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1603.5,
+   "y": 619.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1668.0,
+   "y": 763.5,
+   "r": 24.4,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1658.5,
+   "y": 700.5,
+   "r": 21.4,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×4, 17×1"
+   ]
+  },
+  {
+   "x": 1680.5,
+   "y": 857.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1511.5,
+   "y": 904.0,
+   "r": 23.8,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "3"
+ ],
+ "svg": "traced/p1039-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1771.0,
+  1591.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 119
+}

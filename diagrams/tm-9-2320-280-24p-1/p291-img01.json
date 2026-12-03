@@ -1,0 +1,332 @@
+{
+ "id": "p291-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 291,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 79. Ste/ice wiring harness (sheet 2 of 2)",
+ "alt": "Parts plate for figure 79: Ste/ice wiring harness.",
+ "size_px": [
+  1777,
+  2132
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WIRING HARNESS,BRAN STE/ICE"
+  },
+  {
+   "n": "2",
+   "label": ".PRINTED CIRCUIT BOA"
+  },
+  {
+   "n": "3",
+   "label": ".CONNECTOR,RECEPTACL"
+  },
+  {
+   "n": "4",
+   "label": ".CAP,PROTECTIVE,DUST"
+  },
+  {
+   "n": "5",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "6",
+   "label": ".CONNECTOR BODY,PLUG"
+  },
+  {
+   "n": "7",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "8",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "9",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "10",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "11",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "12",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "13",
+   "label": "SCREW,MACHINE #6-32 X 3/4"
+  },
+  {
+   "n": "14",
+   "label": "WASHER,FLAT #6"
+  },
+  {
+   "n": "15",
+   "label": "NUT,PLAIN,ASSEMBLED #6-32"
+  },
+  {
+   "n": "16",
+   "label": "SCREW,MACHINE #10-32 X 1/2"
+  },
+  {
+   "n": "17",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "18",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "19",
+   "label": "WASHER,LOCK 3/8"
+  },
+  {
+   "n": "20",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "21",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "22",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "23",
+   "label": "NUT,PLAIN,ASSEMBLED #10-32"
+  },
+  {
+   "n": "24",
+   "label": "SCREW,MACHINE #10-32 X 3/4"
+  },
+  {
+   "n": "25",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "26",
+   "label": "PROTECTOR ELEC"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26"
+ ],
+ "rings": [
+  {
+   "x": 412.0,
+   "y": 282.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×1, J×1"
+   ]
+  },
+  {
+   "x": 413.5,
+   "y": 1397.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 328.5,
+   "y": 1400.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 395.5,
+   "y": 1536.5,
+   "r": 23.8,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 395.5,
+   "y": 1573.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 657.5,
+   "y": 1252.0,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 827.5,
+   "y": 1313.0,
+   "r": 23.8,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 896.5,
+   "y": 1250.0,
+   "r": 21.4,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 21×5, 2×1"
+   ]
+  },
+  {
+   "x": 1349.5,
+   "y": 1239.0,
+   "r": 25.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1114.5,
+   "y": 1250.0,
+   "r": 25.0,
+   "text": "22",
+   "n": "22",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1200.0,
+   "y": 1242.0,
+   "r": 25.6,
+   "text": "23",
+   "n": "23",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1340.5,
+   "y": 1474.5,
+   "r": 25.0,
+   "text": "24",
+   "n": "24",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1441.0,
+   "y": 1242.5,
+   "r": 25.6,
+   "text": "25",
+   "n": "25",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 432.5,
+   "y": 1674.0,
+   "r": 25.0,
+   "text": "26",
+   "n": "26",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "16",
+  "18",
+  "20"
+ ],
+ "svg": "traced/p291-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1777.0,
+  2132.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 123
+}

@@ -1,0 +1,165 @@
+{
+ "id": "p057-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 57,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 341. Antenna mount and mounting HARDWARE,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 341: Antenna mount and mounting HARDWARE,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1822,
+  2191
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X 1.125."
+  },
+  {
+   "n": "2",
+   "label": "SUPPORT,ANTENNA"
+  },
+  {
+   "n": "3",
+   "label": "GASKET"
+  },
+  {
+   "n": "4",
+   "label": "BASE,ANTENNA SUPPOR"
+  },
+  {
+   "n": "5",
+   "label": "GASKET"
+  },
+  {
+   "n": "6",
+   "label": "SPACER,FRAME"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "8",
+   "label": "WASHER,LOCK 3/8"
+  },
+  {
+   "n": "9",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X 2.250."
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "rings": [
+  {
+   "x": 726.0,
+   "y": 248.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 707.0,
+   "y": 457.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 723.5,
+   "y": 669.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 718.0,
+   "y": 900.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1246.0,
+   "y": 1524.5,
+   "r": 19.0,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 247.5,
+   "y": 1838.5,
+   "r": 23.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1154.0,
+   "y": 1753.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1001.5,
+   "y": 1836.5,
+   "r": 19.0,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "6"
+ ],
+ "svg": "traced/p057-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2191.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 125
+}

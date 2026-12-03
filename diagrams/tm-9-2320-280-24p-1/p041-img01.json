@@ -1,0 +1,137 @@
+{
+ "id": "p041-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 41,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 1. Engine and container assembly",
+ "alt": "Parts plate for figure 1: Engine and container assembly.",
+ "size_px": [
+  1737,
+  2264
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "ENGINE AND CONTAINE 6.2 LITER"
+  },
+  {
+   "n": "2",
+   "label": ".ENGINE,DIESEL 6.2 LITER,USBL EFF 1 THRU 99,999"
+  },
+  {
+   "n": "3",
+   "label": ".WASHER,FLAT 7/16,USE UP TO 1998"
+  },
+  {
+   "n": "4",
+   "label": ".WASHER,LOCK 3/8,USE UP TO 1998"
+  },
+  {
+   "n": "5",
+   "label": ".SCREW,CAP,HEXAGON H 3/8-16 X 2.750 USE UP TO 1998"
+  },
+  {
+   "n": "6",
+   "label": ".SCREW,CAP,HEXAGON H 3/8-16 X 1.125 USE UP TO 1998"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 1300.5,
+   "y": 1444.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1289.0,
+   "y": 958.0,
+   "r": 17.2,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1389.0,
+   "y": 1482.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1441.0,
+   "y": 1477.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 986.0,
+   "y": 1765.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1522.5,
+   "y": 1475.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1023.0,
+   "y": 1800.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p041-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1737.0,
+  2264.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 206
+}

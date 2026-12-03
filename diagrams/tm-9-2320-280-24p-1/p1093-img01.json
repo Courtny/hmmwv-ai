@@ -1,0 +1,249 @@
+{
+ "id": "p1093-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1093,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 318. Troop area soft top enclosure,bows,and mounting components",
+ "alt": "Parts plate for figure 318: Troop area soft top enclosure,bows,and mounting components.",
+ "size_px": [
+  1822,
+  1510
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BOW,VEHICULAR TOP FRONT,GREEN, (PAINT TAN OR WHITE IF REQUIRED)PART OF KIT P/N 12340744 PART OF KIT P/N 57K0160 PART OF KIT P/N 57K3500 PART OF KIT P/N 57K0157"
+  },
+  {
+   "n": "2",
+   "label": "BOW,VEHICULAR TOP GREEN,(PAINT TAN OR WHITE IF REQUIRED)PART OF KIT P/N 12340744 PART OF KIT P/N 57K0160 PART OF KIT P/N 57K3500 PART OF KIT P/N 57K0157"
+  },
+  {
+   "n": "3",
+   "label": "BOW,VEHICULAR TOP GREEN,(PAINT TAN OR WHITE IF REQUIRED)PART OF KIT P/N 12340744 PART OF KIT P/N 57K0160 PART OF KIT P/N 57K3500 PART OF KIT P/N 57K0157"
+  },
+  {
+   "n": "4",
+   "label": "LOOP,STRAP FASTENER PART OF KIT P/N 57K3499"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,CAP,SOCKET HE #10-32 X 3/4"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,BLIND RIV #10-32"
+  },
+  {
+   "n": "7",
+   "label": "NUT,PLAIN,ASSEMBLED #10-32"
+  },
+  {
+   "n": "8",
+   "label": "LOOP,STRAP FASTENER"
+  },
+  {
+   "n": "9",
+   "label": "SCREW,MACHINE #10-32 X 5/8"
+  },
+  {
+   "n": "10",
+   "label": "RIVET,BLIND"
+  },
+  {
+   "n": "11",
+   "label": "STUD,TURNBUTTON FAS"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 762.0,
+   "y": 118.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1110.5,
+   "y": 69.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1376.0,
+   "y": 126.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 822.0,
+   "y": 1109.0,
+   "r": 12.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1637.0,
+   "y": 205.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1679.5,
+   "y": 1123.5,
+   "r": 16.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1732.5,
+   "y": 1171.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1597.0,
+   "y": 1317.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 201.5,
+   "y": 606.5,
+   "r": 11.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1593.0,
+   "y": 1122.0,
+   "r": 12.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1117.5,
+   "y": 1250.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 956.5,
+   "y": 1372.5,
+   "r": 17.8,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 877.5,
+   "y": 1421.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 210.5,
+   "y": 496.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 187.0,
+   "y": 424.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p1093-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1510.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 355
+}

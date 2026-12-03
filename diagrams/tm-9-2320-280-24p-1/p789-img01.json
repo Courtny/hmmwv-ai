@@ -1,0 +1,384 @@
+{
+ "id": "p789-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 789,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 224. Medical stowage doors,lower heater louver,and related components ,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 224: Medical stowage doors,lower heater louver,and related components ,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1860,
+  2193
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "RIVET,SOLID 3/16 X 7/16"
+  },
+  {
+   "n": "2",
+   "label": "HINGE,BUTT UPPER,R.H.,14 INCHES LONG"
+  },
+  {
+   "n": "3",
+   "label": "PANEL,BODY,VEHICULA UPPER,R.H"
+  },
+  {
+   "n": "4",
+   "label": "HASP,HINGED"
+  },
+  {
+   "n": "5",
+   "label": "SUPPORT,SEAT,VEHICU"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,BLIND RIV #10-32"
+  },
+  {
+   "n": "7",
+   "label": "VENTILATOR,AIR CIRC"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,TAPPING #10-16 X 3/8"
+  },
+  {
+   "n": "9",
+   "label": "SCREW ASSEMBLY,PANE #10-32"
+  },
+  {
+   "n": "10",
+   "label": "RIVET,BLIND 3/16 X 1/2"
+  },
+  {
+   "n": "11",
+   "label": "COVER,FITTED,VEHICU"
+  },
+  {
+   "n": "12",
+   "label": ".CLINCH PLATE,TURNBU"
+  },
+  {
+   "n": "13",
+   "label": ".SOCKET,TURNBUTTON F"
+  },
+  {
+   "n": "14",
+   "label": "COVER,ACCESS LOWER,R.H"
+  },
+  {
+   "n": "15",
+   "label": "RIVET,BLIND 3/16"
+  },
+  {
+   "n": "16",
+   "label": "RIVET,SOLID 3/16 X 7/16"
+  },
+  {
+   "n": "17",
+   "label": "HINGE,BUTT 6 INCHES LONG"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17"
+ ],
+ "rings": [
+  {
+   "x": 630.0,
+   "y": 222.0,
+   "r": 31.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1108.5,
+   "y": 831.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 178.5,
+   "y": 1090.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 143.0,
+   "y": 1180.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 362.5,
+   "y": 693.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 447.0,
+   "y": 854.5,
+   "r": 13.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 457.5,
+   "y": 668.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 474.5,
+   "y": 859.5,
+   "r": 13.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 999.5,
+   "y": 763.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 200.0,
+   "y": 975.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 188.5,
+   "y": 1395.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 580.0,
+   "y": 1481.0,
+   "r": 23.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 14×3, 4×2"
+   ]
+  },
+  {
+   "x": 1413.5,
+   "y": 1476.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 699.5,
+   "y": 1688.5,
+   "r": 14.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1422.0,
+   "y": 1844.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1307.0,
+   "y": 2082.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1082.0,
+   "y": 1837.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '9' on a second pass"
+   ]
+  },
+  {
+   "x": 980.0,
+   "y": 1720.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 873.0,
+   "y": 1967.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 740.0,
+   "y": 2015.5,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 349.5,
+   "y": 1510.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 76.5,
+   "y": 877.0,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 60.5,
+   "y": 1281.5,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 278.0,
+   "y": 1143.0,
+   "r": 23.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "6",
+  "11",
+  "14"
+ ],
+ "svg": "traced/p789-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1860.0,
+  2193.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 209
+}

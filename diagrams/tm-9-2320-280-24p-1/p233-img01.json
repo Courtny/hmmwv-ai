@@ -1,0 +1,170 @@
+{
+ "id": "p233-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 233,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 60. Front composite light and mounting hardware",
+ "alt": "Parts plate for figure 60: Front composite light and mounting hardware.",
+ "size_px": [
+  1678,
+  1505
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,CAP,HEXAGON H 3/8-16 X .75"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT 3/8"
+  },
+  {
+   "n": "3",
+   "label": "PLATE,MOUNTING"
+  },
+  {
+   "n": "4",
+   "label": "LIGHT,PARKING"
+  },
+  {
+   "n": "5",
+   "label": ".BODY ASSEMBLY"
+  },
+  {
+   "n": "6",
+   "label": ".LAMP,INCANDESCENT"
+  },
+  {
+   "n": "7",
+   "label": ".LAMP,INCANDESCENT"
+  },
+  {
+   "n": "8",
+   "label": ".SEMICONDUCTOR DEVIC"
+  },
+  {
+   "n": "9",
+   "label": ".LENS,LIGHT"
+  },
+  {
+   "n": "10",
+   "label": ".O-RING"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "rings": [
+  {
+   "x": 219.0,
+   "y": 672.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 307.5,
+   "y": 690.5,
+   "r": 19.0,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 425.0,
+   "y": 639.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 588.5,
+   "y": 856.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 968.5,
+   "y": 1070.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 869.0,
+   "y": 1220.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1369.0,
+   "y": 940.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 908.5,
+   "y": 1388.0,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "4",
+  "6"
+ ],
+ "svg": "traced/p233-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1678.0,
+  1505.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 63
+}

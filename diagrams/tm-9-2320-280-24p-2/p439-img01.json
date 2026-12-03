@@ -1,0 +1,127 @@
+{
+ "id": "p439-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 439,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 454. Kit,rear seat assembly",
+ "alt": "Parts plate for figure 454: Kit,rear seat assembly.",
+ "size_px": [
+  1318,
+  1642
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SEAT,VEHICULAR REAR PART OF KIT P/N 57K3196"
+  },
+  {
+   "n": "2",
+   "label": "PLATE,REAR SEAT,MNT LEFT,PART OF KIT P/N 57K3196,PART OF KIT P/N 57K3197"
+  },
+  {
+   "n": "3",
+   "label": "WASHER,LOCK PART OF KIT P/N 57K3196, PART OF KIT P/N 57K3197"
+  },
+  {
+   "n": "4",
+   "label": "NUT,PLAIN,HEXAGON PART OF KIT P/N 57K3196 PART OF KIT P/N 57K3197"
+  },
+  {
+   "n": "5",
+   "label": "SPACER,RING PART OF KIT P/N 57K3196 PART OF KIT P/N 57K3197"
+  },
+  {
+   "n": "KIT",
+   "label": "PARTS KIT,SEAT,VEHI GREEN"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 752.5,
+   "y": 247.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1210.5,
+   "y": 1120.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 817.0,
+   "y": 1386.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 833.5,
+   "y": 644.5,
+   "r": 10.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 818.5,
+   "y": 1467.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 514.0,
+   "y": 1090.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "KIT"
+ ],
+ "svg": "traced/p439-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1318.0,
+  1642.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 23
+}

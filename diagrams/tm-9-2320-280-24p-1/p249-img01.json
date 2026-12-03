@@ -1,0 +1,289 @@
+{
+ "id": "p249-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 249,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 66. Sending units",
+ "alt": "Parts plate for figure 66: Sending units.",
+ "size_px": [
+  1783,
+  1941
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SWITCH,THERMOSTATIC"
+  },
+  {
+   "n": "2",
+   "label": "CONTROL UNIT,BREAK USE WITH NSN 6110013959585"
+  },
+  {
+   "n": "3",
+   "label": "SWITCH,SENSITIVE"
+  },
+  {
+   "n": "4",
+   "label": "TACHOMETER,MECHANIC"
+  },
+  {
+   "n": "5",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "6",
+   "label": "WASHER,FLAT"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,LOCK"
+  },
+  {
+   "n": "8",
+   "label": "BOLT,MACHINE"
+  },
+  {
+   "n": "9",
+   "label": "SWITCH,THERMOSTATIC"
+  },
+  {
+   "n": "10",
+   "label": "TRANSMITTER,PRESSUR"
+  },
+  {
+   "n": "11",
+   "label": "TRANSMITTER,ENGINE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 1444.5,
+   "y": 1237.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 560.5,
+   "y": 351.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 931.0,
+   "y": 470.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1407.0,
+   "y": 363.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 431.0,
+   "y": 860.5,
+   "r": 14.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1423.5,
+   "y": 1158.0,
+   "r": 13.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1426.0,
+   "y": 1177.5,
+   "r": 14.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 872.0,
+   "y": 1196.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1438.5,
+   "y": 1265.5,
+   "r": 15.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1506.0,
+   "y": 479.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1659.0,
+   "y": 567.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 7×4, L×2"
+   ]
+  },
+  {
+   "x": 1103.5,
+   "y": 1522.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1585.5,
+   "y": 808.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 8×5, 8K×1"
+   ]
+  },
+  {
+   "x": 1580.0,
+   "y": 516.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 9×1, 6×1"
+   ]
+  },
+  {
+   "x": 1559.5,
+   "y": 1217.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 762.5,
+   "y": 1879.5,
+   "r": 23.8,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 153.5,
+   "y": 1413.5,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '11' on a second pass"
+   ]
+  },
+  {
+   "x": 1116.0,
+   "y": 1487.0,
+   "r": 35.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '11' on a second pass"
+   ]
+  }
+ ],
+ "missing": [
+  "6"
+ ],
+ "svg": "traced/p249-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1783.0,
+  1941.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 236
+}

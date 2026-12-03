@@ -1,0 +1,257 @@
+{
+ "id": "p077-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 77,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 349. Heater component bracket ASSEMBLY,B-MODEL,M996,M996A1,M997, M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 349: Heater component bracket ASSEMBLY,B-MODEL,M996,M996A1,M997, M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1822,
+  1698
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "LEAD,ELECTRICAL"
+  },
+  {
+   "n": "2",
+   "label": "LEAD,ELECTRICAL"
+  },
+  {
+   "n": "3",
+   "label": "RESISTOR,FIXED,WIRE"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,LOCK #10"
+  },
+  {
+   "n": "5",
+   "label": "SCREW,MACHINE #10-32 X 2-1/2"
+  },
+  {
+   "n": "6",
+   "label": "LEAD ASSEMBLY,ELECT"
+  },
+  {
+   "n": "7",
+   "label": "SCREW,MACHINE #5-40 X 5/16"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,MACHINE #8-32 X 3/8"
+  },
+  {
+   "n": "9",
+   "label": "VOLTAGE REGULATOR G"
+  },
+  {
+   "n": "10",
+   "label": "LEAD,ELECTRICAL"
+  },
+  {
+   "n": "11",
+   "label": "RESISTOR,FIXED,WIRE"
+  },
+  {
+   "n": "12",
+   "label": "WASHER,FLAT 5/16"
+  },
+  {
+   "n": "13",
+   "label": "LEAD,ELECTRICAL"
+  },
+  {
+   "n": "14",
+   "label": "COMPONENT BRACKET"
+  },
+  {
+   "n": "15",
+   "label": "NUT,PLAIN,ASSEMBLED #10-32"
+  },
+  {
+   "n": "16",
+   "label": "FUEL VALVE"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16"
+ ],
+ "rings": [
+  {
+   "x": 167.0,
+   "y": 790.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 204.5,
+   "y": 703.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 519.5,
+   "y": 671.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1171.5,
+   "y": 88.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1321.0,
+   "y": 181.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1581.5,
+   "y": 442.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 88.5,
+   "y": 1151.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1473.5,
+   "y": 707.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1038.5,
+   "y": 756.0,
+   "r": 22.6,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 902.0,
+   "y": 693.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1052.5,
+   "y": 1356.0,
+   "r": 22.6,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 825.5,
+   "y": 1641.0,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 210.0,
+   "y": 1250.5,
+   "r": 23.2,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "4",
+  "5",
+  "12",
+  "13"
+ ],
+ "svg": "traced/p077-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  1698.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 99
+}

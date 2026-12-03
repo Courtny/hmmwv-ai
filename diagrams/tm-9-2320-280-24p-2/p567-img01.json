@@ -1,0 +1,204 @@
+{
+ "id": "p567-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 567,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 487B. Flexible brake line kit",
+ "alt": "Parts plate for figure 487B: Flexible brake line kit.",
+ "size_px": [
+  1824,
+  1431
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "2",
+   "label": "STRAP,TIEDOWN,ELECT PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,CAP,HEXAGON H PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "5",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K3503."
+  },
+  {
+   "n": "6",
+   "label": "BRACKET,T PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "7",
+   "label": "TUBE ASSEMBLY,METAL R.H.,PART OF KIT P/N 57K3503"
+  },
+  {
+   "n": "8",
+   "label": "TEE,TUBE PART OF KIT P/N 57K3503"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "rings": [
+  {
+   "x": 390.0,
+   "y": 72.0,
+   "r": 19.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1113.5,
+   "y": 186.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 985.5,
+   "y": 279.5,
+   "r": 15.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 1630.5,
+   "y": 257.0,
+   "r": 19.6,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1763.0,
+   "y": 1077.0,
+   "r": 19.6,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 713.0,
+   "y": 1101.0,
+   "r": 19.6,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1608.5,
+   "y": 1126.0,
+   "r": 19.6,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1485.0,
+   "y": 1080.0,
+   "r": 19.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1212.5,
+   "y": 1054.0,
+   "r": 19.6,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1051.0,
+   "y": 643.0,
+   "r": 19.6,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 6×1, 9×1"
+   ]
+  },
+  {
+   "x": 802.0,
+   "y": 720.0,
+   "r": 19.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 618.5,
+   "y": 806.0,
+   "r": 19.6,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p567-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1824.0,
+  1431.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 231
+}

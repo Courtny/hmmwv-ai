@@ -1,0 +1,136 @@
+{
+ "id": "p577-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 577,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 489. Air restriction indicator assembly",
+ "alt": "Parts plate for figure 489: Air restriction indicator assembly.",
+ "size_px": [
+  1636,
+  1825
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "INDICATOR,FILTER WA"
+  },
+  {
+   "n": "2",
+   "label": ".ADAPTER,STRAIGHT,PI"
+  },
+  {
+   "n": "3",
+   "label": ".INDICATOR"
+  },
+  {
+   "n": "4",
+   "label": "..GASKET"
+  },
+  {
+   "n": "5",
+   "label": ".HOSE MAKE FROM HOSE,P/N 1775-826, 7.00 FEET LONG"
+  },
+  {
+   "n": "6",
+   "label": "GROMMET,NONMETALLIC"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "rings": [
+  {
+   "x": 892.5,
+   "y": 1505.0,
+   "r": 34.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1287.0,
+   "y": 535.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 337.5,
+   "y": 106.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 436.0,
+   "y": 106.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 949.0,
+   "y": 1491.0,
+   "r": 18.4,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 184.0,
+   "y": 1059.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 189.0,
+   "y": 887.0,
+   "r": 18.4,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p577-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1636.0,
+  1825.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 101
+}

@@ -1,0 +1,271 @@
+{
+ "id": "p771-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 771,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 216. NBC access door and related HARDWARE,M996 and M996A1 ambulance",
+ "alt": "Parts plate for figure 216: NBC access door and related HARDWARE,M996 and M996A1 ambulance.",
+ "size_px": [
+  1647,
+  1402
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "HINGE,BUTT"
+  },
+  {
+   "n": "2",
+   "label": "NUT #10-32"
+  },
+  {
+   "n": "3",
+   "label": "HANDLE,BOW"
+  },
+  {
+   "n": "4",
+   "label": "SCREW,CAP,HEXAGON H #10-32 X .50"
+  },
+  {
+   "n": "5",
+   "label": "WASHER,LOCK"
+  },
+  {
+   "n": "6",
+   "label": "STRAP,WEBBING"
+  },
+  {
+   "n": "7",
+   "label": "SEAL MAKE FROM SEAL, P/N R-495-T, 14.70 INCHES LONG"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,PANEL FASTENE"
+  },
+  {
+   "n": "9",
+   "label": "SEAL MAKE FROM SEAL, P/N R-495-T, 17 INCHES LONG"
+  },
+  {
+   "n": "10",
+   "label": "PANEL,BODY,VEHICULA"
+  },
+  {
+   "n": "11",
+   "label": "RIVET,BLIND 3/16"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11"
+ ],
+ "rings": [
+  {
+   "x": 436.0,
+   "y": 507.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1196.5,
+   "y": 715.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1210.0,
+   "y": 220.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1117.5,
+   "y": 588.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1366.0,
+   "y": 526.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1124.0,
+   "y": 1228.5,
+   "r": 17.8,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1383.0,
+   "y": 647.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1248.5,
+   "y": 1280.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1334.5,
+   "y": 707.5,
+   "r": 17.8,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1553.5,
+   "y": 618.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 953.5,
+   "y": 1305.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1462.0,
+   "y": 911.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1331.5,
+   "y": 1007.0,
+   "r": 18.4,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1037.0,
+   "y": 608.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 862.0,
+   "y": 1021.5,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 491.5,
+   "y": 781.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 522.5,
+   "y": 1020.5,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p771-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1647.0,
+  1402.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 133
+}

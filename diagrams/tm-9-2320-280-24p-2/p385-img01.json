@@ -1,0 +1,400 @@
+{
+ "id": "p385-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 385,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 437. Brushguard kit (basic and A1 series)",
+ "alt": "Parts plate for figure 437: Brushguard kit (basic and A1 series).",
+ "size_px": [
+  1822,
+  2236
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "BRUSHGUARD ASSEMBLY PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "2",
+   "label": "PIN,QUICK RELEASE PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "3",
+   "label": "SCREW,CAP,HEXAGON H 5/8-18 X 2.00 PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "4",
+   "label": "WASHER,FLAT 5/8 PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "5",
+   "label": "NUT,SELF-LOCKING,HE 5/8-18 PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "6",
+   "label": "NUT,PLAIN,HEXAGON 1/2-20 PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "7",
+   "label": "WASHER,FLAT 1/2 PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,CAP,HEXAGON H 5/8-18 X 1 3/4 PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "9",
+   "label": "BRACKET,MOUNTING PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "10",
+   "label": "NUT,PLAIN,SLOTTED,H 5/8-18 PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "11",
+   "label": "PIN,COTTER 5/64 X 2.00 PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "12",
+   "label": "SCREW,CAP,HEXAGON H 1/2-20 X 1 3/4, WITH WINCH PART OF KIT P/N 57K0106"
+  },
+  {
+   "n": "KIT",
+   "label": "MODIFICATION KIT,VE BRUSHGUARD"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "KIT"
+ ],
+ "rings": [
+  {
+   "x": 413.0,
+   "y": 40.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1153.0,
+   "y": 549.0,
+   "r": 16.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 730.5,
+   "y": 739.5,
+   "r": 16.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 345.0,
+   "y": 1058.5,
+   "r": 17.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 833.0,
+   "y": 1863.5,
+   "r": 31.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1542.5,
+   "y": 369.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1503.5,
+   "y": 1440.5,
+   "r": 17.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1405.5,
+   "y": 535.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1383.0,
+   "y": 1603.0,
+   "r": 18.4,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1317.5,
+   "y": 530.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1189.5,
+   "y": 748.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1002.5,
+   "y": 979.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1297.5,
+   "y": 1600.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1128.5,
+   "y": 1892.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 853.5,
+   "y": 2129.0,
+   "r": 17.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1148.5,
+   "y": 747.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1075.5,
+   "y": 1883.0,
+   "r": 18.4,
+   "text": "5",
+   "n": "5",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1036.0,
+   "y": 1881.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 941.0,
+   "y": 2130.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '6' on a second pass"
+   ]
+  },
+  {
+   "x": 490.5,
+   "y": 422.5,
+   "r": 14.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 898.0,
+   "y": 518.0,
+   "r": 13.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1041.5,
+   "y": 573.0,
+   "r": 12.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 996.0,
+   "y": 1885.5,
+   "r": 17.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 501.0,
+   "y": 1932.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1097.0,
+   "y": 953.0,
+   "r": 18.4,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '9' on a second pass"
+   ]
+  },
+  {
+   "x": 948.0,
+   "y": 977.0,
+   "r": 23.2,
+   "text": "10",
+   "n": "10",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 529.0,
+   "y": 2117.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "8",
+  "11",
+  "KIT"
+ ],
+ "svg": "traced/p385-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2236.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 277
+}

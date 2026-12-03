@@ -1,0 +1,408 @@
+{
+ "id": "p493-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 493,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 470. 10,500 LB hydraulic winch accessory kit",
+ "alt": "Parts plate for figure 470: 10,500 LB hydraulic winch accessory kit.",
+ "size_px": [
+  1822,
+  2221
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "HOSE ASSEMBLY,NONME PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "2",
+   "label": "HOSE ASSEMBLY,NONME PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "3",
+   "label": "O-RING PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "4",
+   "label": "STRAP,TIEDOWN,ELECT PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "5",
+   "label": "LEAD,ELECTRICAL PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "6",
+   "label": "DECAL PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "7",
+   "label": "STRAP,TIEDOWN,ELECT PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "8",
+   "label": "SCREW,CAP,HEXAGON H PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "9",
+   "label": "BRACKET,R.H. TOW HOOK PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "10",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K3541."
+  },
+  {
+   "n": "11",
+   "label": "WASHER,FLAT PART OF KIT P/N 57K3541."
+  },
+  {
+   "n": "12",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "13",
+   "label": "NUT,SELF-LOCKING,HE PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "14",
+   "label": "SCREW,CAP,HEXAGON H PART OF KIT P/N 57K3541"
+  },
+  {
+   "n": "15",
+   "label": "SPACER PART OF KIT P/N 57K3541"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "rings": [
+  {
+   "x": 139.0,
+   "y": 1366.5,
+   "r": 13.0,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 98.0,
+   "y": 1748.0,
+   "r": 18.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 1×2, 4×1"
+   ]
+  },
+  {
+   "x": 312.0,
+   "y": 1886.0,
+   "r": 23.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1200.0,
+   "y": 45.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 523.5,
+   "y": 364.5,
+   "r": 11.8,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 831.5,
+   "y": 178.0,
+   "r": 16.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 770.5,
+   "y": 193.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1194.5,
+   "y": 820.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 785.5,
+   "y": 855.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1407.0,
+   "y": 1473.5,
+   "r": 14.2,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1115.0,
+   "y": 1134.5,
+   "r": 17.8,
+   "text": "6",
+   "n": "6",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 540.0,
+   "y": 347.5,
+   "r": 14.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 444.5,
+   "y": 469.0,
+   "r": 17.2,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 534.0,
+   "y": 689.0,
+   "r": 14.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1114.0,
+   "y": 823.0,
+   "r": 14.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1516.5,
+   "y": 1087.0,
+   "r": 12.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 479.5,
+   "y": 1201.5,
+   "r": 16.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1769.5,
+   "y": 1203.0,
+   "r": 18.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1553.5,
+   "y": 1211.5,
+   "r": 15.4,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1467.0,
+   "y": 1373.5,
+   "r": 16.6,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 319.0,
+   "y": 1739.0,
+   "r": 14.8,
+   "text": "7",
+   "n": "7",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1699.0,
+   "y": 1901.5,
+   "r": 19.0,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1544.0,
+   "y": 2152.5,
+   "r": 17.8,
+   "text": "9",
+   "n": "9",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 940.0,
+   "y": 2106.0,
+   "r": 23.2,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 139.0,
+   "y": 1440.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 570.0,
+   "y": 1790.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 121.0,
+   "y": 1569.5,
+   "r": 23.2,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "3",
+  "5",
+  "10",
+  "11",
+  "14"
+ ],
+ "svg": "traced/p493-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1822.0,
+  2221.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 482
+}

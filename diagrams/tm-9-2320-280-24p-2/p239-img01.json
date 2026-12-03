@@ -1,0 +1,374 @@
+{
+ "id": "p239-img01",
+ "tm": "tm-9-2320-280-24p-2",
+ "pdf_page": 239,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 397A. Engine and crew compartment heater and related parts (sheet 2 of 2)",
+ "alt": "Parts plate for figure 397A: Engine and crew compartment heater and related parts.",
+ "size_px": [
+  1453,
+  1983
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE P/N MS521304A203R 25.0 INCHES LONG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "2",
+   "label": "CLAMP,HOSE PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "3",
+   "label": "REDUCER,TUBE PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "4",
+   "label": "HOSE,PREFORMED PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "5",
+   "label": "TUBE ASSEMBLY,METAL PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "6",
+   "label": "CLAMP,HOSE PART OF KIT P/N 57K3497."
+  },
+  {
+   "n": "7",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE P/N 9438381 2.50 INCHES LONG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "8",
+   "label": "HEATER ASSEMBLY PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "9",
+   "label": ".CLAMP,LOOP"
+  },
+  {
+   "n": "10",
+   "label": ".PIPE,INTAKE"
+  },
+  {
+   "n": "11",
+   "label": ".PIPE,EXHAUST"
+  },
+  {
+   "n": "12",
+   "label": ".CLAMP,LOOP"
+  },
+  {
+   "n": "13",
+   "label": ".CABLE ASSEMBLY,SPEC"
+  },
+  {
+   "n": "14",
+   "label": "ADAPTER,CONNECTOR PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "15",
+   "label": "ADAPTER,CONNECTOR PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "16",
+   "label": "TERMINAL,QUICK SE PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "17",
+   "label": "INSULATOR,BUSHING PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "18",
+   "label": "CABLE,NIPPLE PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "19",
+   "label": "TERMINAL,LUG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "20",
+   "label": "SHELL,ELECTRICAL PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "21",
+   "label": "WASHER,SLOTTED PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "22",
+   "label": "TERMINAL,LUG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "23",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE P/N 9438381 2.00 INCHES LONG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "24",
+   "label": "NUT,SELF-LOCKING PART OF KIT P/N... 57K3497"
+  },
+  {
+   "n": "25",
+   "label": "CLAMP,LOOP PART OF KIT P/N 57K3497."
+  },
+  {
+   "n": "26",
+   "label": "STRAP,TIEDOWN ELEC PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "27",
+   "label": "HOSE,NONMETALLIC MAKE FROM HOSE P/N MS521304B203R 15.0 INCHES LONG PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "28",
+   "label": "MENDER,HOSE PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "29",
+   "label": "HOSE,PREFORMED PART OF KIT P/N 57K3497"
+  },
+  {
+   "n": "30",
+   "label": "HEATER,VEHICULAR,CO"
+  },
+  {
+   "n": "31",
+   "label": ".HARNESS,ELECTRICAL"
+  },
+  {
+   "n": "32",
+   "label": ".CONTROL BOX,ELECTRI"
+  },
+  {
+   "n": "33",
+   "label": ".PUMP,COOLING SYSTEM"
+  },
+  {
+   "n": "34",
+   "label": ".STRAP,RETAINING"
+  },
+  {
+   "n": "35",
+   "label": ".SCREW,TAPPING"
+  },
+  {
+   "n": "36",
+   "label": ".SHIELD,FUEL PUMP"
+  },
+  {
+   "n": "37",
+   "label": ".SCREW,MACHINE"
+  },
+  {
+   "n": "38",
+   "label": ".O-RING"
+  },
+  {
+   "n": "39",
+   "label": ".HARNESS,ELECTRICAL E"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39"
+ ],
+ "rings": [
+  {
+   "x": 409.5,
+   "y": 339.5,
+   "r": 10.6,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 453.5,
+   "y": 484.0,
+   "r": 13.6,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 881.5,
+   "y": 704.5,
+   "r": 10.6,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 938.0,
+   "y": 212.0,
+   "r": 20.8,
+   "text": "31",
+   "n": "31",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 921.5,
+   "y": 1160.5,
+   "r": 23.8,
+   "text": "33",
+   "n": "33",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 893.0,
+   "y": 1346.5,
+   "r": 24.4,
+   "text": "34",
+   "n": "34",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 874.5,
+   "y": 1457.5,
+   "r": 23.8,
+   "text": "35",
+   "n": "35",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 870.5,
+   "y": 1778.0,
+   "r": 23.8,
+   "text": "36",
+   "n": "36",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 774.5,
+   "y": 1888.5,
+   "r": 23.8,
+   "text": "37",
+   "n": "37",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 518.5,
+   "y": 1044.5,
+   "r": 23.8,
+   "text": "38",
+   "n": "38",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 458.5,
+   "y": 953.5,
+   "r": 23.8,
+   "text": "39",
+   "n": "39",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "3",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "32"
+ ],
+ "svg": "traced/p239-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1453.0,
+  1983.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 128
+}

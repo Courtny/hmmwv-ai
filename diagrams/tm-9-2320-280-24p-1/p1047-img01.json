@@ -1,0 +1,149 @@
+{
+ "id": "p1047-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 1047,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 299. Heating director housing ASSEMBLY,M997,M997A1,AND M997A2 ambulance",
+ "alt": "Parts plate for figure 299: Heating director housing ASSEMBLY,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1789,
+  1904
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "SCREW,MACHINE #10-24 X 1/2"
+  },
+  {
+   "n": "2",
+   "label": "WASHER,FLAT #10"
+  },
+  {
+   "n": "3",
+   "label": "HOUSING,HEATING DIR"
+  },
+  {
+   "n": "4",
+   "label": "RIVET,BLIND 3/16"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "rings": [
+  {
+   "x": 465.5,
+   "y": 190.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 397.5,
+   "y": 243.0,
+   "r": 12.4,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "read '1' on a second pass"
+   ]
+  },
+  {
+   "x": 704.5,
+   "y": 339.5,
+   "r": 11.8,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 417.0,
+   "y": 586.0,
+   "r": 17.2,
+   "text": "1",
+   "n": "1",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 444.5,
+   "y": 670.0,
+   "r": 18.4,
+   "text": "2",
+   "n": "2",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 580.0,
+   "y": 909.5,
+   "r": 19.0,
+   "text": "3",
+   "n": "3",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 611.5,
+   "y": 322.5,
+   "r": 13.0,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 279.0,
+   "y": 1291.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 464.0,
+   "y": 1362.5,
+   "r": 17.8,
+   "text": "4",
+   "n": "4",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [],
+ "svg": "traced/p1047-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1789.0,
+  1904.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 161
+}

@@ -1,0 +1,334 @@
+{
+ "id": "p343-img01",
+ "tm": "tm-9-2320-280-24p-1",
+ "pdf_page": 343,
+ "printed_page": null,
+ "kind": "parts plate",
+ "caption": "Figure 92. Interior lighting harness ASSEMBLY,M996,M996A1,M997,M997A1,AND M997A2 ambulance (sheet 2 of 2)",
+ "alt": "Parts plate for figure 92: Interior lighting harness ASSEMBLY,M996,M996A1,M997,M997A1,AND M997A2 ambulance.",
+ "size_px": [
+  1800,
+  2174
+ ],
+ "key": [
+  {
+   "n": "1",
+   "label": "WIRING HARNESS,BRAN"
+  },
+  {
+   "n": "2",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "3",
+   "label": ".GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "4",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "5",
+   "label": ".BAND,MARKER"
+  },
+  {
+   "n": "6",
+   "label": ".CONNECTOR,PLUG,ELEC"
+  },
+  {
+   "n": "7",
+   "label": ".INSULATION SLEEVING RED, 0.375 I.D.,MAKE FROM INSULATION SLEEVING, P/N M23053/6-107-1,7 INCHES LONG"
+  },
+  {
+   "n": "8",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "9",
+   "label": ".INSULATION SLEEVING BLACK,0.375 I.D.,MAKE FROM INSULATION SLEEVING, P/N M23053/6-107-0,7 INCHES LONG"
+  },
+  {
+   "n": "10",
+   "label": ".TERMINAL,LUG"
+  },
+  {
+   "n": "11",
+   "label": "SCREW,CAP,HEXAGON H"
+  },
+  {
+   "n": "12",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "13",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "14",
+   "label": "SCREW,MACHINE #10-32 X .62"
+  },
+  {
+   "n": "15",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "16",
+   "label": "NUT #10-32"
+  },
+  {
+   "n": "17",
+   "label": "SCREW,TAPPING,THREA #10-16 X .50"
+  },
+  {
+   "n": "18",
+   "label": "SPACER,PLATE"
+  },
+  {
+   "n": "19",
+   "label": "GROMMET,NONMETALLIC"
+  },
+  {
+   "n": "20",
+   "label": "CLAMP,LOOP"
+  },
+  {
+   "n": "21",
+   "label": "CLAMP,LOOP"
+  }
+ ],
+ "expected": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "rings": [
+  {
+   "x": 1345.0,
+   "y": 585.0,
+   "r": 17.2,
+   "text": "8",
+   "n": "8",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 380.0,
+   "y": 1520.5,
+   "r": 20.8,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 766.5,
+   "y": 1858.5,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×4, 71×1"
+   ]
+  },
+  {
+   "x": 1010.5,
+   "y": 1863.0,
+   "r": 20.2,
+   "text": "11",
+   "n": "11",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 11×2, 17×2"
+   ]
+  },
+  {
+   "x": 523.5,
+   "y": 1530.0,
+   "r": 23.8,
+   "text": "12",
+   "n": "12",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 659.0,
+   "y": 1533.0,
+   "r": 23.2,
+   "text": "13",
+   "n": "13",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 891.0,
+   "y": 1523.5,
+   "r": 24.4,
+   "text": "14",
+   "n": "14",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1043.5,
+   "y": 1525.5,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1321.5,
+   "y": 1741.5,
+   "r": 22.6,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 769.5,
+   "y": 2054.0,
+   "r": 23.8,
+   "text": "15",
+   "n": "15",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1043.5,
+   "y": 1720.5,
+   "r": 23.8,
+   "text": "16",
+   "n": "16",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1265.5,
+   "y": 1520.5,
+   "r": 23.8,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1268.5,
+   "y": 1856.0,
+   "r": 20.2,
+   "text": "17",
+   "n": "17",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring",
+    "readings 17×3, 11×1"
+   ]
+  },
+  {
+   "x": 1430.5,
+   "y": 1525.0,
+   "r": 23.8,
+   "text": "18",
+   "n": "18",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 404.0,
+   "y": 1855.0,
+   "r": 23.2,
+   "text": "19",
+   "n": "19",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1035.5,
+   "y": 2060.0,
+   "r": 25.0,
+   "text": "20",
+   "n": "20",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  },
+  {
+   "x": 1306.0,
+   "y": 2082.5,
+   "r": 22.0,
+   "text": "21",
+   "n": "21",
+   "confidence": 0.95,
+   "notes": [
+    "bare number, no ring"
+   ]
+  }
+ ],
+ "missing": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "9",
+  "10"
+ ],
+ "svg": "traced/p343-img01.svg",
+ "svg_source": "potrace",
+ "viewbox": [
+  1800.0,
+  2174.0
+ ],
+ "scale": 1.0,
+ "svg_problems": [],
+ "svg_kb": 191
+}
