@@ -228,7 +228,8 @@ class Builder:
                     j += 1
                 if j < len(lines) and lines[j].strip() == lines[j].strip().upper():
                     line, i = f"{line} {lines[j].strip()}", j + 1
-            if line == "INDEX" and self.unit["kind"] != "back":
+            # The index can open on a page headed "INDEX (Cont'd)" when its first page was replaced by a change.
+            if re.fullmatch(r"INDEX(?: \(Cont[’']d\))?", line) and self.unit["kind"] != "back":
                 self.chapter = self.section = None
                 self.new_unit(slug="index-and-back-matter", kind="back", id=None, chapter=None, section=None,
                               title="Index and back matter")

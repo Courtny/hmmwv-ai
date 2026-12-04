@@ -2,6 +2,7 @@
 """Read each "INITIAL SETUP" box of a manual column by column.
 
   .venv/bin/python scripts/build_setup.py            # every manual in data/manuals
+  .venv/bin/python scripts/build_setup.py --id <tm>  # one manual
 
 The box is printed in two columns of underlined groups (Tools, Materials/Parts, Manual
 References, ...). The page text capture reads straight across both, which mixes them up. This
@@ -12,6 +13,7 @@ hold exactly the same words. Words are kept as printed.
 from __future__ import annotations
 
 import json
+import sys
 import re
 from pathlib import Path
 
@@ -116,8 +118,9 @@ def read_page(page):
 
 
 def main() -> None:
+    only = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else None
     for path in sorted((ROOT / "data/manuals").glob("*.json")):
-        if path.stem.endswith(("-plates", "-procedures", "-setup")):
+        if path.stem.endswith(("-plates", "-procedures", "-setup", "-lookup")) or (only and path.stem != only):
             continue
         manual = json.loads(path.read_text())
         doc = pymupdf.open(ROOT / "public" / manual["pdf"]["file"])
