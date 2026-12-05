@@ -119,6 +119,9 @@ WP_FOLIO = re.compile(r"^(\d{4}) \d{2}(?:-|$)")
 WP_ENTRY = re.compile(r"(?:(\d{4}) )?([A-Z][A-Za-z0-9 ,()./&'-]*?)\s*(?:\.\s*){3,}(\d{4}) 00\b")
 
 
+# Bulletins number their paragraphs plainly ("1. PURPOSE.") under "SECTION I. GENERAL" headings.
+PLAIN_HEAD = re.compile(r"^(\d{1,3})\.\s+([A-Z][A-Z0-9 ,/&()'\-]*[A-Z)])(?:\.|(?=\s)|$)\s*(.*)$")
+SECTION_HEAD = re.compile(r"^SECTION ([IVX]+)\.\s+(.+)$")
 PARA_TOC = re.compile(r"^(\d+-\d+(?:\.\d+)?)\. \| ([^|]+?) \| [\dA-Z]+-[\d.]+$", re.M)
 
 
@@ -205,6 +208,17 @@ class Builder:
             return None
         return pid, title.strip()
 
+    def next_heading(self, line: str) -> tuple[str, str] | None:
+        """A mixed-case heading ("2-5. Sealing Compound, Curing (MIL-S-11031)") the contents do not list,
+        taken only when it is the next paragraph number after the current one."""
+        m = re.match(r"^(\d+)-(\d+)\.\s+([A-Z][A-Za-z0-9 ,/&()'\-]{2,90})$", line)
+        if not m or not (self.unit and self.unit["kind"] == "para" and self.unit.get("id")):
+            return None
+        cur = re.match(r"^(\d+)-(\d+)$", self.unit["id"])
+        if not cur or cur.group(1) != m.group(1) or int(m.group(2)) != int(cur.group(2)) + 1:
+            return None
+        return f"{m.group(1)}-{m.group(2)}", m.group(3)
+
     def mark_page(self) -> None:
         if self.unit is None or self.page_marked:
             return
@@ -215,6 +229,15 @@ class Builder:
         self.page_marked = True
 
     def add(self, block: dict) -> None:
+        if getattr(self, "pending_section", None):
+            # A bulletin section with no numbered paragraph of its own (vehicle patterns, color tables).
+            roman, name, rest = self.pending_section
+            self.pending_section = None
+            nice = sentence_case(name)
+            self.new_unit(slug=f"section-{roman.lower()}-{slugify(nice)}"[:80].rstrip("-"), kind="para", id=roman,
+                          chapter=None, section=self.section, title=nice)
+            if rest:
+                self.unit["blocks"].append({"t": "h", "level": 2, "text": rest})
         self.mark_page()
         self.unit["blocks"].append(block)
 
@@ -241,12 +264,66 @@ class Builder:
             if p.exists() and re.search(r"^(?:## )?\d+-\d+\. [A-Z]", p.read_text(), re.M):
                 self.first_para_page = n
                 break
+        # No "2-15." paragraphs: a bulletin whose paragraphs are numbered plainly under SECTION headings.
+        self.plain, self.last_plain, self.pending_section = False, 0, None
+        if not self.first_para_page:
+            for n in range(1, n_pages + 1):
+                p = self.cap / "pages" / f"page-{n:03d}.md"
+                if p.exists() and re.search(r"^SECTION [IVX]+\. [A-Z]", p.read_text(), re.M) and any(
+                        self.plain_head(l) for l in p.read_text().splitlines()):
+                    self.plain, self.first_para_page = True, n
+                    break
+        # A bulletin's contents name each section ("SECTION VII. | VEHICLE CAMOUFLAGE PATTERNS | 39").
+        self.section_toc = {}
+        for n in range(1, (self.first_para_page or 1)):
+            p = self.cap / "pages" / f"page-{n:03d}.md"
+            for m in re.finditer(r"^SECTION ([IVX]+)\.\s*(?:\|\s*)?(.+?)(?:\s*\|\s*[\dA-Z-]+)?$", p.read_text() if p.exists() else "", re.M):
+                self.section_toc.setdefault(m.group(1), m.group(2).replace(" | ", " ").strip())
         self.new_unit(slug="front-matter", kind="front", id=None, chapter=None, section=None,
                       title="Warnings and front matter")
         for n in range(1, n_pages + 1):
             p = self.cap / "pages" / f"page-{n:03d}.md"
             if p.exists():
                 self.read_page(n, p.read_text())
+
+    @staticmethod
+    def plain_head(line: str):
+        m = PLAIN_HEAD.match(line.strip())
+        return m if m and len(re.findall(r"[A-Z]", m.group(2))) >= 4 else None
+
+    def plain_heading(self, line: str) -> bool:
+        """Bulletin headings: "SECTION VI. CAMOUFLAGING PROCEDURES" and "24. CAMOUFLAGE PATTERN PAINTING".
+        A paragraph number must run on from the last one, so numbered steps and lists stay text."""
+        line = re.sub(r"^T[BM] [\d-]+[A-Z&]*\s+(?=SECTION )", "", line.replace(" | ", " "))
+        m = SECTION_HEAD.match(line)
+        if m:
+            name, rest = m.group(2), ""
+            listed = self.section_toc.get(m.group(1))
+            if listed and squash(name).startswith(squash(listed)) and squash(name) != squash(listed):
+                # The text layer ran the next heading onto the section's line: split it off at the contents title.
+                words = name.split()
+                for k in range(1, len(words) + 1):
+                    if squash(" ".join(words[:k])) == squash(listed):
+                        name, rest = " ".join(words[:k]), " ".join(words[k:])
+                        break
+            self.section = f"Section {m.group(1)}. {sentence_case(name)}"
+            self.pending_section = (m.group(1), name, rest)
+            return True
+        m = self.plain_head(line)
+        if not m or int(m.group(1)) <= self.last_plain:
+            return False
+        pid, title, rest = m.group(1), m.group(2), m.group(3).strip()
+        # "18. MATERIAL SAFETY DATA SHEETS (MSDS) MSDS are prepared ...": the text opens with the acronym.
+        r = re.match(r"^(.*\((\w+)\))\s+(\2)$", title)
+        if r:
+            title, rest = r.group(1), f"{r.group(3)} {rest}".strip()
+        self.last_plain, self.pending_section = int(pid), None
+        nice = sentence_case(title)
+        self.new_unit(slug=f"{pid}-{slugify(nice)}"[:80].rstrip("-"), kind="para", id=pid, chapter=None,
+                      section=self.section, title=nice)
+        if rest:
+            self.add({"t": "p", "text": rest})
+        return True
 
     @staticmethod
     def printed_of(md: str) -> str | None:
@@ -277,6 +354,16 @@ class Builder:
             if not PARA_TOC.match(line):  # a task summary row ("6-7. | STE/ICE-R ... | 6-62") stays a row
                 line = re.sub(r"^(\d+-\d+(?:\.\d+)?\.) \| (?=[A-Z]{3})", r"## \1 ", line)
             line = re.sub(r"^\(\s+(?=\d+\. [A-Z])", "", line)
+            if getattr(self, "plain", False) and re.fullmatch(r"T[BM] \d[\d-]*[A-Z&]*", line):
+                continue  # a bare running head ("TB 43-0209") the capture kept as text
+            if getattr(self, "plain", False) and SECTION_HEAD.match(re.sub(r"^T[BM] [\d-]+[A-Z&]*\s+", "", line)):
+                # A section title that wraps: "COLORS FOR VEHICLES, ..." then "AND MATERIALS HANDLING EQUIPMENT".
+                j = i
+                while j < len(lines) and not lines[j].strip():
+                    j += 1
+                nxt = lines[j].strip() if j < len(lines) else ""
+                if nxt and nxt == nxt.upper() and re.match(r"^(AND|OF|FOR|TO) [A-Z]", nxt) and " | " not in nxt:
+                    line, i = f"{line} {nxt}", j + 1
             if line.startswith("# Section") and re.search(r"(,| AND)$", line, re.I):
                 # A section heading that wraps: the rest is the next upper-case line.
                 j = i
@@ -361,9 +448,11 @@ class Builder:
                 self.add({"t": "h", "level": 2, "text": strip_cont(line[3:])})
                 return True
         else:
+            if getattr(self, "plain", False) and self.unit["kind"] in ("front", "para") and not getattr(self, "in_toc", False):
+                return self.plain_heading(line)
             if not self.chapter:
                 return False  # front matter: change lists look like spaced ids
-            para = despace_heading(line) or self.listed_heading(line)
+            para = despace_heading(line) or self.listed_heading(line) or self.next_heading(line)
         if not para:
             return False
         pid, title = para
@@ -468,6 +557,7 @@ def main() -> None:
     layout = "parts" if wp_pages > 0.3 * len(structure) else "paragraphs"
     b = PartsBuilder(cap) if layout == "parts" else Builder(cap)
     b.run(n_pages)
+    plain = getattr(b, "plain", False)
     for u in b.units:  # page text can still name a figure the capture excluded
         u["blocks"] = [x for x in u["blocks"] if x["t"] != "fig" or x["id"] in content]
     units = [u for u in b.units if any(x["t"] != "page" for x in u["blocks"])]
@@ -489,7 +579,7 @@ def main() -> None:
         if k:
             u["slug"] = f"{u['slug']}-{k + 1}"
         printed = [x["printed"] for x in u["blocks"] if x["t"] == "page" and x["printed"]]
-        if u["kind"] == "para":  # paragraph pages are folioed "6-2"; a bare digit ("1") is a misread folio
+        if u["kind"] == "para" and not plain:  # paragraph pages are folioed "6-2"; a bare digit ("1") is a misread folio
             printed = [x for x in printed if re.match(r"^[A-Z\d]+-[\d.]+$", x)]
         u["printed"] = [printed[0], printed[-1]] if printed else None
         u.setdefault("code", None)
@@ -507,7 +597,7 @@ def main() -> None:
     paragraphs = any(u["kind"] == "para" for u in units)
     for fid, c in content.items():
         m = manifest.get(fid, {})
-        if paragraphs and re.fullmatch(r"\d+", c.get("printed_page") or ""):
+        if paragraphs and not plain and re.fullmatch(r"\d+", c.get("printed_page") or ""):
             c["printed_page"] = None  # paragraph pages are folioed "6-2"; a bare digit is a misread folio
         figures[fid] = {
             "id": fid, "kind": c.get("kind"), "page": c["page"], "printed_page": c.get("printed_page"),

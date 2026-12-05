@@ -15,6 +15,8 @@ import setup932028034 from "@/data/manuals/tm-9-2320-280-34-setup.json";
 import setup9281523734 from "@/data/manuals/tm-9-2815-237-34-setup.json";
 import setup9281523734p from "@/data/manuals/tm-9-2815-237-34p-setup.json";
 import setup232033513p from "@/data/manuals/tb-9-2320-335-13p-setup.json";
+import tb430209 from "@/data/manuals/tb-43-0209.json";
+import tm430139 from "@/data/manuals/tm-43-0139.json";
 import { repairSections } from "./manualRepairs";
 import { namedImage } from "./imageNames";
 import { byDesignation } from "./data";
@@ -295,6 +297,39 @@ const captured: Manual[] = [
       "Volume 2 of the Humvee unit, direct support and general support parts list: figures 329 to 512, special tools and kits, plus the national stock number and part number cross reference indexes. Each figure has its parts plate and a parts list giving item, SMR code, NSN, CAGEC, part number, description with usable on codes, and quantity.",
     data: tm932028024p2 as unknown as Data,
   },
+  {
+    id: "tb-43-0209",
+    number: "TB 43-0209",
+    otherNumbers: [],
+    title: "Color, Marking, and Camouflage Painting of Military Vehicles, Construction Equipment, and Materials Handling Equipment",
+    subject: "Humvee colors, markings and camouflage patterns",
+    noun: "technical bulletin",
+    equipment:
+      "Army tactical and combat vehicles, construction equipment and materials handling equipment. This excerpt keeps the Humvee camouflage pattern drawings: ambulances M996 and M997; armament carriers M1025, M1026, M1044, M1045 and M1046; cargo/troop carriers M1035 and M1038; S250 shelter carriers M1037 and M1042.",
+    date: "31 October 1990",
+    issuedBy: "Headquarters, Department of the Army",
+    supersedes: "TB 43-0209, 29 October 1976",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "Reprint with Change 1 (7 May 1991). Colors, identification and safety markings, and three-color camouflage pattern painting for Army vehicles, cut to what applies to the Humvee: marking locations and styles, ambulance and military police markings, CARC safety, pattern painting procedure, the Humvee pattern drawings (zones 1 black, 2 green, 3 brown), the color table by equipment, and the CARC and primer NSN tables. Pattern drawings for other vehicles are left out.",
+    data: tb430209 as unknown as Data,
+  },
+  {
+    id: "tm-43-0139",
+    number: "TM 43-0139",
+    otherNumbers: [],
+    title: "Painting Instructions for Army Materiel",
+    subject: "Painting, CARC and camouflage pattern painting",
+    noun: "technical manual",
+    equipment: "All Army materiel except aircraft: tactical and combat vehicles, weapons, support equipment and their components.",
+    date: "27 July 1988",
+    issuedBy: "Headquarters, Department of the Army",
+    supersedes: "TM 43-0139, 1 August 1986",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "Reprint with Changes 1 to 3 (the last dated 29 February 1996). The Army's painting manual, cited by the Humvee maintenance manuals for CARC touchup: paint safety, finish systems and materials (primers, CARC topcoats, enamels, lacquers, thinners), surface preparation, film thickness, camouflage pattern painting and its inspection, spray, brush, roller and dip application, paint failures, markings, colors by equipment, and the CARC paint planning matrix.",
+    data: tm430139 as unknown as Data,
+  },
 ];
 
 const setupBoxes: Record<string, Record<string, SetupBox>> = {
@@ -351,6 +386,10 @@ const COVERS: Record<string, string[]> = {
   "tb-9-2320-335-13p": ["M1151A1", "M1152A1"],
   "tm-9-2815-237-34p": [...M280P, ...ECV],
   "tm-9-2815-237-34": [...M280P, ...ECV],
+  // Pattern drawings in the excerpt (figures 38 to 42).
+  "tb-43-0209": ["M996", "M997", "M1025", "M1026", "M1035", "M1037", "M1038", "M1042", "M1044", "M1045", "M1046"],
+  // Painting instructions for all Army materiel; the Humvee manuals cite it for CARC touchup.
+  "tm-43-0139": [...M280, ...ECV, "M1151A1", "M1152A1"],
 };
 for (const ds of Object.values(COVERS)) ds.forEach(byDesignation);
 for (const id of Object.keys(COVERS)) if (!manualById(id)) throw new Error(`COVERS: no manual "${id}"`);
@@ -358,9 +397,10 @@ for (const id of Object.keys(COVERS)) if (!manualById(id)) throw new Error(`COVE
 export const coversOf = (m: Manual) => COVERS[m.id] ?? [];
 
 /** What a manual is for a reader of a variant page, in the order the page lists them. */
-export const MANUAL_ROLES = ["Operator", "Maintenance", "Parts", "Engine", "Battle damage", "Hand receipt"] as const;
+export const MANUAL_ROLES = ["Operator", "Maintenance", "Parts", "Engine", "Painting", "Battle damage", "Hand receipt"] as const;
 export const roleOf = (m: Manual): (typeof MANUAL_ROLES)[number] =>
   m.id.startsWith("tm-9-2815") ? "Engine"
+    : /^t[bm]-43-/.test(m.id) ? "Painting"
     : m.noun === "hand receipt" ? "Hand receipt"
     : m.id.endsWith("-bd") ? "Battle damage"
     : m.noun === "operator's manual" ? "Operator"
@@ -380,7 +420,7 @@ export const pdfName = (m: Manual) => m.data.pdf.file.split("/").pop()!;
 
 /** "Para. 2-40", "WP 0002", "Appendix B", "Front matter" */
 export const sectionLabel = (s: Section) =>
-  s.kind === "para" ? `para. ${s.id}` : s.kind === "wp" ? (s.label ?? `WP ${s.id}`) : s.kind === "appendix" ? `Appendix ${s.id}` : s.kind === "back" ? "Back matter" : "Front matter";
+  s.kind === "para" ? (/^[IVX]+$/.test(s.id ?? "") ? `Section ${s.id}` : `para. ${s.id}`) : s.kind === "wp" ? (s.label ?? `WP ${s.id}`) : s.kind === "appendix" ? `Appendix ${s.id}` : s.kind === "back" ? "Back matter" : "Front matter";
 
 /** Where a section sits: "Chapter 2. Maintenance instructions" or, in a parts list, "Group 01. Engine". */
 export const sectionPlace = (m: Manual, s: Section) => (s.kind === "wp" ? s.chapter : s.chapter ? chapterTitle(m, s.chapter) : null);
@@ -475,7 +515,7 @@ export function sectionSummary(m: Manual, s: Section, procedures = 0) {
   const figs = figuresIn(m, s).length;
   const name = s.kind === "appendix" ? s.title.replace(/^Appendix \w\. /, "") : s.title;
   const where =
-    s.kind === "para" ? `paragraph ${s.id} of ${m.number}` : s.kind === "wp" ? `${s.label ? s.label.toLowerCase() : `work package ${s.id}`} of ${m.number}` : s.kind === "appendix" ? `appendix ${s.id} of ${m.number}` : `the ${sectionLabel(s).toLowerCase()} of ${m.number}`;
+    s.kind === "para" ? `${/^[IVX]+$/.test(s.id ?? "") ? "section" : "paragraph"} ${s.id} of ${m.number}` : s.kind === "wp" ? `${s.label ? s.label.toLowerCase() : `work package ${s.id}`} of ${m.number}` : s.kind === "appendix" ? `appendix ${s.id} of ${m.number}` : `the ${sectionLabel(s).toLowerCase()} of ${m.number}`;
   const subs = subsections(s).filter((x) => x.length < 40).slice(0, 6).map((x) => x.replace(/^\w\.\s+/, "").replace(/\.$/, "").toLowerCase());
   const extras = [figs && `${figs} figure${figs === 1 ? "" : "s"}`, procedures && `${procedures} interactive procedure${procedures === 1 ? "" : "s"}`].filter(Boolean) as string[];
   const lead =
