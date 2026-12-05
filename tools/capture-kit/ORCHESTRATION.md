@@ -1,5 +1,7 @@
 # Orchestration (Claude follows this after `run_capture.py ... prep`)
 
+Two-column manuals: `extract` prints the pages that look two-column. Tables look alike, so check them, put the prose ones in config.json `two_column_pages`, and re-run `all-scripts` before starting the agents; otherwise each page's text interleaves the two columns line by line.
+
 Work dir has: out/ (figures, pages, manifest), specs/ (agent instructions with paths filled in), plan.json (page batches), tbl/ audit/ figv/ adj/.
 Use a mid-tier model for builders and verifiers; a stronger model for the blind second table pass, the audit, and adjudication. Tell every agent to save its JSON after every few pages. Run independent agents in parallel.
 

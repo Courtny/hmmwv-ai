@@ -8,6 +8,7 @@ import fitz
 
 PDF, OUT = sys.argv[1], sys.argv[2]
 CFG = json.load(open("config.json")) if os.path.exists("config.json") else {}
+TWO_COL = set(CFG.get("two_column_pages", []))   # pdf pages printed in two columns of text
 DPI = 300
 Z = DPI / 72.0
 
@@ -68,10 +69,64 @@ def dedupe(items):
         out.append(it)
     return out
 
+def column_gutter(words, width):
+    """x of the gutter of a two-column page: the vertical strip in the middle of the page that the
+    fewest words touch, when lines of text sit on both sides of it; else None. Tables look the same,
+    so this only suggests pages (printed at the end); config.json "two_column_pages" decides."""
+    body = [w for w in words if w[3] - w[1] < 20]
+    if len(body) < 40:
+        return None
+    # A gutter is 15 to 25 pt wide; gaps between words of one column are about 5 pt, so test for
+    # words touching a 16 pt strip, not just words crossing a line.
+    x, cross = min(((x, sum(1 for w in body if w[0] < x + 8 and w[2] > x - 8))
+                    for x in range(int(width * 0.38), int(width * 0.62), 2)), key=lambda t: t[1])
+    left = {round((w[1] + w[3]) / 8) for w in body if w[2] <= x}
+    right = {round((w[1] + w[3]) / 8) for w in body if w[0] >= x}
+    if cross > len(body) * 0.05 or len(left & right) < 6:
+        return None
+    return x
+
+
+def column_order(words, gutter):
+    """Words in reading order on a two-column page: bands split at lines that cross the gutter
+    (full-width headings and tables), and in each band the left column before the right."""
+    def yc(w):
+        return (w[1] + w[3]) / 2
+    # The running head and any stamp in the top margin read as one line, before both columns.
+    top = [w for w in words if yc(w) < 45]
+    words = [w for w in words if yc(w) >= 45]
+    spans = sorted({round(yc(w)) for w in words if w[0] < gutter - 3 and w[2] > gutter + 3})
+    # Band b holds the text between full-width line b-1 and full-width line b; full-width line b
+    # is read after band b's two columns.
+    groups = {}
+    for w in words:
+        y = yc(w)
+        band = sum(1 for s in spans if s + 3 < y)
+        side = 0 if any(abs(y - s) <= 3 for s in spans) else 1 if w[2] <= gutter + 3 else 2
+        groups.setdefault((band, side), []).append(w)
+    out = [sorted(top, key=lambda w: (yc(w), w[0]))]
+    for band in range(len(spans) + 1):
+        for side in (1, 2, 0):
+            out.append(sorted(groups.get((band, side), []), key=lambda w: (yc(w), w[0])))
+    return [g for g in out if g]
+
+
 def page_blocks(page):
-    """Return lines (not blocks): words clustered by y so step numbers rejoin their text."""
+    """Return lines (not blocks): words clustered by y so step numbers rejoin their text.
+    On a two-column page each column is read on its own, left before right."""
     words = page.get_text("words")      # x0,y0,x1,y1,word,block,line,wordno
+    gutter = column_gutter(words, page.rect.width) if page.number + 1 in TWO_COL else None
+    if gutter is not None:
+        out = []
+        for group in column_order(words, gutter):
+            out += word_lines(group, gap=30)
+        return out
     words.sort(key=lambda w: ((w[1] + w[3]) / 2, w[0]))
+    return word_lines(words)
+
+
+def word_lines(words, gap=14):
+    """Words (already in reading order by y) clustered into lines; a wide gap becomes " | "."""
     lines, cur = [], []
     for w in words:
         yc = (w[1] + w[3]) / 2
@@ -88,8 +143,7 @@ def page_blocks(page):
         txt, tab, prev = "", False, None
         for w in ln:
             if prev is not None:
-                gap = w[0] - prev[2]
-                if gap > 14:
+                if w[0] - prev[2] > gap:
                     txt += " | "; tab = True
                 else:
                     txt += " "
@@ -120,6 +174,13 @@ def printed_page(blocks, h):
         m = re.search(r"(?<![\w-])(Index\s+\d+|[A-Z]-\d+|\d-\d+(?:\.\d+)?)(?![\w-])", t)  # not inside "TM 9-2815-237-34P"
         if m:
             return m.group(1)
+    # Some books (scaled reprints) print the folio higher, over a deep bottom margin: take the
+    # lowest line on the page when it sits in the bottom 30% and the whole line is a folio.
+    low = sorted([b for b in blocks if b["y0"] > h * 0.7 and b["y0"] <= h - 70], key=lambda b: -b["y0"])
+    if low:
+        t = clean(low[0]["text"])
+        if pat.match(t) and t != "TM":
+            return t
     # Illustration plates print no folio, only the work package in the running header.
     for b in [b for b in blocks if b["y0"] < 50]:
         m = re.search(r"(?:^|\s)(\d{4} \d{2})$", b["text"].replace("|", " ").strip())
@@ -215,12 +276,15 @@ for pno in range(n_pages):
         m = TAB_RE.match(s_)
         if m:
             tabs_text.append(dict(label=f"Table {m.group(2)}", title=m.group(3).strip(), y=b["y0"]))
+        if re.match(r"^SECTION [IVX]+\.\s+[A-Z]", s_) and s_ == s_.upper():
+            flush(); md.append(s_); md.append(""); continue  # a bulletin section heading stands alone
         if re.match(r"^(WARNING|CAUTION|NOTE)\b", s_):
             flush(); md.append(f"> **{s_}**"); md.append(""); continue
         if b["tab"]:
             flush(); md.append(s_); md.append(""); continue
-        new_item = bool(STEP.match(s_)) or s_.startswith("\u2022") or s_.startswith("-")
-        gap_big = buf_y is not None and (b["y0"] - buf_y) > 15
+        new_item = bool(STEP.match(s_)) or s_.startswith("\u2022") or s_.startswith("-") or bool(re.match(r"^SECTION [IVX]+\.", s_))
+        # A jump back up the page is the top of the next column (two-column pages).
+        gap_big = buf_y is not None and ((b["y0"] - buf_y) > 15 or b["y0"] < buf_y - 20)
         if new_item or gap_big:
             flush()
         buf.append(s_); buf_y = b["y1"]
@@ -348,3 +412,6 @@ open(os.path.join(OUT, "manual.md"), "w").write("\n\n---\n\n".join(page_md) + "\
 print("pages", n_pages, "figures", len(manifest), "pages with figures", len({m['pdf_page'] for m in manifest}))
 print("excluded", len(os.listdir(os.path.join(OUT, "excluded"))))
 print("no caption:", sum(1 for m in manifest if not m["caption"]), "with callouts:", sum(1 for m in manifest if m["callouts"]))
+_cols = [n + 1 for n in range(n_pages) if column_gutter(doc[n].get_text("words"), doc[n].rect.width) is not None]
+if _cols and not TWO_COL:
+    print("possible two-column pages (tables look alike; list the prose ones in config.json two_column_pages and re-run extract):", _cols)

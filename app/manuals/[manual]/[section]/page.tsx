@@ -25,7 +25,7 @@ const lookup = async (params: Promise<{ manual: string; section: string }>) => {
 export async function generateMetadata({ params }: { params: Promise<{ manual: string; section: string }> }) {
   const r = await lookup(params); if (!r) return {};
   const { m, s } = r;
-  const where = s.kind === "para" ? `${m.number} para. ${s.id}` : s.kind === "wp" ? `${m.number} ${s.label ?? `WP ${s.id}`}` : m.number;
+  const where = s.kind === "para" || s.kind === "wp" ? `${m.number} ${sectionLabel(s)}` : m.number;
   const procs = s.kind === "para" ? proceduresFor(m.id).filter((p) => p.para === s.id).length : 0;
   const { lead, prose } = sectionSummary(m, s, procs);
   return pageMeta({
@@ -57,7 +57,7 @@ export default async function SectionPage({ params }: { params: Promise<{ manual
   const article = {
     "@type": "TechArticle",
     "@id": abs(`${sectionPath(m, s)}#article`),
-    headline: `${name} (${m.number}${s.kind === "para" ? ` para. ${s.id}` : s.kind === "wp" ? ` ${s.label ?? `WP ${s.id}`}` : ""})`,
+    headline: `${name} (${m.number}${s.kind === "para" || s.kind === "wp" ? ` ${sectionLabel(s)}` : ""})`,
     name,
     description: lead,
     url: abs(sectionPath(m, s)),

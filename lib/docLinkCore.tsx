@@ -5,11 +5,12 @@ import type { ReactNode } from "react";
 export type DocIndex = Record<string, { id: string; path: string; title: string }>;
 
 /**
- * Links mentions of manuals the site has ("TM 9-2320-387-10", "TB 9-2320-335-13&P") to their pages.
+ * Links mentions of manuals the site has ("TM 9-2320-387-10", "TB 9-2320-335-13&P", the painting
+ * publications "TM 43-0139" and "TB 43-0209") to their pages.
  * The text stays as printed: only the link target is worked out, through the capture's usual misreadings
  * ("TM9-...", "-24-I", "-24- 1", "-10X" for "-10)"). Numbers the site does not have stay plain text.
  */
-const MENTION = /\b(T[MB]) ?9 ?- ?(\d{4})-(\d{3})((?:-[0-9A-Z&]+)*(?:-[lI]\b|(?:- ?| -)[12]\b)?)/g;
+const MENTION = /\b(T[MB]) ?(?:9 ?- ?(\d{4})-(\d{3})((?:-[0-9A-Z&]+)*(?:-[lI]\b|(?:- ?| -)[12]\b)?)|43 ?- ?(\d{4})\b)/g;
 
 function resolve(index: DocIndex, kind: string, a: string, b: string, rest: string) {
   const tokens = rest.replace(/\s/g, "").split("-").filter(Boolean)
@@ -34,7 +35,9 @@ export function linkWith(index: DocIndex, text: string, self?: string): ReactNod
   const out: ReactNode[] = [];
   let at = 0;
   for (const hit of text.matchAll(MENTION)) {
-    const r = resolve(index, hit[1], hit[2], hit[3], hit[4]);
+    const r = hit[5]
+      ? index[`${hit[1]} 43-${hit[5]}`] ?? index[`${hit[1] === "TM" ? "TB" : "TM"} 43-${hit[5]}`] ?? null
+      : resolve(index, hit[1], hit[2], hit[3], hit[4]);
     if (!r || r.id === self) continue;
     out.push(text.slice(at, hit.index), <Link key={hit.index} href={r.path} className="doc-link" title={r.title}>{hit[0]}</Link>);
     at = hit.index! + hit[0].length;
