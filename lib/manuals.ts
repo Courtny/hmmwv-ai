@@ -10,11 +10,14 @@ import tm932028024p1 from "@/data/manuals/tm-9-2320-280-24p-1.json";
 import tm932028024p2 from "@/data/manuals/tm-9-2320-280-24p-2.json";
 import tm932038724_1 from "@/data/manuals/tm-9-2320-387-24-1.json";
 import setup932038724_1 from "@/data/manuals/tm-9-2320-387-24-1-setup.json";
+import tm932028034 from "@/data/manuals/tm-9-2320-280-34.json";
+import setup932028034 from "@/data/manuals/tm-9-2320-280-34-setup.json";
 import setup9281523734 from "@/data/manuals/tm-9-2815-237-34-setup.json";
 import setup9281523734p from "@/data/manuals/tm-9-2815-237-34p-setup.json";
 import setup232033513p from "@/data/manuals/tb-9-2320-335-13p-setup.json";
 import { repairSections } from "./manualRepairs";
 import { namedImage } from "./imageNames";
+import { byDesignation } from "./data";
 
 /**
  * Technical manuals. Content (sections, figures, tables) is generated into
@@ -175,6 +178,23 @@ const captured: Manual[] = [
     data: tm932038724_1 as unknown as Data,
   },
   {
+    id: "tm-9-2320-280-34",
+    number: "TM 9-2320-280-34",
+    otherNumbers: ["Air Force TO 36A12-1A-2092-3", "Marine Corps TM 2320-34/9B"],
+    title: "Direct Support and General Support Maintenance",
+    subject: "M998 series cargo/troop carrier and variants",
+    noun: "maintenance manual",
+    equipment:
+      "Truck, utility: cargo/troop carrier, 1-1/4 ton, 4x4, M998 (2320-01-107-7155) and M998A1 (2320-01-371-9577); with winch, M1038 and M1038A1; heavy variant M1097 series and M1123; TOW carriers M966 series, M1121, M1036, M1045 series and M1046 series; armament carriers M1025, M1026 and M1043 series; and the other M998 series variants listed on the cover.",
+    date: "January 1996, with Change 1 of 16 March 2001",
+    issuedBy: "Headquarters, Departments of the Army, the Air Force, and Marine Corps",
+    supersedes: "TM 9-2320-280-34, 20 August 1991",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "Direct and general support maintenance for the M998 series Humvee: troubleshooting, then repair and replacement of the engine, fuel, cooling and electrical systems, transmission, transfer case, axles and suspension, brakes, steering, frame and body, the special purpose bodies and winches, and teardown and repair of the transmission, transfer case and differential, with torque limits and an illustrated list of manufactured items.",
+    data: tm932028034 as unknown as Data,
+  },
+  {
     id: "tm-9-2320-280-10",
     number: "TM 9-2320-280-10",
     otherNumbers: ["Air Force TO 36A12-1A-2091-1", "Marine Corps TM 2320-10/6B"],
@@ -282,6 +302,7 @@ const setupBoxes: Record<string, Record<string, SetupBox>> = {
   "tm-9-2815-237-34p": setup9281523734p,
   "tb-9-2320-335-13p": setup232033513p,
   "tm-9-2320-387-24-1": setup932038724_1,
+  "tm-9-2320-280-34": setup932028034,
 };
 
 /** The manuals as the site shows them: captured text with its display repairs applied. */
@@ -301,6 +322,55 @@ export const manuals: Manual[] = captured.map((m) => ({
 }));
 
 export const manualById = (id: string) => manuals.find((m) => m.id === id);
+
+/* ---------- Which variants each manual covers ---------- */
+
+const M998 = ["M966", "M996", "M997", "M998", "M1025", "M1026", "M1035", "M1036", "M1037", "M1038", "M1042", "M1043", "M1044", "M1045", "M1046"];
+const HHV_A1 = ["M1097", "M1097A1", "M966A1", "M996A1", "M997A1", "M998A1", "M1025A1", "M1026A1", "M1035A1", "M1038A1", "M1043A1", "M1044A1", "M1045A1", "M1046A1"];
+const A2 = ["M997A2", "M1025A2", "M1035A2", "M1043A2", "M1045A2", "M1097A2", "M1121", "M1123"];
+const M280 = [...M998, ...HHV_A1, ...A2];
+const M280P = M280.filter((d) => d !== "M1036");
+const ECV = ["M1113", "M1114"];
+
+/**
+ * Designations each manual covers, read off its cover and its own model lists (para. 1-1, the
+ * equipment tables, the parts lists' "usable on" codes). Hand-written; a misspelled one fails the build.
+ * TB 9-2320-335-13&P also covers the M1165A1, which Table 1 does not list.
+ * TM 9-2815-237-34 names only the engines, so it takes the vehicles its parts list (-34P) names.
+ */
+const COVERS: Record<string, string[]> = {
+  "tm-9-2320-280-10": M280,
+  "tm-9-2320-280-10-hr": M280,
+  "tm-9-2320-280-34": M280,
+  "tm-9-2320-280-24p-1": M280P,
+  "tm-9-2320-280-24p-2": M280P,
+  "tm-9-2320-356-bd": M998.filter((d) => d !== "M1042"),
+  "tm-9-2320-387-10": ECV,
+  "tm-9-2320-387-10-hr": ECV,
+  "tm-9-2320-387-24-1": ECV,
+  "tb-9-2320-335-13p": ["M1151A1", "M1152A1"],
+  "tm-9-2815-237-34p": [...M280P, ...ECV],
+  "tm-9-2815-237-34": [...M280P, ...ECV],
+};
+for (const ds of Object.values(COVERS)) ds.forEach(byDesignation);
+for (const id of Object.keys(COVERS)) if (!manualById(id)) throw new Error(`COVERS: no manual "${id}"`);
+
+export const coversOf = (m: Manual) => COVERS[m.id] ?? [];
+
+/** What a manual is for a reader of a variant page, in the order the page lists them. */
+export const MANUAL_ROLES = ["Operator", "Maintenance", "Parts", "Engine", "Battle damage", "Hand receipt"] as const;
+export const roleOf = (m: Manual): (typeof MANUAL_ROLES)[number] =>
+  m.id.startsWith("tm-9-2815") ? "Engine"
+    : m.noun === "hand receipt" ? "Hand receipt"
+    : m.id.endsWith("-bd") ? "Battle damage"
+    : m.noun === "operator's manual" ? "Operator"
+    : m.noun === "repair parts list" ? "Parts"
+    : "Maintenance";
+
+/** Manuals on the site that cover a designation, grouped by role. */
+export const manualsFor = (designation: string) =>
+  MANUAL_ROLES.map((role) => [role, manuals.filter((m) => roleOf(m) === role && coversOf(m).includes(designation))] as const)
+    .filter(([, ms]) => ms.length);
 export const sectionBySlug = (m: Manual, slug: string) => m.data.sections.find((s) => s.slug === slug);
 
 export const manualPath = (m: Manual | string) => `/manuals/${typeof m === "string" ? m : m.id}/`;
@@ -315,7 +385,13 @@ export const sectionLabel = (s: Section) =>
 /** Where a section sits: "Chapter 2. Maintenance instructions" or, in a parts list, "Group 01. Engine". */
 export const sectionPlace = (m: Manual, s: Section) => (s.kind === "wp" ? s.chapter : s.chapter ? chapterTitle(m, s.chapter) : null);
 
-export const pageRange = (s: Section) => (!s.printed ? "" : s.printed[0] === s.printed[1] ? `page ${s.printed[0]}` : `pages ${s.printed[0]} to ${s.printed[1]}`);
+/** "pages 2-3 to 2-9" from the printed folios; PDF page numbers when no folio was read. */
+export const pageRange = (s: Section) => {
+  const [a, b] = s.printed ?? [];
+  if (a && b) return a === b ? `page ${a}` : `pages ${a} to ${b}`;
+  const first = s.pages[0], last = s.pages[s.pages.length - 1];
+  return first === last ? `PDF page ${first}` : `PDF pages ${first} to ${last}`;
+};
 
 /** Credit printed beside every figure, table and cover image. */
 export const credit = (m: Manual, printedPage: string | null) => `US Army technical manual ${m.number}${printedPage ? `, page ${printedPage}` : ""}`;

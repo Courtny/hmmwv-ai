@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { linkWith, type DocIndex } from "./docLinkCore";
 import type { Procedure } from "./procedures";
 import { DiagramStage } from "./DiagramStage";
 import { DiagramViewer } from "./DiagramViewer";
@@ -9,22 +10,23 @@ import { useDiagramSync, openDiagramWindow, diagramWindowPath } from "./useDiagr
 const REF = /\((\d{1,2}(?:\.\d)?|[A-Z])\)/g;
 
 /** Split step text so each "(n)" that names a part becomes a linked chip. "(34 N•m)" is left alone. */
-function stepText(text: string, known: Set<string>, ref: (n: string, key: string) => ReactNode) {
+function stepText(text: string, known: Set<string>, ref: (n: string, key: string) => ReactNode, docs: (t: string) => ReactNode) {
   const out: ReactNode[] = [];
   let last = 0;
   for (const m of text.matchAll(REF)) {
     if (!known.has(m[1])) continue;
-    out.push(text.slice(last, m.index));
+    out.push(<span key={`t${last}`}>{docs(text.slice(last, m.index))}</span>);
     out.push(ref(m[1], `${m.index}`));
     last = m.index! + m[0].length;
   }
-  out.push(text.slice(last));
+  out.push(<span key={`t${last}`}>{docs(text.slice(last))}</span>);
   return out;
 }
 
 const names = (text: string) => new Set([...text.matchAll(REF)].map((m) => m[1]));
 
-export function ProcedureView({ proc, srcs, path }: { proc: Procedure; srcs: string[]; path: string }) {
+export function ProcedureView({ proc, srcs, path, docIndex }: { proc: Procedure; srcs: string[]; path: string; docIndex: DocIndex }) {
+  const docs = (t: string) => linkWith(docIndex, t, proc.manualId);
   const [view, setView] = useState(0);
   const [active, setActive] = useState<string | null>(null);
   const [pinned, setPinned] = useState<string | null>(null);
@@ -127,8 +129,8 @@ export function ProcedureView({ proc, srcs, path }: { proc: Procedure; srcs: str
         current={current} pinned={pinned} onEnter={setActive} onLeave={() => setActive(null)} onPick={pick} />
 
       <div className="proc-body">
-        {proc.caution && <aside className="callout caution" role="note"><strong>Caution</strong><p>{proc.caution}</p></aside>}
-        {proc.note && <aside className="callout note" role="note"><strong>Note</strong><p>{proc.note}</p></aside>}
+        {proc.caution && <aside className="callout caution" role="note"><strong>Caution</strong><p>{docs(proc.caution)}</p></aside>}
+        {proc.note && <aside className="callout note" role="note"><strong>Note</strong><p>{docs(proc.note)}</p></aside>}
 
         <h2>Steps</h2>
         <ol className="steps" ref={list}>
@@ -138,7 +140,7 @@ export function ProcedureView({ proc, srcs, path }: { proc: Procedure; srcs: str
               <li key={i} data-d={s.d} value={Number.isInteger(n) ? n : undefined} className={s.d === view && current && names(s.text).has(current) ? "on" : ""}>
                 {s.notes?.map((note, k) => (
                   <aside key={k} className={`callout ${/CAUTION|WARNING/.test(note.kind) ? "caution" : "note"}`} role="note">
-                    <strong>{note.kind.charAt(0) + note.kind.slice(1).toLowerCase()}</strong><p>{note.text}</p>
+                    <strong>{note.kind.charAt(0) + note.kind.slice(1).toLowerCase()}</strong><p>{docs(note.text)}</p>
                   </aside>
                 ))}
                 {multi && s.d !== view && (i === 0 || proc.steps[i - 1].d !== s.d) && (
@@ -147,7 +149,7 @@ export function ProcedureView({ proc, srcs, path }: { proc: Procedure; srcs: str
                 {stepText(s.text, keys[s.d], (n, key) => (
                   <button key={key} type="button" className={`ref${s.d === view && current === n ? " on" : ""}`} {...chip(s.d, n)}
                     aria-label={`${proc.diagrams[s.d].parts.find((p) => String(p.n) === n)?.name ?? "Part"}, part ${n}`}>{n}</button>
-                ))}
+                ), docs)}
               </li>
             );
           })}

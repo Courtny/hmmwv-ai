@@ -6,6 +6,7 @@ import { plateFor } from "./plates";
 import { PartsPlate } from "./PartsPlate";
 import { partKey, partLookupFor, type PartField, type PartLookup } from "./partLookup";
 import { PartCell, PartDrawer } from "./PartDrawer";
+import { linkDocs } from "./docLinks";
 
 /** One manual section, block by block, as captured from the page text. */
 export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
@@ -36,12 +37,12 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
           case "h":
             return b.level === 2 ? <h2 key={i}>{show(b.text)}</h2> : <h3 key={i}>{show(b.text)}</h3>;
           case "p":
-            return <p key={i}>{show(b.text)}</p>;
+            return <p key={i}>{linkDocs(show(b.text), m.id)}</p>;
           case "steps":
             return (
               <ol key={i} className="tm-steps">
                 {b.items.map((x, j) => (
-                  <li key={j}><span className="n mono">{x.n}.</span> {show(x.text)}</li>
+                  <li key={j}><span className="n mono">{x.n}.</span> {linkDocs(show(x.text), m.id)}</li>
                 ))}
               </ol>
             );
@@ -50,8 +51,8 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
               <aside key={i} className={`callout ${/WARN|CAUTION/.test(b.kind) ? "caution" : ""}`}>
                 <strong>{b.kind}</strong>
                 {b.text.startsWith("•")
-                  ? <ul>{b.text.split("•").map((x) => x.trim()).filter(Boolean).map((x, j) => <li key={j}>{show(x)}</li>)}</ul>
-                  : <p>{show(b.text)}</p>}
+                  ? <ul>{b.text.split("•").map((x) => x.trim()).filter(Boolean).map((x, j) => <li key={j}>{linkDocs(show(x), m.id)}</li>)}</ul>
+                  : <p>{linkDocs(show(b.text), m.id)}</p>}
               </aside>
             );
           case "rows":
@@ -60,7 +61,7 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
                 <table>
                   <tbody>
                     {b.rows.map((r, j) => (
-                      <tr key={j}>{r.map((c, k) => <td key={k}>{show(c)}</td>)}</tr>
+                      <tr key={j}>{r.map((c, k) => <td key={k}>{linkDocs(show(c), m.id)}</td>)}</tr>
                     ))}
                   </tbody>
                 </table>
@@ -75,7 +76,7 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
                     {col.map((g, j) => (
                       <div key={j}>
                         {g.title && <h4>{show(g.title)}</h4>}
-                        <ul>{g.items.map((x, k) => <li key={k} className={x.startsWith("•") ? "dot" : x.startsWith("\u2003") ? "sub" : undefined}>{show(x.replace(/^•\s*/, ""))}</li>)}</ul>
+                        <ul>{g.items.map((x, k) => <li key={k} className={x.startsWith("•") ? "dot" : x.startsWith("\u2003") ? "sub" : undefined}>{linkDocs(show(x.replace(/^•\s*/, "")), m.id)}</li>)}</ul>
                       </div>
                     ))}
                   </div>
@@ -163,7 +164,7 @@ function TableBlock({ m, k, id, printed, lookup, plated }: { m: Manual; k: strin
     // Beside a plate, the item number is the keyboard's way to pin the row's item.
     if (plated && items && l === 0 && c) return <button type="button" className="part-item" aria-pressed="false" title="Show this item on the plate">{show(c)}</button>;
     const s = l === figCol ? lists?.get(c) : undefined;
-    return s ? <Link href={sectionPath(m, s)}>{show(c)}</Link> : show(c);
+    return s ? <Link href={sectionPath(m, s)}>{show(c)}</Link> : linkDocs(show(c), m.id);
   };
   return (
     <figure className="tm-tbl" id={id}>

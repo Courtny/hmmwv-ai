@@ -35,7 +35,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 # Words kept upper case when headings are turned into sentence case.
-ACRONYMS = {"TMDE", "NSN", "SAE", "DDA", "EIR", "EIRS", "FTIS", "RPM", "TDC", "UNC", "UNF", "DB2", "PSI", "ID", "OD", "I", "II", "III", "IV", "V", "VI", "VII"}
+ACRONYMS = {"TMDE", "NSN", "SAE", "DDA", "EIR", "EIRS", "FTIS", "RPM", "TDC", "UNC", "UNF", "DB2", "PSI", "ID", "OD", "L", "STEICER", "I", "II", "III", "IV", "V", "VI", "VII"}
 PROPER = {"ARMY": "Army", "MARINE": "Marine", "CORPS": "Corps", "AIR": "Air", "FORCE": "Force"}
 
 
@@ -57,7 +57,8 @@ def slugify(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-CONT = re.compile(r"\s*[\(\[]\s*C[oe]nt.?d\s*\)", re.I)
+# "(Cont'd)", also letter-spaced ("(Co n t ' d)") or with its closing bracket lost at the end of a line.
+CONT = re.compile(r"\s*(?:[\(\[]\s*|\b)C\s*[oe]\s*n\s*t\s*.?\s*d\s*(?:\)|$)", re.I)
 
 
 def strip_cont(s: str) -> str:
@@ -118,6 +119,18 @@ WP_FOLIO = re.compile(r"^(\d{4}) \d{2}(?:-|$)")
 WP_ENTRY = re.compile(r"(?:(\d{4}) )?([A-Z][A-Za-z0-9 ,()./&'-]*?)\s*(?:\.\s*){3,}(\d{4}) 00\b")
 
 
+PARA_TOC = re.compile(r"^(\d+-\d+(?:\.\d+)?)\. \| ([^|]+?) \| [\dA-Z]+-[\d.]+$", re.M)
+
+
+def squash(s: str) -> str:
+    return re.sub(r"[^A-Z0-9]", "", s.upper())
+
+
+def parse_para_toc(md: str) -> dict[str, str]:
+    """'3-26. | Engine Preparation (6.2 L and 6.5 L) | 3-174' -> {'3-26': 'Engine Preparation (6.2 L and 6.5 L)'}"""
+    return {m.group(1): re.sub(r"[\s.]+$", "", m.group(2)) for m in PARA_TOC.finditer(md)}
+
+
 def parse_wp_toc(md: str) -> list[dict]:
     """RPSTL contents: 'GROUP 01 | ENGINE' then '0100 Engine and container assembly . . . 0002 00'."""
     out, group = [], None
@@ -158,6 +171,40 @@ class Builder:
         self.page_marked = False
         self.mark_page()
 
+    def wordiness(self, title: str) -> float:
+        """Share of a title's words that the manual prints elsewhere."""
+        ws = re.findall(r"[A-Za-z]{2,}", title)
+        return sum(w.upper() in self.vocab for w in ws) / len(ws) if ws else 0
+
+    def rejoin(self, title: str) -> str:
+        """Rejoin pieces of a letter-spaced word ("ALT ERNATOR") when together they make a word the contents use."""
+        words, out = title.split(), []
+        i = 0
+        while i < len(words):
+            for j in range(min(len(words), i + 6), i + 1, -1):
+                joined = "".join(words[i:j])
+                if joined.isalpha() and joined.upper() in self.vocab and not all(w.upper() in self.vocab for w in words[i:j]):
+                    out.append(joined)
+                    i = j
+                    break
+            else:
+                out.append(words[i])
+                i += 1
+        return " ".join(out)
+
+    def listed_heading(self, line: str) -> tuple[str, str] | None:
+        """A heading the strict patterns miss ("6 - 3 . 1 . 100 AMPERE ...", "2 - 1 6 . A S S E M B LY",
+        "14-7 BLAST SHIELD REPLACEMENT"), taken only when the contents list that paragraph with the same letters."""
+        m = re.match(r"^((?:\d ?)+- ?(?:\d ?)+(?:\. ?(?:\d ?)+)?)\.? ?(.+)$", line)
+        if not m or " | " in line:
+            return None
+        pid = m.group(1).replace(" ", "")
+        listed = self.para_toc.get(pid)
+        title = re.split(r"\s+This task covers:?", m.group(2))[0]
+        if not listed or not squash(strip_cont(title)).startswith(squash(listed)):
+            return None
+        return pid, title.strip()
+
     def mark_page(self) -> None:
         if self.unit is None or self.page_marked:
             return
@@ -174,10 +221,18 @@ class Builder:
     # -- pages
     def run(self, n_pages: int) -> None:
         self.toc = {}
+        self.para_toc: dict[str, str] = {}
+        words: dict[str, int] = {}
         for n in range(1, n_pages + 1):
             p = self.cap / "pages" / f"page-{n:03d}.md"
             if p.exists():
                 self.toc.update(parse_toc(p.read_text()))
+                for k, v in parse_para_toc(p.read_text()).items():
+                    self.para_toc.setdefault(k, v)
+                for w in re.findall(r"[A-Za-z]{2,}", p.read_text()):
+                    words[w.upper()] = words.get(w.upper(), 0) + 1
+        # Words the manual prints often: a letter-spaced heading's pieces ("PREPAR ATION") are not among them.
+        self.vocab = {w for w, c in words.items() if c >= 3}
         # Cover and contents pages come before the first numbered paragraph; headings there ("# APPENDIX D"
         # on a cover tab strip) are not sections.
         self.first_para_page = 0
@@ -219,7 +274,8 @@ class Builder:
                 continue
             # Text layer slips: a paragraph heading split into cells ("3-81.2. | SERPENTINE ...") and
             # a stray bracket before a step number ("( 14. Remove ...").
-            line = re.sub(r"^(\d+-\d+(?:\.\d+)?\.) \| (?=[A-Z]{3})", r"## \1 ", line)
+            if not PARA_TOC.match(line):  # a task summary row ("6-7. | STE/ICE-R ... | 6-62") stays a row
+                line = re.sub(r"^(\d+-\d+(?:\.\d+)?\.) \| (?=[A-Z]{3})", r"## \1 ", line)
             line = re.sub(r"^\(\s+(?=\d+\. [A-Z])", "", line)
             if line.startswith("# Section") and re.search(r"(,| AND)$", line, re.I):
                 # A section heading that wraps: the rest is the next upper-case line.
@@ -307,7 +363,7 @@ class Builder:
         else:
             if not self.chapter:
                 return False  # front matter: change lists look like spaced ids
-            para = despace_heading(line)
+            para = despace_heading(line) or self.listed_heading(line)
         if not para:
             return False
         pid, title = para
@@ -316,6 +372,13 @@ class Builder:
         stray = re.match(r"^1(\d+-\d+(?:\.\d+)?)$", pid)
         if stray and self.chapter and stray.group(1).startswith(self.chapter + "-"):
             pid = stray.group(1)  # a page-number digit run into the heading ("12-21" for "2-21")
+        if CONT.search(title) and self.unit["kind"] == "para" and self.unit["id"] != pid:
+            # A "(Cont'd)" running head for a paragraph already passed is a misprint on a later paragraph's
+            # page ("3-4 ... (Cont'd)" in chapter 9), and one with a page digit run on ("18-34" in 18-3) is the
+            # current paragraph: no new section either way.
+            seen = any(u.get("kind") == "para" and u.get("id") == pid for u in self.units)
+            if seen or (pid[:-1] == self.unit["id"] and pid not in self.para_toc):
+                return True
         if re.match(r"^\d+-", pid) and self.unit["kind"] != "appendix":
             self.chapter = pid.split("-")[0]
         title, rest = split_title(join_spaced(title))
@@ -328,6 +391,13 @@ class Builder:
                 self.pending_text = ""
             return True
         if not (self.unit["kind"] == "para" and self.unit["id"] == pid):
+            # A heading the text layer letter-spaced ("PREPA R ATION", "FU EL") reads cleanly in the contents:
+            # take the contents spelling when both hold the same letters.
+            listed = self.para_toc.get(pid)
+            if listed and squash(listed) == squash(title) and self.wordiness(listed) > self.wordiness(title):
+                title = listed.upper()
+            else:
+                title = self.rejoin(title)
             nice = sentence_case(title)
             self.new_unit(slug=f"{pid}-{slugify(nice)}"[:80].rstrip("-"), kind="para", id=pid, chapter=self.chapter,
                           section=self.section, title=nice)
@@ -419,6 +489,8 @@ def main() -> None:
         if k:
             u["slug"] = f"{u['slug']}-{k + 1}"
         printed = [x["printed"] for x in u["blocks"] if x["t"] == "page" and x["printed"]]
+        if u["kind"] == "para":  # paragraph pages are folioed "6-2"; a bare digit ("1") is a misread folio
+            printed = [x for x in printed if re.match(r"^[A-Z\d]+-[\d.]+$", x)]
         u["printed"] = [printed[0], printed[-1]] if printed else None
         u.setdefault("code", None)
 
@@ -432,8 +504,11 @@ def main() -> None:
             if m:
                 u["title"] = f"{u['title']} (figure {m.group(1)})"
                 u["slug"] = f"{u['id']}-{slugify(u['title'])}"
+    paragraphs = any(u["kind"] == "para" for u in units)
     for fid, c in content.items():
         m = manifest.get(fid, {})
+        if paragraphs and re.fullmatch(r"\d+", c.get("printed_page") or ""):
+            c["printed_page"] = None  # paragraph pages are folioed "6-2"; a bare digit is a misread folio
         figures[fid] = {
             "id": fid, "kind": c.get("kind"), "page": c["page"], "printed_page": c.get("printed_page"),
             "caption": c.get("caption"), "alt": c.get("alt"), "callouts": c.get("callouts") or [],

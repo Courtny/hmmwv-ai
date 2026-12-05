@@ -249,6 +249,10 @@ dialog.viewer::backdrop{background:rgba(34,34,32,.7)}
 .tm-card{gap:8px}
 .tm-cover{display:block;margin:-18px -20px 8px;border-bottom:1px solid var(--line);background:#fff}
 .tm-cover img{display:block;width:100%;height:auto}
+.tm-grid-sm{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.tm-card-sm{text-decoration:none;color:inherit}
+.tm-card-sm img{display:block;width:calc(100% + 40px);height:auto;margin:-18px -20px 8px;border-bottom:1px solid var(--line);background:#fff;aspect-ratio:900/1168;object-fit:cover}
+.tm-card-sm strong{font-size:18px;line-height:1.2}
 .tm-card-title{text-decoration:none;font-size:22px;line-height:1.2}
 .tm-head{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
 @media (min-width:860px){.tm-head{grid-template-columns:minmax(240px,340px) minmax(0,1fr);align-items:start}}
@@ -445,3 +449,5 @@ body:has(.dw) .frame{max-width:none;margin:0;border:0}
   .statement .side{display:none}.statement>div{padding:44px 20px}
   .home-sec{padding:32px 20px}
 }
+.tm-covers{display:block;margin-top:8px;line-height:1.7}
+.doc-link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}

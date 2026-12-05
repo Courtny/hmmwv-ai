@@ -19,6 +19,24 @@
 - Chapter structure and timeline from the book's contents page.
 - Replace the placeholder brand name.
 
+## MCP server (planned)
+Let people connect ChatGPT or Claude to the site's data by pasting one URL into the connector settings.
+
+Phase 1: free, no account
+- Public, read-only, no sign-in. Setup is pasting `https://hmmwv.ai/mcp` into Claude's custom connectors or ChatGPT's connector settings.
+- Tools: `search` (manuals, procedures, variants), `get_page` (a manual section or procedure by ID), `lookup_part` (stock number, part number or CAGE code: matching manuals, figures and DLA data). Each takes an optional `variant` (e.g. `M1097A2`) so a saved vehicle can fill it in later without changing the tools.
+- Every result returns its hmmwv.ai URL, and image credits with any image. Label DLA data as DLA's; keep printed values as printed.
+- Data: TMs and DLA data only. Keep the scanned-book content and photos out (not ours to redistribute), apart from links.
+- Hosting: run it apart from the static site (e.g. a Worker that reads the same data/*.json, bundled at build time), so `output: "export"` stays. Rate-limit per IP and cache responses.
+- Open source the server code.
+- A "Use with Claude / ChatGPT" page with the URL, a copy button and where to paste it in each app.
+- Later: list it in Claude's and ChatGPT's connector directories.
+
+Phase 2: optional accounts (with the forum)
+- Reuse the forum's Clerk login; nothing personal is worth signing in for before then. Anonymous access to the Phase 1 tools stays.
+- Signed-in extras: saved vehicles (fill in `variant`), notes and maintenance logs, higher rate limits.
+- A paid "supporter" tier could go here. Never paywall the reference data.
+
 ## Reviews
 - Check the three hand-written procedures against the PDF: water crossover (para. 2-39, page 2-147) and fan drive disassembly and assembly (para. 2-40, pages 2-148 and 2-152). Steps were transcribed by the capture and three punctuation slips fixed by hand.
 - Spot-check the 88 generated procedures, especially which figure each step is tied to in the long ones (2-32 fuel injection pump repair: 69, 61 and 95 steps). Step text is as captured, so notes printed mid-step ("NOT E If unable...") and merged sub-steps show up as printed.
