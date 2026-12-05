@@ -10,6 +10,8 @@ import tm932028024p1 from "@/data/manuals/tm-9-2320-280-24p-1.json";
 import tm932028024p2 from "@/data/manuals/tm-9-2320-280-24p-2.json";
 import tm932038724_1 from "@/data/manuals/tm-9-2320-387-24-1.json";
 import setup932038724_1 from "@/data/manuals/tm-9-2320-387-24-1-setup.json";
+import tm932028034 from "@/data/manuals/tm-9-2320-280-34.json";
+import setup932028034 from "@/data/manuals/tm-9-2320-280-34-setup.json";
 import setup9281523734 from "@/data/manuals/tm-9-2815-237-34-setup.json";
 import setup9281523734p from "@/data/manuals/tm-9-2815-237-34p-setup.json";
 import setup232033513p from "@/data/manuals/tb-9-2320-335-13p-setup.json";
@@ -175,6 +177,23 @@ const captured: Manual[] = [
     data: tm932038724_1 as unknown as Data,
   },
   {
+    id: "tm-9-2320-280-34",
+    number: "TM 9-2320-280-34",
+    otherNumbers: ["Air Force TO 36A12-1A-2092-3", "Marine Corps TM 2320-34/9B"],
+    title: "Direct Support and General Support Maintenance",
+    subject: "M998 series cargo/troop carrier and variants",
+    noun: "maintenance manual",
+    equipment:
+      "Truck, utility: cargo/troop carrier, 1-1/4 ton, 4x4, M998 (2320-01-107-7155) and M998A1 (2320-01-371-9577); with winch, M1038 and M1038A1; heavy variant M1097 series and M1123; TOW carriers M966 series, M1121, M1036, M1045 series and M1046 series; armament carriers M1025, M1026 and M1043 series; and the other M998 series variants listed on the cover.",
+    date: "January 1996, with Change 1 of 16 March 2001",
+    issuedBy: "Headquarters, Departments of the Army, the Air Force, and Marine Corps",
+    supersedes: "TM 9-2320-280-34, 20 August 1991",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "Direct and general support maintenance for the M998 series Humvee: troubleshooting, then repair and replacement of the engine, fuel, cooling and electrical systems, transmission, transfer case, axles and suspension, brakes, steering, frame and body, the special purpose bodies and winches, and teardown and repair of the transmission, transfer case and differential, with torque limits and an illustrated list of manufactured items.",
+    data: tm932028034 as unknown as Data,
+  },
+  {
     id: "tm-9-2320-280-10",
     number: "TM 9-2320-280-10",
     otherNumbers: ["Air Force TO 36A12-1A-2091-1", "Marine Corps TM 2320-10/6B"],
@@ -282,6 +301,7 @@ const setupBoxes: Record<string, Record<string, SetupBox>> = {
   "tm-9-2815-237-34p": setup9281523734p,
   "tb-9-2320-335-13p": setup232033513p,
   "tm-9-2320-387-24-1": setup932038724_1,
+  "tm-9-2320-280-34": setup932028034,
 };
 
 /** The manuals as the site shows them: captured text with its display repairs applied. */
@@ -315,7 +335,13 @@ export const sectionLabel = (s: Section) =>
 /** Where a section sits: "Chapter 2. Maintenance instructions" or, in a parts list, "Group 01. Engine". */
 export const sectionPlace = (m: Manual, s: Section) => (s.kind === "wp" ? s.chapter : s.chapter ? chapterTitle(m, s.chapter) : null);
 
-export const pageRange = (s: Section) => (!s.printed ? "" : s.printed[0] === s.printed[1] ? `page ${s.printed[0]}` : `pages ${s.printed[0]} to ${s.printed[1]}`);
+/** "pages 2-3 to 2-9" from the printed folios; PDF page numbers when no folio was read. */
+export const pageRange = (s: Section) => {
+  const [a, b] = s.printed ?? [];
+  if (a && b) return a === b ? `page ${a}` : `pages ${a} to ${b}`;
+  const first = s.pages[0], last = s.pages[s.pages.length - 1];
+  return first === last ? `PDF page ${first}` : `PDF pages ${first} to ${last}`;
+};
 
 /** Credit printed beside every figure, table and cover image. */
 export const credit = (m: Manual, printedPage: string | null) => `US Army technical manual ${m.number}${printedPage ? `, page ${printedPage}` : ""}`;
