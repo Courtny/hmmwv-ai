@@ -17,6 +17,7 @@ import setup9281523734p from "@/data/manuals/tm-9-2815-237-34p-setup.json";
 import setup232033513p from "@/data/manuals/tb-9-2320-335-13p-setup.json";
 import { repairSections } from "./manualRepairs";
 import { namedImage } from "./imageNames";
+import { byDesignation } from "./data";
 
 /**
  * Technical manuals. Content (sections, figures, tables) is generated into
@@ -321,6 +322,55 @@ export const manuals: Manual[] = captured.map((m) => ({
 }));
 
 export const manualById = (id: string) => manuals.find((m) => m.id === id);
+
+/* ---------- Which variants each manual covers ---------- */
+
+const M998 = ["M966", "M996", "M997", "M998", "M1025", "M1026", "M1035", "M1036", "M1037", "M1038", "M1042", "M1043", "M1044", "M1045", "M1046"];
+const HHV_A1 = ["M1097", "M1097A1", "M966A1", "M996A1", "M997A1", "M998A1", "M1025A1", "M1026A1", "M1035A1", "M1038A1", "M1043A1", "M1044A1", "M1045A1", "M1046A1"];
+const A2 = ["M997A2", "M1025A2", "M1035A2", "M1043A2", "M1045A2", "M1097A2", "M1121", "M1123"];
+const M280 = [...M998, ...HHV_A1, ...A2];
+const M280P = M280.filter((d) => d !== "M1036");
+const ECV = ["M1113", "M1114"];
+
+/**
+ * Designations each manual covers, read off its cover and its own model lists (para. 1-1, the
+ * equipment tables, the parts lists' "usable on" codes). Hand-written; a misspelled one fails the build.
+ * TB 9-2320-335-13&P also covers the M1165A1, which Table 1 does not list.
+ * TM 9-2815-237-34 names only the engines, so it takes the vehicles its parts list (-34P) names.
+ */
+const COVERS: Record<string, string[]> = {
+  "tm-9-2320-280-10": M280,
+  "tm-9-2320-280-10-hr": M280,
+  "tm-9-2320-280-34": M280,
+  "tm-9-2320-280-24p-1": M280P,
+  "tm-9-2320-280-24p-2": M280P,
+  "tm-9-2320-356-bd": M998.filter((d) => d !== "M1042"),
+  "tm-9-2320-387-10": ECV,
+  "tm-9-2320-387-10-hr": ECV,
+  "tm-9-2320-387-24-1": ECV,
+  "tb-9-2320-335-13p": ["M1151A1", "M1152A1"],
+  "tm-9-2815-237-34p": [...M280P, ...ECV],
+  "tm-9-2815-237-34": [...M280P, ...ECV],
+};
+for (const ds of Object.values(COVERS)) ds.forEach(byDesignation);
+for (const id of Object.keys(COVERS)) if (!manualById(id)) throw new Error(`COVERS: no manual "${id}"`);
+
+export const coversOf = (m: Manual) => COVERS[m.id] ?? [];
+
+/** What a manual is for a reader of a variant page, in the order the page lists them. */
+export const MANUAL_ROLES = ["Operator", "Maintenance", "Parts", "Engine", "Battle damage", "Hand receipt"] as const;
+export const roleOf = (m: Manual): (typeof MANUAL_ROLES)[number] =>
+  m.id.startsWith("tm-9-2815") ? "Engine"
+    : m.noun === "hand receipt" ? "Hand receipt"
+    : m.id.endsWith("-bd") ? "Battle damage"
+    : m.noun === "operator's manual" ? "Operator"
+    : m.noun === "repair parts list" ? "Parts"
+    : "Maintenance";
+
+/** Manuals on the site that cover a designation, grouped by role. */
+export const manualsFor = (designation: string) =>
+  MANUAL_ROLES.map((role) => [role, manuals.filter((m) => roleOf(m) === role && coversOf(m).includes(designation))] as const)
+    .filter(([, ms]) => ms.length);
 export const sectionBySlug = (m: Manual, slug: string) => m.data.sections.find((s) => s.slug === slug);
 
 export const manualPath = (m: Manual | string) => `/manuals/${typeof m === "string" ? m : m.id}/`;

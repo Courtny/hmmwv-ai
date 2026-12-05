@@ -1,3 +1,4 @@
+import { linkDocs } from "@/lib/docLinks";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -82,7 +83,7 @@ export default async function SectionPage({ params }: { params: Promise<{ manual
         <h1 className="tm-h1">{s.kind === "appendix" ? s.title.replace(/^Appendix \w\. /, "") : s.title}</h1>
         {where && <p className="mono" style={{ margin: 0 }}>{where}</p>}
         <p className="lede">{lead}</p>
-        {prose && <p style={{ margin: 0, maxWidth: "70ch" }}>{prose}</p>}
+        {prose && <p style={{ margin: 0, maxWidth: "70ch" }}>{linkDocs(prose, m.id)}</p>}
         <p className="mono" style={{ margin: 0 }}>
           Text as printed, typos included. <a href={pdfUrl(m, s.pages[0])}>Open the original PDF at page {s.printed?.[0] ?? s.pages[0]}</a>.
         </p>

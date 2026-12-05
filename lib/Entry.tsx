@@ -4,6 +4,7 @@ import { glossary, entryPath, TERM } from "./glossary";
 import type { Chapter, Entry } from "./glossary";
 import { Drawer, DrawerTrigger } from "./Drawer";
 import { PhotoFigure } from "./ui";
+import { linkDocs } from "./docLinks";
 
 export function entryOf(id: string): Entry {
   const e = glossary[id];
@@ -15,7 +16,7 @@ export function entryOf(id: string): Entry {
 const withTerms = (text: string) => {
   const parts = text.split(TERM);
   return parts.map((part, i) => {
-    if (i % 3 === 0) return part;
+    if (i % 3 === 0) return <span key={i}>{linkDocs(part)}</span>;
     if (i % 3 === 2) return null;
     entryOf(part); // an unknown id fails the build
     return <DrawerTrigger key={i} id={part} href={entryPath(part)}>{parts[i + 1]}</DrawerTrigger>;
@@ -25,7 +26,7 @@ const withTerms = (text: string) => {
 export function Chapters({ chapters }: { chapters: Chapter[] }) {
   return chapters.map((c) => <div key={c.title} className="about-ch"><h3>{c.title}</h3>
     <div>{c.paragraphs.map((p, i) => <p key={i}>{withTerms(p)}</p>)}
-      {c.list && <ul>{c.list.map((i) => <li key={i}>{i}</li>)}</ul>}</div></div>);
+      {c.list && <ul>{c.list.map((i) => <li key={i}>{linkDocs(i)}</li>)}</ul>}</div></div>);
 }
 
 export function Sources({ sources }: { sources: Entry["sources"] }) {

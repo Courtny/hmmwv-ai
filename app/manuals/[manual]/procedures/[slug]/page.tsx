@@ -4,6 +4,7 @@ import { procedures, procedureBySlug, procedurePath, diagramUrl } from "@/lib/pr
 import { manualById, manualPath, sectionPath, credit } from "@/lib/manuals";
 import { OriginalDrawings } from "@/lib/OriginalDrawings";
 import { ProcedureView } from "@/lib/ProcedureView";
+import { docIndex } from "@/lib/docLinks";
 import { pageMeta, JsonLd, breadcrumbLd, abs } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -58,7 +59,7 @@ export default async function ProcedurePage({ params }: { params: Promise<{ manu
         <h1 className="tm-h1">{p.title}</h1>
         <p className="lede">{p.section}</p>
         {originals.length > 0 && <p className="mono"><a href="#original-drawings">Original drawings ({originals.length}) ↓</a></p>}
-        <ProcedureView proc={p} srcs={p.diagrams.map(diagramUrl)} path={procedurePath(p)} />
+        <ProcedureView proc={p} srcs={p.diagrams.map(diagramUrl)} path={procedurePath(p)} docIndex={docIndex} />
         <p className="mono">
           Text transcribed as printed in {p.manual}, from page {p.page}. Torque values and part numbers are the manual&rsquo;s.
           {para && <> The full paragraph, with every figure, is in <Link href={sectionPath(m, para)}>para. {p.para} of the manual</Link>.</>}

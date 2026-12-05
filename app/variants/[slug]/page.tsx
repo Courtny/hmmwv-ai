@@ -7,6 +7,8 @@ import { about } from "@/lib/about";
 import type { About } from "@/lib/about";
 import { termsIn } from "@/lib/glossary";
 import { Chapters, Sources, EntryDrawer } from "@/lib/Entry";
+import { manualsFor, manualPath } from "@/lib/manuals";
+import type { Manual } from "@/lib/manuals";
 import { pageMeta, clip, variantSummary, JsonLd, imageLd, breadcrumbLd, abs } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -24,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   });
 }
 
-function vehicleLd(v: Variant, dims: ReturnType<typeof dimensionsFor>, pics: ReturnType<typeof photosFor>) {
+function vehicleLd(v: Variant, dims: ReturnType<typeof dimensionsFor>, pics: ReturnType<typeof photosFor>, docs: Manual[]) {
   return {
     "@type": "Vehicle",
     "@id": abs(`/variants/${v.slug}/#vehicle`),
@@ -38,6 +40,7 @@ function vehicleLd(v: Variant, dims: ReturnType<typeof dimensionsFor>, pics: Ret
     url: abs(`/variants/${v.slug}/`),
     ...(dims && { additionalProperty: dims.columns.slice(1).map((c, i) => ({ "@type": "PropertyValue", name: c, value: repairBrackets(dims.cells[i + 1]) })) }),
     ...(pics.length && { image: pics.slice(0, 5).map(imageLd) }),
+    ...(docs.length && { subjectOf: docs.map((m) => ({ "@type": "Book", "@id": abs(`${manualPath(m)}#book`), name: `${m.number}: ${m.title}`, url: abs(manualPath(m)) })) }),
   };
 }
 
@@ -51,9 +54,10 @@ export default async function VariantPage({ params }: { params: Promise<{ slug: 
   const dimNotes = dimMark ? (t8.footnotes ?? []).filter((f) => f.startsWith(dimMark + " ")) : [];
   const siblings = variants.filter((x) => x.group === v.group && x.slug !== v.slug);
   const extra = about[v.designation];
+  const docs = manualsFor(v.designation);
   return (
     <article className="wrap">
-      <JsonLd data={[vehicleLd(v, dims, pics), breadcrumbLd([["Home", "/"], ["Variants", "/variants/"], [v.designation, `/variants/${v.slug}/`]])]} />
+      <JsonLd data={[vehicleLd(v, dims, pics, docs.flatMap(([, ms]) => ms)), breadcrumbLd([["Home", "/"], ["Variants", "/variants/"], [v.designation, `/variants/${v.slug}/`]])]} />
       <nav aria-label="Breadcrumb" className="crumb mono"><Link href="/variants/">Variants</Link> › {v.group} › {v.designation}</nav>
       <section className="sec">
         <div className="kicker">{v.group} · {v.year}</div>
@@ -76,6 +80,7 @@ export default async function VariantPage({ params }: { params: Promise<{ slug: 
         note={[series?.t3Note, "Swept volume is left out because Table 1 and Table 3 give different figures."].filter(Boolean).join(" ")} />}
       {perf && <SpecSection title={`${v.designation} automotive performance`} table="Table 9" block={perf} />}
       {!series && <section className="sec"><p className="mono">Tables 3 and 9 have no series column for {v.group} vehicles.</p></section>}
+      {docs.length > 0 && <ManualsSection designation={v.designation} docs={docs} />}
       {extra?.field && <section className="sec"><h2>{extra.field.title}</h2><p className="lede">{extra.field.note}</p>
         <div className="grid">{extra.field.photos.map((id) => <PhotoFigure key={id} p={photoById(id)!} thumb />)}</div></section>}
       {pics.length > 0 && <section className="sec"><h2>{v.designation} photos ({pics.length})</h2><div className="grid">{pics.map((p) => <PhotoFigure key={p.id} p={p} thumb />)}</div></section>}
@@ -128,6 +133,24 @@ function SpecSection({ title, table, block, note }: { title: string; table: stri
       {block.footnotes.map((f) => <p key={f} className="mono">{f}</p>)}
       {note && <p className="mono">{note}</p>}
       <div className="mono">{table}, column &ldquo;{block.column}&rdquo;, page {block.pages.join(" and ")}.</div>
+    </section>
+  );
+}
+
+function ManualsSection({ designation, docs }: { designation: string; docs: ReturnType<typeof manualsFor> }) {
+  const n = docs.reduce((k, [, ms]) => k + ms.length, 0);
+  return (
+    <section className="sec" id="manuals"><h2>{designation} technical manuals ({n})</h2>
+      <div className="grid tm-grid tm-grid-sm">{docs.flatMap(([role, ms]) => ms.map((m) => (
+        <Link key={m.id} href={manualPath(m)} className="card tm-card tm-card-sm">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`/${m.data.cover.image}`} alt={`Cover of ${m.number}`} width={m.data.cover.width} height={m.data.cover.height} loading="lazy" />
+          <span className="mono">{role} · {m.date.replace(/,.*$/, "")}</span>
+          <strong>{m.number}</strong>
+          <span>{m.title}</span>
+        </Link>
+      )))}</div>
+      <div className="mono">Coverage as listed in each manual. Original PDFs on each manual&rsquo;s page.</div>
     </section>
   );
 }
