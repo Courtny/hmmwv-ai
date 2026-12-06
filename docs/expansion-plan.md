@@ -38,19 +38,22 @@ No new services: it reads the same data the pages use.
 ### 2. Accounts
 Needed before the community features, and the first point where the site stores anything personal.
 - Clerk sign-in (email and Google to start). Profile page: callsign, mark, saved vehicles.
-- **Callsigns, not names.** Every member is shown by a generated military-style callsign, never their real name:
-  - Format: a role word, a NATO phonetic word and a number, for example `Wrench Bravo 2-7`, `Medic Kilo 1-4` or `Driver Tango 6-1`. Role words come from a short list (Wrench, Driver, Gunner, Medic, Signal, Recon, Supply, Dozer, Tanker, Rigger). With 10 role words, 26 NATO words and 100 numbers that is 26,000 callsigns, and more roles or a third digit can be added.
+- **Callsigns, not names.** Every member is shown by a generated name in Army item-name style, never their real name:
+  - Full form, noun first like a supply catalog entry: `WRENCH, TORQUE, HAND: BRAVO 27`, `OPERATOR, WHEELED VEHICLE: KILO 14`, `JACK, HYDRAULIC, BOTTLE: TANGO 61`. It shows on the member's profile card and under their posts, in Geist Mono uppercase like the site's labels.
+  - Short form for threads, mentions, credits and the presence cluster: the first noun plus the callsign, `Wrench Bravo 27`.
+  - The item name comes from a list of about 40 HMMWV tools, gear and operator roles (wrench, jack, tie-down, lamp, kit, operator, mechanic and so on). The callsign is a NATO phonetic word and two digits. That gives over 100,000 names.
+  - The end is always a callsign, never an `M` number or anything shaped like a stock number, so a member is never confused with real equipment or parts on a manuals site.
   - Assigned at sign-up. The member can re-roll until they confirm it, then change it at most once every 90 days. There is no free-text name field, so nobody can type in a real name or an offensive one.
-  - Unique: stored in `profiles` with a unique index, and generated again if taken.
+  - Unique by the short form (two item names can share a first noun, such as `WRENCH, TORQUE` and `WRENCH, IMPACT`), with a unique index in `profiles`, and generated again if taken.
   - The name, email and photo Clerk gets from Google or email sign-in stay private. They are never shown, never sent to the browser for other members, and never used as a fallback.
-  - The avatar is the site's own mark: a green square with the callsign's initial, in one of the presence shades. No uploaded or Google profile photos.
-  - Everywhere a member appears (threads, change requests, photo credits, side chat, the presence cluster) shows the callsign. Signed-in visitors show their callsign in the presence cluster instead of the derived anonymous one, and anonymous visitors keep theirs (`Bravo 27`).
-  - Guidance on sign-up: "Your callsign is how others see you. Don't put your real name or contact details in posts."
+  - The avatar is the site's own mark: a green square with the name's initial, in one of the presence shades. No uploaded or Google profile photos.
+  - Everywhere a member appears (threads, change requests, photo credits, side chat, the presence cluster) shows the short form. Signed-in visitors show their short form in the presence cluster instead of the derived anonymous one, and anonymous visitors keep theirs (`Bravo 27`).
+  - Guidance on sign-up: "This name is how others see you. Don't put your real name or contact details in posts."
 - Saved vehicles: a user picks their variant(s), optionally with a nickname. Variant and manual pages show "your vehicle" shortcuts.
-- Postgres tables: `profiles` (Clerk user id, callsign, callsign changed at, mark shade), `vehicles` (owner, designation, nickname).
+- Postgres tables: `profiles` (Clerk user id, item name, callsign, changed at, mark shade; the short form is derived), `vehicles` (owner, designation, nickname).
 - Privacy policy and terms pages, written before sign-in goes live. They also cover presence, Web Analytics, and the licence members grant for posts and photos.
 - Account deletion that removes the user's rows.
-- Done when: someone can sign up with Google, is shown only as a callsign like `Wrench Bravo 2-7`, saves an M1025, sees it on its variant page, and can delete their account.
+- Done when: someone can sign up with Google, is shown only as `WRENCH, TORQUE, HAND: BRAVO 27` on their profile and `Wrench Bravo 27` in threads, saves an M1025, sees it on its variant page, and can delete their account.
 
 ### 3. Community on the reference pages
 The community lives where the questions come up: on manual sections, procedures, figures, variants and parts. Each feature below is anchored to an existing page, and lands in this order.
