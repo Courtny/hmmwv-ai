@@ -37,12 +37,20 @@ No new services: it reads the same data the pages use.
 
 ### 2. Accounts
 Needed before the community features, and the first point where the site stores anything personal.
-- Clerk sign-in (email and Google to start). Profile page: display name, avatar.
+- Clerk sign-in (email and Google to start). Profile page: callsign, mark, saved vehicles.
+- **Callsigns, not names.** Every member is shown by a generated military-style callsign, never their real name:
+  - Format: a role word, a NATO phonetic word and a number, for example `Wrench Bravo 2-7`, `Medic Kilo 1-4` or `Driver Tango 6-1`. Role words come from a short list (Wrench, Driver, Gunner, Medic, Signal, Recon, Supply, Dozer, Tanker, Rigger). With 10 role words, 26 NATO words and 100 numbers that is 26,000 callsigns, and more roles or a third digit can be added.
+  - Assigned at sign-up. The member can re-roll until they confirm it, then change it at most once every 90 days. There is no free-text name field, so nobody can type in a real name or an offensive one.
+  - Unique: stored in `profiles` with a unique index, and generated again if taken.
+  - The name, email and photo Clerk gets from Google or email sign-in stay private. They are never shown, never sent to the browser for other members, and never used as a fallback.
+  - The avatar is the site's own mark: a green square with the callsign's initial, in one of the presence shades. No uploaded or Google profile photos.
+  - Everywhere a member appears (threads, change requests, photo credits, side chat, the presence cluster) shows the callsign. Signed-in visitors show their callsign in the presence cluster instead of the derived anonymous one, and anonymous visitors keep theirs (`Bravo 27`).
+  - Guidance on sign-up: "Your callsign is how others see you. Don't put your real name or contact details in posts."
 - Saved vehicles: a user picks their variant(s), optionally with a nickname. Variant and manual pages show "your vehicle" shortcuts.
-- Postgres tables: `profiles` (Clerk user id, display name), `vehicles` (owner, designation, nickname).
+- Postgres tables: `profiles` (Clerk user id, callsign, callsign changed at, mark shade), `vehicles` (owner, designation, nickname).
 - Privacy policy and terms pages, written before sign-in goes live. They also cover presence, Web Analytics, and the licence members grant for posts and photos.
 - Account deletion that removes the user's rows.
-- Done when: someone can sign up, save an M1025, see it on its variant page, and delete their account.
+- Done when: someone can sign up with Google, is shown only as a callsign like `Wrench Bravo 2-7`, saves an M1025, sees it on its variant page, and can delete their account.
 
 ### 3. Community on the reference pages
 The community lives where the questions come up: on manual sections, procedures, figures, variants and parts. Each feature below is anchored to an existing page, and lands in this order.
@@ -69,14 +77,14 @@ The community lives where the questions come up: on manual sections, procedures,
 - Requests go to a review queue with statuses (open, accepted, declined, done). Each request has a public page so others can confirm it. The submitter is told when it closes.
 - Accepted requests never edit the generated data by hand:
   - Copy errors are fixed where the rules already put them: render-time repairs in `lib/manualRepairs.ts`, the reviewed callouts in `diagrams/`, or a re-run of the importer.
-  - Errors in the manual itself stay as printed. They show as a **community note** beside the printed text, credited to the member, with its source.
+  - Errors in the manual itself stay as printed. They show as a **community note** beside the printed text, credited to the member's callsign, with its source.
 - Done when: a member can flag a table cell, the owner accepts it as a community note, and the note shows beside the printed value.
 
 **3c. Reference photos from members**
 - Members upload their own photos and attach them to a variant, a manual figure, a procedure step or a part ("what this looks like on my M1038").
 - Every upload:
   - Is resized and has its location data (EXIF GPS) and camera details stripped before it is stored.
-  - Gets an ID and a credit line (the member's display name), shown beside the image like every other image on the site.
+  - Gets an ID and a credit line (the member's callsign), shown beside the image like every other image on the site.
   - Is held for review before it appears publicly.
 - On upload the member confirms the photo is their own and grants the site a licence to show it. They can delete it later.
 - Photos show in a "Member photos" strip on the page they are attached to, kept apart from the printed figures, and in grayscale in grids like the rest of the site.
