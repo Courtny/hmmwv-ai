@@ -20,8 +20,9 @@ Keep `output: "export"`. Phase 0 stays static, as planned for the MCP server.
 
 - Build the presence service as a second Vercel project, `hmmwv-api`, from a `services/api/` folder in this repo (Vercel root directory set to that folder). The planned MCP server goes in the same project later, so there is one non-static service with one Redis and one rate limiter, and it can read `data/*.json` straight from the repo at build time.
 - Not on the owner's other private Vercel project. Its functions can read that project's own secrets, and a public, anonymous endpoint should not share them. That project is also private, and the MCP server is meant to be open source with the hmmwv.ai data beside it.
-- Mount it on the site's own origin with an external rewrite in `vercel.json`:
-  `{ "source": "/api/:path*", "destination": "https://<presence host>/api/:path*" }`
+- Mount it on the site's own origin with an external rewrite in the site's `vercel.json`, one exact path so nothing else under `/api/` reaches the service:
+  `{ "source": "/api/presence/", "destination": "https://hmmwv-api.vercel.app/api/presence/" }`
+  If the project's domain is not `hmmwv-api.vercel.app`, change the destination. The service's own `vercel.json` maps the slashed paths to its functions without a redirect. The weekly route is not rewritten: call it on the service's domain.
   The browser only talks to `hmmwv.ai`, so the `presence` cookie is first-party and `credentials: 'same-origin'` works.
 - The rewrite must not redirect. Test that `POST https://hmmwv.ai/api/presence/` returns 200 with `Set-Cookie` and no 3xx (general spec, Identity).
 - Geo: read the platform's geo headers on the service itself. Because the service sits behind the Vercel rewrite, test on a preview deploy before launch whether `x-vercel-ip-city` and `x-vercel-ip-country` still describe the visitor or the proxy. If they describe the proxy, read the client IP from `x-forwarded-for` and leave city and country null rather than guess.
@@ -71,11 +72,19 @@ Pages are static HTML, and the heartbeat is client JavaScript. GPTBot, ClaudeBot
 - For launch, do not treat crawler counts in `visit-summary.md` as complete. Label the section `Crawlers (script-running only)`.
 - Full crawler counts (who reads `llms.txt`, the manuals, the sitemap) need request logs. Out of scope here; a later option is a Vercel log drain into the same Redis.
 
+## Code
+
+- `services/api/`: the `hmmwv-api` project. Plain Node functions, no dependencies, no build step. `api/presence.js` and `api/cron/weekly.js` call `lib/presence.js`; `lib/store.js` talks to Upstash over its REST pipeline, or keeps a memory map that writes `visits/` locally.
+- `lib/Presence.tsx`: the widget, mounted in `app/layout.tsx`. Styles at the end of `app/globals.css`.
+- `scripts/pull_visits.mjs`: the owner's log pull. Reads the Upstash env vars from the environment or `services/api/.env.local`.
+
+Local check: build the site, serve it (the `site-static` preview on port 3001), then `cd services/api && node dev.mjs` and open http://localhost:3002. The dev server serves the API and proxies everything else to the site, so they share one origin. `node test.mjs` runs acceptance tests 1 to 6 against it (or against `BASE=https://hmmwv.ai` with `CRON_SECRET` set). Wait a minute between runs: the fresh-id cap is per IP per minute.
+
 ## Launch checklist
 
 1. Create the Upstash database and set the three secrets on the presence service.
-2. Deploy the service, add the `/api/` rewrite to `vercel.json`, redeploy the site.
-3. Run acceptance tests 1 to 6 from the general spec against `https://hmmwv.ai/api/presence/` with `curl -c/-b` cookie jars.
+2. Create the `hmmwv-api` Vercel project from this repo with root directory `services/api` and framework preset Other, set the secrets, deploy it, then check the site's rewrite points at its domain and redeploy the site.
+3. Run `BASE=https://hmmwv.ai API_BASE=https://hmmwv-api.vercel.app CRON_SECRET=... node services/api/test.mjs` (acceptance tests 1 to 6; the log checks use the weekly route on the service domain).
 4. Open the site in two browsers and confirm two marks, each sees itself as `You`, and one disappears about 60 seconds after its tab closes.
 5. Confirm there is no 3xx on the presence route and that cookies survive a page change (one person, `visits` stays 1).
 6. Run `node scripts/pull_visits.mjs`, check both files in `visits/`, and confirm `git status` does not list them.

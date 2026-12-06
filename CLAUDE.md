@@ -32,3 +32,6 @@ scripts/tm_diagrams.py turns captured TM figures into traced SVGs and callout po
 
 ## First task
 Join the series tables so each variant page shows engine and performance like the M1025 prototype: map each designation to its series (M998, M998A1, M998A2) and pull the matching columns from tables 3, 8 and 9 in data/tables_data.json. Skip swept volume (Table 1 and Table 3 disagree). See docs/TODO.md for the rest.
+
+## Visitor presence
+docs/visitor-presence.md (with the general spec beside it). The corner widget is lib/Presence.tsx; the API is the separate Vercel project in services/api/ (plain Node functions, Upstash Redis), reached through one rewrite in vercel.json, so the site stays a static export. Visit logs go to visits/ via `node scripts/pull_visits.mjs` and are never committed. Local check: `cd services/api && node dev.mjs` (proxies the site on :3001), then `node test.mjs`.

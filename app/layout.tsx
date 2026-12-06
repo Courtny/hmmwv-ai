@@ -7,6 +7,7 @@ import { SITE_URL, SITE_NAME, JsonLd, abs } from "@/lib/seo";
 import { FooterWord } from "@/lib/FooterWord";
 import { Logo } from "@/lib/Logo";
 import { photoById } from "@/lib/data";
+import { Presence } from "@/lib/Presence";
 
 const sans = Inter_Tight({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--f-sans", display: "swap" });
 const mono = Geist_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--f-mono", display: "swap" });
@@ -44,6 +45,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <div className="legal"><span>This site compiled and maintained by Courtny Heavy Industries with credits printed under every image.</span><span>hmmwv.ai</span></div>
           </footer>
         </div>
+        <Presence />
       </body>
     </html>
   );

@@ -48,7 +48,12 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "hmmwv-ai.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "hmmwv-ai.vercel.app"
+        }
+      ],
       "destination": "https://hmmwv.ai/:path*",
       "permanent": true
     },
@@ -71,6 +76,12 @@
       "source": "/procedures/:slug",
       "destination": "/manuals/tm-9-2815-237-34/procedures/:slug/",
       "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/presence/",
+      "destination": "https://hmmwv-api.vercel.app/api/presence/"
     }
   ]
 }
