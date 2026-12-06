@@ -79,7 +79,10 @@ export function Presence() {
 
   useEffect(() => {
     try { referrer.current = document.referrer ? new URL(document.referrer).hostname : ""; } catch { referrer.current = ""; }
-    const beat = setInterval(() => void send.current(activity.current), BEAT_MS);
+    // Hidden tabs send nothing (they drop out of the cluster after a minute) and resume when shown.
+    const beat = setInterval(() => { if (!document.hidden) void send.current(activity.current); }, BEAT_MS);
+    const onVisible = () => { if (!document.hidden) void send.current(activity.current); };
+    document.addEventListener("visibilitychange", onVisible);
     const tick = setInterval(() => setNow(Date.now()), 5000);
     const onScroll = () => {
       const page = document.documentElement.scrollHeight - innerHeight;
@@ -95,7 +98,7 @@ export function Presence() {
     };
     addEventListener("scroll", onScroll, { passive: true });
     document.addEventListener("click", onClick, true);
-    return () => { clearInterval(beat); clearInterval(tick); removeEventListener("scroll", onScroll); document.removeEventListener("click", onClick, true); };
+    return () => { clearInterval(beat); clearInterval(tick); removeEventListener("scroll", onScroll); document.removeEventListener("click", onClick, true); document.removeEventListener("visibilitychange", onVisible); };
   }, []);
 
   // Each page, including client-side navigation, starts with a page view.

@@ -8,6 +8,7 @@ import { FooterWord } from "@/lib/FooterWord";
 import { Logo } from "@/lib/Logo";
 import { photoById } from "@/lib/data";
 import { Presence } from "@/lib/Presence";
+import { Analytics } from "@vercel/analytics/next";
 
 const sans = Inter_Tight({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--f-sans", display: "swap" });
 const mono = Geist_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--f-mono", display: "swap" });
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </footer>
         </div>
         <Presence />
+        <Analytics />
       </body>
     </html>
   );

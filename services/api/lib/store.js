@@ -40,26 +40,29 @@ function redisStore(url, token) {
   const parse = (s) => { try { return s ? JSON.parse(s) : null; } catch { return null; } };
   return {
     kind: "redis",
+    // About 6 commands per heartbeat: INCR, GET, SET, ZADD, ZREVRANGEBYSCORE, MGET.
     async count(key) {
-      const [n] = await call([["INCR", key], ["EXPIRE", key, "60"]]);
+      const [n] = await call([["INCR", key]]);
+      if (n === 1) await call([["EXPIRE", key, "60"]]);
       return n;
     },
+    /** One key per visitor, kept 10 days: the live card and the last sighting for repeat visits. */
     async last(id) {
-      const [v] = await call([["GET", `presence:last:${id}`]]);
+      const [v] = await call([["GET", `presence:visitor:${id}`]]);
       return parse(v);
     },
     async save(v) {
       await call([
-        ["SET", `presence:visitor:${v.id}`, JSON.stringify(v), "EX", String(LIVE_MS / 1000)],
-        ["SET", `presence:last:${v.id}`, JSON.stringify({ visits: v.visits, seenAt: v.seenAt, path: v.path, activity: v.activity, activityAt: v.activityAt }), "EX", String(LAST_TTL)],
+        ["SET", `presence:visitor:${v.id}`, JSON.stringify(v), "EX", String(LAST_TTL)],
         ["ZADD", "presence:active", String(v.seenAt), v.id],
       ]);
     },
     async list(now) {
-      const [, ids] = await call([
-        ["ZREMRANGEBYSCORE", "presence:active", "-inf", String(now - LIVE_MS)],
-        ["ZREVRANGE", "presence:active", "0", "-1"],
-      ]);
+      const since = String(now - LIVE_MS);
+      const commands = [["ZREVRANGEBYSCORE", "presence:active", "+inf", `(${since}`]];
+      // Expired ids are trimmed now and then; the score bound already leaves them out.
+      if (Math.random() < 0.05) commands.push(["ZREMRANGEBYSCORE", "presence:active", "-inf", since]);
+      const [ids] = await call(commands);
       if (!ids.length) return [];
       const [values] = await call([["MGET", ...ids.map((id) => `presence:visitor:${id}`)]]);
       return values.map(parse).filter((v) => v && v.seenAt > now - LIVE_MS);

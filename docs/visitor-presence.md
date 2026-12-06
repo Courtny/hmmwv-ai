@@ -96,6 +96,8 @@ Local check: build the site, serve it (the `site-static` preview on port 3001), 
 - Hosting: a second Vercel project from this repo (`services/api/`), shared later with the MCP server, not the owner's other private project.
 - No privacy note or consent banner.
 - The cluster is hidden under `/manuals/`; heartbeats still run there.
+- Hidden tabs send no heartbeats, so a background tab drops out of the cluster after a minute and returns when shown. This keeps Redis use to about 6 commands per heartbeat for tabs people are looking at (free tier: 500K commands a month, roughly 6,000 three-minute visits).
+- Vercel Web Analytics (`<Analytics />` in `app/layout.tsx`) runs beside presence for long-term stats: pages, referrers, countries, devices. It is the host's own analytics, not a third-party script, so the general spec's "no third-party analytics" rule stands. Turn it on in the Vercel dashboard (site project, Analytics tab). Hobby includes 50,000 events a month and pauses collection beyond that instead of charging.
 
 ## Open questions
 
