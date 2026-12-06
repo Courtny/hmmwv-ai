@@ -1,6 +1,6 @@
 # hmmwv.ai
 
-Next.js (App Router, TypeScript) reference site built from a scanned Humvee book, deployed on Vercel as one app. Reference pages are prebuilt at build time; a few server routes run beside them (visitor presence now; MCP, accounts and forum planned in docs/expansion-plan.md).
+Next.js (App Router, TypeScript) reference site built from a scanned Humvee book, deployed on Vercel as one app. Reference pages are prebuilt at build time; a few server routes run beside them (visitor presence now; MCP, accounts and community features planned in docs/expansion-plan.md).
 
 ## Run
 npm install && npm run dev   (http://localhost:3000)

@@ -20,7 +20,7 @@
 - Replace the placeholder brand name.
 
 ## Expansion
-The plan for the MCP server, accounts and the forum, in order, is docs/expansion-plan.md.
+The plan for the MCP server, accounts and the community features (discussions, change requests, member photos, side chat), in order, is docs/expansion-plan.md.
 
 ## MCP server (planned)
 Let people connect ChatGPT or Claude to the site's data by pasting one URL into the connector settings.
