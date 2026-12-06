@@ -1,13 +1,13 @@
 /**
  * Acceptance tests 1 to 6 from docs/visitor-presence-general.md, against a running server.
- *   node test.mjs                         local dev server (node dev.mjs) on http://localhost:3002
- *   BASE=https://hmmwv.ai API_BASE=https://hmmwv-api.vercel.app CRON_SECRET=... node test.mjs
- * The log checks call the weekly route, which lives on the service domain (API_BASE, default BASE).
+ *   node scripts/test_presence.mjs                       the site on http://localhost:3000 (npm run dev or npm start)
+ *   BASE=https://hmmwv.ai CRON_SECRET=... node scripts/test_presence.mjs
+ * The log checks call the weekly route, which needs CRON_SECRET when one is set.
  * The fresh-id cap counts per IP per minute, so wait a minute between runs.
  */
 import assert from "node:assert/strict";
 
-const BASE = (process.env.BASE || "http://localhost:3002").replace(/\/$/, "");
+const BASE = (process.env.BASE || "http://localhost:3000").replace(/\/$/, "");
 const URL_ = `${BASE}/api/presence/`;
 const BROWSER = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15";
 
@@ -23,7 +23,7 @@ async function post(body, { cookie, ua = BROWSER } = {}) {
 }
 
 async function views() {
-  const res = await fetch(`${(process.env.API_BASE || BASE).replace(/\/$/, "")}/api/cron/weekly/`, {
+  const res = await fetch(`${BASE}/api/cron/weekly/`, {
     headers: process.env.CRON_SECRET ? { Authorization: `Bearer ${process.env.CRON_SECRET}` } : {},
   });
   if (res.status !== 200) return null;

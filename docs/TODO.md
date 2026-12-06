@@ -27,7 +27,7 @@ Phase 1: free, no account
 - Tools: `search` (manuals, procedures, variants), `get_page` (a manual section or procedure by ID), `lookup_part` (stock number, part number or CAGE code: matching manuals, figures and DLA data). Each takes an optional `variant` (e.g. `M1097A2`) so a saved vehicle can fill it in later without changing the tools.
 - Every result returns its hmmwv.ai URL, and image credits with any image. Label DLA data as DLA's; keep printed values as printed.
 - Data: TMs and DLA data only. Keep the scanned-book content and photos out (not ours to redistribute), apart from links.
-- Hosting: run it apart from the static site in the second Vercel project `hmmwv-api` (`services/api/` in this repo, shared with visitor presence, see docs/visitor-presence.md), reading the same data/*.json at build time, so `output: "export"` stays. Rewrite `/mcp` on hmmwv.ai to it. Not on the owner's other private project (its functions can read that project's secrets). Rate-limit per IP and cache responses.
+- Hosting: a route in the site itself (`app/mcp/`), reading the same data/*.json. Not on the owner's other private project (its functions can read that project's secrets). Rate-limit per IP with the presence Redis and cache responses.
 - Open source the server code.
 - A "Use with Claude / ChatGPT" page with the URL, a copy button and where to paste it in each app.
 - Later: list it in Claude's and ChatGPT's connector directories.

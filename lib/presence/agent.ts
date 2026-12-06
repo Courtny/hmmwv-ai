@@ -1,6 +1,6 @@
 /** Operating system, browser and known crawlers from the User-Agent. */
 
-export function os(ua) {
+export function os(ua: string) {
   if (/iPhone|iPad|iPod/.test(ua)) return "iOS";
   if (/Android/.test(ua)) return "Android";
   if (/Mac OS X|Macintosh/.test(ua)) return "macOS";
@@ -9,7 +9,7 @@ export function os(ua) {
   return "Unknown";
 }
 
-export function browser(ua) {
+export function browser(ua: string) {
   if (/Edg\//.test(ua)) return "Edge";
   if (/Electron\//.test(ua)) return "Electron";
   if (/Firefox\/|FxiOS\//.test(ua)) return "Firefox";
@@ -21,8 +21,10 @@ export function browser(ua) {
 const READ = "reading for someone";
 const SEARCH = "crawling for search";
 
+export type Service = { name: string; org: string | null; host: string | null; action: string };
+
 /** [test, name, org, favicon host, action] */
-const CRAWLERS = [
+const CRAWLERS: [RegExp, string, string | null, string | null, string][] = [
   [/ChatGPT-User|GPTBot|OAI-SearchBot/, "ChatGPT", "OpenAI", "chatgpt.com", READ],
   [/ClaudeBot|Claude-User|Anthropic/, "Claude", "Anthropic", "claude.ai", READ],
   [/PerplexityBot/, "Perplexity", null, "perplexity.ai", READ],
@@ -41,7 +43,7 @@ const CRAWLERS = [
 ];
 
 /** A known service, or null for a person. */
-export function service(ua) {
+export function service(ua: string): Service | null {
   for (const [test, name, org, host, action] of CRAWLERS) if (test.test(ua)) return { name, org, host, action };
   if (/bot|crawler|spider|indexer/i.test(ua)) return { name: "Generic Bot", org: null, host: null, action: "crawling" };
   if (/Microsoft/.test(ua) && !/Edg\/|Chrome\//.test(ua))

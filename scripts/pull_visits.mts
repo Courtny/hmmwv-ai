@@ -1,14 +1,14 @@
 /**
  * Pull the last 10 days of visits from the presence service's Redis and write
  * visits/visits.json and visits/visit-summary.md (gitignored: never commit them).
- *   node scripts/pull_visits.mjs
+ *   node scripts/pull_visits.mts
  * Needs UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN, from the environment or
- * services/api/.env.local (e.g. after `vercel env pull` in services/api).
+ * .env.local (e.g. after `vercel env pull .env.local`).
  */
 import { readFileSync, existsSync } from "node:fs";
-import { getStore, writeVisitFiles } from "../services/api/lib/store.js";
+import { getStore, writeVisitFiles } from "../lib/presence/store.ts";
 
-const envFile = new URL("../services/api/.env.local", import.meta.url);
+const envFile = new URL("../.env.local", import.meta.url);
 if (existsSync(envFile)) {
   for (const line of readFileSync(envFile, "utf8").split("\n")) {
     const m = /^\s*(UPSTASH_REDIS_REST_URL|UPSTASH_REDIS_REST_TOKEN)\s*=\s*"?([^"\n]*)"?\s*$/.exec(line);
@@ -16,7 +16,7 @@ if (existsSync(envFile)) {
   }
 }
 if (!process.env.UPSTASH_REDIS_REST_URL || !process.env.UPSTASH_REDIS_REST_TOKEN) {
-  console.error("Set UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN (or put them in services/api/.env.local).");
+  console.error("Set UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN (or put them in .env.local).");
   process.exit(1);
 }
 

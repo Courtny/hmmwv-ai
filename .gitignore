@@ -10,5 +10,5 @@ __pycache__
 
 # Visitor log pulled from Redis, and local service secrets: never commit
 visits/
-services/api/.env*
+.env*
 .vercel

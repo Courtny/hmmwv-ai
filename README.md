@@ -23,18 +23,18 @@ npm install
 npm run dev
 ```
 
-Then open <http://localhost:3000>. No environment variables, database or accounts are needed.
+Then open <http://localhost:3000>. No environment variables, database or accounts are needed: without Redis settings, visitor presence keeps its list in memory.
 
 | Command | What it does |
 | --- | --- |
 | `npm run dev` | Development server |
-| `npm run build` | Static export to `out/` |
+| `npm run build` | Production build |
 | `npm run check` | Audits the built site (metadata, structured data, sitemap). Run after a build; it should report 0 errors. |
-| `npm start` | Serves the built `out/` folder |
+| `npm start` | Serves the production build on <http://localhost:3000> |
 
 ## How it is put together
 
-Next.js (App Router) and TypeScript, exported as static files and deployed on Vercel.
+Next.js (App Router) and TypeScript, deployed on Vercel. Reference pages are prebuilt at build time; a few server routes (visitor presence) run beside them.
 
 | Path | Contents |
 | --- | --- |

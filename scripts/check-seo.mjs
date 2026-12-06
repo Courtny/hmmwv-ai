@@ -1,24 +1,33 @@
-// Audits the static build in /out: metadata, share images, structured data, sitemap, llms.txt.
+// Audits the built site in .next: metadata, share images, structured data, sitemap, llms.txt.
 // Run after `npm run build`:  npm run check
+// Prebuilt pages are .next/server/app/<path>.html, generated images and text routes are
+// .next/server/app/<path>.body, and everything else is a file in public/.
 import { readFileSync, existsSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 
-const OUT = "out";
+const APP = ".next/server/app";
 const SITE = "https://hmmwv.ai";
 const errors = [], warns = [];
 const err = (page, msg) => errors.push(`${page}: ${msg}`);
 const warn = (page, msg) => warns.push(`${page}: ${msg}`);
 
 const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : [p]; });
-const pages = walk(OUT).filter((f) => f.endsWith("index.html") && !f.includes("_next"));
+const pages = walk(APP).filter((f) => f.endsWith(".html") && !/(^|\/)_(not-found|global-error)\.html$/.test(relative(APP, f)));
+/** Site path of a prebuilt page file. */
+const pathOf = (f) => { const r = relative(APP, f).replace(/\.html$/, ""); return r === "index" ? "/" : `/${r}/`; };
 
 const unescape = (s) => s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 const meta = (html, attr, key) => { const m = html.match(new RegExp(`<meta ${attr}="${key}" content="([^"]*)"`)); return m && unescape(m[1]); };
 /** Local file for a site URL, ignoring the ?hash Next appends. */
 const fileFor = (url) => {
   if (!url.startsWith(SITE)) return null;
-  const p = decodeURIComponent(new URL(url).pathname);
-  return p.endsWith("/") ? join(OUT, p, "index.html") : join(OUT, p);
+  const p = decodeURIComponent(new URL(url).pathname).replace(/\/$/, "") || "/";
+  if (p === "/") return join(APP, "index.html");
+  if (existsSync(join(APP, `${p}.html`))) return join(APP, `${p}.html`);
+  if (existsSync(join(APP, `${p}.body`))) return join(APP, `${p}.body`);
+  if (existsSync(join("public", p))) return join("public", p);
+  // Descriptive image names are rewritten to their ID-named file (next.config.mjs).
+  return join("public", p.replace(/[^/]+--([^/]+\.webp)$/, "$1"));
 };
 const pngSize = (f) => { const b = readFileSync(f); return b.toString("ascii", 1, 4) === "PNG" ? [b.readUInt32BE(16), b.readUInt32BE(20)] : null; };
 
@@ -26,7 +35,7 @@ const titles = new Map(), descs = new Map();
 
 for (const f of pages) {
   const html = readFileSync(f, "utf8");
-  const path = "/" + relative(OUT, f).replace(/index\.html$/, "");
+  const path = pathOf(f);
   const page = path;
 
   const title = unescape(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "");
@@ -51,7 +60,6 @@ for (const f of pages) {
   if (meta(html, "name", "twitter:card") !== "summary_large_image") err(page, "twitter:card is not summary_large_image");
   const og = meta(html, "property", "og:image");
   if (og) {
-    if (!/\.(png|jpe?g|webp|gif)(\?|$)/.test(og)) err(page, `og:image has no image extension (Vercel redirects it): ${og}`);
     const file = fileFor(og);
     if (!file || !existsSync(file)) err(page, `og:image missing on disk: ${og}`);
     else {
@@ -63,7 +71,6 @@ for (const f of pages) {
     }
   }
   if (!html.includes('rel="icon"')) err(page, "no favicon link");
-  for (const m of html.matchAll(/href="([^"]*\/(?:apple-)?icon)\?/g)) err(page, `icon link has no extension: ${m[1]}`);
 
   const h1s = html.match(/<h1[\s>]/g)?.length ?? 0;
   if (h1s !== 1) err(page, `${h1s} <h1> elements`);
@@ -90,12 +97,12 @@ for (const [t, ps] of titles) if (ps.length > 1) err(ps.join(", "), `duplicate t
 for (const [d, ps] of descs) if (ps.length > 1) warn(ps.join(", "), `duplicate description "${d.slice(0, 60)}..."`);
 
 // sitemap: every URL exists, every page is listed
-const sm = readFileSync(join(OUT, "sitemap.xml"), "utf8");
+const sm = readFileSync(join(APP, "sitemap.xml.body"), "utf8");
 const smUrls = [...sm.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1]);
 for (const u of smUrls) if (!existsSync(fileFor(u))) err("sitemap.xml", `lists missing ${u}`);
 const smSet = new Set(smUrls);
 for (const f of pages) {
-  const u = SITE + "/" + relative(OUT, f).replace(/index\.html$/, "");
+  const u = SITE + pathOf(f);
   const noindex = /<meta name="robots" content="noindex/.test(readFileSync(f, "utf8"));
   if (noindex && smSet.has(u)) err("sitemap.xml", `lists noindex page ${u}`);
   if (!noindex && !smSet.has(u)) err("sitemap.xml", `missing ${u}`);
@@ -103,12 +110,12 @@ for (const f of pages) {
 for (const m of sm.matchAll(/<image:loc>([^<]*)<\/image:loc>/g)) if (!existsSync(fileFor(m[1]))) err("sitemap.xml", `image missing ${m[1]}`);
 
 // robots and llms.txt
-const robots = readFileSync(join(OUT, "robots.txt"), "utf8");
+const robots = readFileSync(join(APP, "robots.txt.body"), "utf8");
 if (!robots.includes(`Sitemap: ${SITE}/sitemap.xml`)) err("robots.txt", "no sitemap line");
-const llms = readFileSync(join(OUT, "llms.txt"), "utf8");
+const llms = readFileSync(join(APP, "llms.txt.body"), "utf8");
 if (!llms.startsWith("# ")) err("llms.txt", "must start with an H1");
 for (const m of llms.matchAll(/\]\((https:[^)]*)\)/g)) if (!existsSync(fileFor(m[1]))) err("llms.txt", `dead link ${m[1]}`);
-for (const f of ["favicon.ico", "icon.png", "apple-icon.png", "opengraph-image.png"]) if (!existsSync(join(OUT, f))) err("out", `missing /${f}`);
+for (const f of ["favicon.ico.body", "icon.body", "apple-icon.body", "opengraph-image.body"]) if (!existsSync(join(APP, f))) err("build", `missing ${f}`);
 
 console.log(`Checked ${pages.length} pages, ${smUrls.length} sitemap URLs.`);
 const group = (list) => { const c = new Map(); for (const l of list) { const k = l.replace(/^[^:]*: /, "").replace(/\d+/g, "N").replace(/"[^"]*"/g, '"..."').replace(/https?:\S+/g, "URL"); c.set(k, [...(c.get(k) ?? []), l]); } return c; };

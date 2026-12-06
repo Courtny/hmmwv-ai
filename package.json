@@ -5,8 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "postbuild": "node scripts/png-names.mjs && node scripts/image-names.mjs",
-    "start": "npx serve out",
+    "start": "next start",
     "check": "node scripts/check-seo.mjs"
   },
   "dependencies": {

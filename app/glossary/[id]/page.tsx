@@ -4,6 +4,7 @@ import { about } from "@/lib/about";
 import { glossary, entryPath, termsIn } from "@/lib/glossary";
 import { entryOf, Chapters, Sources, EntryDrawer, EntryPhotos } from "@/lib/Entry";
 import { pageMeta, clip, JsonLd, breadcrumbLd, abs } from "@/lib/seo";
+import { OG_SIZE } from "@/lib/og";
 
 export const dynamicParams = false;
 export function generateStaticParams() { return Object.keys(glossary).map((id) => ({ id })); }
@@ -12,7 +13,10 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props) {
   const { id } = await params; const e = entryOf(id);
-  return pageMeta({ title: `${e.title}: Humvee glossary`, description: clip(e.intro), path: entryPath(id), type: "article", image: e.photos && photoById(e.photos[0]) });
+  const meta = pageMeta({ title: `${e.title}: Humvee glossary`, description: clip(e.intro), path: entryPath(id), type: "article", image: e.photos && photoById(e.photos[0]) });
+  // An entry without photos shares the glossary card.
+  if (!e.photos?.length) meta.openGraph = { ...meta.openGraph, images: [{ url: "/glossary/opengraph-image/", ...OG_SIZE, alt: "hmmwv.ai: Humvee Glossary" }] };
+  return meta;
 }
 
 export default async function EntryPage({ params }: Props) {

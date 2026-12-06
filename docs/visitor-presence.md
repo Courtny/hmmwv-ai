@@ -6,7 +6,7 @@ A "who is here" cluster in a corner of hmmwv.ai, plus a private visit log for th
 
 | Topic | General spec | hmmwv.ai |
 | --- | --- | --- |
-| Server | Next.js API routes in the site | The site stays a static export. Presence runs as a second Vercel project built from this repo, mounted on the same origin by a rewrite. |
+| Server | Next.js API routes in the site | Same: `app/api/presence/` in the site, which is one Next.js app with prebuilt reference pages. |
 | Route | `/api/presence` | `/api/presence/` (the site sets `trailingSlash: true`, so the client calls the slashed URL) |
 | Live storage | Redis optional | Upstash Redis required in production. The in-memory map is for local dev only. |
 | Log files | `data/visits.json`, `data/visit-summary.md` in the repo | Not in the repo. The repo is public, and `data/` is site content. Files are written to `visits/` (gitignored) by a local script that reads Redis. |
@@ -16,19 +16,14 @@ A "who is here" cluster in a corner of hmmwv.ai, plus a private visit log for th
 
 ## Hosting
 
-Keep `output: "export"`. Phase 0 stays static, as planned for the MCP server.
+The site is one Next.js app on Vercel: reference pages stay prebuilt, and presence runs as two dynamic route handlers beside them (`app/api/presence/route.ts`, `app/api/cron/weekly/route.ts`). The browser only talks to `hmmwv.ai`, so the `presence` cookie is first-party and `credentials: 'same-origin'` works.
 
-- Build the presence service as a second Vercel project, `hmmwv-api`, from a `services/api/` folder in this repo (Vercel root directory set to that folder). The planned MCP server goes in the same project later, so there is one non-static service with one Redis and one rate limiter, and it can read `data/*.json` straight from the repo at build time.
-- Not on the owner's other private Vercel project. Its functions can read that project's own secrets, and a public, anonymous endpoint should not share them. That project is also private, and the MCP server is meant to be open source with the hmmwv.ai data beside it.
-- Mount it on the site's own origin with an external rewrite in the site's `vercel.json`, one exact path so nothing else under `/api/` reaches the service:
-  `{ "source": "/api/presence/", "destination": "https://hmmwv-api.vercel.app/api/presence/" }`
-  If the project's domain is not `hmmwv-api.vercel.app`, change the destination. The service's own `vercel.json` maps the slashed paths to its functions without a redirect. The weekly route is not rewritten: call it on the service's domain.
-  The browser only talks to `hmmwv.ai`, so the `presence` cookie is first-party and `credentials: 'same-origin'` works.
-- The rewrite must not redirect. Test that `POST https://hmmwv.ai/api/presence/` returns 200 with `Set-Cookie` and no 3xx (general spec, Identity).
-- Geo: read the platform's geo headers on the service itself. Because the service sits behind the Vercel rewrite, test on a preview deploy before launch whether `x-vercel-ip-city` and `x-vercel-ip-country` still describe the visitor or the proxy. If they describe the proxy, read the client IP from `x-forwarded-for` and leave city and country null rather than guess.
-- `GET /api/cron/weekly/` lives on the same service. Protect it with `CRON_SECRET` as in the general spec.
+- Not on the owner's other private Vercel project. Its functions can read that project's own secrets, and a public, anonymous endpoint should not share them.
+- The route must not redirect. Test that `POST https://hmmwv.ai/api/presence/` returns 200 with `Set-Cookie` and no 3xx (general spec, Identity).
+- Geo: `x-vercel-ip-city` and `x-vercel-ip-country` come straight from Vercel's edge. Check on a preview deploy that they are filled in.
+- `GET /api/cron/weekly/` is protected with `CRON_SECRET` as in the general spec.
 
-Environment, set on the presence service only, never on the static site:
+Environment, on the site's Vercel project (server side only; never `NEXT_PUBLIC_`):
 
 | Name | Launch |
 | --- | --- |
@@ -39,7 +34,7 @@ Environment, set on the presence service only, never on the static site:
 ## Visit log
 
 - Production writes rows to Redis only (`RPUSH visits:{YYYY-MM-DD}`, 10-day expiry). Nothing is written to disk on the server.
-- `scripts/pull_visits.mjs` (new) reads the last 10 days from Redis with the owner's token and writes `visits/visits.json` and `visits/visit-summary.md` in the formats the general spec describes. Run it by hand: `node scripts/pull_visits.mjs`.
+- `scripts/pull_visits.mts` reads the last 10 days from Redis with the owner's token and writes `visits/visits.json` and `visits/visit-summary.md` in the formats the general spec describes. Run it by hand: `node scripts/pull_visits.mts` (Node 23.6 or later runs TypeScript directly).
 - Add `visits/` to `.gitignore`. Hashed ids and cities must never reach the public repo.
 - The weekly route returns `{ storage, summary }` and rewrites nothing on disk (production has no writable disk). `file` is `null`.
 - Local dev without Redis: the dev server keeps the live list in memory and writes `visits/` directly, so the files can be checked without Redis.
@@ -74,26 +69,25 @@ Pages are static HTML, and the heartbeat is client JavaScript. GPTBot, ClaudeBot
 
 ## Code
 
-- `services/api/`: the `hmmwv-api` project. Plain Node functions, no dependencies, no build step. `api/presence.js` and `api/cron/weekly.js` call `lib/presence.js`; `lib/store.js` talks to Upstash over its REST pipeline, or keeps a memory map that writes `visits/` locally.
+- `app/api/presence/route.ts` and `app/api/cron/weekly/route.ts` call `lib/presence/handlers.ts`. `lib/presence/store.ts` talks to Upstash over its REST pipeline (no client library), or keeps a memory map that writes `visits/` locally.
 - `lib/Presence.tsx`: the widget, mounted in `app/layout.tsx`. Styles at the end of `app/globals.css`.
-- `scripts/pull_visits.mjs`: the owner's log pull. Reads the Upstash env vars from the environment or `services/api/.env.local`.
-
-Local check: build the site, serve it (the `site-static` preview on port 3001), then `cd services/api && node dev.mjs` and open http://localhost:3002. The dev server serves the API and proxies everything else to the site, so they share one origin. `node test.mjs` runs acceptance tests 1 to 6 against it (or against `BASE=https://hmmwv.ai` with `CRON_SECRET` set). Wait a minute between runs: the fresh-id cap is per IP per minute.
+- `scripts/pull_visits.mts`: the owner's log pull. Reads the Upstash env vars from the environment or `.env.local` (`vercel env pull .env.local`).
+- `scripts/test_presence.mjs`: acceptance tests 1 to 6 against a running site (`npm run dev` or `npm start`, default http://localhost:3000; or `BASE=https://hmmwv.ai CRON_SECRET=...`). Wait a minute between runs: the fresh-id cap is per IP per minute.
 
 ## Launch checklist
 
-1. Create the Upstash database and set the three secrets on the presence service.
-2. Create the `hmmwv-api` Vercel project from this repo with root directory `services/api` and framework preset Other, set the secrets, deploy it, then check the site's rewrite points at its domain and redeploy the site.
-3. Run `BASE=https://hmmwv.ai API_BASE=https://hmmwv-api.vercel.app CRON_SECRET=... node services/api/test.mjs` (acceptance tests 1 to 6; the log checks use the weekly route on the service domain).
+1. Add Upstash Redis to the site's Vercel project (Storage tab, which sets the two Redis variables), set a budget in Upstash, and set `PRESENCE_SECRET` and `CRON_SECRET`.
+2. Deploy a preview and check the geo headers fill in city and country.
+3. Run `BASE=<preview or https://hmmwv.ai> CRON_SECRET=... node scripts/test_presence.mjs` (acceptance tests 1 to 6).
 4. Open the site in two browsers and confirm two marks, each sees itself as `You`, and one disappears about 60 seconds after its tab closes.
 5. Confirm there is no 3xx on the presence route and that cookies survive a page change (one person, `visits` stays 1).
-6. Run `node scripts/pull_visits.mjs`, check both files in `visits/`, and confirm `git status` does not list them.
+6. Run `node scripts/pull_visits.mts`, check both files in `visits/`, and confirm `git status` does not list them.
 7. Call the weekly route with and without the bearer token (expect 200 and 401).
 8. Load budget: each heartbeat is a handful of Redis commands, every 20 seconds per open tab. Check the Upstash plan's command limit against the launch traffic you expect, and set a spending cap.
 
 ## Decisions
 
-- Hosting: a second Vercel project from this repo (`services/api/`), shared later with the MCP server, not the owner's other private project.
+- Hosting: route handlers in the site itself (one app), not a second project and not the owner's other private project.
 - No privacy note or consent banner.
 - The cluster is hidden under `/manuals/`; heartbeats still run there.
 - Hidden tabs send no heartbeats, so a background tab drops out of the cluster after a minute and returns when shown. This keeps Redis use to about 6 commands per heartbeat for tabs people are looking at (free tier: 500K commands a month, roughly 6,000 three-minute visits).
