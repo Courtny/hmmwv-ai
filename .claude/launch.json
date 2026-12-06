@@ -16,16 +16,13 @@
       "port": 8765
     },
     {
-      "name": "site-static",
-      "runtimeExecutable": ".venv/bin/python",
+      "name": "site-prod",
+      "runtimeExecutable": "npm",
       "runtimeArgs": [
-        "-m",
-        "http.server",
-        "3001",
-        "--bind",
-        "127.0.0.1",
-        "-d",
-        "out"
+        "start",
+        "--",
+        "-p",
+        "3001"
       ],
       "port": 3001
     },

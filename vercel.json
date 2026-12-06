@@ -1,32 +1,6 @@
 {
   "headers": [
     {
-      "source": "/(.*)opengraph-image/",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "image/png"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400"
-        }
-      ]
-    },
-    {
-      "source": "/(icon|apple-icon)/",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "image/png"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400"
-        }
-      ]
-    },
-    {
       "source": "/llms.txt",
       "headers": [
         {
@@ -48,7 +22,12 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "hmmwv-ai.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "hmmwv-ai.vercel.app"
+        }
+      ],
       "destination": "https://hmmwv.ai/:path*",
       "permanent": true
     },

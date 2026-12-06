@@ -7,3 +7,8 @@ next-env.d.ts
 work
 __pycache__
 .DS_Store
+
+# Visitor log pulled from Redis, and local service secrets: never commit
+visits/
+.env*
+.vercel
