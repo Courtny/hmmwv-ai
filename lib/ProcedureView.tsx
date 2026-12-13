@@ -5,6 +5,7 @@ import { linkWith, type DocIndex } from "./docLinkCore";
 import type { Procedure } from "./procedures";
 import { DiagramStage } from "./DiagramStage";
 import { DiagramViewer } from "./DiagramViewer";
+import { calloutKind } from "./callouts";
 import { useDiagramSync, openDiagramWindow, diagramWindowPath } from "./useDiagramSync";
 
 const REF = /\((\d{1,2}(?:\.\d)?|[A-Z])\)/g;
@@ -139,7 +140,7 @@ export function ProcedureView({ proc, srcs, path, docIndex }: { proc: Procedure;
             return (
               <li key={i} data-d={s.d} value={Number.isInteger(n) ? n : undefined} className={s.d === view && current && names(s.text).has(current) ? "on" : ""}>
                 {s.notes?.map((note, k) => (
-                  <aside key={k} className={`callout ${/CAUTION|WARNING/.test(note.kind) ? "caution" : "note"}`} role="note">
+                  <aside key={k} className={`callout ${calloutKind(note.kind)}`} role="note">
                     <strong>{note.kind.charAt(0) + note.kind.slice(1).toLowerCase()}</strong><p>{docs(note.text)}</p>
                   </aside>
                 ))}

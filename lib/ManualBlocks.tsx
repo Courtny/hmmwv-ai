@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { calloutKind } from "./callouts";
 import type { Block, Manual, Section } from "./manuals";
 import { credit, pdfUrl, show, partsListSections, sectionPath } from "./manuals";
 import { proceduresForFigure, procedurePath } from "./procedures";
@@ -48,7 +49,7 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
             );
           case "note":
             return (
-              <aside key={i} className={`callout ${/WARN|CAUTION/.test(b.kind) ? "caution" : ""}`}>
+              <aside key={i} className={`callout ${calloutKind(b.kind)}`}>
                 <strong>{b.kind}</strong>
                 {b.text.startsWith("•")
                   ? <ul>{b.text.split("•").map((x) => x.trim()).filter(Boolean).map((x, j) => <li key={j}>{linkDocs(show(x), m.id)}</li>)}</ul>
