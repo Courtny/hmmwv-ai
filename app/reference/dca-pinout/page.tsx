@@ -3,6 +3,7 @@ import { manualById, manualPath, sectionPath, credit, pdfUrl, show } from "@/lib
 import { DCA_ALL, DCA_FIGURE, DCA_MANUAL, DCA_PATH, DCA_PINS } from "@/lib/dca";
 import { pageMeta, JsonLd, breadcrumbLd, abs } from "@/lib/seo";
 import { DcaFace } from "@/lib/DcaFace";
+import { Callout } from "@/lib/Callout";
 
 const TITLE = "STE/ICE-R diagnostic connector (DCA) pinout";
 const LEAD =
@@ -74,9 +75,13 @@ export default function DcaPinout() {
         <p style={{ maxWidth: "70ch" }}>
           Because S goes to the starter solenoid and T to the starter&apos;s battery terminal, a jumper between them energizes the solenoid directly. Mechanics use this to split a no-crank fault: it bypasses the protective control box and the neutral start switch. This check is shop practice, not a procedure printed in the manual.
         </p>
-        <ul className="mono" style={{ margin: 0, maxWidth: "70ch" }}>
-          <li>Transmission in N and parking brake set before you touch the pins. Nothing stops the engine cranking in gear.</li>
-          <li>T is live battery voltage. Keep hands and tools clear of the belts and fan.</li>
+        <Callout kind="danger" title="Warning: the engine can crank in gear">
+          <ul>
+            <li>Transmission in N and parking brake set before you touch the pins. Nothing stops the engine cranking in gear.</li>
+            <li>T is live battery voltage. Keep hands and tools clear of the belts and fan.</li>
+          </ul>
+        </Callout>
+        <ul style={{ margin: 0, maxWidth: "70ch", paddingLeft: 18 }}>
           <li>Cranks normally: look at the neutral start switch, the protective control box and the 74A circuit.</li>
           <li>Does not crank: check T to ground for battery voltage, then the starter and its cables.</li>
           <li>Cranking is not starting. The engine still needs the rotary switch in RUN to power the fuel solenoid.</li>
@@ -122,12 +127,18 @@ export default function DcaPinout() {
         <p style={{ maxWidth: "70ch" }}>
           The letters are molded into the rubber beside each socket but are often worn or caked over. The layout is a standard one: the receptacle&apos;s commercial equivalent is a MIL-DTL-5015 connector with insert arrangement 32-22 (54 size 16 contacts), laid out in MIL-STD-1651. Catalog drawings of 32-22 show the pin face of the mating plug; the truck&apos;s socket face is its mirror image, which is what is drawn here. The 54 letters match FO-15 one for one.
         </p>
-        <p className="mono" style={{ margin: 0, maxWidth: "70ch" }}>
-          Checked against two trucks, where the letters still legible (A, D, E, H, L, M, O, P, U, V) sit where this drawing puts them, and against a third connector with S and T marked by a mechanic. Not yet confirmed with a meter: before jumping, check that the socket you take for T shows battery voltage to ground.
-        </p>
-        <p style={{ maxWidth: "70ch" }}>
-          Two things circulating online do not match this connector: a round &quot;J1&quot; face diagram, which belongs to an older vehicle&apos;s connector, and a pin list that gives functions for A through D, G, H, K and L, pins that carry no vehicle wire here.
-        </p>
+        <Callout kind="note" title="Not yet checked with a meter">
+          <p>
+            Checked against two trucks, where the letters still legible (A, D, E, H, L, M, O, P, U, V) sit where this drawing puts them, and against a third connector with S and T marked by a mechanic. Not yet confirmed with a meter: before jumping, check that the socket you take for T shows battery voltage to ground.
+          </p>
+        </Callout>
+        <Callout kind="conflict" title="Conflicts with pin maps found online">
+          <ul>
+            <li>A round &quot;J1&quot; face diagram that gets shared for this question is from an older vehicle&apos;s connector, not the HMMWV DCA.</li>
+            <li>A pin list that gives functions for A through D, G, H, K and L does not match FO-15: on the HMMWV those pins carry no vehicle wire.</li>
+          </ul>
+          <p>When a source disagrees with this page, FO-15 in {m.number} is the reference.</p>
+        </Callout>
       </section>
 
       <section className="sec about">

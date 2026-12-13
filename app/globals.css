@@ -1,7 +1,7 @@
 /* Drafting sheet: grainy ivory, hairline cells, uppercase tight sans with mono labels.
    Vermilion shapes are triangles, military green shapes are squares. */
 :root{--ink:#222220;--muted:#56564F;--paper:#F4F4EE;--card:#FAFAF6;--line:#CBCBC3;--tint:#ECECE4;
---olive:#4B5320;--rust:#B82A00;--hot:#FF3A06;--tri:polygon(50% 0,100% 100%,0 100%);
+--olive:#4B5320;--amber:#E0A100;--amber-text:#7A5600;--rust:#B82A00;--hot:#FF3A06;--tri:polygon(50% 0,100% 100%,0 100%);
 --sans:var(--f-sans),'Inter Tight','Helvetica Neue',Arial,sans-serif;--mono:var(--f-mono),'Geist Mono',ui-monospace,Menlo,monospace}
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);font-family:var(--sans);line-height:1.45;background-color:var(--paper);-webkit-font-smoothing:antialiased;
@@ -170,7 +170,7 @@ html:has(.drawer[open]){overflow:hidden}
 .callout p{margin:4px 0 0}
 .callout ul{margin:4px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
 .callout li::marker{color:var(--olive)}
-.callout.caution{border-color:var(--rust)}.callout.caution strong{color:var(--rust)}
+.callout strong{display:flex;align-items:center;gap:8px}.callout strong::before{content:'';flex:none;width:10px;height:10px;background:var(--olive)}.callout.caution{border-color:var(--rust)}.callout.caution strong{color:var(--rust)}.callout.caution strong::before{background:var(--rust)}.callout.danger{border-color:var(--hot);background:#FFF1EC}.callout.danger strong{color:var(--rust)}.callout.danger strong::before{width:12px;height:11px;background:var(--hot);clip-path:var(--tri)}.callout.danger li::marker{color:var(--hot)}.callout.conflict{border-color:var(--amber);background:#FFF7DD}.callout.conflict strong{color:var(--amber-text)}.callout.conflict strong::before{background:var(--amber);border-radius:50%}.callout.conflict li::marker{color:var(--amber)}
 .proc-body h2{font-size:28px;margin:24px 0 8px}
 .steps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:12px}
 .steps li{padding:6px 8px;line-height:1.7}
