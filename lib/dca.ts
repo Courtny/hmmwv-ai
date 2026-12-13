@@ -40,3 +40,29 @@ export const DCA_ALL = [
 export const DCA_SECTIONS = ["2-27", "2-45", "2-46"];
 export const linksDca = (manual: string, s: { id?: string | null; blocks: { t: string; id?: string }[] }) =>
   manual === DCA_MANUAL && ((!!s.id && DCA_SECTIONS.includes(s.id)) || s.blocks.some((b) => b.t === "fig" && b.id === DCA_FIGURE));
+
+/**
+ * Face positions of MIL-STD-1651 insert arrangement 32-22 (54 size-16 contacts), the insert of the
+ * DCA receptacle (DLA cross-references NSN 5935-01-209-5594 to ITT Cannon CIR020AG-32-22S).
+ * Coordinates are read off the catalog face view of the PIN insert, key at 12 o'clock, in a
+ * 1050 x 1100 frame. The truck carries the SOCKET insert, whose face is the mirror image:
+ * DcaFace flips x. Checked against two trucks' connectors (letters A, D, E, H, L, M, O, P, U, V
+ * legible where the mirror puts them) and a third with S and T marked by a mechanic.
+ */
+export const DCA_FACE_PINVIEW: Record<string, [number, number]> = {
+  A: [418, 150], B: [618, 150],
+  C: [318, 205], D: [518, 205], E: [718, 205],
+  F: [218, 260], G: [418, 260], H: [618, 260], J: [818, 260],
+  K: [318, 315], L: [518, 315], M: [718, 315],
+  N: [218, 375], O: [418, 375], P: [618, 375], R: [818, 375],
+  S: [118, 435], T: [318, 430], U: [518, 430], V: [718, 430], W: [912, 435],
+  X: [218, 490], Y: [418, 490], Z: [618, 490], a: [818, 485],
+  b: [118, 545], c: [318, 545], d: [518, 545], e: [718, 545], f: [912, 545],
+  g: [218, 605], h: [418, 605], j: [618, 600], k: [818, 605],
+  m: [118, 665], n: [318, 660], p: [518, 665], q: [718, 660], r: [912, 665],
+  s: [218, 720], t: [418, 720], u: [618, 725], v: [818, 720],
+  w: [318, 775], x: [518, 780], y: [718, 780],
+  AB: [218, 855], z: [418, 835], AA: [618, 835], AC: [822, 845],
+  AD: [318, 925], AE: [718, 925],
+  AF: [450, 970], AG: [590, 970],
+};

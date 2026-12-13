@@ -2,10 +2,11 @@ import Link from "next/link";
 import { manualById, manualPath, sectionPath, credit, pdfUrl, show } from "@/lib/manuals";
 import { DCA_ALL, DCA_FIGURE, DCA_MANUAL, DCA_PATH, DCA_PINS } from "@/lib/dca";
 import { pageMeta, JsonLd, breadcrumbLd, abs } from "@/lib/seo";
+import { DcaFace } from "@/lib/DcaFace";
 
 const TITLE = "STE/ICE-R diagnostic connector (DCA) pinout";
 const LEAD =
-  "Which vehicle wire lands on which pin of the STE/ICE-R diagnostic connector assembly (DCA), the round 54-pin connector in front of the shifter. Fifteen pins carry a vehicle wire; S is the starter solenoid and T is the starter's battery terminal.";
+  "Which vehicle wire lands on which pin of the STE/ICE-R diagnostic connector assembly (DCA), the round 54-pin connector in front of the shifter. Fifteen pins carry a vehicle wire; S is the starter solenoid and T is the starter's battery terminal, side by side at about 3 o'clock.";
 
 export const metadata = pageMeta({ title: TITLE, description: LEAD, path: DCA_PATH, type: "article" });
 
@@ -17,6 +18,9 @@ export default function DcaPinout() {
   const wired = new Set(DCA_PINS.map((p) => p.pin));
   const open = DCA_ALL.filter((p) => !wired.has(p));
   const src = `${m.number}, foldout FO-15`;
+  const rp = manualById("tm-9-2320-280-24p-1");
+  const fig79 = rp?.data.sections.find((x) => x.slug === "fig-79-ste-ice-wiring-harness");
+  const figLink = rp && fig79 ? <Link href={sectionPath(rp, fig79)}>{rp.number}, figure 79</Link> : "TM 9-2320-280-24P-1, figure 79";
   return (
     <article className="wrap">
       <JsonLd data={[
@@ -109,10 +113,44 @@ export default function DcaPinout() {
       <section className="sec about">
         <h2>Finding the pins on the connector</h2>
         <p style={{ maxWidth: "70ch" }}>
-          FO-15 is a wiring schematic, not a view of the connector face, so it does not show where each letter sits. The letters are molded into the rubber insert beside each hole; with the cap off and a light at an angle they usually read. Two things circulating online do not match this drawing: a round &quot;J1&quot; face diagram, which belongs to an older vehicle&apos;s connector, and a pin list that gives functions for A through D, G, H, K and L, pins that carry no vehicle wire here.
+          The DCA sits on top of the transmission tunnel, just below the right edge of the instrument panel and in front of the shift levers (callout E on the driver&apos;s compartment drawing in {m.number}). It faces up: cap off, you look straight into the sockets.
         </p>
-        <p className="mono" style={{ margin: 0 }}>
-          This page covers the M1113/M1114 manual. The M998 series uses the STE/ICE-R DCA too; check its wiring against TM 9-2320-280-20 before relying on a pin.
+        <DcaFace />
+        <p className="mono" style={{ margin: 0, maxWidth: "70ch" }}>
+          Looking into the truck&apos;s connector, cap off, key at 12 o&apos;clock. Filled positions carry a vehicle wire (wire number under the letter); triangles mark S and T. S is the outermost socket at about 3 o&apos;clock, and T is the next socket in on the same row.
+        </p>
+        <p style={{ maxWidth: "70ch" }}>
+          The letters are molded into the rubber beside each socket but are often worn or caked over. The layout is a standard one: the receptacle&apos;s commercial equivalent is a MIL-DTL-5015 connector with insert arrangement 32-22 (54 size 16 contacts), laid out in MIL-STD-1651. Catalog drawings of 32-22 show the pin face of the mating plug; the truck&apos;s socket face is its mirror image, which is what is drawn here. The 54 letters match FO-15 one for one.
+        </p>
+        <p className="mono" style={{ margin: 0, maxWidth: "70ch" }}>
+          Checked against two trucks, where the letters still legible (A, D, E, H, L, M, O, P, U, V) sit where this drawing puts them, and against a third connector with S and T marked by a mechanic. Not yet confirmed with a meter: before jumping, check that the socket you take for T shows battery voltage to ground.
+        </p>
+        <p style={{ maxWidth: "70ch" }}>
+          Two things circulating online do not match this connector: a round &quot;J1&quot; face diagram, which belongs to an older vehicle&apos;s connector, and a pin list that gives functions for A through D, G, H, K and L, pins that carry no vehicle wire here.
+        </p>
+      </section>
+
+      <section className="sec about">
+        <h2>Parts</h2>
+        <p style={{ maxWidth: "70ch" }}>
+          From the STE/ICE wiring harness parts list, {figLink}. Select a stock number there for what DLA lists today.
+        </p>
+        <div className="tw">
+          <table style={{ minWidth: 0 }}>
+            <caption className="sr">DCA parts</caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">NSN</th><th scope="col">Part number</th></tr></thead>
+            <tbody>
+              <tr><td>Connector, receptacle (the DCA)</td><td className="mono">5935-01-209-5594</td><td className="mono">5578306-B</td></tr>
+              <tr><td>Cap, protective, dust</td><td className="mono">5340-01-158-0098</td><td className="mono">5995301</td></tr>
+              <tr><td>Wiring harness, STE/ICE (whole branch)</td><td className="mono">5995-01-184-2228</td><td className="mono">5577626</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="mono" style={{ margin: 0, maxWidth: "70ch" }}>
+          DLA cross-references the receptacle to ITT Cannon CA121132-19 and CIR020AG-32-22S. The harness also carries a printed circuit board (5578215, not stocked on its own), likely the jumpers and resistors drawn inside the DCA on FO-15.
+        </p>
+        <p className="mono" style={{ margin: 0, maxWidth: "70ch" }}>
+          This page covers the M1113/M1114 manual and the M998 parts list. Check M998 wiring against TM 9-2320-280-20 before relying on a pin.
         </p>
         {p246 && <p className="mono" style={{ margin: 0 }}>Test numbers and VTM use: <Link href={sectionPath(m, p246)}>paragraph 2-46, STE/ICE-R test procedures</Link>.</p>}
       </section>
