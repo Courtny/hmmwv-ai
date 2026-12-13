@@ -25,6 +25,7 @@ section split works. Repairs for display happen at render time.
 from __future__ import annotations
 
 import argparse
+import difflib
 import json
 import re
 import shutil
@@ -35,7 +36,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 # Words kept upper case when headings are turned into sentence case.
-ACRONYMS = {"TMDE", "NSN", "SAE", "DDA", "EIR", "EIRS", "FTIS", "RPM", "TDC", "UNC", "UNF", "DB2", "PSI", "ID", "OD", "L", "STEICER", "I", "II", "III", "IV", "V", "VI", "VII"}
+ACRONYMS = {"DCA", "TMDE", "NSN", "SAE", "DDA", "EIR", "EIRS", "FTIS", "RPM", "TDC", "UNC", "UNF", "DB2", "PSI", "ID", "OD", "L", "STEICER", "I", "II", "III", "IV", "V", "VI", "VII"}
 PROPER = {"ARMY": "Army", "MARINE": "Marine", "CORPS": "Corps", "AIR": "Air", "FORCE": "Force"}
 
 
@@ -64,6 +65,24 @@ CONT = re.compile(r"\s*(?:[\(\[]\s*|\b)C\s*[oe]\s*n\s*t\s*.?\s*d\s*(?:\)|$)", re
 def strip_cont(s: str) -> str:
     """Title before any "(Cont'd)" marker (text after it is body text on the page)."""
     return CONT.split(s, 1)[0].strip()
+
+
+# A paragraph heading printed in a ruled box, whose side rules the text layer reads as "1", "I", "l" or "|":
+# "1 2-45. DCA TROUBLESHOOTING | I", "I 2-42. STEERING SYSTEM TESTS These steering system tests ...". A "1" needs
+# the space after it: "12-44." is a chapter 12 paragraph, and heading() already reads a page digit run on.
+BOXED = re.compile(r"^(?:[1Il|] |[Il|])(\d{1,2}-\d{1,3}(?:\.\d+)?)\.\s+([A-Z0-9/&(),'’?-]+(?: +[A-Z0-9/&(),'’?-]+)*)(?:\s*\|\s*[1Il|]?)?(?:\s+([A-Z][a-z].*))?$")
+
+
+def boxed_heading(line: str) -> tuple[str, str, str] | None:
+    """(paragraph id, title, body text run onto the line) for a boxed heading, else None.
+    A "(Cont'd)" running head is left to heading(), which already knows it is no new paragraph."""
+    if CONT.search(line):
+        return None
+    m = BOXED.match(line.strip())
+    if not m or len(re.findall(r"[A-Z]{2,}", m.group(2))) < 1:
+        return None
+    title = re.sub(r"\s+[1Il|]$", "", m.group(2).strip())  # the right-hand box rule read as a last word
+    return m.group(1), title, (m.group(3) or "").strip()
 
 
 def split_title(s: str) -> tuple[str, str]:
@@ -354,6 +373,11 @@ class Builder:
             if not PARA_TOC.match(line):  # a task summary row ("6-7. | STE/ICE-R ... | 6-62") stays a row
                 line = re.sub(r"^(\d+-\d+(?:\.\d+)?\.) \| (?=[A-Z]{3})", r"## \1 ", line)
             line = re.sub(r"^\(\s+(?=\d+\. [A-Z])", "", line)
+            boxed = boxed_heading(line) if self.unit["kind"] != "back" else None
+            if boxed:
+                line = f"## {boxed[0]}. {boxed[1]}"
+                if boxed[2]:
+                    lines.insert(i, boxed[2])  # body text the text layer ran onto the heading line
             if getattr(self, "plain", False) and re.fullmatch(r"T[BM] \d[\d-]*[A-Z&]*", line):
                 continue  # a bare running head ("TB 43-0209") the capture kept as text
             if getattr(self, "plain", False) and SECTION_HEAD.match(re.sub(r"^T[BM] [\d-]+[A-Z&]*\s+", "", line)):
@@ -485,6 +509,8 @@ class Builder:
             listed = self.para_toc.get(pid)
             if listed and squash(listed) == squash(title) and self.wordiness(listed) > self.wordiness(title):
                 title = listed.upper()
+            elif listed and difflib.SequenceMatcher(None, squash(listed), squash(title)).ratio() >= 0.8:
+                title = listed.upper()  # OCR slips in a heading the contents print cleanly ("STEACE-F?" for "STE/ICE-R")
             else:
                 title = self.rejoin(title)
             nice = sentence_case(title)

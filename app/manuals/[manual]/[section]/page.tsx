@@ -8,6 +8,7 @@ import {
 import { proceduresFor, procedurePath } from "@/lib/procedures";
 import { ManualBlocks } from "@/lib/ManualBlocks";
 import { plateFor } from "@/lib/plates";
+import { DCA_PATH, linksDca } from "@/lib/dca";
 import { pageMeta, clip, JsonLd, breadcrumbLd, abs } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -87,6 +88,15 @@ export default async function SectionPage({ params }: { params: Promise<{ manual
         <p className="mono" style={{ margin: 0 }}>
           Text as printed, typos included. <a href={pdfUrl(m, s.pages[0])}>Open the original PDF at page {s.printed?.[0] ?? s.pages[0]}</a>.
         </p>
+        {linksDca(m.id, s) && (
+          <div className="tm-procs">
+            <Link href={DCA_PATH} className="card">
+              <span className="mono">Reference · from foldout FO-15</span>
+              <strong>DCA pinout</strong>
+              <span>Which wire lands on which STE/ICE-R connector pin, with the S to T starter check</span>
+            </Link>
+          </div>
+        )}
         {procs.length > 0 && (
           <div className="tm-procs">
             {procs.map((p) => (
