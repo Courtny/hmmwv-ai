@@ -124,6 +124,14 @@ function Detail({ p, field, published, smrFrom }: { p: PartInfo; field: PartFiel
     <>
       <p className="mono">Item {p.item} · quantity {p.qty || "not printed"}</p>
       <p>{p.description}</p>
+      {p.fits && (
+        <section className="part-block" aria-label="Fits">
+          <h3 className="mono">Fits, from the usable on codes</h3>
+          {p.fits.all
+            ? <p>Every model this parts list covers. No code is printed, and the manual says that means all models.</p>
+            : <p>{p.fits.models.join(", ")}{p.fits.unknown.length > 0 && <>{p.fits.models.length > 0 && ". "}The key does not list {p.fits.unknown.join(", ")}</>}.{p.fits.models.some((x) => x.endsWith("W/W")) && <span className="mono"> W/W is with winch.</span>}</p>}
+        </section>
+      )}
       {order.map((f) => blocks[f])}
       <p className="mono">
         Printed values come from the parts list. Companies, status, prices and other numbers come from{" "}
