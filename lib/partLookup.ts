@@ -1,3 +1,4 @@
+import { fitsOf, type Fits } from "./usableOn";
 import tb9232033513p from "@/data/manuals/tb-9-2320-335-13p-lookup.json";
 import tm9281523734p from "@/data/manuals/tm-9-2815-237-34p-lookup.json";
 import tm932028024p1 from "@/data/manuals/tm-9-2320-280-24p-1-lookup.json";
@@ -43,6 +44,8 @@ export type PartInfo = {
   description: string;
   item: string;
   qty: string;
+  /** Trucks the printed "usable on" codes name. */
+  fits: Fits | null;
   printed: Record<PartField, string>;
   smr: { code: string; meaning: string }[];
   maker: { name: string; place: string; active: boolean } | null;
@@ -164,6 +167,7 @@ function partInfo(m: Manual, data: Lookup, cells: string[]): PartInfo {
     name: partName(desc),
     description: show(desc),
     item, qty,
+    fits: fitsOf(data.manual, desc),
     printed: { smr, nsn, cage, pn },
     smr: smrMeaning(m, smr),
     maker: co ? { name: co.name, place: [co.city, co.state, co.country === "UNITED STATES" ? "" : co.country].filter(Boolean).join(", "), active: co.status === "A" } : null,
