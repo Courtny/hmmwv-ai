@@ -37,3 +37,50 @@ export const CODES: TransCode[] = [
   { code: "87", name: "High Ratio Error", plain: "The ratio is wrong for the gear selected.", sets: ["TP is greater than 25%", "Not in park, reverse or neutral", "Engine speed is greater than 300 rpm", "Vehicle speed is greater than 7 mph", "Transmission temperature is greater than 68°F (20°C)", "For 2 seconds"], ref: [453, "2-401"] },
 ];
 export const codeId = (c: string) => `code-${c}`;
+
+/**
+ * J1 resistance measurements with ignition off, page 2-403 (PDF 455), and what to do when a reading is
+ * off, from the circuit flowchart the chart sends you to. Checked against the same chart in
+ * TM 9-2320-280-20-1 (page 2-429): pins, circuits and readings are identical.
+ * That manual's low reading flowcharts swap yes and no; the steps here follow TM 9-2320-387-24-1.
+ * Pin letters are case sensitive. `codes` are the codes the same circuit can set.
+ */
+export const J1_REF: Ref = [455, "2-403"];
+export type J1Check = {
+  id: string; part: string; codes: string[]; wires: string[]; pins: [from: string, to: string]; read: string;
+  high?: string; low?: string; off?: string; note?: string; ref: Ref;
+};
+export const J1_CHECKS: J1Check[] = [
+  { id: "pcs", part: "Pressure control solenoid (force motor)", codes: ["73"], wires: ["264A", "265A"], pins: ["g", "k"], read: "3.5 to 5.2 ohms",
+    high: "Check J1 pin g to transmission connector pin C (264A), then J1 pin k to pin D (265A). Repair the wire with no continuity. Both good: the fault is past the transmission connector, see DS maintenance (chapter 14).",
+    low: "Unplug the transmission connector and check J1 pin g to pin k. Continuity means 264A and 265A are shorted together. None: the fault is past the transmission connector, see DS maintenance (chapter 14).", ref: [467, "2-415"] },
+  { id: "shift-a", part: "1-2 shift solenoid (A)", codes: ["82"], wires: ["237A"], pins: ["E", "j"], read: "about 18 to 24 ohms",
+    high: "Check J1 pin E to transmission connector pin A (237A), then J1 pin j to pin E (290D/291D). Repair the wire with no continuity. Both good: the fault is past the transmission connector, see DS maintenance (chapter 14).",
+    low: "Unplug the transmission connector and check J1 pin E to pin j. Continuity means a wiring short: repair 237A, 290D and 291D. None: the fault is past the transmission connector, see DS maintenance (chapter 14).", ref: [465, "2-413"] },
+  { id: "shift-b", part: "2-3 shift solenoid (B)", codes: ["81"], wires: ["375A"], pins: ["D", "j"], read: "about 18 to 24 ohms",
+    high: "Check J1 pin D to transmission connector pin B (375A), then J1 pin j to pin E (290D/291D). Repair the wire with no continuity. Both good: the fault is past the transmission connector, see DS maintenance (chapter 14).",
+    low: "Unplug the transmission connector and check J1 pin D to pin j. Continuity means a wiring short: repair 375A, 290D and 291D. None: the fault is past the transmission connector, see DS maintenance (chapter 14).",
+    note: "The code 81 text on page 2-400 calls this wire 315A. The chart and the flowchart both say 375A.", ref: [466, "2-414"] },
+  { id: "tcc", part: "Torque converter clutch (TCC) solenoid", codes: ["83"], wires: ["924A"], pins: ["X", "j"], read: "about 8 to 12 ohms",
+    high: "Unplug the transmission connector. Check J1 pin X to its pin S (924A), then J1 pin j to its pin E (290D/291D). Repair the wire with no continuity. Both good: the fault is past the transmission connector, see DS maintenance (chapter 14).",
+    low: "Unplug the transmission connector and check J1 pin X to pin j. Continuity means a wiring short: repair 924A, 290D and 291D. None: the fault is past the transmission connector, see DS maintenance (chapter 14).", ref: [464, "2-412"] },
+  { id: "tiss", part: "Input speed sensor (TISS)", codes: ["74"], wires: ["495A", "496A"], pins: ["m", "n"], read: "1,000 to 2,000 ohms",
+    high: "Check the sensor connector and its pins, then J1 pin m to sensor connector pin a (495A) and J1 pin n to pin b (496A). Wiring good: measure the sensor itself, pin A to pin B. Replace it if it is not 1,000 to 2,000 ohms.",
+    low: "Unplug the sensor and check J1 pin m to pin n. Continuity means 495A and 496A are shorted. None: replace the sensor.", ref: [462, "2-410"] },
+  { id: "toss", part: "Output speed sensor (TOSS)", codes: ["24"], wires: ["497A", "498A"], pins: ["S", "R"], read: "1,000 to 2,000 ohms",
+    high: "Check the sensor connector and its pins, then J1 pin S to sensor connector pin A (497A) and J1 pin R to pin B (498A). Wiring good: measure the sensor itself, pin A to pin B. Replace it if it is not 1,000 to 2,000 ohms.",
+    low: "Unplug the sensor and check J1 pin S to pin R. Continuity means 497A and 498A are shorted. None: replace the sensor.",
+    note: "The flowchart on page 2-411 prints wire 495A for pin S, and pins M and N for the low reading check. Those belong to the input speed sensor. The steps here use the wires and pins from the chart.", ref: [463, "2-411"] },
+  { id: "tps-signal", part: "Throttle position sensor, pin s", codes: ["21", "22"], wires: ["355A"], pins: ["s", "c or p"], read: "about 1,000 to 2,000 ohms",
+    off: "Check J1 pin s to throttle sensor harness connector pin B (355A/355B), then J1 pin c to pin C (359A/359H). Repair the wire with no continuity. Wiring good: go to the sensor adjustment, para. 4-46.", ref: [461, "2-409"] },
+  { id: "tps-supply", part: "Throttle position sensor, pin d", codes: ["21", "22"], wires: ["350A"], pins: ["d", "c or p"], read: "4,000 to 6,000 ohms",
+    off: "Check J1 pin d to throttle sensor harness connector pin A (350A/350C), then J1 pin c to pin C (359A/359H). Repair the wire with no continuity. Wiring good: go to the sensor adjustment, para. 4-46.", ref: [461, "2-409"] },
+  { id: "temp", part: "Transmission temperature sensor", codes: ["58", "59"], wires: ["923A"], pins: ["e", "c or p"], read: "40 to 5,000 ohms, lower when hot",
+    high: "Unplug the transmission connector. Check J1 pin e to its pin L (923A), then J1 pin c to its pin M (359A/B/C/D). Repair the wire with no continuity. Both good: the fault is past the transmission connector, see DS maintenance (chapter 14).",
+    low: "Unplug the transmission connector. Continuity from J1 pin e to pin c means 923A is shorted to 359A/B/C/D. Continuity from pin e to chassis ground: repair 923A. Neither: the fault is past the transmission connector, see DS maintenance (chapter 14).",
+    note: "At 68°F (20°C) expect 2,980 to 4,020 ohms. At 248°F (120°C) expect 90 to 111 ohms.", ref: [469, "2-417"] },
+  { id: "ground-a", part: "Battery negative, pin a", codes: [], wires: ["599A"], pins: ["a", "shunt"], read: "0 ohms", ref: [457, "2-405"] },
+  { id: "ground-b", part: "Battery negative, pin b", codes: [], wires: ["599B"], pins: ["b", "shunt"], read: "0 ohms", ref: [457, "2-405"] },
+];
+for (const k of J1_CHECKS) for (const c of k.codes) if (!CODES.some((x) => x.code === c)) throw new Error(`transCodes: J1 check ${k.id} names unknown code ${c}`);
+export const j1ChecksFor = (code: string) => J1_CHECKS.filter((k) => k.codes.includes(code));
