@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...Object.keys(glossary).map((id) => ({ url: abs(entryPath(id)), priority: 0.7 })),
     ...tables.map((t) => ({ url: abs(`/tables/${t.key}/`), priority: 0.7 })),
     { url: abs("/manuals/"), priority: 0.8 },
+    { url: abs("/search/"), priority: 0.5 },
     { url: abs(DCA_PATH), priority: 0.8 },
     { url: abs(TROUBLE_PATH), priority: 0.9 },
     { url: abs(WIRES_PATH), priority: 0.9 },
