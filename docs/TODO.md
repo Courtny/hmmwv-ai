@@ -3,6 +3,7 @@
 - TB 9-2320-335-13&P: 43 figures are still flagged in the capture's review.md (`review.md` in the capture folder, which is not in the repository): unnamed or low-confidence callouts, and a few crops with a stray rule or a corner of the next panel (p026-img03, p033-img01, p113-img01, p329-img02). Its 46 Appendix E plates are not traced yet (no interactive plates, no procedures).
 
 ## Follow-ups
+- Troubleshooting pages: check them against TM 9-2320-280-20 once it is captured (M998 series wiring, trouble codes, fuel bleeding) and fill in `m998` in lib/wires.ts. Nobody has walked the checks on a truck yet; update the line on the symptom pages when someone has.
 - New manuals (captured Dec 2026, captures in ~/Documents/hmmwv-captures/): TM 9-2320-387-10, TM 9-2320-280-10, their -10-HR hand receipts and TM 9-2320-356-BD are imported. Open: 50 + 36 figures flagged needs_review in the 387-10 and 280-10 reviews; some section titles carry OCR slips ("Heater operation 1", "Ml 114"); hand receipts keep one row per printed line (merge per item if wanted).
 - TM 55-2320-280-14 (transportability) is captured and built but not in the repo: its text carries no distribution statement, so confirm it is releasable before importing. Its paragraphs are flattened into one text run, so the importer makes a single section.
 - Not captured yet (downloaded to ~/Documents/hmmwv-captures/): TM 9-2320-280-20-1/-2/-3, TM 9-2320-280-34, TM 9-2320-387-24-1 (1,000+ pages each, 40-85% of pages have a text layer; the -20-1 volume needs OCR for the rest).
