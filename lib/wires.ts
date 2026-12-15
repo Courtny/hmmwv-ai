@@ -3,10 +3,10 @@ import type { Ref } from "./fieldRefs";
 /**
  * Wire number lookup, /reference/wires/. Hand-transcribed from the circuit drawings and test
  * flowcharts of TM 9-2320-387-24-1 (M1113/M1114), each read off the page scan, not the text layer.
- * `m998` lists the paragraph of TM 9-2320-280-34 that names the same wire number at the same part,
- * so a reader with an older truck knows which entries are confirmed for it. Absence there is not
- * evidence the wire differs: that manual has no wiring diagrams. Keep `note` for places where the
- * manual disagrees with itself.
+ * Every number was also found in an M998 series manual: M998_SOURCE is where TM 9-2320-280-20-1
+ * draws or names it (read off that manual's page scans; it is not on the site yet, so no link), and
+ * `m998` is the paragraph of TM 9-2320-280-34 that names it at the same part. A wire with neither
+ * fails the build. Keep `note` for places where a manual disagrees with itself or the two differ.
  */
 export const WIRES_PATH = "/reference/wires/";
 
@@ -35,10 +35,10 @@ export const WIRES: Wire[] = [
   { n: "29D", c: "Run power", from: "Circuit breaker 2", to: "Gauge and warning lamp feeds", does: "Run power after the breaker. If every gauge is dead, test here.", refs: [GAUGE, [370, "2-316"]] },
   // Injection pump
   { n: "54A", c: "Injection pump", from: "Protective control box, engine connector A, through 569", to: "Fuel solenoid on the injection pump", does: "Opens the fuel solenoid. Battery voltage in RUN; no power here means no fuel and no start. Normal draw is about 1.3 to 1.5 amps.", refs: [[170, "2-110"], [171, "2-111"], [197, "2-137"]], m998: "4-6" },
-  { n: "569B", c: "Injection pump", from: "Cold-advance switch", to: "Cold-advance solenoid on the injection pump", does: "Advances pump timing about 3 to 5 degrees on a cold engine. Live in RUN below about 90°F (33°C) engine temperature, dead once the switch opens above 120°F (49°C). Losing voltage here as the engine warms up is normal. Do not use it for accessories.", refs: [[195, "2-135"], [171, "2-111"], [194, "2-134"]], m998: "4-6" },
-  { n: "569", c: "Injection pump", from: "Junction of 5A and 569A", to: "Cold-advance switch", does: "Feeds the cold-advance switch. Battery voltage in RUN at any engine temperature.", note: "Page 2-137 also labels the run from control box pin A toward the fuel solenoid 569. FO-6 prints 589D for the cold-advance lead, likely a misprint.", refs: [[195, "2-135"], [194, "2-134"]] },
+  { n: "569B", c: "Injection pump", from: "Cold-advance switch", to: "Cold-advance solenoid on the injection pump", does: "Advances pump timing about 3 to 5 degrees on a cold engine. Live in RUN below about 90°F (33°C) engine temperature, dead once the switch opens above 120°F (49°C). Losing voltage here as the engine warms up is normal, and it makes a poor source for accessories.", note: "On some M998 series trucks this wire is tagged 569D.", refs: [[195, "2-135"], [171, "2-111"], [194, "2-134"]], m998: "4-6" },
+  { n: "569", c: "Injection pump", from: "Junction of 5A and 569A", to: "Cold-advance switch", does: "Feeds the cold-advance switch. Battery voltage in RUN at any engine temperature.", note: "Page 2-137 also labels the run from control box pin A toward the fuel solenoid 569. FO-6 prints 589D for the cold-advance lead, likely a misprint for 569D.", refs: [[195, "2-135"], [194, "2-134"]] },
   { n: "569A", c: "Injection pump", from: "Protective control box", to: "Cold-advance switch circuit", does: "Run power from the protective control box to the cold-advance circuit.", note: "Page 2-96 uses 569A for the alternator lead at the control box.", refs: [[195, "2-135"]], m998: "3-26" },
-  { n: "315A", c: "Injection pump", from: "5A junction", to: "Throttle position (TP) sensor", does: "Run power branch to the throttle position sensor.", note: "The M998 manual uses 315A at the transmission kickdown switch, and the trouble code text uses Circuit 315A for the 2-3 shift solenoid ground.", refs: [CHG, [155, "2-95"]] },
+  { n: "315A", c: "Injection pump", from: "5A junction", to: "Throttle position (TP) sensor, or the kickdown switch on three-speed trucks", does: "Run power branch to the transmission controls.", note: "The trouble code text uses Circuit 315A for the 2-3 shift solenoid ground.", refs: [CHG, [155, "2-95"]] },
   // Glow plugs
   { n: "571A", c: "Glow plugs", from: "Wait-to-start lamp", to: "Protective control box, body connector E", does: "Ground side of the wait-to-start lamp, switched by the control box.", refs: [GLOW, [372, "2-318"]], m998: "6-9" },
   { n: "27F", c: "Glow plugs", from: "29D", to: "Wait-to-start lamp", does: "Run power to the wait-to-start lamp.", refs: [GAUGE, [372, "2-318"]], m998: "6-9" },
@@ -94,6 +94,21 @@ export const WIRES: Wire[] = [
   { n: "58A", c: "Grounds", from: "58B at the engine harness connector", to: "Left cylinder head, rear", does: "Ground for all four gauges. If every gauge misbehaves together, check this.", refs: [GAUGE, [151, "2-91"]], m998: "3-4" },
   { n: "58B", c: "Grounds", from: "Gauge grounds 58E, 58F, 58G and 58H", to: "58A at the body harness connector", does: "Gauge ground, body side.", refs: [GAUGE, [151, "2-91"]], m998: "3-23" },
 ];
+
+/** Where TM 9-2320-280-20-1 (M998 series troubleshooting) shows each wire. */
+const M998_PLACES: [place: string, wires: string][] = [
+  ["foldout FO-8", "6A 7A 68 81A 11A 14A 14B 74A 74B 2A"],
+  ["foldout FO-16", "81B"],
+  ["foldout FO-10", "29A 29B 29C 29D 27P 27H 36A 58G 27G 33A 33B 58E 27J 28A 58H 567A 58F 27L 67D 27F 571A 58A 58B 5A"],
+  ["foldout FO-9", "499 570 575A"],
+  ["foldout FO-11", "15A 16A 17A 18A 19A 20A 21A 22A 23A 40A 75A 75B 467A 467B 467C 26A"],
+  ["page 2-396", "325A 325B 460A 461A"],
+  ["foldout FO-6", "3B 3A 57B 315A 569"],
+  ["page 2-106", "54A"],
+  ["page 2-111", "569B"],
+];
+export const M998_SOURCE = new Map(M998_PLACES.flatMap(([place, list]) => list.split(" ").map((n) => [n, place] as const)));
+for (const w of WIRES) if (!M998_SOURCE.has(w.n) && !w.m998) throw new Error(`wires: ${w.n} has no M998 series source`);
 
 export const CIRCUITS = [...new Set(WIRES.map((w) => w.c))];
 export const wireId = (n: string) => `w-${n.toLowerCase()}`;

@@ -25,7 +25,7 @@ export default function TransmissionCodes() {
         <h1 className="tm-h1">{TITLE}</h1>
         <p className="lede">The transmission control module (TCM) stores two-digit codes and flashes them on the lamp next to the shift lever marked TRANS-ONLY.</p>
         <Callout kind="note" title="Which trucks this covers">
-          <p>From {m.number}, for the M1113 and M1114. The M998 series manuals send you to TM 9-2320-280-20 for code definitions, and this site does not have that one yet. Other 4L80-E Humvees may match, but that has not been checked here. The earlier three-speed 3L80 has no codes.</p>
+<p>Humvees with the four-speed 4L80-E. The codes are from {m.number} (M1113 and M1114). TM 9-2320-280-20-1 (M998 series, not on this site yet) lists the same 25 codes with the same conditions. The earlier three-speed 3L80 has no codes.</p>
         </Callout>
         <nav className="chips" aria-label="Jump to a code">{CODES.map((c) => <a key={c.code} href={`#${codeId(c.code)}`}>{c.code}</a>)}</nav>
       </section>

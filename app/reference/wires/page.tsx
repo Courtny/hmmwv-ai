@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { manualById, manualPath } from "@/lib/manuals";
 import { FIELD_MANUAL, M998_MANUAL, pageHref, paraHref, refLabel } from "@/lib/fieldRefs";
-import { CIRCUITS, WIRES, WIRES_PATH, wireId } from "@/lib/wires";
+import { CIRCUITS, M998_SOURCE, WIRES, WIRES_PATH, wireId } from "@/lib/wires";
 import { TROUBLE_PATH } from "@/lib/symptoms";
 import { DCA_PATH } from "@/lib/dca";
 import { WireList } from "@/lib/WireList";
@@ -17,7 +17,7 @@ export default function Wires() {
   const rows = WIRES.map(({ refs, m998, ...w }) => ({
     ...w, id: wireId(w.n),
     refs: refs.map((r) => ({ href: pageHref(r[0]), label: refLabel(r) })),
-    m998: m998 ? { href: paraHref(m998), label: `para. ${m998}` } : undefined,
+    m998: { place: M998_SOURCE.get(w.n), ...(m998 && { href: paraHref(m998), label: `TM 9-2320-280-34 para. ${m998}` }) },
   }));
   return (
     <article className="wrap">
@@ -32,7 +32,7 @@ export default function Wires() {
         <h1 className="tm-h1">{TITLE}</h1>
         <p className="lede">Read the number off the wire&apos;s tag and type it here. Each entry says where the wire runs, what it does and when it should have power.</p>
         <Callout kind="note" title="Which trucks this covers">
-          <p>The entries come from the circuit drawings in <Link href={manualPath(m)}>{m.number}</Link>, which covers the M1113 and M1114. Where the M998 series manual, <Link href={manualPath(old)}>{old.number}</Link>, uses the same number, the entry says so. If it doesn&apos;t say so, check the wire on your own truck first. Earlier owners also rewire things.</p>
+<p>M998 series trucks through the A2 models, and the M1113 and M1114. Each entry is read from the circuit drawings in <Link href={manualPath(m)}>{m.number}</Link>, and its number was checked against the M998 series manuals: TM 9-2320-280-20-1 (not on this site yet) and <Link href={manualPath(old)}>{old.number}</Link>. M1151, M1152 and M1165 wiring has not been checked. Earlier owners also rewire things, so test before you trust a tag.</p>
         </Callout>
         <WireList rows={rows} circuits={CIRCUITS} />
         <p className="mono" style={{ margin: 0 }}>

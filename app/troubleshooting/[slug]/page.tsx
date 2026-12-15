@@ -36,6 +36,7 @@ export default async function SymptomPage({ params }: P) {
         <p className="lede">{wireText(s.lead)}</p>
         {s.danger && <Callout kind="danger"><ul>{s.danger.map((t) => <li key={t}>{t}</li>)}</ul></Callout>}
         {s.caution && <Callout kind="caution"><ul>{s.caution.map((t) => <li key={t}>{t}</li>)}</ul></Callout>}
+        {s.box && <Callout kind="note" title="Distribution box trucks"><p>Some M998 series trucks have a distribution box where these checks say protective control box. The manual uses the same checks for both.</p></Callout>}
         {s.first?.map((t) => <p key={t} style={{ maxWidth: "70ch" }}>{wireText(t)}</p>)}
       </section>
 
@@ -75,7 +76,7 @@ export default async function SymptomPage({ params }: P) {
           <figcaption><span className="mono">{s.figure} · {credit(m, f.printed_page)}</span>{f.alt && <span>{show(f.alt)}</span>}</figcaption>
         </figure>
         <p className="mono" style={{ margin: 0, maxWidth: "70ch" }}>
-          Checks restated from {m.number}, for the M1113 and M1114. Many wire numbers match the M998 series, and the <Link href="/reference/wires/">wire list</Link> says which are confirmed. Nobody has walked these steps on a truck for this site yet.
+Checks restated from {m.number} (M1113 and M1114) and compared with the same charts in TM 9-2320-280-20-1 (M998 series, not on this site yet). Page links go to the first. Nobody has walked these steps on a truck for this site yet.
         </p>
       </section>
     </article>

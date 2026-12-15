@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 
 export type WireRow = {
   id: string; n: string; c: string; from: string; to: string; does: string; note?: string;
-  refs: { href: string; label: string }[]; m998?: { href: string; label: string };
+  refs: { href: string; label: string }[]; m998: { place?: string; href?: string; label?: string };
 };
 
 /** Every entry is in the page without JavaScript; typing only hides the ones that do not match. */
@@ -37,10 +37,10 @@ export function WireList({ rows, circuits }: { rows: WireRow[]; circuits: string
                 <div>
                   <p className="run"><span>{r.from}</span> <b aria-hidden="true">→</b><span className="sr"> to </span> <span>{r.to}</span></p>
                   <p>{r.does}</p>
-                  {r.note && <p className="mono">Discrepancy: {r.note}</p>}
+                  {r.note && <p className="mono">Note: {r.note}</p>}
                   <p className="mono">
                     Source: {r.refs.map((x, i) => <span key={x.label}>{i > 0 && ", "}<a href={x.href}>{x.label}</a></span>)}
-                    {r.m998 && <>. Same number in the M998 series manual, <a href={r.m998.href}>{r.m998.label}</a></>}
+                    . M998 series: {r.m998.place}{r.m998.place && r.m998.href && ", "}{r.m998.href && <a href={r.m998.href}>{r.m998.label}</a>}
                   </p>
                 </div>
               </div>

@@ -2,14 +2,14 @@ import type { Ref } from "./fieldRefs";
 
 /**
  * Symptom pages, /troubleshooting/<slug>/. Each step restates one box of a test flowchart in
- * TM 9-2320-387-24-1, read off the page scan. `{54A}` in text links to that wire's entry.
+ * TM 9-2320-387-24-1, read off the page scan and compared with the same chart in TM 9-2320-280-20-1. `{54A}` in text links to that wire's entry.
  * Anything that is not from the manual goes in `extra`, which the page labels as such.
  */
 export const TROUBLE_PATH = "/troubleshooting/";
 
 export type Step = { ask: string; how?: string; yes: string; no: string; ref: Ref };
 export type Symptom = {
-  slug: string; title: string; asks: string[]; short: string; lead: string;
+  slug: string; /** Checks name the protective control box; some trucks have a distribution box. */ box?: boolean; title: string; asks: string[]; short: string; lead: string;
   danger?: string[]; caution?: string[]; first?: string[]; steps: Step[]; after?: string; extra?: string; wires: string[]; figure: string;
 };
 
@@ -62,7 +62,7 @@ export const SYMPTOMS: Symptom[] = [
     wires: ["27H", "58G", "36A", "27P", "58A"], figure: "p1194-img01",
   },
   {
-    slug: "wont-crank", title: "Engine will not crank", short: "Will not crank",
+    slug: "wont-crank", box: true, title: "Engine will not crank", short: "Will not crank",
     asks: ["Nothing happens when I turn the switch to START", "New starter switch, still no crank", "Where to test the neutral safety switch"],
     lead: "The start signal runs from the rotary switch, through the neutral safety switch and the protective control box, to the starter solenoid. Follow the voltage along that path and the dead spot shows itself.",
     danger: ["Put the transmission in neutral or park, set the parking brake, and keep clear of the belts and fan. The engine can crank during these tests.", ...PCB], caution: [OHMS],
@@ -86,7 +86,7 @@ export const SYMPTOMS: Symptom[] = [
     lead: "Start with the fuel solenoid: no voltage at wire 54A means no fuel, however long you crank. After that, check fuel supply, then the two cold-start circuits, the glow plugs and the cold advance.",
     danger: ["Diesel fuel is flammable. Catch it in a container and keep flames and sparks away.", "The engine may start during these checks. Keep clear of the belts and fan.", ...PCB], caution: [OHMS],
     steps: [
-      { ask: "Disconnect the glow plug controller and wire 569B, with 54A still connected. In RUN, is there at least 17 volts at wire 54A?", yes: "Go to step 2.", no: "Trace {54A} back to control box engine connector A, then {29A} and {29C} from the rotary switch (page 2-136).", ref: [170, "2-110"] },
+      { ask: "Disconnect the glow plug controller and wire 569B, with 54A still connected. In RUN, is there at least 17 volts at wire 54A?", how: "The M998 series manual checks current instead: at least 0.5 amps through the wire, 1.3 to 1.5 normal. Its cold advance wire may be tagged 569D.", yes: "Go to step 2.", no: "Trace {54A} back to control box engine connector A, then {29A} and {29C} from the rotary switch (page 2-136).", ref: [170, "2-110"] },
       { ask: "Reconnect those wires. While cranking, is fuel pressure above 3 psi, with about 1 pint in 30 seconds at the injection pump inlet?", yes: "Go to step 3.", no: "Check the fuel filter, the lines and the fuel pump (page 2-116).", ref: [170, "2-110"] },
       { ask: "Does the engine start and keep running with the fuel return line off the injection pump and run into a container?", yes: "Suspect a restricted return line. The chart continues on page 2-112.", no: "Go to step 4.", ref: [170, "2-110"] },
       { ask: "Did a stream of fuel come out of the injection pump return line while cranking?", yes: "Go to step 5.", no: "See the return line checks on page 2-131.", ref: [190, "2-130"] },
