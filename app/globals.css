@@ -451,3 +451,32 @@ body:has(.dw) .frame{max-width:none;margin:0;border:0}
 }
 .tm-covers{display:block;margin-top:8px;line-height:1.7}
 .doc-link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+
+/* ---------- Troubleshooting: wire and code entries, yes/no checks, finder ---------- */
+.finder{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);padding:16px 20px;background:var(--paper)}
+.finder input{font:400 18px/1.4 var(--sans);padding:12px 14px;border:1px solid var(--ink);background:var(--card);color:var(--ink);border-radius:0;width:100%;-webkit-appearance:none;appearance:none}
+.finder input:focus-visible{outline:2px solid var(--rust);outline-offset:2px}
+.finder p{margin:0}
+.wires{display:flex;flex-direction:column;gap:0}
+.wires>h2{margin:24px 0 16px}
+.wire{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 20px;border-top:1px solid var(--line);padding:16px 0;scroll-margin-top:16px}
+.wires[hidden],.wire[hidden]{display:none}
+.wire h3{font:500 20px/1.3 var(--mono);margin:0}
+.wire>div{display:flex;flex-direction:column;gap:6px;max-width:70ch}
+.wire p{margin:0}.wire .run{font-weight:600}.wire .run b{font-weight:400;color:var(--olive)}
+.wire:target{background:var(--card);box-shadow:-12px 0 0 var(--card),12px 0 0 var(--card)}
+.wn{font-family:var(--mono);font-size:.92em;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips a{font:400 14px/1 var(--mono);border:1px solid var(--line);padding:13px 12px;min-width:44px;text-align:center;text-decoration:none}
+.checks{list-style:none;margin:0;padding:0}
+.checks>li{display:grid;grid-template-columns:56px minmax(0,1fr);border-top:1px solid var(--line);padding:20px 0;scroll-margin-top:16px}
+.checks .n{font:400 20px/1.35 var(--mono);color:var(--olive)}
+.checks li>div{display:flex;flex-direction:column;gap:10px;max-width:70ch}
+.checks p{margin:0}.checks .ask{font-weight:600;font-size:18px;line-height:1.4}
+.checks dl{margin:0;display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.checks dl>div{display:grid;grid-template-columns:56px minmax(0,1fr);background:var(--paper)}
+.checks dt{font:500 12px/1.6 var(--mono);text-transform:uppercase;padding:11px 0 10px 12px;color:var(--olive)}
+.checks dd{margin:0;padding:8px 12px}
+@media(max-width:600px){.wire{grid-template-columns:minmax(0,1fr)}.checks>li{grid-template-columns:36px minmax(0,1fr)}}
+/* Phone header: six items do not fit one row, so two rows of three */
+@media(max-width:600px){.top nav{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))}.top nav a{padding:12px 10px;border-left:0}.top nav a:not(:nth-child(3n+1)){border-left:1px solid var(--line)}.top nav a:nth-child(n+4){border-top:1px solid var(--line)}}

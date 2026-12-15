@@ -161,7 +161,7 @@ export default function DcaPinout() {
           DLA cross-references the receptacle to ITT Cannon CA121132-19 and CIR020AG-32-22S. The harness also carries a printed circuit board (5578215, not stocked on its own), likely the jumpers and resistors drawn inside the DCA on FO-15.
         </p>
         <p className="mono" style={{ margin: 0, maxWidth: "70ch" }}>
-          This page covers the M1113/M1114 manual and the M998 parts list. Check M998 wiring against TM 9-2320-280-20 before relying on a pin.
+          This page covers the M1113/M1114 manual and the M998 parts list. The M998 series drawing, foldout FO-16 of TM 9-2320-280-20-1, shows the same wires on pins S, T, E, V, M, X, Y, W, F, f, AA, u and v. That manual is not on this site yet.
         </p>
         {p246 && <p className="mono" style={{ margin: 0 }}>Test numbers and VTM use: <Link href={sectionPath(m, p246)}>paragraph 2-46, STE/ICE-R test procedures</Link>.</p>}
       </section>

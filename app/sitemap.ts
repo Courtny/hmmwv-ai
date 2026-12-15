@@ -5,6 +5,9 @@ import { manuals, manualPath, sectionPath } from "@/lib/manuals";
 import { abs } from "@/lib/seo";
 import { glossary, entryPath } from "@/lib/glossary";
 import { DCA_PATH } from "@/lib/dca";
+import { WIRES_PATH } from "@/lib/wires";
+import { CODES_PATH } from "@/lib/transCodes";
+import { SYMPTOMS, TROUBLE_PATH, symptomPath } from "@/lib/symptoms";
 
 export const dynamic = "force-static";
 
@@ -20,6 +23,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...tables.map((t) => ({ url: abs(`/tables/${t.key}/`), priority: 0.7 })),
     { url: abs("/manuals/"), priority: 0.8 },
     { url: abs(DCA_PATH), priority: 0.8 },
+    { url: abs(TROUBLE_PATH), priority: 0.9 },
+    { url: abs(WIRES_PATH), priority: 0.9 },
+    { url: abs(CODES_PATH), priority: 0.9 },
+    ...SYMPTOMS.map((s) => ({ url: abs(symptomPath(s)), priority: 0.9 })),
     ...manuals.map((m) => ({ url: abs(manualPath(m)), priority: 0.8, images: [abs(`/${m.data.cover.image}`)] })),
     ...manuals.flatMap((m) => m.data.sections.map((s) => ({ url: abs(sectionPath(m, s)), priority: 0.6 }))),
     ...procedures.filter((p) => !p.draft).map((p) => ({ url: abs(procedurePath(p)), priority: 0.8 })),

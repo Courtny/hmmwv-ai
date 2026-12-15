@@ -37,7 +37,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <div className="frame">
           <header className="top"><div className="bar">
             <Link href="/" className="brand"><Logo className="mark" />Humvee Reference</Link>
-            <nav aria-label="Main"><Link href="/variants/">Variants</Link><Link href="/photos/">Photos</Link><Link href="/tables/">Tables</Link><Link href="/manuals/">Technical Manuals</Link><Link href="/glossary/">Glossary</Link></nav>
+            <nav aria-label="Main"><Link href="/variants/">Variants</Link><Link href="/photos/">Photos</Link><Link href="/tables/">Tables</Link><Link href="/manuals/">Technical Manuals</Link><Link href="/troubleshooting/">Troubleshooting</Link><Link href="/glossary/">Glossary</Link></nav>
           </div></header>
           <main id="main">{children}</main>
           <footer className="foot">

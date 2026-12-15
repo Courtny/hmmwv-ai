@@ -9,6 +9,7 @@ import { proceduresFor, procedurePath } from "@/lib/procedures";
 import { ManualBlocks } from "@/lib/ManualBlocks";
 import { plateFor } from "@/lib/plates";
 import { DCA_PATH, linksDca } from "@/lib/dca";
+import { fieldLinks } from "@/lib/fieldLinks";
 import { pageMeta, clip, JsonLd, breadcrumbLd, abs } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -95,6 +96,13 @@ export default async function SectionPage({ params }: { params: Promise<{ manual
               <strong>DCA pinout</strong>
               <span>Which wire lands on which STE/ICE-R connector pin, with the S to T starter check</span>
             </Link>
+          </div>
+        )}
+        {fieldLinks(m.id, s.id).length > 0 && (
+          <div className="tm-procs">
+            {fieldLinks(m.id, s.id).map((l) => (
+              <Link key={l.href} href={l.href} className="card"><span className="mono">Troubleshooting</span><strong>{l.title}</strong><span>{l.text}</span></Link>
+            ))}
           </div>
         )}
         {procs.length > 0 && (
