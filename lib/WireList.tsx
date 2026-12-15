@@ -40,7 +40,7 @@ export function WireList({ rows, circuits }: { rows: WireRow[]; circuits: string
                   {r.note && <p className="mono">Note: {r.note}</p>}
                   <p className="mono">
                     Source: {r.refs.map((x, i) => <span key={x.label}>{i > 0 && ", "}<a href={x.href}>{x.label}</a></span>)}
-                    . M998 series: {r.m998.place}{r.m998.place && r.m998.href && ", "}{r.m998.href && <a href={r.m998.href}>{r.m998.label}</a>}
+                    . M998 series: {r.m998.place && `TM 9-2320-280-20-1 ${r.m998.place}`}{r.m998.place && r.m998.href && ", "}{r.m998.href && <a href={r.m998.href}>{r.m998.label}</a>}
                   </p>
                 </div>
               </div>
