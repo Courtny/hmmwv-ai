@@ -21,6 +21,7 @@ Credit it as "Courtny Cotten, hmmwv.ai", link to the page or to <https://hmmwv.a
 | --- | --- | --- |
 | Photographs, captions, table scans and text transcribed from the source book | `data/` (other than `data/manuals/`), `public/images/`, `public/thumbs/`, `public/tables/` | Belongs to the rights holders, including AM General, the US Department of Defense and individual photographers. No permission to reuse it is given here. |
 | Army technical manuals and material taken from them: PDFs, page text, figures, tables, callout keys and traced diagrams | `public/manuals/`, `data/manuals/`, `diagrams/`, `assets/diagrams/` | The manuals state "Approved for public release; distribution is unlimited." This repository adds no license of its own to them. |
+| Cold Winter '87 photographs (`DM-ST-87-*`) | `public/images/`, `public/thumbs/`, `data/archive-photos.json` | US Department of Defense photos from the National Archives, use listed as unrestricted. This repository adds no license of its own to them. |
 | Fonts | `assets/fonts/` | SIL Open Font License, included beside the files. |
 | Third-party packages | installed by npm and pip | Their own licenses. |
 
