@@ -1,4 +1,5 @@
 import { glossary, entryPath } from "@/lib/glossary";
+import { coldWinter, COLD_WINTER_PATH } from "@/lib/archivePhotos";
 import { variants, tables, groups, photos, seriesFor } from "@/lib/data";
 import { abs, tableTitle } from "@/lib/seo";
 import { manuals, manualPath, sectionPath, pdfUrl } from "@/lib/manuals";
@@ -47,6 +48,7 @@ export function GET() {
     "",
     `- [Full text of the technical manuals](${abs("/llms-full.txt")}): every section as plain text, with figure callout keys and tables`,
     `- [All photos](${abs("/photos/")}): ${photos.length} images with printed captions and credits`,
+    `- [Cold Winter '87](${abs(COLD_WINTER_PATH)}): ${coldWinter.length} public domain National Archives photos of Marine HMMWVs in Norway, 1987`,
     `- [Sitemap](${abs("/sitemap.xml")})`,
     "",
   ];
