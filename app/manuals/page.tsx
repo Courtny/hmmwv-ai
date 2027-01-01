@@ -25,6 +25,7 @@ export default function Manuals() {
           Army technical manuals for the Humvee, set out section by section with every figure and table as printed.
           Procedures with traced parts diagrams link each part to its callout, and the original PDF sits beside each manual.
         </p>
+        <p style={{ margin: 0 }}><Link href="/offline/">Save manuals to your phone</Link> to use them with no signal.</p>
         <div className="grid tm-grid">
           {manuals.map((m) => {
             const procs = proceduresFor(m.id);

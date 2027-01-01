@@ -4,6 +4,7 @@ import { manuals, manualById, manualPath, sectionPath, sectionLabel, pageRange, 
 import { byDesignation } from "@/lib/data";
 import { linkDocs } from "@/lib/docLinks";
 import { proceduresFor, procedurePath } from "@/lib/procedures";
+import { OfflineBox } from "@/lib/OfflineSave";
 import { pageMeta, clip, JsonLd, breadcrumbLd, abs } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -62,6 +63,7 @@ export default async function ManualPage({ params }: { params: Promise<{ manual:
               <strong>Download the original PDF</strong>
               <span className="mono">{pdfName(m)} · {m.data.pdf.pages} pages · {fileSize(m.data.pdf.bytes)}</span>
             </a>
+            <OfflineBox id={m.id} number={m.number} />
             <dl>
               <dt>Covers</dt><dd>{m.equipment}
                 {coversOf(m).length > 0 && <span className="tm-covers mono">Variant pages: {coversOf(m).map((d, i) => [i > 0 && " · ", <Link key={d} href={`/variants/${byDesignation(d).slug}/`}>{d}</Link>])}</span>}

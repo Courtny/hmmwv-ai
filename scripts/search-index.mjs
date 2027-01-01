@@ -26,7 +26,7 @@ let n = 0;
 for (const f of walk(OUT).filter((p) => p.endsWith("index.html"))) {
   const html = readFileSync(f, "utf8");
   const url = "/" + relative(OUT, f).replace(/index\.html$/, "");
-  if (url === "/search/" || /<meta name="robots" content="noindex/.test(html)) continue;
+  if (url === "/search/" || url === "/offline/" || /<meta name="robots" content="noindex/.test(html)) continue;
   // The breadcrumb and pager repeat other pages' titles.
   const content = html.replace("<main", `<main data-pagefind-meta="kind:${kind(url)}"`).replace(/<nav /g, "<nav data-pagefind-ignore ");
   fail((await index.addHTMLFile({ url, content })).errors);
