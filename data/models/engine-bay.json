@@ -14,12 +14,12 @@
    "The radiator leans back over the fan at the front. The cowl and windshield are at the back."
   ],
   [
-   "Right rear is air and coolant",
-   "The air cleaner, surge tank, intake cap and transmission dipstick are on the passenger side, toward the back."
+   "Right side is air and coolant",
+   "The air cleaner drum is on the passenger side behind the radiator. The intake cap, surge tank and transmission dipstick are behind it at the cowl."
   ],
   [
    "Left side is steering and brakes",
-   "The alternator, power steering pump and steering gear are at the left front. The master cylinder, hydro-booster, fuel filter and washer reservoir are at the left rear."
+   "The alternator, power steering pump and steering gear are at the left front. The master cylinder, hydro-booster and fuel filter are at the left rear, and the washer jug sits outboard of them."
   ],
   [
    "The engine reaches under the cowl",
@@ -27,7 +27,7 @@
   ]
  ],
  "basis": [
-  "Every part is a simple shape that shows where it sits and roughly what to look for. Places come from the replacement drawings in TM 9-2320-280-20-2 and the operator manual, which say what connects to what and which side each part is on. Sizes and exact positions are estimated.",
+  "Every part is a simple shape that shows where it sits and roughly what to look for. Places come from the replacement drawings in TM 9-2320-280-20-2 and the operator manual, which say what connects to what and which side each part is on, checked against photographs of three M998 engine bays. Sizes and exact positions are estimated.",
   "Which hose joins which two parts is printed, and so is which pulleys each belt set runs around. The path each hose takes between them is estimated. Most fuel lines, the transmission cooler lines, the brake lines, wiring and the hood are not drawn.",
   "The engine, transmission, alternator and starter are plain outside shapes. Their repair manuals have the real drawings."
  ],
@@ -438,7 +438,7 @@
   {
    "n": "12/23",
    "name": "Air cleaner",
-   "note": "At the right rear. The filter element is inside.",
+   "note": "A black drum on the right side, just behind the radiator. The filter element is inside.",
    "torque": "",
    "modeled": true,
    "links": [
@@ -470,7 +470,7 @@
   {
    "n": "12/10",
    "name": "Air horn",
-   "note": "Carries clean air across to the intake manifold. It is marked NO STEP.",
+   "note": "The long tan duct that runs from the back of the air cleaner across to the intake at the rear of the engine. It is marked NO STEP.",
    "torque": "",
    "modeled": true,
    "pn": "5584559",
@@ -492,7 +492,7 @@
   {
    "n": "12/3",
    "name": "Air intake cap",
-   "note": "The mushroom cap that pokes through the hood at the right rear.",
+   "note": "The mushroom cap that pokes through the hood at the right rear, behind the air cleaner.",
    "torque": "",
    "modeled": true,
    "pn": "F-6D9K090B",
@@ -909,7 +909,7 @@
   {
    "n": "27/3",
    "name": "Coolant surge tank",
-   "note": "Check and top up the coolant here, not at the radiator. At the right rear, strapped in behind the air cleaner.",
+   "note": "Check and top up the coolant here, not at the radiator. At the right rear by the cowl, between the intake cap and the air horn.",
    "torque": "",
    "modeled": true,
    "links": [
@@ -1052,7 +1052,7 @@
   {
    "n": "68/5",
    "name": "Horn",
-   "note": "On an angle bracket. Its place at the left front is estimated.",
+   "note": "Faces forward, low at the front and a little to the driver's side of center. The manuals do not say where it mounts. This place comes from owners' descriptions.",
    "torque": "",
    "modeled": true,
    "links": [
@@ -1219,7 +1219,7 @@
   {
    "n": "177/5",
    "name": "Fan clutch control valve",
-   "note": "A solenoid valve in the return line, at the left rear. It sends or cuts the fluid pressure that releases the fan clutch.",
+   "note": "A solenoid valve in the return line, on the left side behind the alternator. It sends or cuts the fluid pressure that releases the fan clutch.",
    "torque": "",
    "modeled": true,
    "links": [
@@ -1324,7 +1324,7 @@
   {
    "n": "327/32",
    "name": "Windshield washer reservoir",
-   "note": "",
+   "note": "The white jug on the left side, marked NO STEP.",
    "torque": "",
    "modeled": true,
    "pn": "203600",
@@ -1465,7 +1465,7 @@
   {
    "k": "12:10",
    "n": "12/10",
-   "color": "rubber"
+   "color": "brass"
   },
   {
    "k": "12:6",
