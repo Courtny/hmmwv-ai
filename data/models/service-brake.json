@@ -86,8 +86,8 @@
    "note": "The complete caliper, items 3 through 10.",
    "torque": "",
    "modeled": false,
-   "pn": "103700-10",
-   "nsn": "",
+   "pn": "103700-02",
+   "nsn": "2530012076256",
    "tm": "HOUSING ASSEMBLY,CA FRONT,L.H",
    "qty": "1"
   },
@@ -141,7 +141,7 @@
    "note": "",
    "torque": "",
    "modeled": true,
-   "pn": "103706-08",
+   "pn": "103706-06",
    "nsn": "",
    "tm": "HOUSING,CALIPER FRONT,L.H",
    "qty": "1"
@@ -182,7 +182,7 @@
   {
    "n": "11",
    "name": "Brake pads",
-   "note": "Linings face the rotor. Replace both sides of the axle together when a pad is under 1/8 in, or under 3/16 in for wet and muddy use.",
+   "note": "Basic trucks are listed with 106397-03. Linings face the rotor. Replace both sides of the axle together when a pad is under 1/8 in, or under 3/16 in for wet and muddy use.",
    "torque": "",
    "modeled": true,
    "pn": "106397-04",

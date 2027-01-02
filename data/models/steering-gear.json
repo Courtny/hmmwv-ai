@@ -1,0 +1,845 @@
+{
+ "title": "Power steering gear",
+ "short": "Steering gear",
+ "lede": "The box that turns steering wheel motion into a strong sideways push. A worm moves a piston, hydraulic pressure helps it along, and the piston's teeth swing the pitman shaft.",
+ "fits": "Saginaw gear, part number 12339896.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "172",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "Hold the adjuster screw and remove its locknut. Remove the four capscrews and the side cover.",
+  "Force out the retaining ring and remove the housing end plug and its O-ring.",
+  "Remove the rack piston plug, then lift out the pitman shaft.",
+  "Turn the stub shaft to drive the rack piston out. An arbor keeps the balls in place.",
+  "Remove the large locknut and the adjuster plug with its bearing and seals.",
+  "Pull the valve and worm shaft out together, then the thrust bearing.",
+  "Take the valve apart: body, spool, stub shaft and rings.",
+  "Take the ball guide off the rack piston and collect the 24 balls: 12 black and 12 chrome.",
+  "Remove the pitman shaft retaining ring, washers, seals and needle bearing."
+ ],
+ "how": [
+  [
+   "The wheel turns a valve first",
+   "A small twist between the stub shaft and the worm opens the valve and lets fluid in."
+  ],
+  [
+   "Fluid pushes the piston",
+   "Pressure on one side of the rack piston does most of the work."
+  ],
+  [
+   "Balls make it roll",
+   "The worm moves the piston through a stream of steel balls instead of sliding threads, so there is very little friction."
+  ],
+  [
+   "Teeth swing the shaft",
+   "The piston's teeth turn the sector, and the pitman arm swings the steering linkage."
+  ]
+ ],
+ "basis": [
+  "The four main bores and the pitman shaft size come from the wear limits printed in TM 9-2320-280-34. The ball count is printed too. Other shapes and sizes are estimated from the plate.",
+  "M1151 trucks from serial number 246890 have a different, larger steering gear."
+ ],
+ "view": [
+  0.35,
+  -1,
+  0.5
+ ],
+ "order": "TM 9-2320-280-34, paragraph 11-5",
+ "slug": "steering-gear",
+ "figures": [
+  {
+   "id": "172",
+   "slug": "fig-172-power-steering-gear-assembly"
+  }
+ ],
+ "cut": "y",
+ "spin": null,
+ "conflicts": [],
+ "ghost": [
+  "5"
+ ],
+ "parts": [
+  {
+   "n": "1",
+   "name": "Adjuster locknut",
+   "note": "Locks the screw that sets how tightly the sector meshes with the rack.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740444",
+   "nsn": "5310010388500",
+   "tm": "NUT,SELF-LOCKING,SI",
+   "qty": "1"
+  },
+  {
+   "n": "2",
+   "name": "Side cover",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740446",
+   "nsn": "",
+   "tm": "COVER,ASSEMBLY",
+   "qty": "1"
+  },
+  {
+   "n": "3",
+   "name": "Side cover gasket and capscrews",
+   "note": "Printed as one seal kit.",
+   "torque": "40 lb-ft",
+   "modeled": true,
+   "pn": "5740448",
+   "nsn": "2530010977659",
+   "tm": "SEAL KIT PART OF KIT P/N 57K0239 PART OF KIT P/N 57K3489",
+   "qty": "1"
+  },
+  {
+   "n": "4",
+   "name": "Pitman shaft",
+   "note": "Its toothed sector meshes with the rack piston. The pitman arm fits on the splined end.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740442",
+   "nsn": "",
+   "tm": "GEARSHAFT,SPUR USE WITH P/N 12339896",
+   "qty": "1"
+  },
+  {
+   "n": "5",
+   "name": "Housing",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740454",
+   "nsn": "",
+   "tm": "HOUSING,STEERING",
+   "qty": "1"
+  },
+  {
+   "n": "6",
+   "name": "Check valve",
+   "note": "Sits under the pressure port.",
+   "torque": "",
+   "modeled": true,
+   "pn": "7834284",
+   "nsn": "4820011914262",
+   "tm": "PARTS KIT,SAFETY RE PART OF KIT P/N 57K0242",
+   "qty": "1"
+  },
+  {
+   "n": "7",
+   "name": "Worm thrust bearing",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740476",
+   "nsn": "3110010406541",
+   "tm": "BEARING ASSEMBLY PART OF KIT P/N 57K0242",
+   "qty": "1"
+  },
+  {
+   "n": "8",
+   "name": "Rack piston and worm set",
+   "note": "Piston, worm, ball guide, 24 balls and end plug, sold as one kit.",
+   "torque": "75 lb-ft at the piston plug",
+   "modeled": true,
+   "pn": "5740462",
+   "nsn": "3040011234942",
+   "tm": "PARTS KIT,LINEAR AC PART OF KIT P/N 57K0242",
+   "qty": "1"
+  },
+  {
+   "n": "9",
+   "name": "Rack piston ring and O-ring",
+   "note": "Seals the piston in its bore. Discarded at teardown.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740465",
+   "nsn": "2530010331855",
+   "tm": "PARTS KIT,STEERING PART OF KIT P/N 57K0240",
+   "qty": "1"
+  },
+  {
+   "n": "10",
+   "name": "Adjuster plug locknut",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5741145",
+   "nsn": "5310010388501",
+   "tm": "NUT,ADJUST PLUG LOC",
+   "qty": "1"
+  },
+  {
+   "n": "11",
+   "name": "Adjuster plug and bearings",
+   "note": "Sets the load on the worm's bearings.",
+   "torque": "",
+   "modeled": true,
+   "pn": "7817725",
+   "nsn": "2530010334237",
+   "tm": "PARTS KIT,STEERING PART OF KIT P/N 57K0242",
+   "qty": "1"
+  },
+  {
+   "n": "12",
+   "name": "Stub shaft seals",
+   "note": "Discarded at teardown.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5741892",
+   "nsn": "5330008439235",
+   "tm": "PARTS KIT,SEAL REPL PART OF KIT P/N 57K0241",
+   "qty": "1"
+  },
+  {
+   "n": "13",
+   "name": "Valve rings",
+   "note": "Keep pressure and return fluid apart.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740499",
+   "nsn": "2530009609363",
+   "tm": "PARTS KIT,STEERING PART OF KIT P/N 57K0241",
+   "qty": "1"
+  },
+  {
+   "n": "14",
+   "name": "Valve body",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740495",
+   "nsn": "",
+   "tm": "BODY,VALVE PART OF KIT P/N 7846626",
+   "qty": "1"
+  },
+  {
+   "n": "15",
+   "name": "Valve spool",
+   "note": "Twists slightly inside the body to send fluid to one side of the piston or the other.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740497",
+   "nsn": "",
+   "tm": "VALVE,LINEAR,DIRECT PART OF KIT P/N 7846626",
+   "qty": "1"
+  },
+  {
+   "n": "16",
+   "name": "Stub shaft",
+   "note": "The steering column connects here.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740498",
+   "nsn": "",
+   "tm": "SHAFT,STEERING COLU PART OF KIT P/N 7846626",
+   "qty": "1"
+  },
+  {
+   "n": "17",
+   "name": "Pitman arm nut",
+   "note": "",
+   "torque": "185 lb-ft",
+   "modeled": true,
+   "pn": "5667628",
+   "nsn": "5310001668567",
+   "tm": "NUT,PLAIN,HEXAGON",
+   "qty": "1"
+  },
+  {
+   "n": "18",
+   "name": "Pitman arm lockwasher",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5550554",
+   "nsn": "5310011442779",
+   "tm": "WASHER,LOCK 7/8",
+   "qty": "1"
+  },
+  {
+   "n": "19",
+   "name": "Pitman shaft seals",
+   "note": "A single-lip seal, a double-lip seal, two washers and a retaining ring. The usual place for a leak.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740452",
+   "nsn": "5330010969650",
+   "tm": "SEAL,PITMAN SHAFT PART OF KIT P/N 57K0239 USE WITH P/N 12339896",
+   "qty": "1"
+  },
+  {
+   "n": "20",
+   "name": "Pitman shaft needle bearing",
+   "note": "Replace it if the inside is worn past 1.2510 in.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740453",
+   "nsn": "3110004031488",
+   "tm": "BEARING,ROLLER,NEED",
+   "qty": "1"
+  },
+  {
+   "n": "21",
+   "name": "End plug retaining ring and O-ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740458",
+   "nsn": "2530010341715",
+   "tm": "PARTS KIT,STEERING PART OF KIT P/N 57K0240",
+   "qty": "1"
+  },
+  {
+   "n": "22",
+   "name": "Housing end plug",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740456",
+   "nsn": "5340009609340",
+   "tm": "CAP-PLUG,PROTECTIVE",
+   "qty": "1"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "5",
+   "n": "5",
+   "color": "olive"
+  },
+  {
+   "k": "8a",
+   "n": "8",
+   "move": [
+    [
+     4,
+     -165,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "8b",
+   "n": "8",
+   "move": [
+    [
+     6,
+     105,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "8c",
+   "n": "8",
+   "move": [
+    [
+     4,
+     -165,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     92
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "8d",
+   "n": "8",
+   "move": [
+    [
+     4,
+     -165,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     62
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "8e",
+   "n": "8",
+   "move": [
+    [
+     4,
+     -165,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     84
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "8f",
+   "n": "8",
+   "move": [
+    [
+     4,
+     -165,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     104
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "8g",
+   "n": "8",
+   "move": [
+    [
+     3,
+     -275,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "9",
+   "n": "9",
+   "move": [
+    [
+     4,
+     -165,
+     0,
+     0
+    ],
+    [
+     8,
+     -62,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "22",
+   "n": "22",
+   "move": [
+    [
+     2,
+     -335,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "21a",
+   "n": "21",
+   "move": [
+    [
+     2,
+     -360,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "21b",
+   "n": "21",
+   "move": [
+    [
+     2,
+     -312,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "7",
+   "n": "7",
+   "move": [
+    [
+     6,
+     105,
+     0,
+     0
+    ],
+    [
+     7,
+     12,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "14",
+   "n": "14",
+   "move": [
+    [
+     6,
+     105,
+     0,
+     0
+    ],
+    [
+     7,
+     90,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "15",
+   "n": "15",
+   "move": [
+    [
+     6,
+     105,
+     0,
+     0
+    ],
+    [
+     7,
+     142,
+     0,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "16",
+   "n": "16",
+   "move": [
+    [
+     6,
+     105,
+     0,
+     0
+    ],
+    [
+     7,
+     30,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "13",
+   "n": "13",
+   "move": [
+    [
+     6,
+     105,
+     0,
+     0
+    ],
+    [
+     7,
+     42,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "11a",
+   "n": "11",
+   "move": [
+    [
+     5,
+     318,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "11b",
+   "n": "11",
+   "move": [
+    [
+     5,
+     300,
+     0,
+     0
+    ],
+    [
+     7,
+     -12,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "11c",
+   "n": "11",
+   "move": [
+    [
+     5,
+     335,
+     0,
+     0
+    ],
+    [
+     7,
+     26,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "12",
+   "n": "12",
+   "move": [
+    [
+     5,
+     335,
+     0,
+     0
+    ],
+    [
+     7,
+     48,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "10",
+   "n": "10",
+   "move": [
+    [
+     5,
+     410,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "6",
+   "n": "6",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     52
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "4",
+   "n": "4",
+   "move": [
+    [
+     3,
+     0,
+     0,
+     165
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "2",
+   "n": "2",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     300
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "3a",
+   "n": "3",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     272
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "3b",
+   "n": "3",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     345
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "1",
+   "n": "1",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     372
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20",
+   "n": "20",
+   "move": [
+    [
+     9,
+     0,
+     0,
+     -38
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19a",
+   "n": "19",
+   "move": [
+    [
+     9,
+     0,
+     0,
+     -44
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "19b",
+   "n": "19",
+   "move": [
+    [
+     9,
+     0,
+     0,
+     -54
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19c",
+   "n": "19",
+   "move": [
+    [
+     9,
+     0,
+     0,
+     -68
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "19d",
+   "n": "19",
+   "move": [
+    [
+     9,
+     0,
+     0,
+     -80
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19e",
+   "n": "19",
+   "move": [
+    [
+     9,
+     0,
+     0,
+     -92
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "18",
+   "n": "18",
+   "move": [
+    [
+     9,
+     0,
+     0,
+     -108
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "17",
+   "n": "17",
+   "move": [
+    [
+     9,
+     0,
+     0,
+     -125
+    ]
+   ],
+   "color": "steel"
+  }
+ ]
+}

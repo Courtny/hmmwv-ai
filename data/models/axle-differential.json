@@ -2,7 +2,7 @@
  "title": "Axle differential",
  "short": "Differential",
  "lede": "The gearbox in the middle of each axle. It turns the drive shaft's spin sideways, slows it down and splits it between the two half shafts.",
- "fits": "Front and rear, M998 series. Shown with the front pinion yoke.",
+ "fits": "Front and rear, basic M998 series. Shown with the front pinion yoke. Part numbers are for basic trucks where A1 and A2 differ.",
  "manual": "tm-9-2320-280-24p-1",
  "figure": "148",
  "steps": [
@@ -364,10 +364,10 @@
   {
    "n": "28",
    "name": "Pinion gear",
-   "note": "Turned by the propeller shaft. Sold only with its ring gear as a matched set (item 27).",
+   "note": "A1 and A2 trucks use 5935391. Turned by the propeller shaft. Sold only with its ring gear as a matched set (item 27).",
    "torque": "",
    "modeled": true,
-   "pn": "5935391",
+   "pn": "5579435",
    "nsn": "",
    "tm": "PINION GEAR",
    "qty": "1"
@@ -375,10 +375,10 @@
   {
    "n": "29",
    "name": "Ring gear",
-   "note": "",
+   "note": "A1 and A2 trucks use 5935392.",
    "torque": "",
    "modeled": true,
-   "pn": "5935392",
+   "pn": "5579428",
    "nsn": "",
    "tm": "RING",
    "qty": "1"

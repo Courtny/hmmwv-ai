@@ -17,3 +17,7 @@ node tools/models/posters.mjs http://localhost:3000 # still pictures, needs play
 4. Add the JSON to `lib/models.ts`, then make its poster.
 
 Put printed sizes and estimates in `basis`, so readers know which is which.
+
+## Part numbers that depend on the truck
+
+Many items are printed once per truck or per assembly. Pick the `pn` that matches the page's `fits` line, and keep the whole page to one truck. When one part number is printed twice with different quantities, add `use="..."` with words from the right row. When the list disagrees with itself, say so in the item's `note`.

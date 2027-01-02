@@ -198,3 +198,22 @@ to_ny = lambda s: Rot(0, 0, -90) * s
 to_z = lambda s: Rot(0, -90, 0) * s       # +X becomes +Z
 to_nz = lambda s: Rot(0, 90, 0) * s
 flip = lambda s: Rot(0, 0, 180) * s       # +X becomes -X
+
+
+def gear_outline(n, r, add=.95, ded=1.2, phase=0.0, slack=.1):
+    """Spur gear outline, n teeth on pitch radius r, involute flanks. phase in radians puts a tooth there."""
+    m = 2 * r / n
+    rb, ra, rf = r * cos(20), r + m * add, r - m * ded
+    inv = lambda q: math.tan(math.acos(min(1, rb / q))) - math.acos(min(1, rb / q))
+    half = math.pi / (2 * n) - slack / r + inv(r)
+    rs = np.linspace(max(rb, rf + .2), ra, 5)
+    P = []
+    for i in range(n):
+        a = phase + 2 * math.pi * i / n
+        q = [(rf, min(half + .02, math.pi / n * .97))] + [(s, half - inv(s)) for s in rs]
+        P += [(s * math.cos(a - t), s * math.sin(a - t)) for s, t in q] + [(s * math.cos(a + t), s * math.sin(a + t)) for s, t in q[::-1]]
+    return P
+
+
+def snapring(x0, x1, ri, ro, gap=7):
+    return ring(x0, x1, ri, ro) - box(x0 - 1, x1 + 1, 0, ro + 2, -gap / 2, gap / 2)

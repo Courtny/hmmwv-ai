@@ -62,8 +62,8 @@
    "modeled": true,
    "pn": "2-70-59",
    "nsn": "5340011900807",
-   "tm": "STRAP,RETAINING USE WITH T-CASE P/N 12340073-1",
-   "qty": "4"
+   "tm": "STRAP,RETAINING USE WITH T-CASE P/N 5937387,12342643-1 AND 12447125",
+   "qty": "2"
   },
   {
    "n": "2",
@@ -73,8 +73,8 @@
    "modeled": true,
    "pn": "231401",
    "nsn": "5306011905760",
-   "tm": "BOLT,SELF-LOCKING 1/4 28 X .62,USE WITH T-CASE P/N 12340073-1,",
-   "qty": "8"
+   "tm": "BOLT,SELF-LOCKING 1/4 28 X .62,USE WITH T-CASE P/N 5937387,12342643-1, AND 12447125",
+   "qty": "4"
   },
   {
    "n": "3",
@@ -126,9 +126,9 @@
    "note": "Needle bearings inside. Tape them on when the shaft is off so the needles don't fall out.",
    "torque": "",
    "modeled": true,
-   "pn": "2-6-1318X",
+   "pn": "2-6-288X",
    "nsn": "",
-   "tm": "BEARING RACE PART OF KIT P/N 1-0153",
+   "tm": "BEARING RACE PART OF KIT P/N 5-213X",
    "qty": "4"
   },
   {
@@ -137,9 +137,9 @@
    "note": "",
    "torque": "",
    "modeled": true,
-   "pn": "2-5-668X",
+   "pn": "2-5-848X",
    "nsn": "",
-   "tm": "CROSS ASSEMBLY PART OF KIT P/N 1-0153",
+   "tm": "CROSS ASSEMBLY PART OF KIT P/N 5-213X",
    "qty": "1"
   },
   {
@@ -170,7 +170,7 @@
    "note": "",
    "torque": "",
    "modeled": true,
-   "pn": "2-60-996-1524",
+   "pn": "2-60-1081",
    "nsn": "",
    "tm": "PROPELLER SHAFT",
    "qty": "1"
@@ -269,9 +269,9 @@
    "note": "",
    "torque": "",
    "modeled": true,
-   "pn": "2-6-1318X",
+   "pn": "2-6-288X",
    "nsn": "",
-   "tm": "BEARING RACE PART OF KIT P/N 1-0153",
+   "tm": "BEARING RACE PART OF KIT P/N 5-213X",
    "qty": "4"
   },
   {
@@ -280,9 +280,9 @@
    "note": "",
    "torque": "",
    "modeled": true,
-   "pn": "2-5-668X",
+   "pn": "2-5-848X",
    "nsn": "",
-   "tm": "CROSS ASSEMBLY PART OF KIT P/N 1- 0153",
+   "tm": "CROSS ASSEMBLY PART OF KIT P/N 5- 213X",
    "qty": "1"
   },
   {
@@ -313,7 +313,7 @@
    "note": "",
    "torque": "",
    "modeled": true,
-   "pn": "2-60-607",
+   "pn": "2-60-1082",
    "nsn": "",
    "tm": "PROPELLER SHAFT",
    "qty": "1"

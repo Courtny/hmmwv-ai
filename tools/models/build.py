@@ -21,7 +21,8 @@ def manual(tm):
     return MANUALS[tm]
 
 
-def printed(tm, fig, item, pn):
+def printed(tm, fig, item, pn, use=None):
+    """The printed row for an item. `use` picks the row whose text holds it, when one part number is printed twice."""
     m = manual(tm)
     s = next(s for s in m["sections"] if s["id"] == fig)
     rows = [r["cells"] for b in s["blocks"] if b["t"] == "tbl" for r in m["tables"][b["key"]]["rows"] if "cells" in r]
@@ -34,6 +35,9 @@ def printed(tm, fig, item, pn):
             raise SystemExit(f"{tm} figure {fig} item {item}: {pn} is not printed there")
     elif len({r[4] for r in hit}) > 1:
         raise SystemExit(f"{tm} figure {fig} item {item}: choose pn from {[(r[4], r[5][:60]) for r in hit]}")
+    hit = [r for r in hit if use in r[5]] if use else hit
+    if not hit:
+        raise SystemExit(f"{tm} figure {fig} item {item}: no row says {use!r}")
     r = hit[0]
     tmname = re.split(r"\s+UOC:", r[5])[0].strip(" .")
     return dict(pn=r[4], nsn=r[2], tm=tmname, qty=r[6]), s["slug"]
@@ -146,7 +150,7 @@ def build(path, step=None, checks=True):
         it = S["items"].get(label.replace("/", ":"))
         if not it:
             raise SystemExit(f"{path.stem}: item {label} has no entry in items")
-        row, slug = printed(S["manual"], ref[0], ref[1], it.get("pn"))
+        row, slug = printed(S["manual"], ref[0], ref[1], it.get("pn"), it.get("use"))
         figs[ref[0]] = slug
         info.append(dict(n=label, name=it["name"], note=it.get("note", ""), torque=it.get("torque", ""), modeled=ref in used, **row))
     page = {k: S[k] for k in ("title", "short", "lede", "fits", "manual", "figure", "steps", "how", "basis", "view", "order") if k in S}

@@ -100,7 +100,7 @@
   {
    "n": "4",
    "name": "Upper ball joint locknuts",
-   "note": "The manual prints two different torques.",
+   "note": "The manual prints two different torques. The parts list gives basic and A1 trucks a 5/16 nut, MS51943-33, but the only screw it prints is 3/8-24. The 3/8 nut that fits it is shown.",
    "torque": "37 lb-ft (para. 6-26) or 21 lb-ft (para. 6-28)",
    "modeled": true,
    "pn": "MS51943-36",
@@ -111,7 +111,7 @@
   {
    "n": "5",
    "name": "Upper ball joint washers",
-   "note": "",
+   "note": "Shown in 3/8 to match the screw. The list gives 5/16, 2436162, for basic and A1 trucks.",
    "torque": "",
    "modeled": true,
    "pn": "2436163",
@@ -243,7 +243,7 @@
   {
    "n": "17",
    "name": "Lower ball joint",
-   "note": "Bolts under the lower arm.",
+   "note": "Basic trucks are listed with 12338328. Bolts under the lower arm.",
    "torque": "",
    "modeled": true,
    "pn": "6006645",

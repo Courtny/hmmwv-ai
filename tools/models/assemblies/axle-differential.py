@@ -166,7 +166,7 @@ X = lambda step, v: [step, v, 0, 0]
 Yv = lambda step, v: [step, 0, v, 0]
 SPEC = dict(
     title="Axle differential", short="Differential", manual="tm-9-2320-280-24p-1", figure="148",
-    fits="Front and rear, M998 series. Shown with the front pinion yoke.",
+    fits="Front and rear, basic M998 series. Shown with the front pinion yoke. Part numbers are for basic trucks where A1 and A2 differ.",
     lede="The gearbox in the middle of each axle. It turns the drive shaft's spin sideways, slows it down and splits it between the two half shafts.",
     order="TM 9-2320-280-34, paragraph 19-3",
     steps=["Assembled. Drag the slider to take it apart.",
@@ -197,8 +197,8 @@ SPEC = dict(
         "24": dict(name="Cover capscrews", torque="16 lb-ft"),
         "25": dict(name="Differential gear unit", note="Worm gears inside let the two shafts turn at different speeds and send torque to the side with more grip."),
         "26": dict(name="Ring gear capscrews"),
-        "28": dict(name="Pinion gear", pn="5935391", note="Turned by the propeller shaft. Sold only with its ring gear as a matched set (item 27)."),
-        "29": dict(name="Ring gear", pn="5935392"),
+        "28": dict(name="Pinion gear", pn="5579435", note="A1 and A2 trucks use 5935391. Turned by the propeller shaft. Sold only with its ring gear as a matched set (item 27)."),
+        "29": dict(name="Ring gear", pn="5579428", note="A1 and A2 trucks use 5935392."),
         "30": dict(name="Magnetic drain plug"),
     },
     moves={**{k + s: [X(1, d * 210), X(2, d * v)] for s, d in (("a", 1), ("b", -1)) for k, v in (("16", 185), ("15", 130), ("14", 90), ("13", 65), ("12", 0))},
