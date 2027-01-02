@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import tm9281523734 from "@/data/manuals/tm-9-2815-237-34-procedures.json";
 import tb9232033513p from "@/data/manuals/tb-9-2320-335-13p-procedures.json";
+import { spelled } from "./textFixes";
 
 /**
  * Maintenance procedures from the technical manuals: numbered steps beside traced parts
@@ -222,7 +223,14 @@ const fromGenerated = (g: Generated, manual: string): Procedure[] =>
   g.procedures.map(({ coverage: _coverage, ...p }) => {
     const seen = new Set<string>();
     const parts = p.diagrams.flatMap((d) => d.parts).filter((x) => !seen.has(x.name.toLowerCase()) && seen.add(x.name.toLowerCase()));
-    return { ...p, manual, manualId: g.manual, parts, draft: p.draft || undefined };
+    const say = (x: string) => spelled(x);
+    return {
+      ...p, manual, manualId: g.manual, draft: p.draft || undefined,
+      title: say(p.title), section: say(p.section),
+      parts: parts.map((x) => ({ ...x, name: say(x.name) })),
+      steps: p.steps.map((s) => ({ ...s, text: say(s.text), ...(s.notes && { notes: s.notes.map((n) => ({ ...n, text: say(n.text) })) }) })),
+      diagrams: p.diagrams.map((d) => ({ ...d, alt: say(d.alt), parts: d.parts.map((x) => ({ ...x, name: say(x.name) })) })),
+    };
   });
 
 export const procedures: Procedure[] = [

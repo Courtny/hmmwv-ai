@@ -15,12 +15,20 @@ export type TableRow = { group?: string; cells?: string[]; page: number; source_
 export type Table = { key: string; number: number; title: string; intro?: string; footnotes?: string[]; columns: string[]; pages: number[]; source_ids: string[]; rows: TableRow[] };
 export type TableImage = { id: string; page: number; table_key: string; image: string; title: string };
 
+/** Slips in the printed captions, put right for display. */
+const CAPTION_SLIPS: [RegExp, string][] = [
+  [/\boil cooler laying on top\b/g, "oil cooler lying on top"],
+  [/\bto Biadoa in Somalia\b/g, "to Baidoa in Somalia"],
+  [/\bAr Ramadia\b/g, "Ar Ramadi"],
+];
+const slips = <T extends string | null>(s: T): T => (s && CAPTION_SLIPS.reduce((t, [re, to]) => t.replace(re, to), s as string)) as T;
+
 /** Display-only repair: the generic alt text reads "... of the book", which site copy leaves out. Data stays as generated. */
 const raw = (content as unknown as Photo[]).map((p) => ({ ...p, alt: p.alt.replace(/^((?:Photo|Diagram) from page \d+) of the book$/, "$1") }));
 export const photos: Photo[] = raw.map((p) => {
   // The other half of a spread is named after the printed caption.
   const words = p.caption ? p.alt : (p.related.length === 1 && raw.find((x) => x.id === p.related[0])?.alt) || p.alt;
-  return { ...p, image: namedImage(p.image, "humvee", words), thumb: namedImage(p.thumb, "humvee", words) };
+  return { ...p, caption: slips(p.caption), alt: slips(p.alt), image: namedImage(p.image, "humvee", words), thumb: namedImage(p.thumb, "humvee", words) };
 });
 export const tables = tablesData as unknown as Table[];
 export const tableImages = (tablesIndex as unknown as TableImage[]).map((t) => ({
