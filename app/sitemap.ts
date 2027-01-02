@@ -11,6 +11,7 @@ import { coldWinter, COLD_WINTER_PATH } from "@/lib/archivePhotos";
 import { SYMPTOMS, TROUBLE_PATH, symptomPath } from "@/lib/symptoms";
 
 import { models, modelPath, poster, MODELS_PATH } from "@/lib/models";
+import { CIRCUITS, ELECTRICAL_PATH, circuitPath } from "@/lib/electrical";
 
 export const dynamic = "force-static";
 
@@ -28,6 +29,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: abs("/manuals/"), priority: 0.8 },
     { url: abs(MODELS_PATH), priority: 0.9 },
     ...models.map((m) => ({ url: abs(modelPath(m)), priority: 0.9, images: [abs(poster(m))] })),
+    { url: abs(ELECTRICAL_PATH), priority: 0.9 },
+    ...CIRCUITS.map((c) => ({ url: abs(circuitPath(c)), priority: 0.9 })),
     { url: abs("/search/"), priority: 0.5 },
     { url: abs(DCA_PATH), priority: 0.8 },
     { url: abs(TROUBLE_PATH), priority: 0.9 },

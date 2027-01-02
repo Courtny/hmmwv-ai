@@ -1,0 +1,515 @@
+{
+ "title": "Electrical parts map",
+ "short": "Electrical map",
+ "lede": "Where the starting and glow plug parts sit on the truck, and which parts each wire joins. Pick a circuit to light it up, then tap a part for its name and part number.",
+ "fits": "Basic and A1 trucks with the 6.2 liter engine, the original protective control box and the separate glow plug controller.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "",
+ "steps": [
+  "Pick a circuit, or tap any part."
+ ],
+ "how": [
+  [
+   "Front is at the left",
+   "The engine is shown faintly for bearings. The cowl and dash are the two faint walls behind it, and the right front seat is the faint box at the back."
+  ],
+  [
+   "The batteries are in the cab",
+   "They sit under the right front seat, a long way from the starter, which is why the two cables are so heavy."
+  ],
+  [
+   "The control box is the middle of everything",
+   "Almost every wire here starts or ends at it."
+  ]
+ ],
+ "basis": [
+  "Every part is a plain shape that shows where it sits, not what it looks like inside. Which two parts each wire joins is printed in the circuit foldouts of TM 9-2320-387-24-1. The path each wire takes is estimated.",
+  "Where each part mounts is from the replacement procedures in TM 9-2320-280-20-2. The side of the cowl the control box sits on is estimated.",
+  "Grounds, the charging cable, lights and gauges are not drawn yet."
+ ],
+ "view": [
+  -0.55,
+  -0.62,
+  0.75
+ ],
+ "order": "",
+ "layers": [
+  {
+   "label": "Batteries and cables",
+   "note": "Two heavy cables join the batteries to the starter and are live all the time: 6A from the power stud and 7A from the shunt.",
+   "items": [
+    "69/23",
+    "69/28",
+    "69/5",
+    "44/18",
+    "44/12",
+    "44/2"
+   ]
+  },
+  {
+   "label": "Starting",
+   "note": "The rotary switch sends the start signal through the neutral safety switch to the control box, which fires the starter solenoid through 74A unless the alternator says the engine is running.",
+   "items": [
+    "69/23",
+    "69/5",
+    "44/18",
+    "44/12",
+    "44/2",
+    "75/1",
+    "49/4",
+    "81/1",
+    "51/3",
+    "81/1",
+    "99/20",
+    "81/1",
+    "75/1",
+    "35/6",
+    "75/1"
+   ]
+  },
+  {
+   "label": "Glow plugs",
+   "note": "The controller on the water crossover closes a relay in the control box through 499. The box sends battery power down 575A to all eight plugs and lights the wait-to-start lamp.",
+   "items": [
+    "75/1",
+    "49/4",
+    "66/2",
+    "75/1",
+    "75/1",
+    "20/1",
+    "47/1",
+    "81/1",
+    "51/3",
+    "44/2"
+   ]
+  }
+ ],
+ "howTitle": "Finding your way around",
+ "mainTags": [
+  "69/23",
+  "44/2",
+  "49/4",
+  "51/3",
+  "99/20",
+  "35/6",
+  "20/1",
+  "66/2",
+  "47/1"
+ ],
+ "slug": "electrical-map",
+ "figures": [
+  {
+   "id": "69",
+   "slug": "fig-69-batteries-cables-and-related-parts"
+  },
+  {
+   "id": "44",
+   "slug": "fig-44-starter-motor-cable-assemblies-and-mounting-hardware"
+  },
+  {
+   "id": "49",
+   "slug": "fig-49-directional-control-unit-protective-control-box-and-directional-flasher"
+  },
+  {
+   "id": "51",
+   "slug": "fig-51-stoplight-switch-time-delay-module-and-high-beam-selector-switch"
+  },
+  {
+   "id": "47",
+   "slug": "fig-47-instrument-cluster-assembly"
+  },
+  {
+   "id": "99",
+   "slug": "fig-99-transmission-shift-control-and-neutral-start-switch"
+  },
+  {
+   "id": "35",
+   "slug": "fig-35-generator-60-amp-100-amp-belts-pully-and-mounting-hardware"
+  },
+  {
+   "id": "20",
+   "slug": "fig-20-glow-plug"
+  },
+  {
+   "id": "66",
+   "slug": "fig-66-sending-units"
+  },
+  {
+   "id": "75",
+   "slug": "fig-75-engine-wiring-harness"
+  },
+  {
+   "id": "81",
+   "slug": "fig-81-body-wiring-harness-and-fuel-tank-jumper-assembly"
+  }
+ ],
+ "cut": null,
+ "spin": null,
+ "conflicts": [],
+ "ghost": [],
+ "parts": [
+  {
+   "n": "69/23",
+   "name": "Batteries",
+   "note": "Two 12 volt batteries in series, under the right front seat.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Battery replacement and servicing",
+     "/manuals/tm-9-2320-280-20-2/4-79-battery-replacement-and-servicing/"
+    ],
+    [
+     "Starting circuit, live",
+     "/electrical/starting/"
+    ]
+   ],
+   "pn": "6TLMFTYI",
+   "nsn": "6140014469498",
+   "tm": "BATTERY,STORAGE",
+   "qty": "2"
+  },
+  {
+   "n": "69/28",
+   "name": "Current shunt",
+   "note": "The negative end of the battery pair. Current is read across it: 100 millivolts is 1,000 amps.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12340570",
+   "nsn": "6625011927498",
+   "tm": "SHUNT,INSTRUMENT",
+   "qty": "1"
+  },
+  {
+   "n": "69/5",
+   "name": "Power stud",
+   "note": "The positive end. The starter cable and the feeds to the rest of the truck bolt to it.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Power feed through stud replacement",
+     "/manuals/tm-9-2320-280-20-2/4-74-power-feed-through-stud-replacement/"
+    ]
+   ],
+   "pn": "46211-03",
+   "nsn": "5940011803655",
+   "tm": "TERMINAL,FEEDTHRU",
+   "qty": "1"
+  },
+  {
+   "n": "44/2",
+   "name": "Starter",
+   "note": "Low on the right side, at the back of the engine. Shown as a plain shape.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Starter replacement",
+     "/manuals/tm-9-2320-280-20-2/4-8-starter-replacement/"
+    ]
+   ],
+   "pn": "MFY-6701UT",
+   "nsn": "2920011687891",
+   "tm": "STARTER,ENGINE,ELEC 24 VOLT",
+   "qty": "1"
+  },
+  {
+   "n": "44/18",
+   "name": "Positive cable (6A)",
+   "note": "From the power stud to the starter's battery terminal. Battery voltage at all times.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Starter power cables replacement",
+     "/manuals/tm-9-2320-280-20-2/4-77-starter-power-cables-replacement/"
+    ]
+   ],
+   "pn": "12339316",
+   "nsn": "",
+   "tm": "CABLE ASSEMBLY POSITIVE,MAKE FROM WIRE,P/N M13486/1-14,31 INCHES LONG",
+   "qty": "1"
+  },
+  {
+   "n": "44/12",
+   "name": "Ground cable (7A)",
+   "note": "From the shunt to the starter's ground terminal.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12340048",
+   "nsn": "",
+   "tm": "CABLE ASSEMBLY GROUND,MAKE FROM WIRE, P/N M13486/1-14,31 INCHES LONG",
+   "qty": "1"
+  },
+  {
+   "n": "49/4",
+   "name": "Protective control box",
+   "note": "On the cowl. Its engine connector faces the engine bay and its body connector faces the cab. Which side of the cowl it sits on is estimated. Shown as a plain box.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Protective control box maintenance",
+     "/manuals/tm-9-2320-280-20-2/4-5-protective-control-box-maintenance/"
+    ]
+   ],
+   "pn": "12479192",
+   "nsn": "6110014912158",
+   "tm": "CONTROL,REMOTE SWIT NSN 6110-01-463-9260 COMES WITH ITEM 2 0N FIGURE 66",
+   "qty": "1"
+  },
+  {
+   "n": "51/3",
+   "name": "Rotary switch",
+   "note": "On the instrument panel: STOP, RUN and START.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Rotary switch replacement",
+     "/manuals/tm-9-2320-280-20-2/4-7-rotary-switch-replacement/"
+    ]
+   ],
+   "pn": "11663279",
+   "nsn": "5930002079422",
+   "tm": "SWITCH,ROTARY",
+   "qty": "1"
+  },
+  {
+   "n": "47/1",
+   "name": "Wait-to-start lamp",
+   "note": "Next to the rotary switch.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Wait-to-start lamp replacement",
+     "/manuals/tm-9-2320-280-20-2/4-17-wait-to-start-lamp-replacement/"
+    ]
+   ],
+   "pn": "12338465",
+   "nsn": "6210012084790",
+   "tm": "LIGHT,INDICATOR",
+   "qty": "2"
+  },
+  {
+   "n": "99/20",
+   "name": "Neutral safety switch",
+   "note": "On the shift control. It passes the start signal only in park or neutral.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338434",
+   "nsn": "2920012493492",
+   "tm": "SWITCH,SAFETY,NEUTR",
+   "qty": "1"
+  },
+  {
+   "n": "35/6",
+   "name": "Alternator",
+   "note": "High on the left front of the engine. Its AC tap tells the control box the engine is turning. Shown as a plain shape.",
+   "torque": "",
+   "modeled": true,
+   "pn": "10929868",
+   "nsn": "2920009092483",
+   "tm": "GENERATOR,ENGINE AC",
+   "qty": "1"
+  },
+  {
+   "n": "20/1",
+   "name": "Glow plugs",
+   "note": "Eight, one per cylinder, threaded into the outer side of each cylinder head.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Glow plug replacement",
+     "/manuals/tm-9-2320-280-20-2/3-38-glow-plug-replacement/"
+    ],
+    [
+     "Glow plug circuit, live",
+     "/electrical/glow-plugs/"
+    ]
+   ],
+   "pn": "5614017",
+   "nsn": "2920011883863",
+   "tm": "GLOW PLUG",
+   "qty": "8"
+  },
+  {
+   "n": "66/2",
+   "name": "Glow plug controller",
+   "note": "Screwed into the water crossover at the front of the engine, where it feels coolant temperature.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Glow plug controller replacement",
+     "/manuals/tm-9-2320-280-20-2/4-29-glow-plug-controller-temperature-sensor-replacement/"
+    ]
+   ],
+   "pn": "12338772",
+   "nsn": "2920011757214",
+   "tm": "CONTROL UNIT,BREAK USE WITH NSN 6110013959585",
+   "qty": "1"
+  },
+  {
+   "n": "75/1",
+   "name": "Engine wiring harness",
+   "note": "The runs drawn are its leads 81A (starter to control box), 74A (control box to solenoid), 2A and 5A (alternator), 575A (glow plugs), and 499 and 570 (glow plug controller). Their paths are estimated.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339350",
+   "nsn": "5995011845545",
+   "tm": "WIRING HARNESS,BRAN 6.2 LITER",
+   "qty": "1"
+  },
+  {
+   "n": "81/1",
+   "name": "Body wiring harness",
+   "note": "The runs drawn are its leads 11A (control box to rotary switch), 14A and 14B (start signal through the neutral safety switch), and 27F and 571A (wait-to-start lamp). Their paths are estimated.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339345",
+   "nsn": "5995011883269",
+   "tm": "WIRING HARNESS,BRAN",
+   "qty": "1"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "ctx:engine",
+   "n": "",
+   "color": "steel",
+   "ctx": true
+  },
+  {
+   "k": "ctx:frame",
+   "n": "",
+   "color": "steel",
+   "ctx": true
+  },
+  {
+   "k": "ctx:cowl",
+   "n": "",
+   "color": "steel",
+   "ctx": true
+  },
+  {
+   "k": "ctx:seat",
+   "n": "",
+   "color": "steel",
+   "ctx": true
+  },
+  {
+   "k": "69:23",
+   "n": "69/23",
+   "color": "dark"
+  },
+  {
+   "k": "69:28",
+   "n": "69/28",
+   "color": "brass"
+  },
+  {
+   "k": "69:5",
+   "n": "69/5",
+   "color": "brass"
+  },
+  {
+   "k": "44:2",
+   "n": "44/2",
+   "color": "dark"
+  },
+  {
+   "k": "44:18",
+   "n": "44/18",
+   "color": "hot"
+  },
+  {
+   "k": "44:12",
+   "n": "44/12",
+   "color": "olive"
+  },
+  {
+   "k": "49:4",
+   "n": "49/4",
+   "color": "amber"
+  },
+  {
+   "k": "51:3",
+   "n": "51/3",
+   "color": "steel"
+  },
+  {
+   "k": "47:1",
+   "n": "47/1",
+   "color": "amber"
+  },
+  {
+   "k": "99:20",
+   "n": "99/20",
+   "color": "steel"
+  },
+  {
+   "k": "35:6",
+   "n": "35/6",
+   "color": "dark"
+  },
+  {
+   "k": "20:1",
+   "n": "20/1",
+   "color": "brass"
+  },
+  {
+   "k": "66:2",
+   "n": "66/2",
+   "color": "amber"
+  },
+  {
+   "k": "75:1a",
+   "n": "75/1",
+   "color": "hot"
+  },
+  {
+   "k": "75:1b",
+   "n": "75/1",
+   "color": "hot"
+  },
+  {
+   "k": "75:1c",
+   "n": "75/1",
+   "color": "hot"
+  },
+  {
+   "k": "75:1d",
+   "n": "75/1",
+   "color": "hot"
+  },
+  {
+   "k": "75:1e",
+   "n": "75/1",
+   "color": "hot"
+  },
+  {
+   "k": "81:1a",
+   "n": "81/1",
+   "color": "hot"
+  },
+  {
+   "k": "81:1b",
+   "n": "81/1",
+   "color": "hot"
+  },
+  {
+   "k": "81:1c",
+   "n": "81/1",
+   "color": "hot"
+  },
+  {
+   "k": "81:1d",
+   "n": "81/1",
+   "color": "hot"
+  }
+ ]
+}

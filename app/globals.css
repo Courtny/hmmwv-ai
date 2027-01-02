@@ -589,3 +589,41 @@ body:has(.dw) .frame{max-width:none;margin:0;border:0}
   .mdl-stage{height:min(48vh,440px)}.mdl-side{border-left:0;border-top:1px solid var(--line)}
   .mdl-step p{min-height:4.4em}
 }
+
+/* Electrical guide (lib/CircuitDiagram.tsx): a circuit as hairline boxes and numbered wires. Live wires are rust with moving dashes, grounds olive, dead wires grey. */
+.ckt{display:flex;flex-direction:column;gap:16px}
+.ckt-states{display:flex;flex-wrap:wrap;gap:8px}
+.ckt-states button{padding:10px 14px;border:1px solid var(--ink);border-radius:0;background:none;color:inherit;font:400 11px/1.5 var(--mono);text-transform:uppercase;cursor:pointer}
+.ckt-states button[aria-pressed=true]{background:var(--olive);border-color:var(--olive);color:var(--paper)}
+.ckt-states button:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+.ckt-note{margin:0;max-width:70ch;min-height:3em}
+.ckt-sheet{border:1px solid var(--line);background:var(--card);overflow-x:auto}
+.ckt-sheet svg{display:block;width:100%;min-width:640px;height:auto}
+.ckt-wire{fill:none;stroke:#A9A9A0;stroke-width:2.5;stroke-linejoin:round}
+.k-heavy .ckt-wire{stroke-width:6}
+.ckt-run.live .ckt-wire{stroke:var(--rust)}.ckt-run.k-ground .ckt-wire{stroke:#A9A9A0;stroke-dasharray:2 5}.ckt-run.k-ground.live .ckt-wire{stroke:var(--olive);stroke-dasharray:none}
+.ckt-flow{fill:none;stroke:var(--paper);stroke-width:1.5;stroke-dasharray:3 13;animation:ckt-flow 1s linear infinite}
+.k-heavy .ckt-flow{stroke-width:3}
+@keyframes ckt-flow{to{stroke-dashoffset:-16}}
+@media(prefers-reduced-motion:reduce){.ckt-flow{animation:none}}
+.ckt-hit{fill:none;stroke:transparent;stroke-width:22;cursor:pointer;pointer-events:stroke}
+.ckt-hit:focus-visible{outline:none;stroke:rgba(255,58,6,.25)}
+.ckt-run.sel .ckt-wire{stroke-width:5}.k-heavy.sel .ckt-wire{stroke-width:9}
+.ckt-part{cursor:pointer}.ckt-part rect{fill:var(--paper);stroke:var(--ink);stroke-width:1}
+.ckt-part.sel rect,.ckt-part:focus-visible rect{stroke:var(--olive);stroke-width:3}.ckt-part:focus-visible{outline:none}
+.ckt-part circle{fill:var(--ink)}
+.ckt-name{font:600 15px var(--sans);text-transform:uppercase;letter-spacing:-.01em;fill:var(--ink)}
+.ckt-sub{font:400 11px var(--mono);fill:var(--muted)}
+.ckt-tag{pointer-events:none}.ckt-tag rect{fill:var(--card);stroke:var(--line)}.ckt-tag text{font:400 11px var(--mono);fill:var(--muted)}
+.ckt-tag.live rect{stroke:var(--rust)}.ckt-tag.live text{fill:var(--rust)}
+.ckt-key{display:flex;flex-wrap:wrap;gap:6px 24px;margin:0;padding:0;list-style:none;font-size:11px;text-transform:uppercase;color:var(--muted)}
+.ckt-key i{display:inline-block;width:26px;height:0;margin-right:8px;vertical-align:middle;border-top:3px solid #A9A9A0}
+.ckt-key .k-live{border-color:var(--rust)}.ckt-key .k-ground{border-color:var(--olive)}
+.ckt-card{border:1px solid var(--line);padding:18px 20px;display:flex;flex-direction:column;gap:8px;min-height:150px}
+.ckt-card h3{margin:0;font-size:22px;text-transform:uppercase;letter-spacing:-.02em}.ckt-card p{margin:0;max-width:70ch}
+.ckt-num{margin:0;border-top:1px solid var(--line)}.ckt-num>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ckt-num dt{font-weight:600}.ckt-num dd{margin:0}.ckt-num .mono{margin-left:8px;font-size:11px;text-transform:uppercase;white-space:nowrap}
+.facts{margin:0;padding:0;list-style:none;border-top:1px solid var(--line);max-width:80ch}.facts li{padding:12px 0;border-bottom:1px solid var(--line)}.facts p{margin:0}.facts .mono{margin-top:4px;font-size:11px;text-transform:uppercase}
+.ckt-map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);text-decoration:none}.ckt-map img{display:block;width:100%;height:auto;filter:grayscale(1)}
+.ckt-map span{display:flex;flex-direction:column;gap:8px;padding:20px}.ckt-map strong{font-size:22px;text-transform:uppercase;letter-spacing:-.02em}
+@media(max-width:800px){.ckt-num>div,.ckt-map{grid-template-columns:1fr}}

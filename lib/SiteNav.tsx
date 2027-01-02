@@ -14,6 +14,7 @@ const GROUPS = [
     ["/manuals/", "Technical manuals", "Procedures, drawings and parts lists"],
     ["/models/", "3D models", "Take assemblies apart"],
     ["/troubleshooting/", "Troubleshooting", "Start from the symptom"],
+    ["/electrical/", "Electrical system", "Circuits, live diagrams and voltages"],
   ] },
   { label: "Look up", links: [
     ["/reference/wires/", "Wire numbers", "Where each wire goes"],
