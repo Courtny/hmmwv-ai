@@ -12,6 +12,8 @@ import tm932038724_1 from "@/data/manuals/tm-9-2320-387-24-1.json";
 import setup932038724_1 from "@/data/manuals/tm-9-2320-387-24-1-setup.json";
 import tm932028034 from "@/data/manuals/tm-9-2320-280-34.json";
 import setup932028034 from "@/data/manuals/tm-9-2320-280-34-setup.json";
+import tm9320280202 from "@/data/manuals/tm-9-2320-280-20-2.json";
+import setup9320280202 from "@/data/manuals/tm-9-2320-280-20-2-setup.json";
 import setup9281523734 from "@/data/manuals/tm-9-2815-237-34-setup.json";
 import setup9281523734p from "@/data/manuals/tm-9-2815-237-34p-setup.json";
 import setup232033513p from "@/data/manuals/tb-9-2320-335-13p-setup.json";
@@ -187,6 +189,23 @@ const captured: Manual[] = [
     data: tm932038724_1 as unknown as Data,
   },
   {
+    id: "tm-9-2320-280-20-2",
+    number: "TM 9-2320-280-20-2",
+    otherNumbers: ["Air Force TO 36A12-1A-2092-1-2", "Marine Corps TM 2320-20/7B"],
+    title: "Unit Maintenance, Volume 2",
+    subject: "M998 series cargo/troop carrier and variants",
+    noun: "maintenance manual",
+    equipment:
+      "Truck, utility: cargo/troop carrier, 1-1/4 ton, 4x4, M998 (2320-01-107-7155) and M998A1 (2320-01-371-9577); with winch, M1038 and M1038A1; heavy variant M1097 series and M1123; TOW carriers M966 series, M1121, M1036, M1045 series and M1046 series; armament carriers M1025, M1026 and M1043 series; and the other M998 series variants listed on the cover.",
+    date: "January 1996, with Change 3 of 15 July 2004",
+    issuedBy: "Headquarters, Departments of the Army, the Air Force, and Marine Corps",
+    supersedes: "TM 9-2320-280-20-2, 19 January 1990",
+    distribution: "Approved for public release; distribution is unlimited.",
+    summary:
+      "Volume 2 of 3 of unit maintenance for the M998 series Humvee: removal, installation and adjustment procedures for the engine systems (lubrication, fuel, air intake, exhaust, cooling), the electrical system, transmission and transfer case, propeller shafts, axles and suspension, the brake system, wheels and steering, and the frame.",
+    data: tm9320280202 as unknown as Data,
+  },
+  {
     id: "tm-9-2320-280-34",
     number: "TM 9-2320-280-34",
     otherNumbers: ["Air Force TO 36A12-1A-2092-3", "Marine Corps TM 2320-34/9B"],
@@ -345,6 +364,7 @@ const setupBoxes: Record<string, Record<string, SetupBox>> = {
   "tb-9-2320-335-13p": setup232033513p,
   "tm-9-2320-387-24-1": setup932038724_1,
   "tm-9-2320-280-34": setup932028034,
+  "tm-9-2320-280-20-2": setup9320280202,
 };
 
 /** Scan errors and printed slips put right, block by block (lib/textFixes.ts). Emptied blocks go. */
@@ -433,6 +453,7 @@ const COVERS: Record<string, string[]> = {
   "tm-9-2320-280-10": M280,
   "tm-9-2320-280-10-hr": M280,
   "tm-9-2320-280-34": M280,
+  "tm-9-2320-280-20-2": M280,
   "tm-9-2320-280-24p-1": M280P,
   "tm-9-2320-280-24p-2": M280P,
   "tm-9-2320-356-bd": M998.filter((d) => d !== "M1042"),

@@ -72,10 +72,20 @@ open(f"{OUT}/review.md", "w").write("\n".join(rev) + "\n")
 W = f"{OUT}/web"; shutil.rmtree(W, ignore_errors=True)
 for d in ("images", "thumbs", "tables"): os.makedirs(f"{W}/{d}")
 content = []
+# Lossless WebP is slow on 300 dpi drawings: encode in worker processes. TM_WEBP_METHOD (0 to 6, default 6) trades size for speed.
+METHOD = int(os.environ.get("TM_WEBP_METHOD", "6"))
+def encode(job):
+    src, full, thumb = job
+    im = Image.open(src).convert("L"); im.save(full, "WEBP", lossless=True, quality=100, method=METHOD)
+    t = im.copy(); t.thumbnail((480, 480), Image.LANCZOS); t.save(thumb, "WEBP", quality=85)
+    return im.size
+from concurrent.futures import ProcessPoolExecutor
+with ProcessPoolExecutor(max_workers=int(os.environ.get("TM_WORKERS", os.cpu_count() or 2))) as ex:
+    sizes = dict(zip([m["id"] for m in figs], ex.map(encode, [(f"{OUT}/{m['file']}", f"{W}/images/{m['id']}.webp", f"{W}/thumbs/{m['id']}.webp") for m in figs], chunksize=4)))
+class _Size:
+    def __init__(self, wh): self.width, self.height = wh
 for m in figs:
-    im = Image.open(f"{OUT}/{m['file']}").convert("L")
-    im.save(f"{W}/images/{m['id']}.webp", "WEBP", lossless=True, quality=100, method=6)
-    t = im.copy(); t.thumbnail((480, 480), Image.LANCZOS); t.save(f"{W}/thumbs/{m['id']}.webp", "WEBP", quality=85)
+    im = _Size(sizes[m["id"]])
     content.append(dict(id=m["id"], kind=m.get("kind"), page=m["pdf_page"], printed_page=m["printed_page"], caption=m["caption"], alt=m.get("alt"),
                         callouts=m["callouts"], paragraph=m.get("paragraph"), subsection=m.get("subsection"), needs_review=m.get("needs_review", False),
                         width=im.width, height=im.height, image=f"images/{m['id']}.webp", thumb=f"thumbs/{m['id']}.webp", original=m["file"]))
