@@ -1,0 +1,542 @@
+{
+ "title": "Front half shaft",
+ "short": "Half shaft",
+ "lede": "The shaft that carries power from the front differential to the geared hub, with a joint at each end so it keeps turning while the wheel moves up, down and side to side.",
+ "fits": "M998 series, basic and A1 trucks. Left side shown.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "138",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "Remove the capscrew and lockwasher that hold the shaft in the geared hub.",
+  "Remove the six capscrews and lockwashers at the brake rotor. The half shaft comes out.",
+  "Loosen the two inner boot clamps and slide the boot back.",
+  "Remove the retainer clip, then the inner joint housing and its six balls.",
+  "Remove the retaining ring, inner race, spacer and ball cage. Slide the inner boot off.",
+  "Loosen the two outer boot clamps and slide the boot back.",
+  "Remove the slinger. Pull the outer joint off the shaft, then its retaining ring and spacer."
+ ],
+ "how": [
+  [
+   "Power comes in at the flange",
+   "The six rotor capscrews clamp the brake rotor and the inner joint to the differential's output flange, so all three turn together."
+  ],
+  [
+   "Balls carry the load",
+   "Six balls sit in matching grooves in the housing and the race. They push the shaft around at any angle."
+  ],
+  [
+   "One joint slides, one steers",
+   "The inner joint lets the shaft change length. The outer joint stays put and takes the steering angle."
+  ],
+  [
+   "Splines drive the hub",
+   "The outer joint's splined end turns the small gear at the top of the geared hub."
+  ]
+ ],
+ "basis": [
+  "The clamp sizes (33.7, 96.5 and 99.8 mm) and screw sizes are printed in the parts list. The rest is estimated from the plate.",
+  "The plate shows two joint styles. This is the later one, used on shafts 2980300 and 2980301."
+ ],
+ "view": [
+  0.35,
+  -1,
+  0.42
+ ],
+ "order": "TM 9-2320-280-20-2, paragraph 6-9",
+ "slug": "front-half-shaft",
+ "figures": [
+  {
+   "id": "138",
+   "slug": "fig-138-front-halfshaft-assembly-left-and-right-side"
+  }
+ ],
+ "cut": "y",
+ "spin": {
+  "note": "Turn the shaft",
+  "groups": [
+   {
+    "keys": "*",
+    "axis": "x",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rate": 1
+   }
+  ]
+ },
+ "conflicts": [],
+ "ghost": [],
+ "parts": [
+  {
+   "n": "1",
+   "name": "Half shaft assembly, left",
+   "note": "The complete shaft, items 2 through 15.",
+   "torque": "",
+   "modeled": false,
+   "pn": "2980300",
+   "nsn": "2520013828874",
+   "tm": "PARTS KIT,CONSTANT FRONT L.H",
+   "qty": "1"
+  },
+  {
+   "n": "2",
+   "name": "Small boot clamps",
+   "note": "Hold the narrow end of each boot to the shaft.",
+   "torque": "",
+   "modeled": true,
+   "pn": "1400164",
+   "nsn": "5340014241300",
+   "tm": "CLAMP,LOOP 33.7 MM PART OF KIT P/N 57K0274,PART OF KIT P/N 2880019",
+   "qty": "2"
+  },
+  {
+   "n": "3",
+   "name": "Outer boot",
+   "note": "Keeps grease in and dirt out of the joint at the wheel end.",
+   "torque": "",
+   "modeled": true,
+   "pn": "2880015",
+   "nsn": "",
+   "tm": "BOOT,FIXED PART OF KIT P/N 2880019",
+   "qty": "1"
+  },
+  {
+   "n": "4",
+   "name": "Outer boot large clamp",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "1400165",
+   "nsn": "5340014211423",
+   "tm": "CLAMP,LOOP 99.8 MM PART OF KIT P/N 2880019",
+   "qty": "1"
+  },
+  {
+   "n": "7",
+   "name": "Outer joint",
+   "note": "The fixed joint. It takes the steering angle, and its splines slide into the drive gear of the geared hub.",
+   "torque": "",
+   "modeled": true,
+   "pn": "2280024",
+   "nsn": "",
+   "tm": "BALL JOINT USE WITH P/N’S 2980300,2980301",
+   "qty": "1"
+  },
+  {
+   "n": "8",
+   "name": "Slinger (dirt deflector)",
+   "note": "Throws water and dirt away from the hub's input seal.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5598209",
+   "nsn": "2530012969333",
+   "tm": "DEFLECTOR,DIRT AND",
+   "qty": "1"
+  },
+  {
+   "n": "9",
+   "name": "Shaft",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2780035",
+   "nsn": "",
+   "tm": "SHAFT,SHOULDERED L.H.USE WITH P/N 2980300",
+   "qty": "1"
+  },
+  {
+   "n": "10",
+   "name": "Inner boot",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2880016",
+   "nsn": "",
+   "tm": "BOOT,PLUNGE PART OF KIT P/N 57K0274",
+   "qty": "1"
+  },
+  {
+   "n": "12",
+   "name": "Inner joint",
+   "note": "The plunging joint. Its balls roll in long straight grooves, so the shaft can get longer and shorter as the suspension moves.",
+   "torque": "",
+   "modeled": true,
+   "pn": "218-0007",
+   "nsn": "2520014851813",
+   "tm": "HOUSING,CONSTANT VE USE WITH P/N 2980301 AND 2980300",
+   "qty": "1"
+  },
+  {
+   "n": "13",
+   "name": "Retaining rings",
+   "note": "Snap into the shaft ends and hold the joints on. Discarded at teardown.",
+   "torque": "",
+   "modeled": true,
+   "pn": "2080021",
+   "nsn": "",
+   "tm": "RING,RETAINER PART OF KIT P/N 57K0274,PART OF KIT P/N 2880019",
+   "qty": "2"
+  },
+  {
+   "n": "14",
+   "name": "Spacers",
+   "note": "Sit behind each joint.",
+   "torque": "",
+   "modeled": true,
+   "pn": "2080007",
+   "nsn": "",
+   "tm": "SPACER,RING PART OF KIT P/N 57K0274 PART OF KIT P/N 2880019",
+   "qty": "2"
+  },
+  {
+   "n": "15",
+   "name": "Inner boot large clamp",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "1400166",
+   "nsn": "",
+   "tm": "CLAMP,LOOP 96.5 MM PART OF KIT P/N 57K0274,PART OF KIT P/N 2880019",
+   "qty": "1"
+  },
+  {
+   "n": "16",
+   "name": "Half shaft retaining capscrew",
+   "note": "Reached through the access plug in the geared hub.",
+   "torque": "37 lb-ft",
+   "modeled": true,
+   "pn": "B1821BH038C125N",
+   "nsn": "5305000680511",
+   "tm": "SCREW,CAP,HEXAGON H 3/8-16 X 1.125",
+   "qty": "2"
+  },
+  {
+   "n": "17",
+   "name": "Lockwasher, retaining capscrew",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS35338-65",
+   "nsn": "5310000115093",
+   "tm": "WASHER,LOCK 3/8",
+   "qty": "2"
+  },
+  {
+   "n": "18",
+   "name": "Rotor capscrews",
+   "note": "Six per shaft. They go through the brake rotor into the differential's output flange.",
+   "torque": "48 lb-ft",
+   "modeled": true,
+   "pn": "11513606",
+   "nsn": "5306011857048",
+   "tm": "BOLT,MACHINE 10-1.5 X 35 MM",
+   "qty": "12"
+  },
+  {
+   "n": "19",
+   "name": "Lockwashers, rotor capscrews",
+   "note": "Six per shaft.",
+   "torque": "",
+   "modeled": true,
+   "pn": "11500177",
+   "nsn": "5310011857218",
+   "tm": "WASHER,LOCK 10MM",
+   "qty": "12"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "12a",
+   "n": "12",
+   "move": [
+    [
+     4,
+     -430,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "12b",
+   "n": "12",
+   "move": [
+    [
+     4,
+     -290,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "12c",
+   "n": "12",
+   "move": [
+    [
+     5,
+     -195,
+     0,
+     0
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "12d",
+   "n": "12",
+   "move": [
+    [
+     5,
+     -135,
+     0,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "12e",
+   "n": "12",
+   "move": [
+    [
+     4,
+     -255,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "9",
+   "n": "9",
+   "color": "steel"
+  },
+  {
+   "k": "13a",
+   "n": "13",
+   "move": [
+    [
+     5,
+     -205,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "13b",
+   "n": "13",
+   "move": [
+    [
+     7,
+     165,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "14a",
+   "n": "14",
+   "move": [
+    [
+     5,
+     -172,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "14b",
+   "n": "14",
+   "move": [
+    [
+     7,
+     180,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "10",
+   "n": "10",
+   "move": [
+    [
+     5,
+     -150,
+     0,
+     0
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "15",
+   "n": "15",
+   "move": [
+    [
+     3,
+     -62,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "2a",
+   "n": "2",
+   "move": [
+    [
+     5,
+     -110,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "3",
+   "n": "3",
+   "move": [
+    [
+     6,
+     130,
+     0,
+     0
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "4",
+   "n": "4",
+   "move": [
+    [
+     6,
+     160,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "2b",
+   "n": "2",
+   "move": [
+    [
+     6,
+     105,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "7a",
+   "n": "7",
+   "move": [
+    [
+     7,
+     330,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "7b",
+   "n": "7",
+   "move": [
+    [
+     7,
+     235,
+     0,
+     0
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "8",
+   "n": "8",
+   "move": [
+    [
+     7,
+     430,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "17",
+   "n": "17",
+   "move": [
+    [
+     1,
+     205,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "16",
+   "n": "16",
+   "move": [
+    [
+     1,
+     250,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19",
+   "n": "19",
+   "move": [
+    [
+     2,
+     30,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "18",
+   "n": "18",
+   "move": [
+    [
+     2,
+     62,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  }
+ ]
+}

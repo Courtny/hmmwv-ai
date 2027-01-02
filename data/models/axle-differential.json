@@ -1,0 +1,1045 @@
+{
+ "title": "Axle differential",
+ "short": "Differential",
+ "lede": "The gearbox in the middle of each axle. It turns the drive shaft's spin sideways, slows it down and splits it between the two half shafts.",
+ "fits": "Front and rear, M998 series. Shown with the front pinion yoke.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "148",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "Loosen the locknuts and pull both output shaft assemblies.",
+  "Take the locknut, O-ring, output flange, seal and bearing off each shaft.",
+  "Remove the twelve capscrews and the cover.",
+  "Mark the two bearing caps, then remove the four capscrews and the caps.",
+  "Lift out the differential case with its side bearing cups and shims.",
+  "Remove the eight capscrews and the ring gear. Pull the side bearings off the case.",
+  "Remove the pinion locknut, yoke and dirt deflector.",
+  "Drive the pinion out. Remove the spacer sleeve, seal, both pinion bearings and the depth shim."
+ ],
+ "how": [
+  [
+   "The pinion turns the ring gear",
+   "The propeller shaft spins the small pinion, which drives the big ring gear around the corner."
+  ],
+  [
+   "It slows things down",
+   "The pinion turns 2.56 times for each turn of the ring gear. Some trucks have 2.73."
+  ],
+  [
+   "The case carries both shafts",
+   "The ring gear is bolted to the case. Gears inside the case drive the left and right output shafts."
+  ],
+  [
+   "Corners need two speeds",
+   "In a turn the outside wheel travels farther. The worm gears let one shaft run ahead of the other while both keep pulling."
+  ]
+ ],
+ "basis": [
+  "The bearings use the standard catalog sizes for the bearing numbers printed in the parts list. Screw sizes are printed too. The housing and gear shapes are estimated.",
+  "The gears have 16 and 41 teeth because that gives the manual's 2.56:1 ratio. The real counts have not been checked. The pinion is drawn on the ring gear's center line to keep the shapes simple."
+ ],
+ "view": [
+  -0.75,
+  -1,
+  0.75
+ ],
+ "order": "TM 9-2320-280-34, paragraph 19-3",
+ "slug": "axle-differential",
+ "figures": [
+  {
+   "id": "148",
+   "slug": "fig-148-axle-differential"
+  }
+ ],
+ "cut": "z",
+ "spin": {
+  "note": "Turn the gears",
+  "groups": [
+   {
+    "keys": [
+     "29",
+     "25a",
+     "25b",
+     "26",
+     "19b",
+     "19d",
+     "12a",
+     "12b",
+     "15a",
+     "15b",
+     "10b",
+     "10c",
+     "16a",
+     "16b"
+    ],
+    "axis": "x",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rate": 1
+   },
+   {
+    "keys": [
+     "28",
+     "11",
+     "8",
+     "10a",
+     "5",
+     "6b",
+     "18b"
+    ],
+    "axis": "y",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rate": -2.5625
+   }
+  ]
+ },
+ "conflicts": [],
+ "ghost": [
+  "2",
+  "22",
+  "24",
+  "23"
+ ],
+ "parts": [
+  {
+   "n": "2",
+   "name": "Housing",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5583758",
+   "nsn": "",
+   "tm": "HOUSING",
+   "qty": "1"
+  },
+  {
+   "n": "3",
+   "name": "Bearing cap capscrews",
+   "note": "",
+   "torque": "87 lb-ft",
+   "modeled": true,
+   "pn": "5595662",
+   "nsn": "5306012542358",
+   "tm": "BOLT,MACHINE 1/2-13 X 2.35",
+   "qty": "4"
+  },
+  {
+   "n": "4",
+   "name": "Side bearing caps",
+   "note": "Machined with the housing. Mark them so each goes back in its own place.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5579426",
+   "nsn": "",
+   "tm": "CAP",
+   "qty": "2"
+  },
+  {
+   "n": "5",
+   "name": "Spacer sleeve",
+   "note": "Crushes slightly as the pinion nut is tightened, which sets the pinion bearing load. Discarded every time.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5579450",
+   "nsn": "5365011802585",
+   "tm": "SPACER,SLEEVE",
+   "qty": "1"
+  },
+  {
+   "n": "6",
+   "name": "Front pinion bearing",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "M88048-M88010",
+   "nsn": "3110008541504",
+   "tm": "BEARING,ROLLER,TAPE",
+   "qty": "1"
+  },
+  {
+   "n": "7",
+   "name": "Pinion seal",
+   "note": "Discarded at teardown.",
+   "torque": "",
+   "modeled": true,
+   "pn": "41292",
+   "nsn": "5330011748146",
+   "tm": "SEAL,PLAIN ENCASED",
+   "qty": "1"
+  },
+  {
+   "n": "8",
+   "name": "Dirt deflector",
+   "note": "Printed for trucks 44825 and above.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5598183",
+   "nsn": "2520012975200",
+   "tm": "DEFLECTOR,DIRT AND USBL EFF 44825 AND ABOVE",
+   "qty": "1"
+  },
+  {
+   "n": "10",
+   "name": "Locknuts",
+   "note": "One on the pinion and one on each output shaft. Discarded at teardown.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5579442",
+   "nsn": "5310011750617",
+   "tm": "NUT,SELF-LOCKING,HE 7/8-14",
+   "qty": "3"
+  },
+  {
+   "n": "11",
+   "name": "Pinion yoke, front",
+   "note": "The front propeller shaft's universal joint bolts to it.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5590551",
+   "nsn": "2520011885131",
+   "tm": "YOKE,UNIVERSAL JOIN FRONT ONLY",
+   "qty": "1"
+  },
+  {
+   "n": "12",
+   "name": "Output shafts",
+   "note": "The list prints a quantity of one. There is one on each side.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5579991",
+   "nsn": "2520011749580",
+   "tm": "SHAFT,AXLE,AUTOMOTI",
+   "qty": "1"
+  },
+  {
+   "n": "13",
+   "name": "Output shaft bearings",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "P207K",
+   "nsn": "3110001556152",
+   "tm": "BEARING,BALL,ANNULA",
+   "qty": "2"
+  },
+  {
+   "n": "14",
+   "name": "Output shaft seals",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "6009472",
+   "nsn": "5330011748145",
+   "tm": "SEAL,PLAIN ENCASED",
+   "qty": "2"
+  },
+  {
+   "n": "15",
+   "name": "Output flanges",
+   "note": "The brake rotor and the half shaft bolt here.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5593817",
+   "nsn": "2520011745849",
+   "tm": "FLANGE,OUTPUT SHAFT",
+   "qty": "2"
+  },
+  {
+   "n": "16",
+   "name": "Output flange O-rings",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5939517",
+   "nsn": "5330014877129",
+   "tm": "PACKING,PREFORMED",
+   "qty": "2"
+  },
+  {
+   "n": "17",
+   "name": "Pinion depth shim",
+   "note": "Sets how deep the pinion meshes with the ring gear. The list has 26 thicknesses, 0.0835 to 0.1120 in. The first is shown.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5579445-54",
+   "nsn": "5365013814487",
+   "tm": "SPACER,RING 0.1110-0.1120 PART OF KIT P/N 5579445",
+   "qty": "1"
+  },
+  {
+   "n": "18",
+   "name": "Rear pinion bearing",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "M802048M802011",
+   "nsn": "3110004069608",
+   "tm": "BEARING,ROLLER,TAPE",
+   "qty": "1"
+  },
+  {
+   "n": "19",
+   "name": "Side bearings",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "LM603049LM603012",
+   "nsn": "3110008920896",
+   "tm": "BEARING,ROLLER,TAPE",
+   "qty": "2"
+  },
+  {
+   "n": "20",
+   "name": "Side bearing shims",
+   "note": "Set the side bearing load and the gear backlash. The list has 40 thicknesses, 0.0745 to 0.1184 in. The first is shown.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5579453-44",
+   "nsn": "5365013815166",
+   "tm": "SPACER,RING 0.0745-0.0755 PART OF KIT P/N 5579453",
+   "qty": "1"
+  },
+  {
+   "n": "22",
+   "name": "Cover",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5579436",
+   "nsn": "",
+   "tm": "COVER 5/16-18 X 5/8",
+   "qty": "1"
+  },
+  {
+   "n": "23",
+   "name": "Fill plug",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5597050",
+   "nsn": "4730012573348",
+   "tm": "PLUG,PIPE 1/2-14",
+   "qty": "1"
+  },
+  {
+   "n": "24",
+   "name": "Cover capscrews",
+   "note": "",
+   "torque": "16 lb-ft",
+   "modeled": true,
+   "pn": "5579438",
+   "nsn": "5305011748625",
+   "tm": "SCREW,MACHINE",
+   "qty": "12"
+  },
+  {
+   "n": "25",
+   "name": "Differential gear unit",
+   "note": "Worm gears inside let the two shafts turn at different speeds and send torque to the side with more grip.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5936107",
+   "nsn": "2520013575056",
+   "tm": "DIFFERENTIAL GEAR U",
+   "qty": "1"
+  },
+  {
+   "n": "26",
+   "name": "Ring gear capscrews",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS35308-384",
+   "nsn": "5305006897472",
+   "tm": "SCREW,CAP,HEXAGON H 7/16-20 X 7/8",
+   "qty": "8"
+  },
+  {
+   "n": "28",
+   "name": "Pinion gear",
+   "note": "Turned by the propeller shaft. Sold only with its ring gear as a matched set (item 27).",
+   "torque": "",
+   "modeled": true,
+   "pn": "5935391",
+   "nsn": "",
+   "tm": "PINION GEAR",
+   "qty": "1"
+  },
+  {
+   "n": "29",
+   "name": "Ring gear",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5935392",
+   "nsn": "",
+   "tm": "RING",
+   "qty": "1"
+  },
+  {
+   "n": "30",
+   "name": "Magnetic drain plug",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "A-A-59432-08",
+   "nsn": "4730011358310",
+   "tm": "PLUG,PIPE,MAGNETIC 1/8-27 X 3/8",
+   "qty": "1"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "28",
+   "n": "28",
+   "move": [
+    [
+     8,
+     0,
+     -105,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "18a",
+   "n": "18",
+   "move": [
+    [
+     8,
+     0,
+     -35,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "18b",
+   "n": "18",
+   "move": [
+    [
+     8,
+     0,
+     -62,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "17",
+   "n": "17",
+   "move": [
+    [
+     8,
+     0,
+     -28,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5",
+   "n": "5",
+   "move": [
+    [
+     8,
+     0,
+     92,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "6a",
+   "n": "6",
+   "move": [
+    [
+     8,
+     0,
+     95,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "6b",
+   "n": "6",
+   "move": [
+    [
+     8,
+     0,
+     135,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "7",
+   "n": "7",
+   "move": [
+    [
+     8,
+     0,
+     170,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "8",
+   "n": "8",
+   "move": [
+    [
+     7,
+     0,
+     205,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "11",
+   "n": "11",
+   "move": [
+    [
+     7,
+     0,
+     250,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "10a",
+   "n": "10",
+   "move": [
+    [
+     7,
+     0,
+     330,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "29",
+   "n": "29",
+   "move": [
+    [
+     5,
+     0,
+     -235,
+     0
+    ],
+    [
+     6,
+     -92,
+     0,
+     0
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "25a",
+   "n": "25",
+   "move": [
+    [
+     5,
+     0,
+     -235,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "25b",
+   "n": "25",
+   "move": [
+    [
+     5,
+     0,
+     -235,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "26",
+   "n": "26",
+   "move": [
+    [
+     5,
+     0,
+     -235,
+     0
+    ],
+    [
+     6,
+     42,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19a",
+   "n": "19",
+   "move": [
+    [
+     5,
+     0,
+     -235,
+     0
+    ],
+    [
+     6,
+     -86,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19b",
+   "n": "19",
+   "move": [
+    [
+     5,
+     0,
+     -235,
+     0
+    ],
+    [
+     6,
+     -50,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19c",
+   "n": "19",
+   "move": [
+    [
+     5,
+     0,
+     -235,
+     0
+    ],
+    [
+     6,
+     92,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19d",
+   "n": "19",
+   "move": [
+    [
+     5,
+     0,
+     -235,
+     0
+    ],
+    [
+     6,
+     62,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20a",
+   "n": "20",
+   "move": [
+    [
+     5,
+     0,
+     -235,
+     0
+    ],
+    [
+     6,
+     -110,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20b",
+   "n": "20",
+   "move": [
+    [
+     5,
+     0,
+     -235,
+     0
+    ],
+    [
+     6,
+     116,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "12a",
+   "n": "12",
+   "move": [
+    [
+     1,
+     210,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "13a",
+   "n": "13",
+   "move": [
+    [
+     1,
+     210,
+     0,
+     0
+    ],
+    [
+     2,
+     65,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "14a",
+   "n": "14",
+   "move": [
+    [
+     1,
+     210,
+     0,
+     0
+    ],
+    [
+     2,
+     90,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "15a",
+   "n": "15",
+   "move": [
+    [
+     1,
+     210,
+     0,
+     0
+    ],
+    [
+     2,
+     130,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "16a",
+   "n": "16",
+   "move": [
+    [
+     1,
+     210,
+     0,
+     0
+    ],
+    [
+     2,
+     185,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "10b",
+   "n": "10",
+   "move": [
+    [
+     1,
+     210,
+     0,
+     0
+    ],
+    [
+     2,
+     220,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "12b",
+   "n": "12",
+   "move": [
+    [
+     1,
+     -210,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "13b",
+   "n": "13",
+   "move": [
+    [
+     1,
+     -210,
+     0,
+     0
+    ],
+    [
+     2,
+     -65,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "14b",
+   "n": "14",
+   "move": [
+    [
+     1,
+     -210,
+     0,
+     0
+    ],
+    [
+     2,
+     -90,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "15b",
+   "n": "15",
+   "move": [
+    [
+     1,
+     -210,
+     0,
+     0
+    ],
+    [
+     2,
+     -130,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "16b",
+   "n": "16",
+   "move": [
+    [
+     1,
+     -210,
+     0,
+     0
+    ],
+    [
+     2,
+     -185,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "10c",
+   "n": "10",
+   "move": [
+    [
+     1,
+     -210,
+     0,
+     0
+    ],
+    [
+     2,
+     -220,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "2",
+   "n": "2",
+   "color": "olive"
+  },
+  {
+   "k": "4a",
+   "n": "4",
+   "move": [
+    [
+     4,
+     0,
+     -400,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "4b",
+   "n": "4",
+   "move": [
+    [
+     4,
+     0,
+     -400,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "3",
+   "n": "3",
+   "move": [
+    [
+     4,
+     0,
+     -470,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "22",
+   "n": "22",
+   "move": [
+    [
+     3,
+     0,
+     -540,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "24",
+   "n": "24",
+   "move": [
+    [
+     3,
+     0,
+     -620,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "23",
+   "n": "23",
+   "move": [
+    [
+     3,
+     0,
+     -600,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "30",
+   "n": "30",
+   "move": [
+    [
+     3,
+     0,
+     0,
+     -60
+    ]
+   ],
+   "color": "steel"
+  }
+ ]
+}

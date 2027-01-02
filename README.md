@@ -10,6 +10,7 @@ A free reference site for the Humvee (HMMWV): factory variants, specification ta
 - **Photos and tables:** each image with its ID and credit, and table values kept as printed.
 - **Technical manuals:** three Army manuals, page by page, with figures, transcribed tables and the original PDFs.
 - **Interactive diagrams:** procedure steps linked to callouts on traced drawings, and parts plates linked to parts lists.
+- **3D models:** assemblies you can take apart, cut in half and look up part by part.
 - **Glossary:** hand-written background entries with their sources.
 
 ## Quick start
@@ -45,6 +46,7 @@ Next.js (App Router) and TypeScript, exported as static files and deployed on Ve
 | `assets/` | Fonts and traced diagram SVGs |
 | `diagrams/` | Reviewed callout positions for each traced figure |
 | `scripts/` | Build steps and the manual and diagram pipelines |
+| `tools/models/` | Python CAD source of the 3D models |
 | `tools/capture-kit/` | Turns a manual PDF into importable data |
 
 ## Contributing

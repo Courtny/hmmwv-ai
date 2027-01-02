@@ -1,0 +1,976 @@
+{
+ "title": "Front geared hub",
+ "short": "Geared hub",
+ "lede": "The gearbox at each wheel. A small gear on top drives a bigger one below it, which slows the wheel, adds torque and lets the axle sit higher off the ground.",
+ "fits": "M998 series, basic and A1 trucks. Left front hub shown.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "142",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "Remove the eight capscrews and the side cover.",
+  "Remove the four capscrews and the steering arm cover.",
+  "Bend the lock tab away. Remove the retaining nut, key washer and washer.",
+  "Lift the hub off the spindle.",
+  "Remove the inner bearing, its spacer and the driven gear.",
+  "Remove the outer spacer and outer bearing.",
+  "Remove the retainer, shims, drive gear and its bearings.",
+  "Remove the seals, plugs and small hardware."
+ ],
+ "how": [
+  [
+   "The half shaft turns the small gear",
+   "It slides into the splines of the drive gear (10), high up in the housing."
+  ],
+  [
+   "The small gear turns the big one",
+   "The drive gear turns 1.92 times for each turn of the driven gear (29) below it."
+  ],
+  [
+   "The big gear turns the wheel",
+   "It is splined to the spindle (31). The wheel turns slower than the half shaft, with more torque."
+  ],
+  [
+   "The axle line ends up higher",
+   "The half shaft enters above the center of the wheel, so the differential can sit higher off the ground."
+  ]
+ ],
+ "basis": [
+  "The gears have 13 and 25 teeth because that gives the manual's 1.92:1 ratio. The real tooth counts have not been checked.",
+  "Nearly all sizes are estimated from the drawings. Screw and thread sizes are printed. The housing casting is simplified."
+ ],
+ "view": [
+  0.5,
+  1,
+  0.45
+ ],
+ "order": "TM 9-2320-280-34, paragraph 9-6",
+ "slug": "geared-hub",
+ "figures": [
+  {
+   "id": "142",
+   "slug": "fig-142-front-knuckle-and-geared-hub-assembly"
+  }
+ ],
+ "cut": "y",
+ "spin": {
+  "note": "Turn the gears",
+  "groups": [
+   {
+    "keys": [
+     "10",
+     "9b",
+     "9d",
+     "8"
+    ],
+    "axis": "x",
+    "at": [
+     0,
+     0,
+     100.7
+    ],
+    "rate": -1.9230769230769231
+   },
+   {
+    "keys": [
+     "29",
+     "31",
+     "32",
+     "3b",
+     "22b",
+     "23",
+     "4",
+     "21",
+     "20",
+     "19"
+    ],
+    "axis": "x",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rate": 1
+   }
+  ]
+ },
+ "conflicts": [],
+ "ghost": [
+  "7",
+  "24"
+ ],
+ "parts": [
+  {
+   "n": "1",
+   "name": "Geared hub assembly, left",
+   "note": "The whole hub, items 2 through 33. For the right side, cover 18 is swapped for cover 33.",
+   "torque": "",
+   "modeled": false,
+   "pn": "5598767",
+   "nsn": "2530012035746",
+   "tm": "SPINDLE,WHEEL,DRIVI L.H.,FOR R.H. ASSEMBLY REPLACE ITEM 18 WITH ITEM 33",
+   "qty": "2"
+  },
+  {
+   "n": "2",
+   "name": "Spindle seal",
+   "note": "Keeps gear oil in where the spindle leaves the housing. Replaced every time the hub is opened.",
+   "torque": "",
+   "modeled": true,
+   "pn": "CR 535094-60",
+   "nsn": "5330012036551",
+   "tm": "SEAL,PLAIN ENCASED OUTER",
+   "qty": "1"
+  },
+  {
+   "n": "3",
+   "name": "Outer spindle bearing",
+   "note": "The larger of the two tapered bearings the wheel end rides on.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5568228",
+   "nsn": "3110001005937",
+   "tm": "BEARING,ROLLER,TAPE",
+   "qty": "1"
+  },
+  {
+   "n": "4",
+   "name": "Outer bearing spacer",
+   "note": "Sits between the driven gear and the outer bearing.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5573989",
+   "nsn": "5365011748186",
+   "tm": "SPACER,RING OUTER",
+   "qty": "1"
+  },
+  {
+   "n": "5",
+   "name": "Access plug",
+   "note": "Comes out to reach the capscrew that holds the half shaft in the hub.",
+   "torque": "8-13 lb-ft",
+   "modeled": true,
+   "pn": "453006",
+   "nsn": "5365002777341",
+   "tm": "PLUG,MACHINE THREAD UPPER",
+   "qty": "1"
+  },
+  {
+   "n": "6",
+   "name": "Access plug washer",
+   "note": "Goes under the access plug.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5573688",
+   "nsn": "5310012310596",
+   "tm": "WASHER,LOCK UPPER",
+   "qty": "1"
+  },
+  {
+   "n": "7",
+   "name": "Hub housing (knuckle)",
+   "note": "The casting that holds both gears. The upper and lower arms take the ball joints.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5593993",
+   "nsn": "",
+   "tm": "KNUCKLE AND GEAR",
+   "qty": "1"
+  },
+  {
+   "n": "8",
+   "name": "Retaining washer",
+   "note": "Sits inside the shallow end of the drive gear. The half shaft capscrew goes through it.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5568223",
+   "nsn": "5310011748632",
+   "tm": "WASHER,FLAT 1-1/4",
+   "qty": "1"
+  },
+  {
+   "n": "9",
+   "name": "Drive gear bearings",
+   "note": "A matching pair, one at each end of the drive gear.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5568226",
+   "nsn": "3110010274475",
+   "tm": "BEARING,ROLLER,TAPE UPPER",
+   "qty": "2"
+  },
+  {
+   "n": "10",
+   "name": "Drive gear",
+   "note": "The half shaft slides into its splines and turns it. Replace it with item 29 as a matched set.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5574921",
+   "nsn": "3020011745985",
+   "tm": "GEAR,SPUR UPPER",
+   "qty": "1"
+  },
+  {
+   "n": "11",
+   "name": "Input seal",
+   "note": "Seals around the half shaft where it enters the hub. Replaced every time the hub is opened.",
+   "torque": "",
+   "modeled": true,
+   "pn": "534059",
+   "nsn": "5330014563884",
+   "tm": "SEAL,PLAIN ENCASED",
+   "qty": "1"
+  },
+  {
+   "n": "12",
+   "name": "Shim gaskets",
+   "note": "Added or removed to set drive gear end play at 0.001-0.006 in.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5573692",
+   "nsn": "5330011760825",
+   "tm": "GASKET 0.005",
+   "qty": "V"
+  },
+  {
+   "n": "13",
+   "name": "Drive gear retainer",
+   "note": "Holds the drive gear and its inner bearing in place, and carries the input seal.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5574002",
+   "nsn": "5340011748493",
+   "tm": "RETAINER UPPER",
+   "qty": "1"
+  },
+  {
+   "n": "14",
+   "name": "Retainer washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS27183-14",
+   "nsn": "5310000806004",
+   "tm": "WASHER,FLAT 3/8",
+   "qty": "4"
+  },
+  {
+   "n": "15",
+   "name": "Retainer capscrews",
+   "note": "",
+   "torque": "25-35 lb-ft",
+   "modeled": true,
+   "pn": "B1821BH038C100N",
+   "nsn": "5305000680510",
+   "tm": "SCREW,CAP,HEXAGON H 3/8-16 X 1.00",
+   "qty": "4"
+  },
+  {
+   "n": "16",
+   "name": "Steering arm cover capscrews",
+   "note": "",
+   "torque": "65 lb-ft",
+   "modeled": true,
+   "pn": "B1821BH050C125N",
+   "nsn": "5305000712067",
+   "tm": "SCREW,CAP,HEXAGON H 1/2-13 X 1.25",
+   "qty": "4"
+  },
+  {
+   "n": "17",
+   "name": "Steering arm cover washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS27183-18",
+   "nsn": "5310008095998",
+   "tm": "WASHER,FLAT 1/2",
+   "qty": "4"
+  },
+  {
+   "n": "18",
+   "name": "Steering arm cover, left",
+   "note": "Closes the inner end of the spindle, and its arm is what the steering linkage pushes on.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5591280",
+   "nsn": "2530012035662",
+   "tm": "COVER,STEERING ARM L.H",
+   "qty": "1"
+  },
+  {
+   "n": "19",
+   "name": "Retaining nut",
+   "note": "Eight slots, so two lock tabs can be bent in.",
+   "torque": "40 lb-ft while turning the hub, then loosen and retighten to 23-27 lb-ft",
+   "modeled": true,
+   "pn": "12342680",
+   "nsn": "5310013825031",
+   "tm": "NUT,PLAIN,ROUND 1-3/8",
+   "qty": "1"
+  },
+  {
+   "n": "20",
+   "name": "Key washer (lock tabs)",
+   "note": "Its tabs bend into the nut slots so the nut can't back off. Discarded at every teardown.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5584462",
+   "nsn": "5310012134185",
+   "tm": "WASHER,KEY 1-3/8",
+   "qty": "1"
+  },
+  {
+   "n": "21",
+   "name": "Washer",
+   "note": "Sits between the key washer and the inner bearing.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5573684",
+   "nsn": "5310011748607",
+   "tm": "WASHER,KEY 1-3/8",
+   "qty": "1"
+  },
+  {
+   "n": "22",
+   "name": "Inner spindle bearing",
+   "note": "The smaller of the two bearings the wheel end rides on.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5568227",
+   "nsn": "3110001005920",
+   "tm": "BEARING,ROLLER,TAPE INNER",
+   "qty": "1"
+  },
+  {
+   "n": "23",
+   "name": "Inner bearing spacer",
+   "note": "Spaces the inner bearing off the driven gear.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5584137",
+   "nsn": "5365011815085",
+   "tm": "SPACER,SLEEVE",
+   "qty": "1"
+  },
+  {
+   "n": "24",
+   "name": "Side cover",
+   "note": "Opens the gear chamber. The driven gear comes out through here.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5574924",
+   "nsn": "5340011742271",
+   "tm": "COVER,ACCESS",
+   "qty": "1"
+  },
+  {
+   "n": "25",
+   "name": "Side cover plug washer",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5573687",
+   "nsn": "5310011760839",
+   "tm": "WASHER,FLAT",
+   "qty": "1"
+  },
+  {
+   "n": "26",
+   "name": "Side cover plug",
+   "note": "Threads into the side cover.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5573690",
+   "nsn": "5365011775720",
+   "tm": "PLUG,MACHINE THREAD",
+   "qty": "1"
+  },
+  {
+   "n": "27",
+   "name": "Side cover capscrews",
+   "note": "The two manuals give different torques.",
+   "torque": "8-13 lb-ft (TM -34) or 15 lb-ft (TM -20-2)",
+   "modeled": true,
+   "pn": "5593348",
+   "nsn": "5306012511616",
+   "tm": "BOLT,ASSEMBLED WASH 5/16-18 X 5/8",
+   "qty": "8"
+  },
+  {
+   "n": "28",
+   "name": "Side cover washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS27183-12",
+   "nsn": "5310000814219",
+   "tm": "WASHER,FLAT 5/16",
+   "qty": "8"
+  },
+  {
+   "n": "29",
+   "name": "Driven gear",
+   "note": "Splined to the spindle, so it turns the wheel. Replace it with item 10 as a matched set.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338723",
+   "nsn": "3020011745984",
+   "tm": "GEAR,SPUR LOWER",
+   "qty": "1"
+  },
+  {
+   "n": "30",
+   "name": "Magnetic drain plug",
+   "note": "Drains the hub. The magnet catches metal wear particles.",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS49006-6",
+   "nsn": "4730000459769",
+   "tm": "PLUG,PIPE,MAGNETIC 3/8-18 X .520",
+   "qty": "1"
+  },
+  {
+   "n": "31",
+   "name": "Wheel spindle",
+   "note": "The output. The wheel bolts to its flange.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5579061",
+   "nsn": "2530011744174",
+   "tm": "SPINDLE,WHEEL,DRIVI",
+   "qty": "1"
+  },
+  {
+   "n": "32",
+   "name": "Wheel studs",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5568211",
+   "nsn": "5307011964937",
+   "tm": "STUD,SELF-LOCKING 9/16-18 X 1.50",
+   "qty": "8"
+  },
+  {
+   "n": "33",
+   "name": "Steering arm cover, right",
+   "note": "Used in place of item 18 on the right side.",
+   "torque": "",
+   "modeled": false,
+   "pn": "5591279",
+   "nsn": "2530012035663",
+   "tm": "COVER,STEERING ARM R.H",
+   "qty": "1"
+  },
+  {
+   "n": "34",
+   "name": "Capscrew, lower arm",
+   "note": "Listed with this figure but not as part of the hub assembly. One is shown here.",
+   "torque": "",
+   "modeled": true,
+   "pn": "B1821BH050C150N",
+   "nsn": "5305000712069",
+   "tm": "SCREW,CAP,HEXAGON H 1/2-13 X 1.50",
+   "qty": "2"
+  },
+  {
+   "n": "35",
+   "name": "Nut, lower arm",
+   "note": "Goes with item 34. One is shown here.",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS51471-01",
+   "nsn": "5310012729981",
+   "tm": "NUT,PLAIN,HEXAGON 1/2-13",
+   "qty": "2"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "7",
+   "n": "7",
+   "color": "olive"
+  },
+  {
+   "k": "31",
+   "n": "31",
+   "move": [
+    [
+     4,
+     290,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "32",
+   "n": "32",
+   "move": [
+    [
+     4,
+     222,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "2",
+   "n": "2",
+   "move": [
+    [
+     8,
+     124,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "3a",
+   "n": "3",
+   "move": [
+    [
+     6,
+     82,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "3b",
+   "n": "3",
+   "move": [
+    [
+     6,
+     116,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "4",
+   "n": "4",
+   "move": [
+    [
+     6,
+     66,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "29",
+   "n": "29",
+   "move": [
+    [
+     5,
+     0,
+     172,
+     0
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "23",
+   "n": "23",
+   "move": [
+    [
+     5,
+     -66,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "22a",
+   "n": "22",
+   "move": [
+    [
+     5,
+     -92,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "22b",
+   "n": "22",
+   "move": [
+    [
+     5,
+     -122,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "21",
+   "n": "21",
+   "move": [
+    [
+     3,
+     -142,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20",
+   "n": "20",
+   "move": [
+    [
+     3,
+     -160,
+     0,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "19",
+   "n": "19",
+   "move": [
+    [
+     3,
+     -182,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "18",
+   "n": "18",
+   "move": [
+    [
+     2,
+     -240,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "17",
+   "n": "17",
+   "move": [
+    [
+     2,
+     -300,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "16",
+   "n": "16",
+   "move": [
+    [
+     2,
+     -345,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "10",
+   "n": "10",
+   "move": [
+    [
+     7,
+     -170,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "8",
+   "n": "8",
+   "move": [
+    [
+     7,
+     -100,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "9a",
+   "n": "9",
+   "move": [
+    [
+     7,
+     -114,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "9b",
+   "n": "9",
+   "move": [
+    [
+     7,
+     -140,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "9c",
+   "n": "9",
+   "move": [
+    [
+     7,
+     -226,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "9d",
+   "n": "9",
+   "move": [
+    [
+     7,
+     -202,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "12",
+   "n": "12",
+   "move": [
+    [
+     7,
+     -250,
+     0,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "13",
+   "n": "13",
+   "move": [
+    [
+     7,
+     -262,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "11",
+   "n": "11",
+   "move": [
+    [
+     7,
+     -226,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "14",
+   "n": "14",
+   "move": [
+    [
+     7,
+     -288,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "15",
+   "n": "15",
+   "move": [
+    [
+     7,
+     -325,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "6",
+   "n": "6",
+   "move": [
+    [
+     8,
+     46,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5",
+   "n": "5",
+   "move": [
+    [
+     8,
+     72,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "24",
+   "n": "24",
+   "move": [
+    [
+     1,
+     0,
+     250,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "28",
+   "n": "28",
+   "move": [
+    [
+     1,
+     0,
+     290,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "27",
+   "n": "27",
+   "move": [
+    [
+     1,
+     0,
+     325,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "25",
+   "n": "25",
+   "move": [
+    [
+     1,
+     0,
+     290,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "26",
+   "n": "26",
+   "move": [
+    [
+     1,
+     0,
+     325,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "30",
+   "n": "30",
+   "move": [
+    [
+     8,
+     0,
+     0,
+     -42
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "35",
+   "n": "35",
+   "move": [
+    [
+     8,
+     0,
+     34,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "34",
+   "n": "34",
+   "move": [
+    [
+     8,
+     0,
+     62,
+     0
+    ]
+   ],
+   "color": "steel"
+  }
+ ]
+}

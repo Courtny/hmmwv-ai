@@ -1,0 +1,436 @@
+{
+ "title": "Wheel, tire and runflat",
+ "short": "Wheel and runflat",
+ "lede": "A two-piece wheel bolted together around a solid rubber runflat insert. The insert lets the truck keep rolling after the tire loses its air.",
+ "fits": "Radial tire on the 12-bolt wheel (3,400 lb), basic and A1 trucks.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "167",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "Remove the eight lug nuts and take the wheel off the truck.",
+  "Remove the valve cap and core and let all the air out.",
+  "Only when the tire is completely flat: remove the twelve wheel locknuts.",
+  "Lift off the outer rim half.",
+  "If the valve is damaged, remove the valve, insert, O-ring and locknut.",
+  "Lift the tire off the inner rim half and take out the runflat spacer. Remove and cut the rim O-ring so it can't be reused.",
+  "Squeeze the runflat with a runflat compressor and work it out of the tire."
+ ],
+ "how": [
+  [
+   "Two halves, one seal",
+   "The rim bolts together with twelve locknuts. An O-ring between the halves keeps the air in."
+  ],
+  [
+   "The runflat waits inside",
+   "With air in the tire, the insert never touches the road."
+  ],
+  [
+   "No air, still rolling",
+   "When the tire goes flat it drops onto the insert, which then carries that corner of the truck."
+  ],
+  [
+   "The spacer pins the bead",
+   "It fills the space beside the runflat so the tire bead can't slip off the rim."
+  ]
+ ],
+ "basis": [
+  "The 16.5 in rim size is the tire's printed size. Wheel width, tire shape and tread are estimated from the plates.",
+  "The tread blocks are a simple pattern, not a copy of any tire."
+ ],
+ "view": [
+  0.75,
+  -1,
+  0.4
+ ],
+ "order": "TM 9-2320-280-20-2, paragraph 8-5",
+ "slug": "wheel-and-runflat",
+ "figures": [
+  {
+   "id": "167",
+   "slug": "fig-167-wheel-and-runflat-assembly"
+  },
+  {
+   "id": "168",
+   "slug": "fig-168-tires"
+  }
+ ],
+ "cut": "y",
+ "spin": null,
+ "conflicts": [],
+ "ghost": [],
+ "parts": [
+  {
+   "n": "10",
+   "name": "Lug nuts",
+   "note": "Eight per wheel. They hold the wheel to the studs on the geared hub's spindle.",
+   "torque": "",
+   "modeled": true,
+   "pn": "1567442",
+   "nsn": "5310010219027",
+   "tm": "NUT,PLAIN,CONE SEAT 9/16-18",
+   "qty": "32"
+  },
+  {
+   "n": "13",
+   "name": "Wheel and runflat assembly",
+   "note": "The complete 3,400 lb wheel, items 14 through 26. The tire is listed separately.",
+   "torque": "",
+   "modeled": false,
+   "pn": "12342641",
+   "nsn": "",
+   "tm": "WHEEL AND RUNFLAT,A (3400 LB)",
+   "qty": "4"
+  },
+  {
+   "n": "14",
+   "name": "Inner rim half",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342642",
+   "nsn": "2530013365740",
+   "tm": "RIM,WHEEL,PNEUMATI INNER,(3400 LB)",
+   "qty": "1"
+  },
+  {
+   "n": "15",
+   "name": "Rim studs",
+   "note": "Pressed into the inner rim half. Never use a wheel with damaged studs.",
+   "torque": "",
+   "modeled": true,
+   "pn": "90297",
+   "nsn": "5306013367175",
+   "tm": "BOLT,RIBBED NECK 1/2-20 X 2.12, USE WITH RIM P/N 12342642,(3400 LB)",
+   "qty": "12"
+  },
+  {
+   "n": "16",
+   "name": "Rim O-ring",
+   "note": "Seals the two rim halves. Cut and discarded every time the wheel is opened.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342633",
+   "nsn": "5331013358878",
+   "tm": "O-RING USE WITH RIM P/N 12342642",
+   "qty": "1"
+  },
+  {
+   "n": "17",
+   "name": "Runflat insert",
+   "note": "Solid rubber ring. It carries the truck when the tire is flat.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342638",
+   "nsn": "2640013349453",
+   "tm": "RUNFLAT,INSERT USE WITH RADIAL OR BIAS TIRE,USE WITH RIM P/N 12342642, (3400 LB),PART OF KIT P/N 57K0237",
+   "qty": "4"
+  },
+  {
+   "n": "18",
+   "name": "Runflat spacer (beadlock)",
+   "note": "Fills the gap beside the runflat and holds the tire bead against the rim.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342639",
+   "nsn": "2530013382730",
+   "tm": "BEADLOCK,TIRE RIM USE WITH RADIAL TIRE ONLY AND RIM P/N 12342642, (3400 LB)",
+   "qty": "1"
+  },
+  {
+   "n": "19",
+   "name": "Outer rim half",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342640",
+   "nsn": "2530013363127",
+   "tm": "RIM,WHEEL,PNEUMATIC USE WITH RIM P/N 12342642,(3400 LB)",
+   "qty": "1"
+  },
+  {
+   "n": "20",
+   "name": "Wheel locknuts",
+   "note": "Check the torque before putting any air in the tire.",
+   "torque": "85 lb-ft first, then 125 lb-ft, in the manual's sequence",
+   "modeled": true,
+   "pn": "12339501",
+   "nsn": "5310011987585",
+   "tm": "NUT,SELF-LOCKING,HE 1/2-20,USE WITH 3850 AND 3400 LB WHEEL,PART OF KIT P/N 57K3527",
+   "qty": "12"
+  },
+  {
+   "n": "21",
+   "name": "Valve cap",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "TYIV/CL1/TRVC8",
+   "nsn": "2640010982029",
+   "tm": "CAP,PNEUMATIC VALVE USE WITH RADIAL TIRE ONLY,PART OF KIT P/N 57K3527",
+   "qty": "1"
+  },
+  {
+   "n": "22",
+   "name": "Valve core",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "TYV/CL2/TR C1",
+   "nsn": "2640000501229",
+   "tm": "VALVE CORE USE WITH RADIAL TIRE ONLY PART OF KIT P/N 57K0297,PART OF KIT P/N 57K3527",
+   "qty": "1"
+  },
+  {
+   "n": "23",
+   "name": "Valve",
+   "note": "",
+   "torque": "25-30 lb-ft",
+   "modeled": true,
+   "pn": "12342634",
+   "nsn": "2640013354583",
+   "tm": "VALVE,PNEUMATIC TIR USE WITH RADIAL TIRE ONLY PART OF KIT P/N 57K0297,PART OF KIT P/N 57K3527",
+   "qty": "1"
+  },
+  {
+   "n": "24",
+   "name": "Valve insert",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342793",
+   "nsn": "4730013461063",
+   "tm": "ADAPTER,STRAIGHT,PI USE WITH RADIAL TIRE ONLY PART OF KIT P/N 57K0297,PART OF KIT P/N 57K3527",
+   "qty": "1"
+  },
+  {
+   "n": "25",
+   "name": "Insert O-ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342794",
+   "nsn": "5331013463806",
+   "tm": "O-RING USE WITH RADIAL TIRE ONLY PART OF KIT P/N 57K0297,PART OF KIT P/N 57K3527",
+   "qty": "1"
+  },
+  {
+   "n": "26",
+   "name": "Insert locknut",
+   "note": "",
+   "torque": "40-60 lb-in",
+   "modeled": true,
+   "pn": "MS21245-8",
+   "nsn": "5310004492376",
+   "tm": "NUT,SELF-LOCKING,HE 1/2-20,USE WITH RADIAL TIRE ONLY PART OF KIT P/N 57K0297,PART OF KIT P/N 57K3527",
+   "qty": "1"
+  },
+  {
+   "n": "168/1",
+   "name": "Tire, 37 x 12.50R16.5",
+   "note": "From the next plate, figure 168.",
+   "torque": "",
+   "modeled": true,
+   "pn": "GP3STYLXTYRACLO/O/37-12.50R16.50",
+   "nsn": "2610013337632",
+   "tm": "TIRE,PNEUMATIC RADIAL,37 X 12.50 X 16.50",
+   "qty": "4"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "14",
+   "n": "14",
+   "move": [
+    [
+     6,
+     -620,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "19",
+   "n": "19",
+   "move": [
+    [
+     4,
+     340,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "15",
+   "n": "15",
+   "move": [
+    [
+     6,
+     -560,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20",
+   "n": "20",
+   "move": [
+    [
+     3,
+     440,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "16",
+   "n": "16",
+   "move": [
+    [
+     6,
+     40,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "17",
+   "n": "17",
+   "move": [
+    [
+     7,
+     90,
+     0,
+     0
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "18",
+   "n": "18",
+   "move": [
+    [
+     6,
+     200,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "168:1",
+   "n": "168/1",
+   "move": [
+    [
+     6,
+     -240,
+     0,
+     0
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "10",
+   "n": "10",
+   "move": [
+    [
+     1,
+     560,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "25",
+   "n": "25",
+   "move": [
+    [
+     5,
+     275,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "24",
+   "n": "24",
+   "move": [
+    [
+     5,
+     250,
+     0,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "26",
+   "n": "26",
+   "move": [
+    [
+     5,
+     400,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "23",
+   "n": "23",
+   "move": [
+    [
+     5,
+     440,
+     0,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "22",
+   "n": "22",
+   "move": [
+    [
+     2,
+     480,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "21",
+   "n": "21",
+   "move": [
+    [
+     2,
+     520,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  }
+ ]
+}

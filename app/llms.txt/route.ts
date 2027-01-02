@@ -3,6 +3,7 @@ import { coldWinter, COLD_WINTER_PATH } from "@/lib/archivePhotos";
 import { variants, tables, groups, photos, seriesFor } from "@/lib/data";
 import { abs, tableTitle } from "@/lib/seo";
 import { manuals, manualPath, sectionPath, pdfUrl } from "@/lib/manuals";
+import { models, modelPath } from "@/lib/models";
 import { proceduresFor, procedurePath } from "@/lib/procedures";
 
 export const dynamic = "force-static";
@@ -31,6 +32,12 @@ export function GET() {
     "## Glossary",
     "",
     ...Object.entries(glossary).map(([id, e]) => `- [${e.title}](${abs(entryPath(id))}): ${e.intro}`),
+    "",
+    "## 3D models",
+    "",
+    "Illustrative exploded views, not to scale. Part names, numbers and quantities are the printed ones.",
+    "",
+    ...models.map((m) => `- [${m.title}](${abs(modelPath(m))}): ${m.lede}`),
     "",
     "## Technical manuals",
     "",
