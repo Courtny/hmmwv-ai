@@ -27,9 +27,9 @@
   ]
  ],
  "basis": [
-  "Every part is a plain shape that shows where it sits, not what it looks like. Places come from the replacement drawings in TM 9-2320-280-20-2 and the operator manual, which say what connects to what and which side each part is on. Sizes and exact positions are estimated.",
-  "Which hose joins which two parts is printed. The path each hose takes between them is estimated. Fuel lines, transmission cooler lines, belts, wiring and the hood are not drawn.",
-  "The engine and transmission are plain blocks. Their repair manuals have the real drawings."
+  "Every part is a simple shape that shows where it sits and roughly what to look for. Places come from the replacement drawings in TM 9-2320-280-20-2 and the operator manual, which say what connects to what and which side each part is on. Sizes and exact positions are estimated.",
+  "Which hose joins which two parts is printed, and so is which pulleys each belt set runs around. The path each hose takes between them is estimated. Most fuel lines, the transmission cooler lines, the brake lines, wiring and the hood are not drawn.",
+  "The engine, transmission, alternator and starter are plain outside shapes. Their repair manuals have the real drawings."
  ],
  "view": [
   -0.62,
@@ -40,7 +40,7 @@
  "layers": [
   {
    "label": "Checks",
-   "note": "What you open the hood to check: oil, coolant, transmission fluid, brake fluid, washer fluid and the fuel filter drain.",
+   "note": "What you open the hood to check: oil, coolant, transmission fluid, power steering fluid, brake fluid, washer fluid, the fuel filter drain and the belts.",
    "items": [
     "3/4",
     "3/2",
@@ -52,7 +52,13 @@
     "163/7",
     "327/32",
     "19/1",
-    "12/23"
+    "12/23",
+    "27/2",
+    "176/1",
+    "176/2",
+    "19/10",
+    "32/2",
+    "35/1"
    ]
   },
   {
@@ -73,7 +79,14 @@
     "29/12",
     "27/3",
     "27/9",
-    "27/5"
+    "27/5",
+    "27/2",
+    "27/15",
+    "30/14",
+    "29/9",
+    "26/3",
+    "26/3",
+    "32/2"
    ]
   },
   {
@@ -93,11 +106,15 @@
   },
   {
    "label": "Fuel",
-   "note": "The lift pump pulls fuel from the tank and pushes it through the filter to the injection pump.",
+   "note": "The lift pump pulls fuel from the tank and pushes it through the filter to the injection pump. The accelerator cable works the pump lever.",
    "items": [
     "9/1",
     "19/1",
-    "10/2"
+    "10/2",
+    "10/10",
+    "19/10",
+    "19/12",
+    "21/15"
    ]
   },
   {
@@ -117,10 +134,13 @@
   },
   {
    "label": "Electrical",
-   "note": "The batteries are not here. They sit under the right front seat.",
+   "note": "The alternator is belt driven from the crankshaft. The batteries are not here. They sit under the right front seat.",
    "items": [
     "35/6",
-    "44/2"
+    "44/2",
+    "35/1",
+    "68/5",
+    "68/2"
    ]
   },
   {
@@ -142,7 +162,11 @@
     "178/18",
     "34/2",
     "163/7",
-    "174/11"
+    "174/11",
+    "176/2",
+    "176/1",
+    "169/17",
+    "32/2"
    ]
   }
  ],
@@ -211,6 +235,10 @@
    "slug": "fig-19-fuel-filter-assembly-water-separator-and-mounting-hardware"
   },
   {
+   "id": "21",
+   "slug": "fig-21-accelerator-controls-and-hand-throttle"
+  },
+  {
    "id": "6",
    "slug": "fig-6-oil-filter-adapter-and-oil-line-fittings"
   },
@@ -267,12 +295,24 @@
    "slug": "fig-44-starter-motor-cable-assemblies-and-mounting-hardware"
   },
   {
+   "id": "68",
+   "slug": "fig-68-horn-and-horn-button-assembly"
+  },
+  {
    "id": "174",
    "slug": "fig-174-power-steering-pump-pulley-and-mounting-hardware"
   },
   {
+   "id": "176",
+   "slug": "fig-176-power-steering-pump-assembly"
+  },
+  {
    "id": "171",
    "slug": "fig-171-power-steering-gear-and-mounting-hardware"
+  },
+  {
+   "id": "169",
+   "slug": "fig-169-steering-column-wheel-and-intermediate-shaft"
   },
   {
    "id": "178",
@@ -297,6 +337,10 @@
   {
    "id": "179",
    "slug": "fig-179-frame-assembly-body-mount-brackets-and-transmission-crossmember"
+  },
+  {
+   "id": "181",
+   "slug": "fig-181-air-lift-brackets-front-upper-control-arm-brackets-front-spring-seats-an"
   }
  ],
  "cut": null,
@@ -397,6 +441,16 @@
    "note": "At the right rear. The filter element is inside.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Air cleaner and dust unloader",
+     "/manuals/tm-9-2320-280-20-2/3-12-air-cleaner-assembly-and-dust-unloader/"
+    ],
+    [
+     "Servicing the filter element",
+     "/manuals/tm-9-2320-280-20-2/3-13-air-cleaner-filter-element-servicing/"
+    ]
+   ],
    "pn": "L-111D30",
    "nsn": "2940011885117",
    "tm": "AIR CLEANER,INTAKE",
@@ -452,6 +506,12 @@
    "note": "Crankcase depression regulator. It pulls crankcase fumes back into the intake.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "CDR valve and bracket",
+     "/manuals/tm-9-2320-280-20-2/3-9-crankcase-depression-regulator-cdr-valve-and-bracket-maintenance/"
+    ]
+   ],
    "pn": "25042462",
    "nsn": "2990011479284",
    "tm": "VALVE,POSITIVE CRAN",
@@ -474,6 +534,12 @@
    "note": "Mechanical pump low on the right front of the engine. It feeds the fuel filter.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Replacing it",
+     "/manuals/tm-9-2320-280-20-2/3-23-fuel-pump-replacement/"
+    ]
+   ],
    "pn": "12342893",
    "nsn": "2910011687905",
    "tm": "PUMP,FUEL,CAM ACTUA",
@@ -485,9 +551,75 @@
    "note": "On the cowl at the left rear. Drain the water from it with the drain valve below it.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Fuel filter maintenance",
+     "/manuals/tm-9-2320-280-20-2/3-32-fuel-filter-maintenance/"
+    ],
+    [
+     "Changing the element",
+     "/manuals/tm-9-2320-280-20-2/3-33-fuel-filter-element-maintenance/"
+    ]
+   ],
    "pn": "12339198",
    "nsn": "4330011891007",
    "tm": "FILTER-SEPARATOR,LI",
+   "qty": "1"
+  },
+  {
+   "n": "19/10",
+   "name": "Fuel filter drain valve",
+   "note": "Open it to let water out of the bottom of the filter.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Drain hose and valve",
+     "/manuals/tm-9-2320-280-20-2/3-34-fuel-filter-drain-hose-and-valve/"
+    ]
+   ],
+   "pn": "12446751",
+   "nsn": "4820014312499",
+   "tm": "COCK,DRAIN",
+   "qty": "1"
+  },
+  {
+   "n": "19/12",
+   "name": "Fuel filter drain hose",
+   "note": "The parts list names it only as a 26 inch hose. It is drawn here as the drain hose, which runs down from the drain valve.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5588767",
+   "nsn": "",
+   "tm": "HOSE MAKE FROM HOSE P/N,9438257,26 INCHES LONG",
+   "qty": "1"
+  },
+  {
+   "n": "10/10",
+   "name": "Fuel hose to the injection pump",
+   "note": "The parts list names it only as a 22 inch hose in the injection pump and fuel filter lines. Its path is estimated.",
+   "torque": "",
+   "modeled": true,
+   "pn": "23500024",
+   "nsn": "",
+   "tm": "HOSE,NONMETALLIC MAKE FROM HOSE,P/ N,9438257,22 INCHES LONG",
+   "qty": "1"
+  },
+  {
+   "n": "21/15",
+   "name": "Accelerator cable",
+   "note": "From the pedal, through the cowl, to the injection pump lever.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Accelerator linkage",
+     "/manuals/tm-9-2320-280-20-2/3-42-accelerator-linkage-maintenance/"
+    ]
+   ],
+   "pn": "35745-44",
+   "nsn": "2590011995423",
+   "tm": "CONTROL ASSEMBLY,PU",
    "qty": "1"
   },
   {
@@ -496,6 +628,12 @@
    "note": "",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Oil service",
+     "/manuals/tm-9-2320-280-20-2/3-5-engine-oil-service/"
+    ]
+   ],
    "pn": "PF1218",
    "nsn": "4330013988484",
    "tm": "FILTER ELEMENT,FLUI",
@@ -573,6 +711,12 @@
    "note": "Lies back on top of the fan shroud. Air comes down through the hood grille.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Removing the radiator and shroud",
+     "/manuals/tm-9-2320-280-20-2/3-61-radiator-and-fan-shroud-assembly-maintenance/"
+    ]
+   ],
    "pn": "12446985",
    "nsn": "2930014059885",
    "tm": "RADIATOR,ENGINE COO",
@@ -584,6 +728,12 @@
    "note": "Bolted on top of the radiator. It cools both engine oil and transmission fluid.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Oil cooler maintenance",
+     "/manuals/tm-9-2320-280-20-2/3-8-engine-and-transmission-oil-cooler-assembly-maintenance/"
+    ]
+   ],
    "pn": "19111",
    "nsn": "2930011687911",
    "tm": "COOLER,LUBRICATING",
@@ -606,6 +756,12 @@
    "note": "",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Fan drive and fan blade",
+     "/manuals/tm-9-2320-280-20-2/3-78-fan-drive-and-fan-blade-maintenance/"
+    ]
+   ],
    "pn": "4735-38449-02",
    "nsn": "4140012118403",
    "tm": "IMPELLER,FAN,CENTRI",
@@ -617,6 +773,12 @@
    "note": "Hydraulic. Power steering fluid pressure releases it, so with no pressure the fan runs all the time.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Fan drive and fan blade",
+     "/manuals/tm-9-2320-280-20-2/3-78-fan-drive-and-fan-blade-maintenance/"
+    ]
+   ],
    "pn": "1090-06404-01",
    "nsn": "2930011687870",
    "tm": "IMPELLER,FAN,AXIAL",
@@ -667,6 +829,23 @@
    "qty": "1"
   },
   {
+   "n": "30/14",
+   "name": "Thermostat bypass hose",
+   "note": "A short hose from the water crossover down to the water pump.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Replacing it",
+     "/manuals/tm-9-2320-280-20-2/3-67-thermostat-bypass-hose-replacement/"
+    ]
+   ],
+   "pn": "23500084",
+   "nsn": "",
+   "tm": "HOSE MAKE FROM HOSE,P/N 4377,5 INCHES LONG 6.2/6.5 DETUNED",
+   "qty": "1"
+  },
+  {
    "n": "29/2",
    "name": "Upper radiator hose",
    "note": "From the water outlet to the radiator.",
@@ -700,6 +879,23 @@
    "qty": "1"
   },
   {
+   "n": "29/9",
+   "name": "Coolant draincock",
+   "note": "On the lower radiator tube. Open it to drain the cooling system.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Draining and filling",
+     "/manuals/tm-9-2320-280-20-2/3-60-cooling-system-servicing/"
+    ]
+   ],
+   "pn": "DC603-2",
+   "nsn": "4820007529040",
+   "tm": "COCK,DRAIN",
+   "qty": "1"
+  },
+  {
    "n": "29/12",
    "name": "Water pump inlet hose",
    "note": "From the lower tube up to the water pump.",
@@ -716,9 +912,30 @@
    "note": "Check and top up the coolant here, not at the radiator. At the right rear, strapped in behind the air cleaner.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Replacing it",
+     "/manuals/tm-9-2320-280-20-2/3-64-surge-tank-replacement/"
+    ],
+    [
+     "Draining and filling",
+     "/manuals/tm-9-2320-280-20-2/3-60-cooling-system-servicing/"
+    ]
+   ],
    "pn": "12340061",
    "nsn": "2930012565350",
    "tm": "TANK,RADIATOR,OVERF",
+   "qty": "1"
+  },
+  {
+   "n": "27/2",
+   "name": "Surge tank cap",
+   "note": "A 15 psi pressure cap. Never open it hot.",
+   "torque": "",
+   "modeled": true,
+   "pn": "R17",
+   "nsn": "2930014267711",
+   "tm": "CAP,FILLER OPENING 15 PSI",
    "qty": "1"
   },
   {
@@ -744,11 +961,72 @@
    "qty": "2"
   },
   {
+   "n": "27/15",
+   "name": "Surge tank overflow hose",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Replacing it",
+     "/manuals/tm-9-2320-280-20-2/3-74-surge-tank-overflow-hose-replacement/"
+    ]
+   ],
+   "pn": "5578999",
+   "nsn": "",
+   "tm": "HOSE MAKE FROM HOSE,P/N ET029, 18 INCHES LONG",
+   "qty": "1"
+  },
+  {
+   "n": "32/2",
+   "name": "Drivebelts, water pump and power steering",
+   "note": "A matched set. It runs around the crankshaft, water pump and power steering pump pulleys. Replace the set together, never one belt.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Replacing these belts",
+     "/manuals/tm-9-2320-280-20-2/3-80-power-steering-drivebelt-set-replacement/"
+    ],
+    [
+     "Adjusting the belts",
+     "/manuals/tm-9-2320-280-20-2/3-82-drivebelts-adjustment/"
+    ]
+   ],
+   "pn": "43-5791",
+   "nsn": "3030003792815",
+   "tm": "BELTS,V,MATCHED SET",
+   "qty": "1"
+  },
+  {
+   "n": "35/1",
+   "name": "Drivebelts, alternator",
+   "note": "The second matched set, in front of the first. It also runs around the alternator pulley.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Replacing these belts",
+     "/manuals/tm-9-2320-280-20-2/3-81-alternator-drivebelt-set-replacement/"
+    ]
+   ],
+   "pn": "12339359-12",
+   "nsn": "3030012826968",
+   "tm": "BELTS,V,MATCHED SET",
+   "qty": "1"
+  },
+  {
    "n": "35/6",
    "name": "Alternator, 60 amp",
    "note": "High on the left front of the engine. Other trucks carry a 100 or 200 amp unit in the same place.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "60 ampere alternator",
+     "/manuals/tm-9-2320-280-20-2/4-2-60-ampere-alternator-maintenance/"
+    ]
+   ],
    "pn": "10929868",
    "nsn": "2920009092483",
    "tm": "GENERATOR,ENGINE AC",
@@ -760,9 +1038,43 @@
    "note": "Low on the right side, at the back of the engine.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Replacing it",
+     "/manuals/tm-9-2320-280-20-2/4-8-starter-replacement/"
+    ]
+   ],
    "pn": "MFY-6701UT",
    "nsn": "2920011687891",
    "tm": "STARTER,ENGINE,ELEC 24 VOLT",
+   "qty": "1"
+  },
+  {
+   "n": "68/5",
+   "name": "Horn",
+   "note": "On an angle bracket. Its place at the left front is estimated.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Replacing it",
+     "/manuals/tm-9-2320-280-20-2/4-22-horn-replacement/"
+    ]
+   ],
+   "pn": "9630",
+   "nsn": "2590006830598",
+   "tm": "HORN,ELECTRICAL",
+   "qty": "1"
+  },
+  {
+   "n": "68/2",
+   "name": "Horn bracket",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338609",
+   "nsn": "5340011897558",
+   "tm": "BRACKET,ANGLE",
    "qty": "1"
   },
   {
@@ -771,9 +1083,37 @@
    "note": "Low on the left front. One pump feeds the brake booster, the steering gear and the fan clutch.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Pump, pulley and bracket",
+     "/manuals/tm-9-2320-280-20-2/8-24-power-steering-pump-pulley-and-bracket-maintenance-6-2l/"
+    ]
+   ],
    "pn": "12339495",
    "nsn": "2530011687876",
    "tm": "PUMP ASSEMBLY,POWER",
+   "qty": "1"
+  },
+  {
+   "n": "176/2",
+   "name": "Power steering reservoir",
+   "note": "Part of the pump. Check the fluid with the dipstick in its cap.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740430",
+   "nsn": "",
+   "tm": "RESERVOIR ASSEMBLY",
+   "qty": "1"
+  },
+  {
+   "n": "176/1",
+   "name": "Power steering dipstick cap",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "7834183",
+   "nsn": "6680011522845",
+   "tm": "GAGE ROD-CAP,LIQUID",
    "qty": "1"
   },
   {
@@ -809,11 +1149,34 @@
    "qty": "1"
   },
   {
+   "n": "169/17",
+   "name": "Intermediate steering shaft",
+   "note": "Joins the steering column at the cowl to the steering gear, with a universal joint at each end.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Replacing it",
+     "/manuals/tm-9-2320-280-20-2/8-20-intermediate-steering-shaft-replacement/"
+    ]
+   ],
+   "pn": "902-04-48-244",
+   "nsn": "2520012142565",
+   "tm": "PROPELLER SHAFT WIT",
+   "qty": "1"
+  },
+  {
    "n": "178/13",
    "name": "Power steering cooler",
    "note": "A loop of finned tube bolted across the oil cooler. Bent fins cool less, which can damage the pump or gear.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Replacing it",
+     "/manuals/tm-9-2320-280-20-2/8-28-power-steering-cooler-replacement/"
+    ]
+   ],
    "pn": "12342142",
    "nsn": "2520013162630",
    "tm": "COOLER,FLUID,TRANSM",
@@ -825,6 +1188,12 @@
    "note": "On the left side of the cowl. Check the brake fluid here.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Master cylinder maintenance",
+     "/manuals/tm-9-2320-280-20-2/7-13-master-cylinder-maintenance/"
+    ]
+   ],
    "pn": "12342898",
    "nsn": "2530013579776",
    "tm": "CYLINDER ASSEMBLY,H",
@@ -853,6 +1222,12 @@
    "note": "A solenoid valve in the return line, at the left rear. It sends or cuts the fluid pressure that releases the fan clutch.",
    "torque": "",
    "modeled": true,
+   "links": [
+    [
+     "Control valve maintenance",
+     "/manuals/tm-9-2320-280-20-2/8-26-power-steering-system-hydraulic-control-valve-maintenance/"
+    ]
+   ],
    "pn": "12339982",
    "nsn": "4810011925817",
    "tm": "VALVE,SOLENOID",
@@ -1000,6 +1375,45 @@
    "nsn": "2510012491600",
    "tm": "FRAME,STRUCTURAL,VE R.H",
    "qty": "1"
+  },
+  {
+   "n": "181/17",
+   "name": "Airlift bracket, right",
+   "note": "The lifting loop that stands up through the hood. The fan shroud and radiator supports bolt to it.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342362",
+   "nsn": "5340013170147",
+   "tm": "BRACKET,MOUNTING R.H., USBL EFF 100,000 AND ABOVE",
+   "qty": "1"
+  },
+  {
+   "n": "181/4",
+   "name": "Airlift bracket, left",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342361",
+   "nsn": "5340013171470",
+   "tm": "BRACKET,MOUNTING L.H",
+   "qty": "1"
+  },
+  {
+   "n": "26/3",
+   "name": "Radiator support, right",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Replacing it",
+     "/manuals/tm-9-2320-280-20-2/3-63-radiator-support-replacement/"
+    ]
+   ],
+   "pn": "12339165-2",
+   "nsn": "2930012188103",
+   "tm": "SUPPORT,RADIATOR R.H",
+   "qty": "1"
   }
  ],
  "pieces": [
@@ -1084,6 +1498,26 @@
    "color": "hot"
   },
   {
+   "k": "19:10",
+   "n": "19/10",
+   "color": "amber"
+  },
+  {
+   "k": "19:12",
+   "n": "19/12",
+   "color": "rubber"
+  },
+  {
+   "k": "10:10",
+   "n": "10/10",
+   "color": "hot"
+  },
+  {
+   "k": "21:15",
+   "n": "21/15",
+   "color": "steel"
+  },
+  {
    "k": "6:7",
    "n": "6/7",
    "color": "brass"
@@ -1164,6 +1598,11 @@
    "color": "steel"
   },
   {
+   "k": "30:14",
+   "n": "30/14",
+   "color": "rubber"
+  },
+  {
    "k": "29:2",
    "n": "29/2",
    "color": "rubber"
@@ -1179,6 +1618,11 @@
    "color": "steel"
   },
   {
+   "k": "29:9",
+   "n": "29/9",
+   "color": "brass"
+  },
+  {
    "k": "29:12",
    "n": "29/12",
    "color": "rubber"
@@ -1189,6 +1633,11 @@
    "color": "olive"
   },
   {
+   "k": "27:2",
+   "n": "27/2",
+   "color": "amber"
+  },
+  {
    "k": "27:9",
    "n": "27/9",
    "color": "rubber"
@@ -1196,6 +1645,21 @@
   {
    "k": "27:5",
    "n": "27/5",
+   "color": "rubber"
+  },
+  {
+   "k": "27:15",
+   "n": "27/15",
+   "color": "rubber"
+  },
+  {
+   "k": "32:2",
+   "n": "32/2",
+   "color": "rubber"
+  },
+  {
+   "k": "35:1",
+   "n": "35/1",
    "color": "rubber"
   },
   {
@@ -1209,9 +1673,29 @@
    "color": "dark"
   },
   {
+   "k": "68:5",
+   "n": "68/5",
+   "color": "dark"
+  },
+  {
+   "k": "68:2",
+   "n": "68/2",
+   "color": "steel"
+  },
+  {
    "k": "174:5",
    "n": "174/5",
    "color": "hot"
+  },
+  {
+   "k": "176:2",
+   "n": "176/2",
+   "color": "hot"
+  },
+  {
+   "k": "176:1",
+   "n": "176/1",
+   "color": "amber"
   },
   {
    "k": "174:11",
@@ -1222,6 +1706,11 @@
    "k": "171:1",
    "n": "171/1",
    "color": "olive"
+  },
+  {
+   "k": "169:17",
+   "n": "169/17",
+   "color": "steel"
   },
   {
    "k": "178:13",
@@ -1309,13 +1798,33 @@
    "color": "olive"
   },
   {
-   "k": "ctx:airlift",
+   "k": "181:17",
+   "n": "181/17",
+   "color": "olive"
+  },
+  {
+   "k": "181:4",
+   "n": "181/4",
+   "color": "olive"
+  },
+  {
+   "k": "26:3",
+   "n": "26/3",
+   "color": "steel"
+  },
+  {
+   "k": "26:3b",
+   "n": "26/3",
+   "color": "steel"
+  },
+  {
+   "k": "ctx:cowl",
    "n": "",
    "color": "steel",
    "ctx": true
   },
   {
-   "k": "ctx:cowl",
+   "k": "ctx:body",
    "n": "",
    "color": "steel",
    "ctx": true
