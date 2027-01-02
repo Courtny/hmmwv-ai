@@ -19,6 +19,7 @@ import tb430209 from "@/data/manuals/tb-43-0209.json";
 import tm430139 from "@/data/manuals/tm-43-0139.json";
 import { repairSections, withoutPageFeet } from "./manualRepairs";
 import { fixCaption, fixGroup, fixHeading, fixText, fixTitle, spelled, withoutTitleTail } from "./textFixes";
+import { withCharts } from "./charts";
 import { withoutTableText } from "./tableText";
 import { namedImage } from "./imageNames";
 import { byDesignation } from "./data";
@@ -37,7 +38,11 @@ export type Block =
   | { t: "rows"; rows: string[][] }
   | { t: "fig"; id: string }
   | { t: "tbl"; id: string; key: string | null }
-  | ({ t: "setup" } & SetupBox);
+  | ({ t: "setup" } & SetupBox)
+  /** A troubleshooting chart page (lib/charts.ts). */
+  | { t: "chart"; pdf: number }
+  /** Captured text kept below a page scan, folded away. */
+  | { t: "folded"; blocks: Block[] };
 
 /** An "INITIAL SETUP" box, column by column (scripts/build_setup.py). */
 export type SetupBox = { heading: string; columns: { title: string | null; items: string[] }[][] };
@@ -379,7 +384,7 @@ export const manuals: Manual[] = captured.map((m) => {
   data: {
     ...m.data,
     toc: Object.fromEntries(Object.entries(m.data.toc).map(([k, t]) => [k, fixHeading(t)])),
-    sections: repairSections(m.data.sections, m.data.figures, setupBoxes[m.id] ?? {}).map((s) => {
+    sections: withCharts(repairSections(m.data.sections, m.data.figures, setupBoxes[m.id] ?? {}).map((s) => {
       // "117-19" is 7-19 with a stray rule in front, the second page of that paragraph.
       const title = fixTitle(s.title, m.id, s.id), id = s.id === "117-19" ? "7-19" : s.id;
       const blocks = withoutTableText(withoutPageFeet(fixBlocks(s.blocks, m.id)), tables, m.data.figures);
@@ -390,7 +395,7 @@ export const manuals: Manual[] = captured.map((m) => {
         if (text !== head.text) blocks.splice(first, 1, ...(text ? [{ ...head, text }] : []));
       }
       return { ...s, id, title, blocks, section: s.section && fixGroup(s.section, m.id), chapter: s.chapter && (s.kind === "wp" ? fixGroup(s.chapter, m.id) : s.chapter) };
-    }),
+    }), m.id),
     // Image paths carry what they show, for image search (lib/imageNames.ts). They are built from
     // the words as captured, so a spelling fix does not move an image.
     cover: { ...m.data.cover, image: namedImage(m.data.cover.image, m.number, m.subject, m.noun) },
