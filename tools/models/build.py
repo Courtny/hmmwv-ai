@@ -93,7 +93,7 @@ def check(parts, allow):
     if bad:
         print("  INVALID", bad)
     bb = {k: [(x, x.bounding_box()) for x in s.solids()] for k, s in parts.items()}
-    K = list(parts)
+    K = [k for k in parts if not k.startswith("ctx:")]
     hit = lambda A, B: not any(getattr(A.min, d) > getattr(B.max, d) or getattr(B.min, d) > getattr(A.max, d) for d in "XYZ")
     for i, a in enumerate(K):
         for b in K[i + 1:]:
