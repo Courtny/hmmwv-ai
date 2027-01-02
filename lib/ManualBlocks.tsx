@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { calloutKind } from "./callouts";
+import { ChartBlock } from "./ChartBlock";
 import type { Block, Manual, Section } from "./manuals";
 import { credit, pdfUrl, show, partsListSections, sectionPath } from "./manuals";
 import { proceduresForFigure, procedurePath } from "./procedures";
@@ -83,6 +84,15 @@ export function ManualBlocks({ m, s }: { m: Manual; s: Section }) {
                   </div>
                 ))}
               </section>
+            );
+          case "chart":
+            return <ChartBlock key={i} m={m} pdf={b.pdf} printed={printed} title={s.title} />;
+          case "folded":
+            return (
+              <details key={i} className="tm-folded">
+                <summary>Text of this page</summary>
+                <ManualBlocks m={m} s={{ ...s, blocks: b.blocks }} />
+              </details>
             );
           case "fig":
             return plated && plateFor(m.id, b.id) ? null : <FigureBlock key={i} m={m} id={b.id} />;
