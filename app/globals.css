@@ -16,7 +16,7 @@ a{color:inherit}a:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto}
 .brand{display:flex;align-items:center;gap:14px;padding:14px 16px;font-weight:600;font-size:19px;line-height:26px;letter-spacing:-.02em;text-transform:uppercase}
 .mark{display:block;flex:none}
-.top nav{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(130px,auto)}
+.top nav{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(100px,auto)}
 .top nav a{border-left:1px solid var(--line);padding:10px 12px 22px;font:400 11px/1.5 var(--mono);text-transform:uppercase}
 .top nav a:hover{background:var(--olive);color:var(--paper)}
 /* Footer: outlined wordmark over a green bar */
@@ -132,10 +132,13 @@ html:has(.drawer[open]){overflow:hidden}
 .part-smr{margin:0}.part-smr>div{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
 .part-smr dt{color:var(--ink);font-weight:500}.part-smr dd{margin:0;font-size:14px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media(max-width:860px){
+/* Eight links and the name need about 1220px; below that the menu gets its own row */
+@media(max-width:1220px){
   .bar{grid-template-columns:1fr}
-  .top nav{grid-auto-columns:1fr;border-top:1px solid var(--line)}
-  .top nav a{font-size:10px;padding:10px 6px 14px}.top nav a:first-child{border-left:0}
+  .top nav{grid-auto-columns:1fr;border-top:1px solid var(--line)}.top nav a:first-child{border-left:0}
+}
+@media(max-width:860px){
+  .top nav a{font-size:10px;padding:10px 6px 14px}
 }
 @media(max-width:700px){.wrap{padding:0 20px}.word{padding:22px 12px}.sec{padding-top:44px}.wrap>.sec+.sec{margin-top:44px;padding-top:32px}}
 /* Procedures: traced diagram with linked callouts */
@@ -501,7 +504,7 @@ body:has(.dw) .frame{max-width:none;margin:0;border:0}
 .checks dd{margin:0;padding:8px 12px}
 @media(max-width:600px){.wire{grid-template-columns:minmax(0,1fr)}.checks>li{grid-template-columns:36px minmax(0,1fr)}}
 /* Phone header: six items do not fit one row, so two rows of three */
-@media(max-width:600px){.top nav{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))}.top nav a{padding:12px 10px;border-left:0}.top nav a:not(:nth-child(3n+1)){border-left:1px solid var(--line)}.top nav a:nth-child(n+4){border-top:1px solid var(--line)}}
+@media(max-width:600px){.top nav{grid-auto-flow:row;grid-template-columns:repeat(12,minmax(0,1fr))}.top nav a{grid-column:span 3;padding:12px 10px;border-left:0}.top nav a:nth-child(n+5){grid-column:span 4;border-top:1px solid var(--line)}.top nav a:not(:nth-child(1),:nth-child(5)){border-left:1px solid var(--line)}}
 
 /* ---------- Search ---------- */
 .hits{display:flex;flex-direction:column}
@@ -515,3 +518,48 @@ body:has(.dw) .frame{max-width:none;margin:0;border:0}
 /* On a phone, search sits beside the name so the nav keeps its two rows */
 @media(max-width:600px){.top .bar{position:relative}.top nav a.find{position:absolute;top:0;right:0;border:0;border-left:1px solid var(--line);height:54px;display:flex;align-items:center;padding:0 12px}.top .brand{padding-right:72px;gap:10px;font-size:min(17px,4.3vw);white-space:nowrap}}
 @media(max-width:600px){.j1t th,.j1t td{padding-left:10px;padding-right:10px}}
+
+/* ---------- 3D models: stage beside its controls, then the parts list ---------- */
+.mdl-head{gap:16px}
+.mdl{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(300px,1fr);border:1px solid var(--line);margin-top:28px}
+.mdl-stage{position:relative;height:min(76vh,680px);background:var(--card);overflow:hidden;touch-action:none;scroll-margin-top:8px}
+.mdl-stage canvas{position:absolute;inset:0;display:block;cursor:grab}
+.mdl-stage canvas:active{cursor:grabbing}
+.mdl-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.mdl-wait{position:absolute;left:0;bottom:0;margin:0;padding:8px 12px;background:var(--paper);border:solid var(--line);border-width:1px 1px 0 0}
+.mdl-tags{position:absolute;inset:0;pointer-events:none}
+.mdl-tags b{position:absolute;left:0;top:0;min-width:24px;height:22px;padding:0 5px;display:flex;align-items:center;justify-content:center;background:var(--paper);border:1px solid var(--ink);font:500 12px/1 var(--mono)}
+.mdl-tags b[hidden]{display:none}
+.mdl-tags b.on{background:var(--rust);border-color:var(--rust);color:#fff}
+.mdl-side{display:flex;flex-direction:column;border-left:1px solid var(--line)}
+.mdl-step{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:start;padding:16px;border-bottom:1px solid var(--line)}
+.mdl-step p{margin:0;font-weight:500;min-height:5.8em}.mdl-step p .mono{display:block;margin-bottom:2px}
+.mdl-step input{grid-column:1/-1;width:100%;height:44px;margin:0;accent-color:var(--rust);cursor:pointer}
+.mdl-play{min-height:44px;padding:0 16px;border:0;background:var(--rust);color:#fff;font:500 11px var(--mono);text-transform:uppercase;cursor:pointer}
+.mdl-play:hover{background:var(--ink)}
+.mdl-tools{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.mdl-tools button{min-height:48px;padding:0 12px;border:0;background:var(--paper);color:var(--ink);font:400 11px var(--mono);text-transform:uppercase;text-align:left;cursor:pointer}
+.mdl-tools button:last-child:nth-child(odd){grid-column:1/-1}
+.mdl-tools button:hover{background:var(--tint)}
+.mdl-tools button[aria-pressed=true]{background:var(--olive);color:var(--paper)}
+.mdl-play:focus-visible,.mdl-tools button:focus-visible,.mdl-step input:focus-visible,.mdl-list button:focus-visible{outline:2px solid var(--hot);outline-offset:-2px}
+.mdl-card{display:flex;flex-direction:column;gap:10px;padding:16px;flex:1}
+.mdl-card h2{font-size:24px;line-height:1.05}.mdl-card p{margin:0}
+.mdl-card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);border-top:1px solid var(--line)}
+.mdl-card dt,.mdl-card dd{margin:0;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.mdl-card dt{padding-right:16px;color:var(--muted)}.mdl-card dd{font-weight:500;overflow-wrap:anywhere}
+.mdl-list{list-style:none;margin:0;padding:1px 0 0 1px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.mdl-list li{margin:-1px 0 0 -1px;border:1px solid var(--line)}
+.mdl-list button{width:100%;height:100%;min-height:56px;display:grid;grid-template-columns:minmax(34px,auto) minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 12px;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.mdl-list button>span:nth-child(2){display:flex;flex-direction:column;line-height:1.3}.mdl-list strong{font-weight:500}
+.mdl-list .mono{overflow-wrap:anywhere}
+.mdl-list button:hover{background:var(--tint)}.mdl-list button[aria-current]{background:var(--olive);color:var(--paper)}.mdl-list button[aria-current] .mono{color:var(--paper)}
+.mdl-steps{margin:0;padding-left:28px;max-width:70ch;display:flex;flex-direction:column;gap:8px}
+.mdl-steps li::marker{font:500 14px var(--mono);color:var(--olive)}
+.mdl-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.mdl-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;display:block;background:var(--card);margin-bottom:6px}
+@media(max-width:860px){
+  .mdl{grid-template-columns:minmax(0,1fr);margin-inline:-20px;border-width:1px 0}
+  .mdl-stage{height:min(48vh,440px)}.mdl-side{border-left:0;border-top:1px solid var(--line)}
+  .mdl-step p{min-height:4.4em}
+}

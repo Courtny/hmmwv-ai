@@ -1,0 +1,1098 @@
+{
+ "title": "Front suspension",
+ "short": "Front suspension",
+ "lede": "Two control arms swing up and down on the frame, with a ball joint at the end of each to hold the geared hub. A coil spring carries the weight and a shock absorber inside it settles the motion.",
+ "fits": "M998 series, basic and A1 trucks. Left front corner shown, without the frame, hub or half shaft.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "144",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "With the lower arm supported, remove the two capscrews at the shock bracket.",
+  "Remove the upper locknut, washer and pin. Take the shock and its bracket out through the lower arm.",
+  "Take the locknut, pin, washer and bracket off the shock.",
+  "Remove the cotter pins and slotted nuts at the ball joints.",
+  "Remove the four locknuts, washers and capscrews at the lower ball joint.",
+  "Lower the arm and take out the coil spring.",
+  "Remove the four locknuts, washers and capscrews at the upper ball joint, then the joint and its retainer.",
+  "Remove the pivot locknuts, washers and capscrews. Both arms come off the frame brackets."
+ ],
+ "how": [
+  [
+   "Two arms keep the wheel upright",
+   "The upper and lower arms move together, so the wheel goes up and down without tipping much."
+  ],
+  [
+   "Ball joints let it steer",
+   "The hub turns on the two ball joints while the arms swing."
+  ],
+  [
+   "The spring holds the truck up",
+   "It sits between the frame and the lower arm."
+  ],
+  [
+   "The shock stops the bounce",
+   "It runs through the middle of the spring and resists fast movement in both directions."
+  ]
+ ],
+ "basis": [
+  "Screw sizes are printed. The arms, spring and shock are estimated from plates 144, 192 and 193. The spring's wire size and number of turns have not been checked.",
+  "The frame brackets and the spring seat are left out."
+ ],
+ "view": [
+  0.5,
+  -1,
+  0.4
+ ],
+ "order": "TM 9-2320-280-20-2, paragraphs 6-26 through 6-31",
+ "slug": "front-suspension",
+ "figures": [
+  {
+   "id": "144",
+   "slug": "fig-144-front-control-arms-ball-joints-and-mounting-hardware"
+  },
+  {
+   "id": "192",
+   "slug": "fig-192-springs-front-and-rear"
+  },
+  {
+   "id": "193",
+   "slug": "fig-193-shock-absorbers-front-and-rear"
+  }
+ ],
+ "cut": "y",
+ "spin": null,
+ "conflicts": [],
+ "ghost": [],
+ "parts": [
+  {
+   "n": "1",
+   "name": "Pivot capscrews",
+   "note": "Three of the four pivots on each side. The fourth uses item 22.",
+   "torque": "260 lb-ft at the locknuts",
+   "modeled": true,
+   "pn": "B1821BH075C475N",
+   "nsn": "5305009474361",
+   "tm": "SCREW,CAP,HEXAGON H 3/4-10 X 4.75",
+   "qty": "6"
+  },
+  {
+   "n": "2",
+   "name": "Pivot washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2436168",
+   "nsn": "5310011474052",
+   "tm": "WASHER,FLAT 3/4",
+   "qty": "16"
+  },
+  {
+   "n": "3",
+   "name": "Pivot locknuts",
+   "note": "",
+   "torque": "260 lb-ft",
+   "modeled": true,
+   "pn": "MS51943-45",
+   "nsn": "5310004093333",
+   "tm": "NUT,SELF-LOCKING,HE 3/4-10",
+   "qty": "8"
+  },
+  {
+   "n": "4",
+   "name": "Upper ball joint locknuts",
+   "note": "The manual prints two different torques. The parts list gives basic and A1 trucks a 5/16 nut, MS51943-33, but the only screw it prints is 3/8-24. The 3/8 nut that fits it is shown.",
+   "torque": "37 lb-ft (para. 6-26) or 21 lb-ft (para. 6-28)",
+   "modeled": true,
+   "pn": "MS51943-36",
+   "nsn": "5310008140672",
+   "tm": "NUT,SELF-LOCKING,HE 3/8-24",
+   "qty": "8"
+  },
+  {
+   "n": "5",
+   "name": "Upper ball joint washers",
+   "note": "Shown in 3/8 to match the screw. The list gives 5/16, 2436162, for basic and A1 trucks.",
+   "torque": "",
+   "modeled": true,
+   "pn": "2436163",
+   "nsn": "5310014124013",
+   "tm": "WASHER,FLAT 3/8",
+   "qty": "16"
+  },
+  {
+   "n": "6",
+   "name": "Upper control arm, left",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5584769",
+   "nsn": "2530011757211",
+   "tm": "ARM,CONTROL,VEHICUL FRONT,L.H",
+   "qty": "1"
+  },
+  {
+   "n": "7",
+   "name": "Upper arm bushings",
+   "note": "Rubber lets the arm swing without metal touching metal.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338270",
+   "nsn": "3120011865527",
+   "tm": "BUSHING,SLEEVE",
+   "qty": "2"
+  },
+  {
+   "n": "8",
+   "name": "Upper ball joint",
+   "note": "Bolts on top of the upper arm.",
+   "torque": "",
+   "modeled": true,
+   "pn": "C-205-TEZ-35",
+   "nsn": "2530011883685",
+   "tm": "PARTS KIT,BALL JOIN",
+   "qty": "2"
+  },
+  {
+   "n": "9",
+   "name": "Grease fitting, upper",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS15001-1",
+   "nsn": "4730000504203",
+   "tm": "FITTING,LUBRICATION",
+   "qty": "1"
+  },
+  {
+   "n": "10",
+   "name": "Slotted nut, upper",
+   "note": "The manual prints two different torques. Never back it off to fit the cotter pin.",
+   "torque": "73 lb-ft (para. 6-26) or 65 lb-ft (para. 6-11)",
+   "modeled": true,
+   "pn": "MS35692-54",
+   "nsn": "5310008507004",
+   "tm": "NUT,PLAIN,SLOTTED,H 5/8-18",
+   "qty": "1"
+  },
+  {
+   "n": "11",
+   "name": "Ball joint retainer",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338320",
+   "nsn": "2530012101324",
+   "tm": "RETAINER,BALL JOINT UPPER",
+   "qty": "2"
+  },
+  {
+   "n": "12",
+   "name": "Upper ball joint capscrews",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12460159",
+   "nsn": "5305014125994",
+   "tm": "SCREW,CAP,HEXAGON H 3/8-24 X 1.375",
+   "qty": "8"
+  },
+  {
+   "n": "13",
+   "name": "Cotter pins",
+   "note": "Always replaced.",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS24665-355",
+   "nsn": "5315000120123",
+   "tm": "PIN,COTTER 1/8 X 1-1/4",
+   "qty": "4"
+  },
+  {
+   "n": "14",
+   "name": "Lower ball joint locknuts",
+   "note": "",
+   "torque": "35 lb-ft",
+   "modeled": true,
+   "pn": "MS51943-35",
+   "nsn": "5310009359021",
+   "tm": "NUT,SELF-LOCKING,HE 3/8-16",
+   "qty": "8"
+  },
+  {
+   "n": "15",
+   "name": "Lower ball joint washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2436163",
+   "nsn": "5310014124013",
+   "tm": "WASHER,FLAT 3/8",
+   "qty": "16"
+  },
+  {
+   "n": "16",
+   "name": "Lower ball joint capscrews",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "B1821BH038C138N",
+   "nsn": "5305006882111",
+   "tm": "SCREW,CAP,HEXAGON H 3/8-16 X 1.375",
+   "qty": "8"
+  },
+  {
+   "n": "17",
+   "name": "Lower ball joint",
+   "note": "Basic trucks are listed with 12338328. Bolts under the lower arm.",
+   "torque": "",
+   "modeled": true,
+   "pn": "6006645",
+   "nsn": "3040014229390",
+   "tm": "BALL JOINT LOWER",
+   "qty": "2"
+  },
+  {
+   "n": "18",
+   "name": "Slotted nut, lower",
+   "note": "",
+   "torque": "73 lb-ft",
+   "modeled": true,
+   "pn": "MS35692-54",
+   "nsn": "5310008507004",
+   "tm": "NUT,PLAIN,SLOTTED,H 5/8-18",
+   "qty": "1"
+  },
+  {
+   "n": "19",
+   "name": "Grease fitting, lower",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS15001-1",
+   "nsn": "4730000504203",
+   "tm": "FITTING,LUBRICATION",
+   "qty": "1"
+  },
+  {
+   "n": "20",
+   "name": "Lower control arm, left",
+   "note": "Carries the spring, so it takes the truck's weight.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5579474",
+   "nsn": "2530011757213",
+   "tm": "ARM,CONTROL,VEHICUL LOWER FRONT, L.H",
+   "qty": "1"
+  },
+  {
+   "n": "21",
+   "name": "Lower arm bushings",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338270",
+   "nsn": "3120011865527",
+   "tm": "BUSHING,SLEEVE LOWER",
+   "qty": "2"
+  },
+  {
+   "n": "22",
+   "name": "Lower pivot capscrew, long",
+   "note": "One per side.",
+   "torque": "",
+   "modeled": true,
+   "pn": "B1821BH075C500N",
+   "nsn": "5305009474362",
+   "tm": "SCREW,CAP,HEXAGON H 3/4-10 X 5.00",
+   "qty": "2"
+  },
+  {
+   "n": "192/1",
+   "name": "Coil spring, front",
+   "note": "Its end has to sit in the pocket of the lower arm.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338316-1",
+   "nsn": "5360011794107",
+   "tm": "SPRING,HELICAL,COMP FRONT",
+   "qty": "2"
+  },
+  {
+   "n": "193/1",
+   "name": "Shock pins",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5595454",
+   "nsn": "5365011867764",
+   "tm": "BUSHING,MACHINE THR FRONT AND REAR, 1.00-14 X 3.17",
+   "qty": "8"
+  },
+  {
+   "n": "193/2",
+   "name": "Shock pin washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2065616",
+   "nsn": "5310011873485",
+   "tm": "WASHER,FLAT 1.00",
+   "qty": "8"
+  },
+  {
+   "n": "193/3",
+   "name": "Shock pin locknuts",
+   "note": "",
+   "torque": "300 lb-ft",
+   "modeled": true,
+   "pn": "12339206",
+   "nsn": "5310014391154",
+   "tm": "NUT,SELF-LOCKING,HE 1.00-14",
+   "qty": "8"
+  },
+  {
+   "n": "193/4",
+   "name": "Shock absorber, front",
+   "note": "Marked FRONT.",
+   "torque": "",
+   "modeled": true,
+   "pn": "70113",
+   "nsn": "2510011903862",
+   "tm": "SHOCK ABSORBER,DIRE FRONT SUSPENSION",
+   "qty": "2"
+  },
+  {
+   "n": "193/5",
+   "name": "Bracket washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS27183-21",
+   "nsn": "5310008238803",
+   "tm": "WASHER,FLAT 5/8",
+   "qty": "8"
+  },
+  {
+   "n": "193/6",
+   "name": "Bracket lockwashers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS35338-50",
+   "nsn": "5310008206653",
+   "tm": "WASHER,LOCK 5/8",
+   "qty": "8"
+  },
+  {
+   "n": "193/7",
+   "name": "Bracket capscrews",
+   "note": "",
+   "torque": "178 lb-ft",
+   "modeled": true,
+   "pn": "9424760",
+   "nsn": "5306012552661",
+   "tm": "BOLT,MACHINE 5/8-11 X 2.00",
+   "qty": "8"
+  },
+  {
+   "n": "193/8",
+   "name": "Lower shock bracket",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338315",
+   "nsn": "2510011877037",
+   "tm": "BRACKET,SHOCK MOUNT",
+   "qty": "4"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "20",
+   "n": "20",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     -120
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "6",
+   "n": "6",
+   "move": [
+    [
+     8,
+     0,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "21a",
+   "n": "21",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     -120
+    ],
+    [
+     8,
+     0,
+     62,
+     0
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "2La",
+   "n": "2",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     -120
+    ],
+    [
+     8,
+     0,
+     75,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "3La",
+   "n": "3",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     -120
+    ],
+    [
+     8,
+     0,
+     -40,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "21b",
+   "n": "21",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     -120
+    ],
+    [
+     8,
+     0,
+     -62,
+     0
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "1Lb",
+   "n": "1",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     -120
+    ],
+    [
+     8,
+     0,
+     -150,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "2Lb",
+   "n": "2",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     -120
+    ],
+    [
+     8,
+     0,
+     -75,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "3Lb",
+   "n": "3",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     -120
+    ],
+    [
+     8,
+     0,
+     40,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "22",
+   "n": "22",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     -120
+    ],
+    [
+     8,
+     0,
+     150,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "7a",
+   "n": "7",
+   "move": [
+    [
+     8,
+     0,
+     62,
+     0
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "1Ua",
+   "n": "1",
+   "move": [
+    [
+     8,
+     0,
+     150,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "2Ua",
+   "n": "2",
+   "move": [
+    [
+     8,
+     0,
+     75,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "3Ua",
+   "n": "3",
+   "move": [
+    [
+     8,
+     0,
+     -40,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "7b",
+   "n": "7",
+   "move": [
+    [
+     8,
+     0,
+     -62,
+     0
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "1Ub",
+   "n": "1",
+   "move": [
+    [
+     8,
+     0,
+     -150,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "2Ub",
+   "n": "2",
+   "move": [
+    [
+     8,
+     0,
+     -75,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "3Ub",
+   "n": "3",
+   "move": [
+    [
+     8,
+     0,
+     40,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "8",
+   "n": "8",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     70
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "17",
+   "n": "17",
+   "move": [
+    [
+     5,
+     110,
+     0,
+     -20
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "10",
+   "n": "10",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     -48
+    ],
+    [
+     7,
+     0,
+     0,
+     -45
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "18",
+   "n": "18",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     -55
+    ],
+    [
+     5,
+     110,
+     0,
+     -20
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "13a",
+   "n": "13",
+   "move": [
+    [
+     4,
+     0,
+     -95,
+     0
+    ],
+    [
+     7,
+     0,
+     0,
+     -45
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "13b",
+   "n": "13",
+   "move": [
+    [
+     4,
+     0,
+     -95,
+     0
+    ],
+    [
+     5,
+     110,
+     0,
+     -20
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "9",
+   "n": "9",
+   "move": [
+    [
+     7,
+     -45,
+     0,
+     105
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19",
+   "n": "19",
+   "move": [
+    [
+     5,
+     70,
+     0,
+     22
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "11",
+   "n": "11",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     -45
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "12",
+   "n": "12",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     -95
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5",
+   "n": "5",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     112
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "4",
+   "n": "4",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     135
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "16",
+   "n": "16",
+   "move": [
+    [
+     5,
+     0,
+     0,
+     -75
+    ],
+    [
+     5,
+     110,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "15",
+   "n": "15",
+   "move": [
+    [
+     5,
+     110,
+     0,
+     55
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "14",
+   "n": "14",
+   "move": [
+    [
+     5,
+     110,
+     0,
+     80
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "192:1",
+   "n": "192/1",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     10
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "193:4",
+   "n": "193/4",
+   "move": [
+    [
+     2,
+     0,
+     0,
+     -420
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "193:8",
+   "n": "193/8",
+   "move": [
+    [
+     2,
+     0,
+     0,
+     -420
+    ],
+    [
+     3,
+     0,
+     0,
+     -110
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "193:1a",
+   "n": "193/1",
+   "move": [
+    [
+     2,
+     0,
+     0,
+     -420
+    ],
+    [
+     3,
+     0,
+     -130,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "193:2a",
+   "n": "193/2",
+   "move": [
+    [
+     2,
+     0,
+     0,
+     -420
+    ],
+    [
+     3,
+     0,
+     -65,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "193:3a",
+   "n": "193/3",
+   "move": [
+    [
+     2,
+     0,
+     0,
+     -420
+    ],
+    [
+     3,
+     0,
+     80,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "193:1b",
+   "n": "193/1",
+   "move": [
+    [
+     2,
+     0,
+     -150,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "193:2b",
+   "n": "193/2",
+   "move": [
+    [
+     2,
+     0,
+     -75,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "193:3b",
+   "n": "193/3",
+   "move": [
+    [
+     2,
+     0,
+     95,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "193:7",
+   "n": "193/7",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     -310
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "193:6",
+   "n": "193/6",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     -285
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "193:5",
+   "n": "193/5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     -270
+    ]
+   ],
+   "color": "steel"
+  }
+ ]
+}

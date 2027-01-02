@@ -4,6 +4,7 @@ import { PhotoFigure } from "@/lib/ui";
 import { pageMeta } from "@/lib/seo";
 import { manuals, manualById, manualPath, credit } from "@/lib/manuals";
 import { proceduresFor } from "@/lib/procedures";
+import { models, MODELS_PATH } from "@/lib/models";
 import { DraftBoard } from "@/lib/DraftBoard";
 
 export const metadata = pageMeta({ title: "Humvee (HMMWV) Variants, Specs and Photos | hmmwv.ai", absoluteTitle: true, description: "Humvee (HMMWV) reference: every factory variant with engine, dimensions and performance data, credited photos, spec tables and Army technical manuals.", path: "/" });
@@ -28,6 +29,7 @@ export default function Home() {
     [`${photos.length} images, each with its credit printed beside it`, "Photos", "/photos/"],
     [`${tables.length} spec tables, values as printed`, "Tables", "/tables/"],
     [`${manuals.length} technical manuals with diagrams and parts lists`, "Manuals", "/manuals/"],
+    [`${models.length} assemblies to take apart in 3D`, "3D models", MODELS_PATH],
   ];
   const ticker = variants.slice(0, 18).map((v) => <span key={v.slug}>{v.designation} · {v.year}</span>);
   return (

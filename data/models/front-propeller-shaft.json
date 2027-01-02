@@ -1,0 +1,935 @@
+{
+ "title": "Front propeller shaft",
+ "short": "Propeller shaft",
+ "lede": "The two-piece drive shaft from the transfer case to the front differential. Three universal joints let it bend, and a sliding spline lets it change length.",
+ "fits": "A1 trucks and M1097, with the model 242 transfer case: U-bolts at the transfer case, straps at the differential.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "136",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "Remove the four capscrews and two bearing straps at the front differential.",
+  "Remove the four nuts, lockwashers and two U-bolts at the transfer case.",
+  "Remove the two nuts, washers and capscrews that hold the center bearing to the engine mount.",
+  "Mark both halves, then pull the coupling shaft out of the slip yoke.",
+  "Pry the dust cap off the slip yoke.",
+  "At each universal joint, remove the grease fitting and the snap rings.",
+  "Press out the bearing cups and take out the crosses."
+ ],
+ "how": [
+  [
+   "Universal joints bend",
+   "Each joint is a cross with four bearing cups. It passes the spin along even when the shafts don't line up."
+  ],
+  [
+   "The spline slides",
+   "The slip yoke rides on the coupling shaft's splines, so the whole shaft can get longer or shorter."
+  ],
+  [
+   "A bearing holds the middle",
+   "The center bearing keeps the long shaft from whipping. It bolts to an engine mount."
+  ],
+  [
+   "Full time, both axles",
+   "The transfer case always sends power to the front. This shaft turns whenever the truck moves."
+  ]
+ ],
+ "basis": [
+  "The tubes are drawn much shorter than the real shaft so the joints are easy to see. Screw sizes are printed. Everything else is estimated from the plate."
+ ],
+ "view": [
+  -0.35,
+  -1,
+  0.5
+ ],
+ "order": "TM 9-2320-280-20-2, paragraphs 6-2, 6-3 and 6-7",
+ "slug": "front-propeller-shaft",
+ "figures": [
+  {
+   "id": "136",
+   "slug": "fig-136-front-propeller-shaft-assemblies"
+  }
+ ],
+ "cut": "y",
+ "spin": null,
+ "conflicts": [],
+ "ghost": [],
+ "parts": [
+  {
+   "n": "1",
+   "name": "Bearing straps",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2-70-59",
+   "nsn": "5340011900807",
+   "tm": "STRAP,RETAINING USE WITH T-CASE P/N 5937387,12342643-1 AND 12447125",
+   "qty": "2"
+  },
+  {
+   "n": "2",
+   "name": "Strap capscrews",
+   "note": "",
+   "torque": "13-18 lb-ft",
+   "modeled": true,
+   "pn": "231401",
+   "nsn": "5306011905760",
+   "tm": "BOLT,SELF-LOCKING 1/4 28 X .62,USE WITH T-CASE P/N 5937387,12342643-1, AND 12447125",
+   "qty": "4"
+  },
+  {
+   "n": "3",
+   "name": "Center bearing nuts",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "9422299",
+   "nsn": "5310011504003",
+   "tm": "NUT,PLAIN,HEXAGON 7/16-14",
+   "qty": "2"
+  },
+  {
+   "n": "4",
+   "name": "Center bearing washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS27183-16",
+   "nsn": "5310008094085",
+   "tm": "WASHER,FLAT CARRIER BEARING,7/16",
+   "qty": "4"
+  },
+  {
+   "n": "5",
+   "name": "Center bearing capscrews",
+   "note": "",
+   "torque": "60 lb-ft",
+   "modeled": true,
+   "pn": "B1821BH044C100N",
+   "nsn": "5305000711786",
+   "tm": "SCREW,CAP,HEXAGON H 7/16-14 X 1.00",
+   "qty": "2"
+  },
+  {
+   "n": "6",
+   "name": "Coupling shaft assembly",
+   "note": "Items 7 through 12.",
+   "torque": "",
+   "modeled": false,
+   "pn": "12342620",
+   "nsn": "2520013569189",
+   "tm": "PROPELLER SHAFT,VEH",
+   "qty": "1"
+  },
+  {
+   "n": "7",
+   "name": "Bearing cups, rear joint",
+   "note": "Needle bearings inside. Tape them on when the shaft is off so the needles don't fall out.",
+   "torque": "",
+   "modeled": true,
+   "pn": "2-6-288X",
+   "nsn": "",
+   "tm": "BEARING RACE PART OF KIT P/N 5-213X",
+   "qty": "4"
+  },
+  {
+   "n": "8",
+   "name": "Cross, rear joint",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2-5-848X",
+   "nsn": "",
+   "tm": "CROSS ASSEMBLY PART OF KIT P/N 5-213X",
+   "qty": "1"
+  },
+  {
+   "n": "9",
+   "name": "Grease fitting, rear joint",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "500174-1",
+   "nsn": "4730000504203",
+   "tm": "FITTING,LUBRICATION",
+   "qty": "1"
+  },
+  {
+   "n": "10",
+   "name": "Snap rings, rear joint",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5226154",
+   "nsn": "5325001749829",
+   "tm": "RING,RETAINING PART OF KIT P/N 5- 213X PART OF KIT P/N 1-0153",
+   "qty": "4"
+  },
+  {
+   "n": "11",
+   "name": "Coupling shaft",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2-60-1081",
+   "nsn": "",
+   "tm": "PROPELLER SHAFT",
+   "qty": "1"
+  },
+  {
+   "n": "12",
+   "name": "Center bearing",
+   "note": "A ball bearing held in rubber, so shaft vibration doesn't reach the truck.",
+   "torque": "",
+   "modeled": true,
+   "pn": "211415X",
+   "nsn": "3130012039870",
+   "tm": "BEARING UNIT,BALL",
+   "qty": "1"
+  },
+  {
+   "n": "13",
+   "name": "U-bolts",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "EC12339050",
+   "nsn": "5306014651564",
+   "tm": "BOLT,U USE WITH T-CASE P/N 5937387, 12342643-1,AND 12447125",
+   "qty": "2"
+  },
+  {
+   "n": "14",
+   "name": "U-bolt nuts",
+   "note": "",
+   "torque": "13-18 lb-ft",
+   "modeled": true,
+   "pn": "MS51968-6",
+   "nsn": "5310009054600",
+   "tm": "NUT,PLAIN,HEXAGON",
+   "qty": "4"
+  },
+  {
+   "n": "15",
+   "name": "U-bolt lockwashers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS35338-45",
+   "nsn": "5310004079566",
+   "tm": "WASHER,LOCK",
+   "qty": "4"
+  },
+  {
+   "n": "16",
+   "name": "Front shaft assembly",
+   "note": "Items 17 through 24.",
+   "torque": "",
+   "modeled": false,
+   "pn": "5935394",
+   "nsn": "2520013575043",
+   "tm": "PROPELLER SHAFT USE WITH T-CASE P/N 5937387,12342643-1,AND 12447125",
+   "qty": "1"
+  },
+  {
+   "n": "17",
+   "name": "Dust cap",
+   "note": "Discarded at teardown. On the truck its grease fitting lines up with the wide spline.",
+   "torque": "",
+   "modeled": true,
+   "pn": "211121X",
+   "nsn": "5340011881017",
+   "tm": "CAP,PROTECTIVE,DUST",
+   "qty": "1"
+  },
+  {
+   "n": "18",
+   "name": "Grease fitting, dust cap",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "500174-1",
+   "nsn": "4730000504203",
+   "tm": "FITTING,LUBRICATION",
+   "qty": "1"
+  },
+  {
+   "n": "19",
+   "name": "Slip yoke",
+   "note": "Slides on the coupling shaft's splines as the axle and engine move.",
+   "torque": "",
+   "modeled": true,
+   "pn": "2-3-10021X",
+   "nsn": "",
+   "tm": "YOKE,UNIVERSAL",
+   "qty": "1"
+  },
+  {
+   "n": "20",
+   "name": "Bearing cups, front joints",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2-6-288X",
+   "nsn": "",
+   "tm": "BEARING RACE PART OF KIT P/N 5-213X",
+   "qty": "4"
+  },
+  {
+   "n": "21",
+   "name": "Crosses, front joints",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2-5-848X",
+   "nsn": "",
+   "tm": "CROSS ASSEMBLY PART OF KIT P/N 5- 213X",
+   "qty": "1"
+  },
+  {
+   "n": "22",
+   "name": "Grease fittings, front joints",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS15001-1",
+   "nsn": "4730000504203",
+   "tm": "FITTING,LUBRICATION",
+   "qty": "1"
+  },
+  {
+   "n": "23",
+   "name": "Snap rings, front joints",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5226154",
+   "nsn": "5325001749829",
+   "tm": "RING,RETAINING PART OF KIT P/N 5- 213X PART OF KIT P/N 1-0153",
+   "qty": "4"
+  },
+  {
+   "n": "24",
+   "name": "Front shaft",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "2-60-1082",
+   "nsn": "",
+   "tm": "PROPELLER SHAFT",
+   "qty": "1"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "8",
+   "n": "8",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "7t",
+   "n": "7",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ],
+    [
+     7,
+     0,
+     0,
+     34
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "7l",
+   "n": "7",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ],
+    [
+     7,
+     0,
+     34,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "7b",
+   "n": "7",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ],
+    [
+     7,
+     0,
+     0,
+     -34
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "7r",
+   "n": "7",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ],
+    [
+     7,
+     0,
+     -34,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "9",
+   "n": "9",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     -60,
+     60
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "10b",
+   "n": "10",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     -62
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "10t",
+   "n": "10",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     62
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "21a",
+   "n": "21",
+   "color": "hot"
+  },
+  {
+   "k": "20at",
+   "n": "20",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     34
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20al",
+   "n": "20",
+   "move": [
+    [
+     7,
+     0,
+     34,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20ab",
+   "n": "20",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     -34
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20ar",
+   "n": "20",
+   "move": [
+    [
+     7,
+     0,
+     -34,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "22a",
+   "n": "22",
+   "move": [
+    [
+     6,
+     0,
+     -60,
+     60
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "23ab",
+   "n": "23",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     -62
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "23at",
+   "n": "23",
+   "move": [
+    [
+     6,
+     0,
+     0,
+     62
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "23ar",
+   "n": "23",
+   "move": [
+    [
+     6,
+     0,
+     -62,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "23al",
+   "n": "23",
+   "move": [
+    [
+     6,
+     0,
+     62,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "21b",
+   "n": "21",
+   "color": "hot"
+  },
+  {
+   "k": "20bt",
+   "n": "20",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     34
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20bl",
+   "n": "20",
+   "move": [
+    [
+     7,
+     0,
+     34,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20bb",
+   "n": "20",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     -34
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20br",
+   "n": "20",
+   "move": [
+    [
+     7,
+     0,
+     -34,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "22b",
+   "n": "22",
+   "move": [
+    [
+     6,
+     0,
+     -60,
+     60
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "23br",
+   "n": "23",
+   "move": [
+    [
+     6,
+     0,
+     -62,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "23bl",
+   "n": "23",
+   "move": [
+    [
+     6,
+     0,
+     62,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "11",
+   "n": "11",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "12a",
+   "n": "12",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "12b",
+   "n": "12",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "12c",
+   "n": "12",
+   "move": [
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "5",
+   "n": "5",
+   "move": [
+    [
+     3,
+     0,
+     0,
+     -80
+    ],
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "4a",
+   "n": "4",
+   "move": [
+    [
+     3,
+     0,
+     0,
+     -48
+    ],
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "4b",
+   "n": "4",
+   "move": [
+    [
+     3,
+     0,
+     0,
+     62
+    ],
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "3",
+   "n": "3",
+   "move": [
+    [
+     3,
+     0,
+     0,
+     90
+    ],
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19",
+   "n": "19",
+   "color": "amber"
+  },
+  {
+   "k": "17",
+   "n": "17",
+   "move": [
+    [
+     5,
+     -75,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "18",
+   "n": "18",
+   "move": [
+    [
+     5,
+     -75,
+     0,
+     34
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "24",
+   "n": "24",
+   "color": "olive"
+  },
+  {
+   "k": "1",
+   "n": "1",
+   "move": [
+    [
+     1,
+     -45,
+     -105,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "2",
+   "n": "2",
+   "move": [
+    [
+     1,
+     -85,
+     -105,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "13",
+   "n": "13",
+   "move": [
+    [
+     2,
+     45,
+     -105,
+     0
+    ],
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "14",
+   "n": "14",
+   "move": [
+    [
+     2,
+     -75,
+     -105,
+     0
+    ],
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "15",
+   "n": "15",
+   "move": [
+    [
+     2,
+     -45,
+     -105,
+     0
+    ],
+    [
+     4,
+     -230,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  }
+ ]
+}

@@ -10,6 +10,8 @@ import { CODES_PATH } from "@/lib/transCodes";
 import { coldWinter, COLD_WINTER_PATH } from "@/lib/archivePhotos";
 import { SYMPTOMS, TROUBLE_PATH, symptomPath } from "@/lib/symptoms";
 
+import { models, modelPath, poster, MODELS_PATH } from "@/lib/models";
+
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -24,6 +26,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...Object.keys(glossary).map((id) => ({ url: abs(entryPath(id)), priority: 0.7 })),
     ...tables.map((t) => ({ url: abs(`/tables/${t.key}/`), priority: 0.7 })),
     { url: abs("/manuals/"), priority: 0.8 },
+    { url: abs(MODELS_PATH), priority: 0.9 },
+    ...models.map((m) => ({ url: abs(modelPath(m)), priority: 0.9, images: [abs(poster(m))] })),
     { url: abs("/search/"), priority: 0.5 },
     { url: abs(DCA_PATH), priority: 0.8 },
     { url: abs(TROUBLE_PATH), priority: 0.9 },

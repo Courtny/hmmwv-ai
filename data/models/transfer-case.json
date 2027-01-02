@@ -1,0 +1,1995 @@
+{
+ "title": "Transfer case, model 242",
+ "short": "Transfer case",
+ "lede": "The gearbox behind the transmission. It splits the engine's power between the front and rear axles, and it has a low range for slow, hard pulling.",
+ "fits": "New Process model 242 on A1 trucks and M1097. Part numbers are for transfer case 12342643-1. Shown without the shift forks, rail and oil cooler.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "130",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "Remove the nut, lockwasher, front output yoke and seal.",
+  "Remove the three capscrews and the rear extension with its seal.",
+  "Remove the snap rings and the speedometer drive gear. Remove the four capscrews and the rear retainer.",
+  "Remove the screws around the case and lift off the rear half.",
+  "Take the pickup tube, oil screen and oil pump out of the rear half.",
+  "Remove the drive sprocket, chain, driven sprocket and front output shaft.",
+  "Remove the shift lever, the detent parts and the sector. Lift out the main shaft.",
+  "Slide the mode sleeve, clutch shaft and differential off the main shaft.",
+  "Remove the front bearing retainer, then the input gear and low range gears.",
+  "Take the screws out of the differential and lift out its pinions and sun gears."
+ ],
+ "how": [
+  [
+   "Power comes in at the front",
+   "The transmission turns the input gear."
+  ],
+  [
+   "Low range multiplies it",
+   "In low, a planetary gear set turns the output once for every 2.73 turns of the input."
+  ],
+  [
+   "A differential splits it",
+   "It sends power to both axles and lets the front and rear turn at slightly different speeds. Lock it, and both turn together."
+  ],
+  [
+   "A chain reaches the front",
+   "The sprocket, chain and front output shaft carry power to the front propeller shaft."
+  ]
+ ],
+ "basis": [
+  "Screw sizes, ratios and needle counts are printed. Nearly all shapes and sizes are estimated from plates 129 and 130, and gear and sprocket teeth are not true counts.",
+  "The shift forks, rail, oil cooler and alignment dowels are left out. The input gear's loose fit in the low range gears is simplified."
+ ],
+ "view": [
+  -0.55,
+  -1,
+  0.42
+ ],
+ "order": "TM 9-2320-280-34, paragraph 18-4",
+ "slug": "transfer-case",
+ "figures": [
+  {
+   "id": "130",
+   "slug": "fig-130-transfer-case-assembly-p-n-5937387-12342643-1-and-12447125-rear-half"
+  },
+  {
+   "id": "129",
+   "slug": "fig-129-transfer-case-assembly-p-n-5937387-12342643-1-and-12447125-front-half"
+  }
+ ],
+ "cut": "y",
+ "spin": null,
+ "conflicts": [],
+ "ghost": [
+  "129/8",
+  "39",
+  "20"
+ ],
+ "parts": [
+  {
+   "n": "2",
+   "name": "Differential case bolts",
+   "note": "The parts list prints three for this case, as shown. The repair manual removes six.",
+   "torque": "",
+   "modeled": true,
+   "pn": "11797",
+   "nsn": "5306013594530",
+   "tm": "BOLT,MACHINE USE WITH T-CASE P/N 12342643-1 AND 12447125",
+   "qty": "3"
+  },
+  {
+   "n": "3",
+   "name": "Differential carrier halves",
+   "note": "Driven by the main shaft's clutch. The pinions turn on its pins.",
+   "torque": "",
+   "modeled": true,
+   "pn": "16651",
+   "nsn": "2520013588878",
+   "tm": "PLANETARY GEAR ASSE",
+   "qty": "1"
+  },
+  {
+   "n": "4",
+   "name": "Short pinion washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "17568",
+   "nsn": "5310013587974",
+   "tm": "WASHER,FLAT",
+   "qty": "6"
+  },
+  {
+   "n": "5",
+   "name": "Pinion needle bearings",
+   "note": "54 loose needles, nine per pinion.",
+   "torque": "",
+   "modeled": true,
+   "pn": "17567",
+   "nsn": "3110013596669",
+   "tm": "BEARING,ROLLER,NEED",
+   "qty": "54"
+  },
+  {
+   "n": "6",
+   "name": "Short pinions",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "17566",
+   "nsn": "3020013591136",
+   "tm": "GEAR,SPUR DIFFERENTIAL NARROW",
+   "qty": "3"
+  },
+  {
+   "n": "7",
+   "name": "Long pinion washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16286",
+   "nsn": "5310013587975",
+   "tm": "WASHER,FLAT",
+   "qty": "6"
+  },
+  {
+   "n": "8",
+   "name": "Long pinions",
+   "note": "Drawn beside the short ones to keep the gears readable. On the real part each pair meshes.",
+   "torque": "",
+   "modeled": true,
+   "pn": "16290",
+   "nsn": "3020013588661",
+   "tm": "GEAR,SPUR",
+   "qty": "3"
+  },
+  {
+   "n": "9",
+   "name": "Main shaft sun gear",
+   "note": "Turns the rear output.",
+   "torque": "",
+   "modeled": true,
+   "pn": "17570",
+   "nsn": "3020013588656",
+   "tm": "GEAR CLUSTER",
+   "qty": "1"
+  },
+  {
+   "n": "10",
+   "name": "Sprocket sun gear",
+   "note": "Turns the chain sprocket, which drives the front output.",
+   "torque": "",
+   "modeled": true,
+   "pn": "17573",
+   "nsn": "2520013588658",
+   "tm": "DIFFERENTIAL GEAR U",
+   "qty": "1"
+  },
+  {
+   "n": "11",
+   "name": "Oil tube O-ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16214",
+   "nsn": "5330013589541",
+   "tm": "SEAL,PLAIN TUBE\"O\"RING",
+   "qty": "1"
+  },
+  {
+   "n": "12",
+   "name": "Oil pickup tube",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "17510",
+   "nsn": "4710013588410",
+   "tm": "TUBE,BENT,METALLIC",
+   "qty": "1"
+  },
+  {
+   "n": "13",
+   "name": "Pickup hose",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16218",
+   "nsn": "4720013586100",
+   "tm": "HOSE,NONMETALLIC",
+   "qty": "1"
+  },
+  {
+   "n": "14",
+   "name": "Oil screen",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5938666",
+   "nsn": "4730013592217",
+   "tm": "STRAINER ELEMENT,SE",
+   "qty": "1"
+  },
+  {
+   "n": "15",
+   "name": "Intermediate clutch shaft",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "21065",
+   "nsn": "3040014134022",
+   "tm": "SHAFT,STRAIGHT USE WITH T-CASE P/N 12342643-1 AND 12447125",
+   "qty": "1"
+  },
+  {
+   "n": "16",
+   "name": "Mode sleeve",
+   "note": "Slides to pick full-time four-wheel drive or to lock the differential.",
+   "torque": "",
+   "modeled": true,
+   "pn": "17575",
+   "nsn": "3020013588662",
+   "tm": "GEAR,SPUR",
+   "qty": "1"
+  },
+  {
+   "n": "17",
+   "name": "Differential retaining ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16297",
+   "nsn": "5365013584641",
+   "tm": "SPACER,RING DIFFERENTIAL GEAR RETAINING",
+   "qty": "1"
+  },
+  {
+   "n": "18",
+   "name": "Main shaft",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "17565",
+   "nsn": "3040013588692",
+   "tm": "GEARSHAFT,MULTIPLE USE WITH T-CASE P/N 5937387 AND 12342643-1",
+   "qty": "1"
+  },
+  {
+   "n": "19",
+   "name": "Rear retainer screws",
+   "note": "Six are printed. The four that hold the retainer are shown.",
+   "torque": "26-34 lb-ft",
+   "modeled": true,
+   "pn": "11500831",
+   "nsn": "5306011654283",
+   "tm": "BOLT,SELF-LOCKING USE WITH T-CASE P/N 5937387 AND 12342643-1",
+   "qty": "6"
+  },
+  {
+   "n": "20",
+   "name": "Rear retainer",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "17584",
+   "nsn": "3040013591119",
+   "tm": "HOUSING,MECHANICAL REAR BEARING USE WITH T-CASE P/N 5937387 AND 12342643-1",
+   "qty": "1"
+  },
+  {
+   "n": "21",
+   "name": "Case and extension screws",
+   "note": "",
+   "torque": "26-34 lb-ft",
+   "modeled": true,
+   "pn": "11503428",
+   "nsn": "5306011524696",
+   "tm": "BOLT,SELF-LOCKING USE WITH T-CASE P/N 5937387 AND 12342643-1",
+   "qty": "9"
+  },
+  {
+   "n": "25",
+   "name": "Drain and fill plugs",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740224",
+   "nsn": "5365013057067",
+   "tm": "PLUG,MACHINE THREAD",
+   "qty": "2"
+  },
+  {
+   "n": "30",
+   "name": "Rear output seal",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16104",
+   "nsn": "5330013589540",
+   "tm": "SEAL,PLAIN REAR OUTPUT USE WITH T-CASE P/N 5937387 AND 12342643-1",
+   "qty": "1"
+  },
+  {
+   "n": "31",
+   "name": "Extension bushing",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16081",
+   "nsn": "5330013589533",
+   "tm": "SEAL,PLAIN ENCASED USE WITH T-CASE P/N 5937387 AND 12347643-1",
+   "qty": "1"
+  },
+  {
+   "n": "32",
+   "name": "Rear extension",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16223",
+   "nsn": "",
+   "tm": "EXTENSION USE WITH T-CASE P/N 5937387 AND 12342643-1",
+   "qty": "1"
+  },
+  {
+   "n": "33",
+   "name": "Speedometer drive gear",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16276",
+   "nsn": "3020013588659",
+   "tm": "GEAR,HELICAL SPEEDO-DRIVE",
+   "qty": "1"
+  },
+  {
+   "n": "34",
+   "name": "Speedometer gear snap rings",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "13955",
+   "nsn": "5325013587962",
+   "tm": "RING,RETAINING",
+   "qty": "3"
+  },
+  {
+   "n": "35",
+   "name": "Bearing snap ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "15574",
+   "nsn": "5330013591292",
+   "tm": "SEAL,PLAIN USE WITH T-CASE P/N 5937387 AND 12342643-1",
+   "qty": "1"
+  },
+  {
+   "n": "36",
+   "name": "Rear main shaft bearing",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "15720",
+   "nsn": "3120013600977",
+   "tm": "BEARING,WASHER,THRU USE WITH T-CASE P/N 5937387 AND 12342643-1",
+   "qty": "1"
+  },
+  {
+   "n": "38",
+   "name": "Front output rear bearing",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "J-2416",
+   "nsn": "3110011554440",
+   "tm": "BEARING,ROLLER,NEED",
+   "qty": "1"
+  },
+  {
+   "n": "39",
+   "name": "Rear half case",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "17578",
+   "nsn": "",
+   "tm": "CASE REAR HALF",
+   "qty": "1"
+  },
+  {
+   "n": "40",
+   "name": "Oil pump",
+   "note": "Turned by the main shaft, so the case is oiled whenever the truck rolls.",
+   "torque": "",
+   "modeled": true,
+   "pn": "16686",
+   "nsn": "4320013588608",
+   "tm": "GEAR ROTOR SET,ROTA",
+   "qty": "1"
+  },
+  {
+   "n": "41",
+   "name": "Driven sprocket snap ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "14037981",
+   "nsn": "5325011576764",
+   "tm": "RING,RETAINING",
+   "qty": "1"
+  },
+  {
+   "n": "42",
+   "name": "Drive sprocket snap ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "13877",
+   "nsn": "5325013587961",
+   "tm": "RING,RETAINING",
+   "qty": "1"
+  },
+  {
+   "n": "43",
+   "name": "Driven sprocket",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5938663",
+   "nsn": "3020013592529",
+   "tm": "SPROCKET WHEEL",
+   "qty": "1"
+  },
+  {
+   "n": "44",
+   "name": "Front output shaft",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16275",
+   "nsn": "3040013588691",
+   "tm": "GEARSHAFT,SPUR FRONT OUTPUT",
+   "qty": "1"
+  },
+  {
+   "n": "45",
+   "name": "Sprocket needle bearings",
+   "note": "53 loose needles.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5938654",
+   "nsn": "3110013598858",
+   "tm": "ROLLER SET,BEARING",
+   "qty": "53"
+  },
+  {
+   "n": "46",
+   "name": "Sprocket thrust washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5938653",
+   "nsn": "3120013605960",
+   "tm": "BEARING,WASHER,THRU",
+   "qty": "2"
+  },
+  {
+   "n": "47",
+   "name": "Drive sprocket",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "17571",
+   "nsn": "3020013592529",
+   "tm": "SPROCKET WHEEL",
+   "qty": "1"
+  },
+  {
+   "n": "48",
+   "name": "Drive chain",
+   "note": "Carries power down to the front output.",
+   "torque": "",
+   "modeled": true,
+   "pn": "17577",
+   "nsn": "3020013588601",
+   "tm": "CHAIN,SILENT",
+   "qty": "1"
+  },
+  {
+   "n": "129/1",
+   "name": "Front retainer screws",
+   "note": "",
+   "torque": "12-20 lb-ft",
+   "modeled": true,
+   "pn": "6500318",
+   "nsn": "5306013594529",
+   "tm": "BOLT,MACHINE",
+   "qty": "4"
+  },
+  {
+   "n": "129/3",
+   "name": "Input seal",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740017",
+   "nsn": "5330011683870",
+   "tm": "SEAL,PLAIN ENCASED",
+   "qty": "1"
+  },
+  {
+   "n": "129/4",
+   "name": "Front bearing retainer",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16188",
+   "nsn": "",
+   "tm": "RETAINER",
+   "qty": "1"
+  },
+  {
+   "n": "129/5",
+   "name": "Input bearing ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16243",
+   "nsn": "5325013585450",
+   "tm": "RING,RETAINING",
+   "qty": "1"
+  },
+  {
+   "n": "129/6",
+   "name": "Input bearing",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "17718",
+   "nsn": "3110014138094",
+   "tm": "BEARING,BALL,ANNULA USE WITH T-CASE P/N 12342643-1 AND 12447125",
+   "qty": "1"
+  },
+  {
+   "n": "129/7",
+   "name": "Mounting studs",
+   "note": "Bolt the case to the transmission.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740008",
+   "nsn": "5307011748640",
+   "tm": "STUD,PLAIN",
+   "qty": "6"
+  },
+  {
+   "n": "129/8",
+   "name": "Front half case",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "21063",
+   "nsn": "3040014529065",
+   "tm": "HOUSING,MECHANICAL USE WITH T-CASE P/N 12342643-1 AND 12447125",
+   "qty": "1"
+  },
+  {
+   "n": "129/9",
+   "name": "Shift sector",
+   "note": "Turned by the lever. It moves the shift forks, which are not shown.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5743744",
+   "nsn": "2520014131900",
+   "tm": "SECTOR ASSEMBLY,TRA FOR USE WITH T- CASE P/N 12342643-1 AND 12447125",
+   "qty": "1"
+  },
+  {
+   "n": "129/10",
+   "name": "Input gear snap ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16397",
+   "nsn": "5325013587958",
+   "tm": "RING,RETAINING",
+   "qty": "1"
+  },
+  {
+   "n": "129/11",
+   "name": "Input gear retainer",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "99088C",
+   "nsn": "5325012055966",
+   "tm": "RING,RETAINING",
+   "qty": "1"
+  },
+  {
+   "n": "129/12",
+   "name": "Input gear thrust washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5938619",
+   "nsn": "3120013601202",
+   "tm": "BEARING WASHER,THRU",
+   "qty": "2"
+  },
+  {
+   "n": "129/14",
+   "name": "Input gear",
+   "note": "Splined to the transmission output.",
+   "torque": "",
+   "modeled": true,
+   "pn": "16538",
+   "nsn": "",
+   "tm": "GEAR,INPUT USE WITH T-CASE P/N 12342643-1 AND 12447125",
+   "qty": "1"
+  },
+  {
+   "n": "129/15",
+   "name": "Pilot bearing",
+   "note": "Holds the front of the main shaft inside the input gear.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5938621",
+   "nsn": "3130013601050",
+   "tm": "BEARING UNIT,PLAIN",
+   "qty": "1"
+  },
+  {
+   "n": "129/16",
+   "name": "Clutch shaft washer",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16467",
+   "nsn": "5310013585461",
+   "tm": "WASHER,FLAT",
+   "qty": "1"
+  },
+  {
+   "n": "129/17",
+   "name": "Clutch shaft snap ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "16466",
+   "nsn": "5325013587959",
+   "tm": "RING,RETAINING",
+   "qty": "1"
+  },
+  {
+   "n": "129/18",
+   "name": "Range sleeve",
+   "note": "Slides to choose high or low range.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5714229",
+   "nsn": "2520014131902",
+   "tm": "SLEEVE,CLUTCH,TRANS USE WITH T-CASE P/N 12342643-1 AND 12447125",
+   "qty": "1"
+  },
+  {
+   "n": "129/19",
+   "name": "Low range gear",
+   "note": "A planetary gear set. In low lock the output turns once for every 2.73 turns of the input.",
+   "torque": "",
+   "modeled": true,
+   "pn": "17869",
+   "nsn": "3010014120673",
+   "tm": "GEAR UNIT,PLANETARY USE WITH T-CASE P/N 12342643-1 AND 12447125",
+   "qty": "1"
+  },
+  {
+   "n": "129/20",
+   "name": "Front output bearing ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "89331A",
+   "nsn": "5325013587960",
+   "tm": "RING,RETAINING",
+   "qty": "1"
+  },
+  {
+   "n": "129/21",
+   "name": "Front output bearing",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5938607",
+   "nsn": "3130013601051",
+   "tm": "BEARING UNIT,PLAIN FRONT",
+   "qty": "1"
+  },
+  {
+   "n": "129/22",
+   "name": "Shift lever nut",
+   "note": "",
+   "torque": "20-25 lb-ft",
+   "modeled": true,
+   "pn": "MS21045-6",
+   "nsn": "5310009824908",
+   "tm": "NUT,SELF-LOCKING,HE",
+   "qty": "1"
+  },
+  {
+   "n": "129/23",
+   "name": "Shift lever washer",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS27183-14",
+   "nsn": "5310000806004",
+   "tm": "WASHER,FLAT 3/8",
+   "qty": "1"
+  },
+  {
+   "n": "129/24",
+   "name": "Shift lever",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "17387",
+   "nsn": "3040013588708",
+   "tm": "CONNECTING LINK,RIG",
+   "qty": "1"
+  },
+  {
+   "n": "129/25",
+   "name": "O-ring retainer",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "14037958",
+   "nsn": "5330011592811",
+   "tm": "RETAINER,PACKING",
+   "qty": "1"
+  },
+  {
+   "n": "129/26",
+   "name": "Shift shaft O-ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740012",
+   "nsn": "5331004510118",
+   "tm": "O-RING",
+   "qty": "1"
+  },
+  {
+   "n": "129/27",
+   "name": "Detent plug",
+   "note": "",
+   "torque": "12-18 lb-ft",
+   "modeled": true,
+   "pn": "16756",
+   "nsn": "5305013594586",
+   "tm": "SCREW,CAP,HEXAGON H",
+   "qty": "1"
+  },
+  {
+   "n": "129/28",
+   "name": "Detent O-ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "15715",
+   "nsn": "5331013589545",
+   "tm": "O-RING",
+   "qty": "1"
+  },
+  {
+   "n": "129/29",
+   "name": "Detent spring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "17071",
+   "nsn": "5360013586563",
+   "tm": "SPRING,HELICAL,COMP",
+   "qty": "1"
+  },
+  {
+   "n": "129/30",
+   "name": "Detent plunger",
+   "note": "Snaps into the sector's notches to hold each range.",
+   "torque": "",
+   "modeled": true,
+   "pn": "16754",
+   "nsn": "5340013588000",
+   "tm": "PLUNGER,DETENT",
+   "qty": "1"
+  },
+  {
+   "n": "129/31",
+   "name": "Front output seal",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "19016",
+   "nsn": "5330014133713",
+   "tm": "SEAL,PLAIN ENCASED FRONT OUTPUT,USE WITH T-CASE P/N 12342643-1 AND 12447125",
+   "qty": "1"
+  },
+  {
+   "n": "129/33",
+   "name": "Dirt deflector",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5740225",
+   "nsn": "2520011494993",
+   "tm": "DEFLECTOR,DIRT AND FRONT",
+   "qty": "1"
+  },
+  {
+   "n": "129/34",
+   "name": "Front output yoke",
+   "note": "The front propeller shaft bolts here.",
+   "torque": "",
+   "modeled": true,
+   "pn": "13766",
+   "nsn": "",
+   "tm": "YOKE,UNIVERSAL JOIN FRONT",
+   "qty": "1"
+  },
+  {
+   "n": "129/35",
+   "name": "Yoke lockwasher",
+   "note": "Discarded at teardown.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338062",
+   "nsn": "5310011482687",
+   "tm": "WASHER,LOCK",
+   "qty": "1"
+  },
+  {
+   "n": "129/36",
+   "name": "Yoke nut",
+   "note": "",
+   "torque": "90-130 lb-ft",
+   "modeled": true,
+   "pn": "4167924",
+   "nsn": "5310011748091",
+   "tm": "NUT,PLAIN,ASSEM",
+   "qty": "1"
+  },
+  {
+   "n": "129/38",
+   "name": "Chip magnet",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "3787240",
+   "nsn": "2520011597757",
+   "tm": "MAGNET,CHIP COLLECT",
+   "qty": "1"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "129:8",
+   "n": "129/8",
+   "color": "olive"
+  },
+  {
+   "k": "129:7",
+   "n": "129/7",
+   "move": [
+    [
+     9,
+     -14,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:4",
+   "n": "129/4",
+   "move": [
+    [
+     9,
+     -75,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "129:1",
+   "n": "129/1",
+   "move": [
+    [
+     9,
+     -135,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:3",
+   "n": "129/3",
+   "move": [
+    [
+     9,
+     -100,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "129:6",
+   "n": "129/6",
+   "move": [
+    [
+     9,
+     -50,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:5",
+   "n": "129/5",
+   "move": [
+    [
+     9,
+     -38,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:14",
+   "n": "129/14",
+   "move": [
+    [
+     9,
+     303.6,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "129:15",
+   "n": "129/15",
+   "move": [
+    [
+     9,
+     343.6,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:19",
+   "n": "129/19",
+   "move": [
+    [
+     9,
+     390.40000000000003,
+     0,
+     0
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "129:12a",
+   "n": "129/12",
+   "move": [
+    [
+     9,
+     226.00000000000003,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:12b",
+   "n": "129/12",
+   "move": [
+    [
+     9,
+     341.3,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:11",
+   "n": "129/11",
+   "move": [
+    [
+     9,
+     217.20000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:10",
+   "n": "129/10",
+   "move": [
+    [
+     9,
+     208.4,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:18",
+   "n": "129/18",
+   "move": [
+    [
+     8,
+     409.40000000000003,
+     0,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "129:17",
+   "n": "129/17",
+   "move": [
+    [
+     8,
+     438.4000000000001,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:16",
+   "n": "129/16",
+   "move": [
+    [
+     8,
+     447.4000000000001,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:21",
+   "n": "129/21",
+   "color": "steel"
+  },
+  {
+   "k": "129:20",
+   "n": "129/20",
+   "color": "steel"
+  },
+  {
+   "k": "129:31",
+   "n": "129/31",
+   "move": [
+    [
+     1,
+     -62,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "129:34",
+   "n": "129/34",
+   "move": [
+    [
+     1,
+     -115,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "129:33",
+   "n": "129/33",
+   "move": [
+    [
+     1,
+     -92,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "129:35",
+   "n": "129/35",
+   "move": [
+    [
+     1,
+     -135,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:36",
+   "n": "129/36",
+   "move": [
+    [
+     1,
+     -165,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:9",
+   "n": "129/9",
+   "move": [
+    [
+     7,
+     0,
+     -42,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:26",
+   "n": "129/26",
+   "move": [
+    [
+     7,
+     0,
+     -72,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "129:25",
+   "n": "129/25",
+   "move": [
+    [
+     7,
+     0,
+     -86,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:24",
+   "n": "129/24",
+   "move": [
+    [
+     7,
+     0,
+     -112,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "129:23",
+   "n": "129/23",
+   "move": [
+    [
+     7,
+     0,
+     -132,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:22",
+   "n": "129/22",
+   "move": [
+    [
+     7,
+     0,
+     -150,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:30",
+   "n": "129/30",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     -30
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:29",
+   "n": "129/29",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     -62
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:28",
+   "n": "129/28",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     -82
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "129:27",
+   "n": "129/27",
+   "move": [
+    [
+     7,
+     0,
+     0,
+     -105
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "129:38",
+   "n": "129/38",
+   "color": "steel"
+  },
+  {
+   "k": "130:18",
+   "n": "18",
+   "move": [
+    [
+     7,
+     205.0,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     165
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:15",
+   "n": "15",
+   "move": [
+    [
+     8,
+     460.80000000000007,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:16",
+   "n": "16",
+   "move": [
+    [
+     8,
+     505.80000000000007,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "130:17",
+   "n": "17",
+   "move": [
+    [
+     8,
+     506.80000000000007,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:3a",
+   "n": "3",
+   "move": [
+    [
+     8,
+     595.8000000000001,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "130:3b",
+   "n": "3",
+   "move": [
+    [
+     8,
+     789.8000000000001,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "130:2",
+   "n": "2",
+   "move": [
+    [
+     8,
+     595.8000000000001,
+     0,
+     0
+    ],
+    [
+     10,
+     -74.0,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:9",
+   "n": "9",
+   "move": [
+    [
+     8,
+     595.8000000000001,
+     0,
+     0
+    ],
+    [
+     10,
+     53.0,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "130:10",
+   "n": "10",
+   "move": [
+    [
+     8,
+     595.8000000000001,
+     0,
+     0
+    ],
+    [
+     10,
+     187.0,
+     0,
+     0
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "130:6",
+   "n": "6",
+   "move": [
+    [
+     8,
+     595.8000000000001,
+     0,
+     0
+    ],
+    [
+     10,
+     87.0,
+     0,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "130:8",
+   "n": "8",
+   "move": [
+    [
+     8,
+     595.8000000000001,
+     0,
+     0
+    ],
+    [
+     10,
+     153.0,
+     0,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "130:4",
+   "n": "4",
+   "move": [
+    [
+     8,
+     595.8000000000001,
+     0,
+     0
+    ],
+    [
+     10,
+     87.0,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:7",
+   "n": "7",
+   "move": [
+    [
+     8,
+     595.8000000000001,
+     0,
+     0
+    ],
+    [
+     10,
+     153.0,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:5",
+   "n": "5",
+   "move": [
+    [
+     8,
+     595.8000000000001,
+     0,
+     0
+    ],
+    [
+     10,
+     119.0,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:46a",
+   "n": "46",
+   "move": [
+    [
+     6,
+     466.0,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     165
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:46b",
+   "n": "46",
+   "move": [
+    [
+     6,
+     488.0,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     165
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:45",
+   "n": "45",
+   "move": [
+    [
+     6,
+     480.0,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     165
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:47",
+   "n": "47",
+   "move": [
+    [
+     6,
+     536.0,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     165
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "130:43",
+   "n": "43",
+   "move": [
+    [
+     6,
+     262,
+     0,
+     0
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "130:48",
+   "n": "48",
+   "move": [
+    [
+     6,
+     395,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     -130
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "130:42",
+   "n": "42",
+   "move": [
+    [
+     6,
+     539.0,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     165
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:44",
+   "n": "44",
+   "move": [
+    [
+     6,
+     165,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:41",
+   "n": "41",
+   "move": [
+    [
+     6,
+     285,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:39",
+   "n": "39",
+   "move": [
+    [
+     4,
+     816.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "130:38",
+   "n": "38",
+   "move": [
+    [
+     4,
+     816.8000000000002,
+     0,
+     0
+    ],
+    [
+     5,
+     -60,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:21a",
+   "n": "21",
+   "move": [
+    [
+     4,
+     816.8000000000002,
+     0,
+     0
+    ],
+    [
+     4,
+     42,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:25",
+   "n": "25",
+   "move": [
+    [
+     4,
+     816.8000000000002,
+     0,
+     0
+    ],
+    [
+     4,
+     40,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:20",
+   "n": "20",
+   "move": [
+    [
+     3,
+     934.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "130:19",
+   "n": "19",
+   "move": [
+    [
+     3,
+     971.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:40",
+   "n": "40",
+   "move": [
+    [
+     4,
+     816.8000000000002,
+     0,
+     0
+    ],
+    [
+     5,
+     62,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "130:35",
+   "n": "35",
+   "move": [
+    [
+     4,
+     888.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:36",
+   "n": "36",
+   "move": [
+    [
+     4,
+     898.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:34a",
+   "n": "34",
+   "move": [
+    [
+     3,
+     994.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:34b",
+   "n": "34",
+   "move": [
+    [
+     3,
+     1012.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:33",
+   "n": "33",
+   "move": [
+    [
+     3,
+     1002.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "130:32",
+   "n": "32",
+   "move": [
+    [
+     2,
+     1008.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "130:21b",
+   "n": "21",
+   "move": [
+    [
+     2,
+     1044.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:31",
+   "n": "31",
+   "move": [
+    [
+     2,
+     1048.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:30",
+   "n": "30",
+   "move": [
+    [
+     2,
+     1074.8000000000002,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "130:12",
+   "n": "12",
+   "move": [
+    [
+     4,
+     816.8000000000002,
+     0,
+     0
+    ],
+    [
+     5,
+     -75,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "130:11",
+   "n": "11",
+   "move": [
+    [
+     4,
+     816.8000000000002,
+     0,
+     0
+    ],
+    [
+     5,
+     -52,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "130:13",
+   "n": "13",
+   "move": [
+    [
+     4,
+     816.8000000000002,
+     0,
+     0
+    ],
+    [
+     5,
+     -75,
+     0,
+     -22
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "130:14",
+   "n": "14",
+   "move": [
+    [
+     4,
+     816.8000000000002,
+     0,
+     0
+    ],
+    [
+     5,
+     -75,
+     0,
+     -48
+    ]
+   ],
+   "color": "steel"
+  }
+ ]
+}

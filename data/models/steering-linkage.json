@@ -1,0 +1,1040 @@
+{
+ "title": "Steering linkage",
+ "short": "Steering linkage",
+ "lede": "The rods and arms between the steering gear and the front wheels. The steering gear swings one arm, and a center link carries that motion to both tie rods.",
+ "fits": "M998 series, basic and A1 trucks. Seen without the frame, steering gear or hubs.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "170",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "Remove the cotter pins. They are never reused.",
+  "Remove the slotted nut and washer where each tie rod meets the geared hub.",
+  "Remove the slotted nut where each tie rod meets the center link, and pull the tie rods off.",
+  "Remove the slotted nuts at the pitman arm and idler arm. Pull the center link free.",
+  "Remove the two nuts, washers and capscrews that hold the idler arm to the frame.",
+  "Loosen the clamps and unscrew the tie rod ends from the adjusting sleeves. Count the exposed threads first."
+ ],
+ "how": [
+  [
+   "The steering gear swings one arm",
+   "Turning the wheel rotates the gear's shaft, which swings the pitman arm left or right."
+  ],
+  [
+   "The center link follows",
+   "The pitman arm pushes one end. The idler arm holds the other end level."
+  ],
+  [
+   "Tie rods reach the hubs",
+   "Each one pushes or pulls the steering arm on its geared hub."
+  ],
+  [
+   "Turning a sleeve sets toe-in",
+   "The two ends screw in with opposite threads, so turning the sleeve makes the rod longer or shorter."
+  ]
+ ],
+ "basis": [
+  "Screw sizes are printed. The shapes and lengths are estimated from the plate.",
+  "The plate draws one tie rod. Both are shown here."
+ ],
+ "view": [
+  0.4,
+  1,
+  0.7
+ ],
+ "order": "TM 9-2320-280-20-2, paragraphs 8-14 through 8-18",
+ "slug": "steering-linkage",
+ "figures": [
+  {
+   "id": "170",
+   "slug": "fig-170-steering-linkage"
+  }
+ ],
+ "cut": null,
+ "spin": null,
+ "conflicts": [],
+ "ghost": [],
+ "parts": [
+  {
+   "n": "1",
+   "name": "Cotter pins",
+   "note": "Never loosen a slotted nut to line up its cotter pin.",
+   "torque": "",
+   "modeled": true,
+   "pn": "137195",
+   "nsn": "5315000120123",
+   "tm": "PIN,COTTER 1.8 X 1-1/4",
+   "qty": "6"
+  },
+  {
+   "n": "2",
+   "name": "Idler arm",
+   "note": "Bolts to the frame and holds up the far end of the center link.",
+   "torque": "",
+   "modeled": true,
+   "pn": "L-20-MA-133-A-11",
+   "nsn": "2530012491577",
+   "tm": "IDLER ARM,STEERING,",
+   "qty": "1"
+  },
+  {
+   "n": "3",
+   "name": "Slotted nut, idler arm",
+   "note": "",
+   "torque": "80 lb-ft",
+   "modeled": true,
+   "pn": "MS35692-54",
+   "nsn": "5310008507004",
+   "tm": "NUT,PLAIN,SLOTTED,H 5/8-18",
+   "qty": "1"
+  },
+  {
+   "n": "4",
+   "name": "Grease fitting, idler ball joint",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "9411030",
+   "nsn": "4730000504205",
+   "tm": "FITTING,LUBRICATION 45 DEGREE ELBOW",
+   "qty": "1"
+  },
+  {
+   "n": "5",
+   "name": "Grease fitting, idler pivot",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "9417901",
+   "nsn": "4730000504203",
+   "tm": "FITTING,LUBRICATION",
+   "qty": "1"
+  },
+  {
+   "n": "6",
+   "name": "Center link",
+   "note": "The parts list calls it a drag link.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338622",
+   "nsn": "2530011859651",
+   "tm": "DRAG LINK,STEERING",
+   "qty": "1"
+  },
+  {
+   "n": "7",
+   "name": "Pitman arm",
+   "note": "Splined to the steering gear shaft. The gear swings it side to side.",
+   "torque": "185 lb-ft at the steering gear nut",
+   "modeled": true,
+   "pn": "L-20-MA-132-A-11",
+   "nsn": "2530012528362",
+   "tm": "ARM,STEERING GEAR",
+   "qty": "1"
+  },
+  {
+   "n": "8",
+   "name": "Grease fitting, pitman arm",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS15001-1",
+   "nsn": "4730000504203",
+   "tm": "FITTING,LUBRICATION",
+   "qty": "1"
+  },
+  {
+   "n": "9",
+   "name": "Slotted nut, pitman arm",
+   "note": "",
+   "torque": "80 lb-ft",
+   "modeled": true,
+   "pn": "MS35692-54",
+   "nsn": "5310008507004",
+   "tm": "NUT,PLAIN,SLOTTED,H 5/8-18",
+   "qty": "1"
+  },
+  {
+   "n": "10",
+   "name": "Tie rods",
+   "note": "The complete rods, items 11 through 19. The adjusting sleeve is shown under this number.",
+   "torque": "",
+   "modeled": true,
+   "pn": "L-18-VT-5276-B-11",
+   "nsn": "2530011942049",
+   "tm": "TIE ROD,STEERING L.H. AND R.H",
+   "qty": "2"
+  },
+  {
+   "n": "11",
+   "name": "Tie rod ends, inner",
+   "note": "The list prints this end as R.H. and item 17 as L.H.",
+   "torque": "",
+   "modeled": true,
+   "pn": "L-18-SV-5151-C-12",
+   "nsn": "2530011892195",
+   "tm": "TIE ROD END,STEERIN R.H",
+   "qty": "1"
+  },
+  {
+   "n": "12",
+   "name": "Grease fittings, inner",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS15001-3",
+   "nsn": "4730000504205",
+   "tm": "FITTING,LUBRICATION R.H",
+   "qty": "1"
+  },
+  {
+   "n": "13",
+   "name": "Slotted nuts, inner",
+   "note": "",
+   "torque": "70 lb-ft",
+   "modeled": true,
+   "pn": "9428308",
+   "nsn": "5310012122213",
+   "tm": "NUT,PLAIN,SLOTTED,H 5/8-18",
+   "qty": "1"
+  },
+  {
+   "n": "14",
+   "name": "Clamp nuts",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS51943-37",
+   "nsn": "5310002416659",
+   "tm": "NUT,SELF-LOCKING,HE 7/16-14",
+   "qty": "2"
+  },
+  {
+   "n": "15",
+   "name": "Clamp capscrews",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "9419079",
+   "nsn": "5305012117478",
+   "tm": "SCREW,CAP,HEXAGON H 7/16-14 X 1.75",
+   "qty": "2"
+  },
+  {
+   "n": "16",
+   "name": "Clamps",
+   "note": "Squeeze the slotted sleeve onto the threads.",
+   "torque": "",
+   "modeled": true,
+   "pn": "L-18-CPS-5-A-10",
+   "nsn": "5340011918161",
+   "tm": "CLAMP,LOOP L.H",
+   "qty": "2"
+  },
+  {
+   "n": "17",
+   "name": "Tie rod ends, outer",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "L-18-SV-5150-C-12",
+   "nsn": "2530011972160",
+   "tm": "TIE ROD END,STEERIN L.H",
+   "qty": "1"
+  },
+  {
+   "n": "18",
+   "name": "Grease fittings, outer",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "MS15001-3",
+   "nsn": "4730000504205",
+   "tm": "FITTING,LUBRICATION L.H",
+   "qty": "1"
+  },
+  {
+   "n": "19",
+   "name": "Slotted nuts, outer",
+   "note": "",
+   "torque": "70 lb-ft",
+   "modeled": true,
+   "pn": "9428308",
+   "nsn": "5310012122213",
+   "tm": "NUT,PLAIN,SLOTTED,H 5/8-18",
+   "qty": "1"
+  },
+  {
+   "n": "20",
+   "name": "Tie rod washers",
+   "note": "Under the nuts at the geared hubs.",
+   "torque": "",
+   "modeled": true,
+   "pn": "2436167",
+   "nsn": "5310011517347",
+   "tm": "WASHER,FLAT 5/8",
+   "qty": "2"
+  },
+  {
+   "n": "21",
+   "name": "Idler arm capscrews",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "B1821BH044C475N",
+   "nsn": "5305000043164",
+   "tm": "SCREW,CAP,HEXAGON H 7/16-14 X 4.75",
+   "qty": "2"
+  },
+  {
+   "n": "22",
+   "name": "Idler arm washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "9420022",
+   "nsn": "5310008094085",
+   "tm": "WASHER,FLAT 7/16",
+   "qty": "4"
+  },
+  {
+   "n": "23",
+   "name": "Idler arm nuts",
+   "note": "",
+   "torque": "60 lb-ft",
+   "modeled": true,
+   "pn": "9422299",
+   "nsn": "5310011504003",
+   "tm": "NUT,SELF-LOCKING,HE 7/16-14",
+   "qty": "2"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "6",
+   "n": "6",
+   "color": "olive"
+  },
+  {
+   "k": "7",
+   "n": "7",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     85
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "8",
+   "n": "8",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     85
+    ],
+    [
+     5,
+     0,
+     26,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "9",
+   "n": "9",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     -70
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "2",
+   "n": "2",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     -85
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "4",
+   "n": "4",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     -85
+    ],
+    [
+     5,
+     0,
+     26,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5",
+   "n": "5",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     -85
+    ],
+    [
+     5,
+     0,
+     0,
+     -26
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "3",
+   "n": "3",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     70
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "21",
+   "n": "21",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     -85
+    ],
+    [
+     5,
+     0,
+     -75,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "22",
+   "n": "22",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     -85
+    ],
+    [
+     5,
+     0,
+     -36,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "23",
+   "n": "23",
+   "move": [
+    [
+     4,
+     0,
+     0,
+     -85
+    ],
+    [
+     5,
+     0,
+     40,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "1p",
+   "n": "1",
+   "move": [
+    [
+     1,
+     0,
+     70,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "1i",
+   "n": "1",
+   "move": [
+    [
+     1,
+     0,
+     70,
+     0
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "11l",
+   "n": "11",
+   "move": [
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "17l",
+   "n": "17",
+   "move": [
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     130,
+     -15.6,
+     9.100000000000001
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "10l",
+   "n": "10",
+   "move": [
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     65,
+     -7.8,
+     4.550000000000001
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "16l",
+   "n": "16",
+   "move": [
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     65,
+     -7.8,
+     4.550000000000001
+    ],
+    [
+     6,
+     0,
+     0,
+     48
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "15l",
+   "n": "15",
+   "move": [
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     65,
+     46,
+     52
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "14l",
+   "n": "14",
+   "move": [
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     65,
+     -40,
+     52
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "12l",
+   "n": "12",
+   "move": [
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     28
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "18l",
+   "n": "18",
+   "move": [
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     130,
+     -16,
+     36
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "13l",
+   "n": "13",
+   "move": [
+    [
+     3,
+     -8,
+     0,
+     48
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19l",
+   "n": "19",
+   "move": [
+    [
+     2,
+     0,
+     78,
+     0
+    ],
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     130,
+     -16,
+     9
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20l",
+   "n": "20",
+   "move": [
+    [
+     2,
+     0,
+     42,
+     0
+    ],
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     130,
+     -16,
+     9
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "1l1",
+   "n": "1",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     62
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "1l2",
+   "n": "1",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     62
+    ],
+    [
+     2,
+     0,
+     78,
+     0
+    ],
+    [
+     3,
+     75,
+     0,
+     0
+    ],
+    [
+     6,
+     130,
+     -16,
+     9
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "11r",
+   "n": "11",
+   "move": [
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "17r",
+   "n": "17",
+   "move": [
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     -130,
+     -15.6,
+     9.100000000000001
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "10r",
+   "n": "10",
+   "move": [
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     -65,
+     -7.8,
+     4.550000000000001
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "16r",
+   "n": "16",
+   "move": [
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     -65,
+     -7.8,
+     4.550000000000001
+    ],
+    [
+     6,
+     0,
+     0,
+     48
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "15r",
+   "n": "15",
+   "move": [
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     -65,
+     46,
+     52
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "14r",
+   "n": "14",
+   "move": [
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     -65,
+     -40,
+     52
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "12r",
+   "n": "12",
+   "move": [
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     28
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "18r",
+   "n": "18",
+   "move": [
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     -130,
+     -16,
+     36
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "13r",
+   "n": "13",
+   "move": [
+    [
+     3,
+     8,
+     0,
+     48
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19r",
+   "n": "19",
+   "move": [
+    [
+     2,
+     0,
+     78,
+     0
+    ],
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     -130,
+     -16,
+     9
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20r",
+   "n": "20",
+   "move": [
+    [
+     2,
+     0,
+     42,
+     0
+    ],
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     -130,
+     -16,
+     9
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "1r1",
+   "n": "1",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     62
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "1r2",
+   "n": "1",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     62
+    ],
+    [
+     2,
+     0,
+     78,
+     0
+    ],
+    [
+     3,
+     -75,
+     0,
+     0
+    ],
+    [
+     6,
+     -130,
+     -16,
+     9
+    ]
+   ],
+   "color": "brass"
+  }
+ ]
+}

@@ -1,0 +1,599 @@
+{
+ "title": "Service brake",
+ "short": "Service brake",
+ "lede": "Humvee brakes sit inboard, bolted to the differential instead of inside the wheels. A single piston squeezes two pads against a vented rotor that turns with the half shaft.",
+ "fits": "All four corners on trucks 1 through 44824, and the front on later ones. Front left caliper shown.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "158",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "Remove the two capscrews and washers. The caliper and yoke come off the adapter together.",
+  "Lift the two brake pads out of the adapter.",
+  "Slide the caliper off the yoke and its two locating pins.",
+  "Unbolt the half shaft, then take the rotor off the output flange.",
+  "Unbolt the adapter from the differential housing.",
+  "Inside the caliper: dust boot, piston and seal. The unit manual replaces the whole caliper instead of opening it."
+ ],
+ "how": [
+  [
+   "Fluid pushes the piston",
+   "Brake fluid behind the piston presses the inner pad against the rotor."
+  ],
+  [
+   "The caliper slides",
+   "The same push moves the caliper the other way on its two pins, so it pulls the outer pad in."
+  ],
+  [
+   "The rotor slows the shaft",
+   "The rotor is clamped between the half shaft and the differential, so slowing it slows the wheel."
+  ],
+  [
+   "The hub multiplies it",
+   "The brake works ahead of the 1.92:1 geared hub, so its torque is almost doubled at the wheel."
+  ]
+ ],
+ "basis": [
+  "The rotor diameter and thickness, the piston diameter and the screw sizes are printed. The shapes of the caliper, yoke and adapter are estimated from the plate."
+ ],
+ "view": [
+  -0.8,
+  -1,
+  0.45
+ ],
+ "order": "TM 9-2320-280-20-2, paragraphs 7-11, 7-12 and 7-19",
+ "slug": "service-brake",
+ "figures": [
+  {
+   "id": "158",
+   "slug": "fig-158-service-brake-caliper-assembly-and-rotor"
+  }
+ ],
+ "cut": "y",
+ "spin": {
+  "note": "Turn the rotor",
+  "groups": [
+   {
+    "keys": [
+     "13"
+    ],
+    "axis": "x",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rate": 1
+   }
+  ]
+ },
+ "conflicts": [],
+ "ghost": [],
+ "parts": [
+  {
+   "n": "1",
+   "name": "Locating pins",
+   "note": "Screw into the yoke. The caliper slides on them, which is how one piston can press both pads. Two per caliper.",
+   "torque": "25-35 lb-ft",
+   "modeled": true,
+   "pn": "099912-01",
+   "nsn": "5305011858657",
+   "tm": "SETSCREW",
+   "qty": "4"
+  },
+  {
+   "n": "2",
+   "name": "Caliper assembly, front left",
+   "note": "The complete caliper, items 3 through 10.",
+   "torque": "",
+   "modeled": false,
+   "pn": "103700-02",
+   "nsn": "2530012076256",
+   "tm": "HOUSING ASSEMBLY,CA FRONT,L.H",
+   "qty": "1"
+  },
+  {
+   "n": "3",
+   "name": "Pin bushings",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "108037-01",
+   "nsn": "5365011867233",
+   "tm": "BUSHING,NONMETALLIC",
+   "qty": "2"
+  },
+  {
+   "n": "4",
+   "name": "Pin sleeves",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "108039-01",
+   "nsn": "3120011867181",
+   "tm": "BEARING,SLEEVE",
+   "qty": "2"
+  },
+  {
+   "n": "5",
+   "name": "Bleeder valve",
+   "note": "Opened to let air out of the brake fluid. Wear eye protection.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5578802",
+   "nsn": "2530003401405",
+   "tm": "BLEEDER VALVE,HYDRA",
+   "qty": "1"
+  },
+  {
+   "n": "6",
+   "name": "Bleeder cap",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5597172",
+   "nsn": "5340011861817",
+   "tm": "CAP-PLUG,PROTECTIVE",
+   "qty": "1"
+  },
+  {
+   "n": "7",
+   "name": "Caliper housing, front left",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "103706-06",
+   "nsn": "",
+   "tm": "HOUSING,CALIPER FRONT,L.H",
+   "qty": "1"
+  },
+  {
+   "n": "8",
+   "name": "Piston seal",
+   "note": "Holds the fluid in. It also pulls the piston back slightly when you let off the pedal.",
+   "torque": "",
+   "modeled": true,
+   "pn": "092554-01",
+   "nsn": "5330011845421",
+   "tm": "GASKET PART OF KIT P/N 104870-01",
+   "qty": "1"
+  },
+  {
+   "n": "9",
+   "name": "Piston",
+   "note": "2.6 in across.",
+   "torque": "",
+   "modeled": true,
+   "pn": "10371009",
+   "nsn": "2530011856714",
+   "tm": "PISTON,DISC BRAKE",
+   "qty": "1"
+  },
+  {
+   "n": "10",
+   "name": "Dust boot",
+   "note": "Replace the caliper if it is torn.",
+   "torque": "",
+   "modeled": true,
+   "pn": "103712-01",
+   "nsn": "2530011857998",
+   "tm": "BOOT, VEHICULAR COM PART OF KIT P/N 104870-01",
+   "qty": "1"
+  },
+  {
+   "n": "11",
+   "name": "Brake pads",
+   "note": "Basic trucks are listed with 106397-03. Linings face the rotor. Replace both sides of the axle together when a pad is under 1/8 in, or under 3/16 in for wet and muddy use.",
+   "torque": "",
+   "modeled": true,
+   "pn": "106397-04",
+   "nsn": "",
+   "tm": "DISK BRAKE SHOE PART OF KIT P/N 57K0264",
+   "qty": "4"
+  },
+  {
+   "n": "12",
+   "name": "Adapter, front left",
+   "note": "Bolts to the differential and holds the pads.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5578809",
+   "nsn": "2530011853879",
+   "tm": "ADAPTER,DISC BRAKE FRONT,L.H",
+   "qty": "1"
+  },
+  {
+   "n": "13",
+   "name": "Rotor",
+   "note": "10.5 in across and 0.87 in thick when new. Turns with the half shaft.",
+   "torque": "",
+   "modeled": true,
+   "pn": "106980-02",
+   "nsn": "2530011856712",
+   "tm": "ROTOR,DISC BRAKE",
+   "qty": "2"
+  },
+  {
+   "n": "14",
+   "name": "Adapter capscrews",
+   "note": "Two per caliper.",
+   "torque": "",
+   "modeled": true,
+   "pn": "B1821BH063C150N",
+   "nsn": "5305007247220",
+   "tm": "SCREW,CAP,HEXAGON H 5/8-11 X 1.50",
+   "qty": "8"
+  },
+  {
+   "n": "15",
+   "name": "Yoke",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "104534-01",
+   "nsn": "2530011856713",
+   "tm": "YOKE,DISC BRAKE",
+   "qty": "2"
+  },
+  {
+   "n": "16",
+   "name": "Yoke washers",
+   "note": "Two per caliper.",
+   "torque": "",
+   "modeled": true,
+   "pn": "091247-01",
+   "nsn": "5310011858690",
+   "tm": "WASHER,FLAT 3/8",
+   "qty": "4"
+  },
+  {
+   "n": "17",
+   "name": "Yoke capscrews",
+   "note": "Two per caliper. These are the ones you remove to change pads.",
+   "torque": "30-40 lb-ft",
+   "modeled": true,
+   "pn": "096496-01",
+   "nsn": "5305011858672",
+   "tm": "SCREW,CAP,HEXAGON H 3/8-16 X 1.00",
+   "qty": "4"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "13",
+   "n": "13",
+   "move": [
+    [
+     4,
+     75,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "11a",
+   "n": "11",
+   "move": [
+    [
+     2,
+     -95,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "11b",
+   "n": "11",
+   "move": [
+    [
+     2,
+     -95,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "11c",
+   "n": "11",
+   "move": [
+    [
+     2,
+     150,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "11d",
+   "n": "11",
+   "move": [
+    [
+     2,
+     150,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "12",
+   "n": "12",
+   "move": [
+    [
+     5,
+     -45,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "14",
+   "n": "14",
+   "move": [
+    [
+     5,
+     12,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "15",
+   "n": "15",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     200
+    ],
+    [
+     3,
+     -60,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "17",
+   "n": "17",
+   "move": [
+    [
+     1,
+     -110,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "16",
+   "n": "16",
+   "move": [
+    [
+     1,
+     -80,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "1",
+   "n": "1",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     200
+    ],
+    [
+     3,
+     -60,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "4",
+   "n": "4",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     200
+    ],
+    [
+     3,
+     -95,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "3",
+   "n": "3",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     200
+    ],
+    [
+     3,
+     -130,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "7",
+   "n": "7",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     200
+    ],
+    [
+     3,
+     40,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "9",
+   "n": "9",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     200
+    ],
+    [
+     3,
+     40,
+     0,
+     0
+    ],
+    [
+     6,
+     50,
+     0,
+     -85
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "8",
+   "n": "8",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     200
+    ],
+    [
+     3,
+     40,
+     0,
+     0
+    ],
+    [
+     6,
+     22,
+     0,
+     -85
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "10",
+   "n": "10",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     200
+    ],
+    [
+     3,
+     40,
+     0,
+     0
+    ],
+    [
+     6,
+     85,
+     0,
+     -85
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "5",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     200
+    ],
+    [
+     3,
+     40,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     30
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "6",
+   "n": "6",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     200
+    ],
+    [
+     3,
+     40,
+     0,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     52
+    ]
+   ],
+   "color": "rubber"
+  }
+ ]
+}
