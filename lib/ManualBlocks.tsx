@@ -188,7 +188,7 @@ function TableBlock({ m, k, id, printed, lookup, plated }: { m: Manual; k: strin
       </div>
       <figcaption className="mono">
         {items && lookup && "Select a stock number, CAGE code, part number or SMR code to look it up. "}
-        Transcribed from {credit(m, printed)}. Values as printed.
+        Transcribed from {credit(m, printed)}. Values as printed; scan errors corrected.
         {t.crops.map((c, j) => <span key={c}> <a href={`/${c}`}>Scan{t.crops.length > 1 ? ` ${j + 1}` : ""}</a></span>)}
       </figcaption>
     </figure>
