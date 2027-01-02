@@ -1,0 +1,1263 @@
+{
+ "title": "Rear service and parking brake",
+ "short": "Rear parking brake",
+ "lede": "One caliper does two jobs. The pedal pushes its piston with brake fluid, and the parking brake cable pushes the same piston with a lever, a ramp and a screw.",
+ "fits": "Rear axle on trucks 44825 and above, basic and A1. Left rear caliper shown.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "157",
+ "steps": [
+  "Assembled. Drag the slider to take it apart.",
+  "With the cable and brake line disconnected, remove the two capscrews and washers. The caliper and yoke come off together.",
+  "Lift the two brake pads out of the adapter.",
+  "Slide the yoke and its locating pins out of the caliper.",
+  "Unbolt the half shaft, then take the rotor off. Unbolt the adapter from the differential.",
+  "Remove the spring, screw and lever from the actuator shaft.",
+  "Remove the piston cap and retaining screw. Turn the piston counterclockwise to take it out, then remove the boot and seal.",
+  "Remove the retaining ring, spring shield, spring and thrust screw.",
+  "Remove the actuator shaft, its balls and bearings, then the shaft seal, antirotation pin and bleeder screw."
+ ],
+ "how": [
+  [
+   "The cable turns a lever",
+   "Pulling the hand lever pulls a cable, which turns the actuator shaft."
+  ],
+  [
+   "Balls climb ramps",
+   "Three balls sit in sloped pockets between the shaft and the thrust screw. The screw can't turn, because a pin holds it, so the balls push it toward the rotor."
+  ],
+  [
+   "The screw pushes the piston",
+   "The thrust screw and its nut press the piston against the pad. No brake fluid is needed, so it holds with the engine off."
+  ],
+  [
+   "It adjusts itself",
+   "As the pads wear, the nut turns along the screw and takes up the gap."
+  ]
+ ],
+ "basis": [
+  "The rotor size, capscrew sizes, torques and the order of the inside parts are printed. Every other size and shape is estimated, including the ramps and threads inside.",
+  "The plate gives no numbers to the housing, piston and screw parts, so their names come from TM 9-2320-280-34, paragraph 10-5. The cable, clevis and brake line are not shown."
+ ],
+ "view": [
+  -0.62,
+  -1,
+  0.4
+ ],
+ "order": "TM 9-2320-280-20-2, paragraphs 7-21 and 7-22, and TM 9-2320-280-34, paragraph 10-5",
+ "slug": "parking-brake",
+ "figures": [
+  {
+   "id": "157",
+   "slug": "fig-157-rear-parking-brake-and-caliper-assembly"
+  }
+ ],
+ "cut": "y",
+ "spin": {
+  "note": "Turn the rotor",
+  "groups": [
+   {
+    "keys": [
+     "23"
+    ],
+    "axis": "x",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rate": 1
+   }
+  ]
+ },
+ "conflicts": [],
+ "ghost": [
+  "5a"
+ ],
+ "parts": [
+  {
+   "n": "1",
+   "name": "Lever screw",
+   "note": "",
+   "torque": "15-25 lb-ft",
+   "modeled": true,
+   "pn": "109457-01",
+   "nsn": "5305012764855",
+   "tm": "SCREW,CAP,HEXAGON H",
+   "qty": "1"
+  },
+  {
+   "n": "2",
+   "name": "Lever screw sleeve",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "1215567-01",
+   "nsn": "5340012658883",
+   "tm": "CAP,PROTECTIVE,DUST",
+   "qty": "1"
+  },
+  {
+   "n": "3",
+   "name": "Lever return spring, left",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5741995",
+   "nsn": "5360012658798",
+   "tm": "SPRING,HELICAL,EXTE REAR,L.H",
+   "qty": "1"
+  },
+  {
+   "n": "4",
+   "name": "Parking brake lever, left",
+   "note": "Pulled by the cable. With the brake off it must rest against the stop on the cable bracket.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5741750",
+   "nsn": "2530012653148",
+   "tm": "ARM,LEVER,BRAKE REAR, L.H",
+   "qty": "1"
+  },
+  {
+   "n": "5",
+   "name": "Caliper assembly, left",
+   "note": "Items 6 through 15, plus the housing, piston and screw parts that have no number of their own on the plate. All of those are marked 5 here.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12173602",
+   "nsn": "2530013336068",
+   "tm": "CALIPER ASSEMBLY,DI REAR, L.H",
+   "qty": "1"
+  },
+  {
+   "n": "6",
+   "name": "Actuator shaft seal",
+   "note": "Keeps dirt off the shaft.",
+   "torque": "",
+   "modeled": true,
+   "pn": "109433-01",
+   "nsn": "",
+   "tm": "SEAL,ACTUATOR SHAFT PART OF KIT P/N 57K3512",
+   "qty": "1"
+  },
+  {
+   "n": "7",
+   "name": "Antirotation pin O-ring",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "120100-07",
+   "nsn": "",
+   "tm": "O-RING,ANTI-ROTATIO PART OF KIT P/N 57K3512",
+   "qty": "1"
+  },
+  {
+   "n": "8",
+   "name": "Pin plug O-ring",
+   "note": "",
+   "torque": "Plug: 8-12 lb-ft",
+   "modeled": true,
+   "pn": "120100-08",
+   "nsn": "",
+   "tm": "O-RING,PIN RETAININ PART OF KIT P/N 57K3512",
+   "qty": "1"
+  },
+  {
+   "n": "9",
+   "name": "Bleeder valve",
+   "note": "",
+   "torque": "6-15 lb-ft",
+   "modeled": true,
+   "pn": "5578802",
+   "nsn": "2530003401405",
+   "tm": "BLEEDER VALVE,HYDRA REAR,USBL EFF 44825 AND ABOVE",
+   "qty": "1"
+  },
+  {
+   "n": "10",
+   "name": "Bleeder cap",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "05597172",
+   "nsn": "5340011861817",
+   "tm": "CAP-PLUG,PROTECTIVE REAR",
+   "qty": "1"
+  },
+  {
+   "n": "11",
+   "name": "Actuator shaft O-ring",
+   "note": "Holds the brake fluid in.",
+   "torque": "",
+   "modeled": true,
+   "pn": "120100-10",
+   "nsn": "",
+   "tm": "O-RING,ACTUATOR SHA PART OF KIT P/N 57K3512",
+   "qty": "1"
+  },
+  {
+   "n": "12",
+   "name": "Piston seal",
+   "note": "Printed as a gasket.",
+   "torque": "",
+   "modeled": true,
+   "pn": "092554-01",
+   "nsn": "",
+   "tm": "GASKET PART OF KIT P/N 57K3512",
+   "qty": "1"
+  },
+  {
+   "n": "13",
+   "name": "Piston screw O-ring",
+   "note": "",
+   "torque": "Screw: 15-22 lb-ft",
+   "modeled": true,
+   "pn": "120100-09",
+   "nsn": "",
+   "tm": "O-RING,THRUST SCREW PART OF KIT P/N 57K3512",
+   "qty": "1"
+  },
+  {
+   "n": "14",
+   "name": "Dust boot",
+   "note": "Replace the caliper if it is torn.",
+   "torque": "",
+   "modeled": true,
+   "pn": "103712-01",
+   "nsn": "",
+   "tm": "BOOT, VEHICULAR COM PART OF KIT P/N 57K3512",
+   "qty": "1"
+  },
+  {
+   "n": "15",
+   "name": "Piston cap",
+   "note": "Don't press on it. Push on the outer piston hex instead.",
+   "torque": "",
+   "modeled": true,
+   "pn": "121743-01",
+   "nsn": "",
+   "tm": "CAP,PISTON PART OF KIT P/N 57K3512",
+   "qty": "1"
+  },
+  {
+   "n": "16",
+   "name": "Brake pads",
+   "note": "Basic trucks are listed with 106397-03. Linings face the rotor. Replace both sides of the axle together when a pad is under 1/8 in, or under 3/16 in for wet and muddy use.",
+   "torque": "",
+   "modeled": true,
+   "pn": "106397-04",
+   "nsn": "",
+   "tm": "DISK BRAKE SHOE PART OF KIT P/N 57K0264",
+   "qty": "4"
+  },
+  {
+   "n": "17",
+   "name": "Locating pins",
+   "note": "The caliper slides on them.",
+   "torque": "25-35 lb-ft",
+   "modeled": true,
+   "pn": "099912-01",
+   "nsn": "5305011858657",
+   "tm": "SETSCREW",
+   "qty": "2"
+  },
+  {
+   "n": "18",
+   "name": "Yoke capscrews",
+   "note": "The ones you remove to change pads.",
+   "torque": "30-40 lb-ft",
+   "modeled": true,
+   "pn": "096496-01",
+   "nsn": "5305011858672",
+   "tm": "SCREW,CAP,HEXAGON H",
+   "qty": "2"
+  },
+  {
+   "n": "19",
+   "name": "Yoke washers",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "091247-01",
+   "nsn": "5310011858690",
+   "tm": "WASHER,FLAT 3/8",
+   "qty": "2"
+  },
+  {
+   "n": "20",
+   "name": "Yoke",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "104534-01",
+   "nsn": "2530011856713",
+   "tm": "YOKE,DISC BRAKE REAR",
+   "qty": "1"
+  },
+  {
+   "n": "21",
+   "name": "Adapter capscrews",
+   "note": "Two are shown, for one caliper.",
+   "torque": "",
+   "modeled": true,
+   "pn": "B1821BH063C150N",
+   "nsn": "5305007247220",
+   "tm": "SCREW,CAP,HEXAGON H 5/8-11 X 1.50",
+   "qty": "4"
+  },
+  {
+   "n": "22",
+   "name": "Adapter",
+   "note": "Bolts to the differential and holds the pads.",
+   "torque": "",
+   "modeled": true,
+   "pn": "10453002",
+   "nsn": "2530013141129",
+   "tm": "ADAPTER,BRAKE VALVE REAR L.H. AND R.H",
+   "qty": "2"
+  },
+  {
+   "n": "23",
+   "name": "Rotor",
+   "note": "10.5 in across and 0.87 in thick when new. Turns with the half shaft.",
+   "torque": "",
+   "modeled": true,
+   "pn": "106980-02",
+   "nsn": "2530011856712",
+   "tm": "ROTOR,DISC BRAKE",
+   "qty": "2"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "23",
+   "n": "23",
+   "move": [
+    [
+     4,
+     60,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "16a",
+   "n": "16",
+   "move": [
+    [
+     2,
+     -95,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "16b",
+   "n": "16",
+   "move": [
+    [
+     2,
+     -95,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "16c",
+   "n": "16",
+   "move": [
+    [
+     2,
+     130,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "16d",
+   "n": "16",
+   "move": [
+    [
+     2,
+     130,
+     0,
+     0
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "22",
+   "n": "22",
+   "move": [
+    [
+     4,
+     -45,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "21",
+   "n": "21",
+   "move": [
+    [
+     4,
+     12,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "20",
+   "n": "20",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     0,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0,
+     -118
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "18",
+   "n": "18",
+   "move": [
+    [
+     1,
+     -150,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "19",
+   "n": "19",
+   "move": [
+    [
+     1,
+     -120,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "17",
+   "n": "17",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     0,
+     0,
+     -118
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5a",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ]
+   ],
+   "color": "olive"
+  },
+  {
+   "k": "5b",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     185.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "hot"
+  },
+  {
+   "k": "5d",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     194.5,
+     0,
+     -75
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "5f",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     7,
+     224.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "5e",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     210.5,
+     0,
+     -75
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "11",
+   "n": "11",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     138.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "5c",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     147.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5g",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     7,
+     279.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5h",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     7,
+     288.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5i",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     7,
+     299.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5j",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     6,
+     327.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "amber"
+  },
+  {
+   "k": "5k",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     6,
+     316.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5l",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     6,
+     305.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5m",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     6,
+     379.5,
+     0,
+     -75
+    ]
+   ],
+   "color": "brass"
+  },
+  {
+   "k": "5n",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     6,
+     417.3,
+     0,
+     -75
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "13",
+   "n": "13",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     6,
+     397.8,
+     0,
+     -75
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "12",
+   "n": "12",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     6,
+     353.0,
+     0,
+     -75
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "14",
+   "n": "14",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     6,
+     435.3,
+     0,
+     -75
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "15",
+   "n": "15",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     6,
+     447.3,
+     0,
+     -75
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "5o",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     -45,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "7",
+   "n": "7",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     -55,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "5p",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     -62,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "5q",
+   "n": "5",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     -78,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "8",
+   "n": "8",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     -62,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "6",
+   "n": "6",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     -17,
+     0,
+     0
+    ]
+   ],
+   "color": "dark"
+  },
+  {
+   "k": "4",
+   "n": "4",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     5,
+     -38,
+     0,
+     0
+    ]
+   ],
+   "color": "slate"
+  },
+  {
+   "k": "2",
+   "n": "2",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     5,
+     -62,
+     0,
+     0
+    ]
+   ],
+   "color": "rubber"
+  },
+  {
+   "k": "1",
+   "n": "1",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     5,
+     -128,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "3",
+   "n": "3",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     5,
+     -95,
+     0,
+     0
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "9",
+   "n": "9",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     30
+    ]
+   ],
+   "color": "steel"
+  },
+  {
+   "k": "10",
+   "n": "10",
+   "move": [
+    [
+     1,
+     0,
+     0,
+     250
+    ],
+    [
+     3,
+     -40,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     0,
+     52
+    ]
+   ],
+   "color": "rubber"
+  }
+ ]
+}
