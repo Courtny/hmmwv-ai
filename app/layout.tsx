@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   title: { default: "Humvee (HMMWV) Variants, Specs and Photos", template: "%s | hmmwv.ai" },
   description: DESCRIPTION,
   applicationName: SITE_NAME,
+  appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: "default" },
   openGraph: { siteName: SITE_NAME, type: "website", locale: "en_US" },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
@@ -42,7 +43,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <main id="main">{children}</main>
           <footer className="foot">
             <FooterWord src={`/${wash.image}`} alt={wash.alt} credit={`Photo: ${wash.credit} · page ${wash.page} · ${wash.id}`} />
-            <div className="legal"><span>This site compiled and maintained by Courtny Heavy Industries with credits printed under every image.</span><span>hmmwv.ai</span></div>
+            <div className="legal"><span>This site compiled and maintained by Courtny Heavy Industries with credits printed under every image.</span><span><Link href="/offline/">Use it offline</Link></span><span>hmmwv.ai</span></div>
           </footer>
         </div>
         <Analytics />

@@ -1,12 +1,14 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { savedResults, useOffline } from "./offline";
 
 /** Pages people should reach first: wires, codes, symptoms and variants, matched on this device. */
 export type Quick = { href: string; title: string; text: string; kind: string; keys: string };
 type Hit = { url: string; title: string; kind: string; excerpt: string };
+type Result = { id: string; data: () => Promise<{ url: string; excerpt: string; meta: Record<string, string> }> };
 type Pagefind = {
   init: () => Promise<void>;
-  debouncedSearch: (q: string, o?: object, ms?: number) => Promise<null | { results: { data: () => Promise<{ url: string; excerpt: string; meta: Record<string, string> }> }[] }>;
+  debouncedSearch: (q: string, o?: object, ms?: number) => Promise<null | { results: Result[] }>;
 };
 
 const PAGE = 10;
@@ -37,8 +39,10 @@ export function SiteSearch({ quick }: { quick: Quick[] }) {
   const [total, setTotal] = useState(0);
   const [state, setState] = useState<"idle" | "busy" | "done" | "off">("idle");
   const engine = useRef<Promise<Pagefind> | null>(null);
-  const rest = useRef<{ data: () => Promise<{ url: string; excerpt: string; meta: Record<string, string> }> }[]>([]);
+  const rest = useRef<Result[]>([]);
   const turn = useRef(0);
+  const { online, saved } = useOffline();
+  const offline = !online && Object.keys(saved).length > 0;
 
   const load = () => {
     if (!engine.current) {
@@ -60,8 +64,11 @@ export function SiteSearch({ quick }: { quick: Quick[] }) {
     try {
       const found = await (await load()).debouncedSearch(term, {}, 250);
       if (!found || mine !== turn.current) return;
-      rest.current = [...found.results];
-      let first = await read(PAGE), count = found.results.length;
+      // Without signal, only pages saved on this device can be opened (lib/offline.ts).
+      const openable = async () => { const ids = await savedResults(); return found.results.filter((r) => ids.has(r.id)); };
+      let all = navigator.onLine ? found.results : await openable();
+      rest.current = [...all];
+      let first = await read(PAGE).catch(async () => { all = await openable(); rest.current = [...all]; return read(PAGE); }), count = all.length;
       if (mine !== turn.current) return;
       // For a word it has never seen, Pagefind falls back to its first letter or two. That is not a match.
       const asked = words(term), marks = first.flatMap((h) => [...h.excerpt.matchAll(/<mark>(.*?)<\/mark>/g)].flatMap((m) => words(m[1])));
@@ -73,7 +80,8 @@ export function SiteSearch({ quick }: { quick: Quick[] }) {
   useEffect(() => { const t = new URLSearchParams(window.location.search).get("q"); if (t) void run(t); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, []);
   const more = async () => { const mine = turn.current, next = await read(PAGE); if (mine === turn.current) setHits((h) => [...h, ...next]); };
 
-  const top = quickHits(quick, q);
+  // Variant pages are not saved.
+  const top = quickHits(offline ? quick.filter((i) => i.kind !== "Variant") : quick, q);
   const status = state === "busy" ? "Searching" : state === "done" ? (total ? `${total} ${total === 1 ? "page" : "pages"}` : top.length ? "No other pages" : "Nothing found") : "";
   return (
     <>
@@ -82,6 +90,7 @@ export function SiteSearch({ quick }: { quick: Quick[] }) {
         <input id="site-q" name="q" type="search" value={q} onFocus={() => void load().catch(() => {})} onChange={(e) => void run(e.target.value)} placeholder="code 73, 569B, glow plug torque" autoComplete="off" spellCheck={false} enterKeyHint="search" />
         <p className="mono" role="status">{status || " "}</p>
       </form>
+      {offline && <p className="off-note">No signal. Searching what you have saved on this device.</p>}
       {top.length > 0 && (
         <section className="hits" aria-label="Best matches">
           <h2>Best matches</h2>
