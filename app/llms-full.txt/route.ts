@@ -1,6 +1,7 @@
 import { manuals, manualPath, sectionPath, sectionLabel, pageRange, pdfUrl, credit, show } from "@/lib/manuals";
 import type { Manual, Section } from "@/lib/manuals";
 import { proceduresFor, procedurePath } from "@/lib/procedures";
+import { chartText } from "@/lib/charts";
 import { abs } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -53,6 +54,7 @@ function sectionText(m: Manual, s: Section): string[] {
     switch (b.t) {
       case "page": out.push(`[Page ${b.printed ?? "unnumbered"}, PDF page ${b.pdf}]`); break;
       case "h": out.push("", show(b.text)); break;
+      case "chart": out.push(...chartText(m.id, b.pdf).map(show)); break;
       case "p": out.push(show(b.text)); break;
       case "step": out.push(`${b.n}. ${show(b.text)}`); break;
       case "note": out.push(`${b.kind}: ${show(b.text)}`); break;

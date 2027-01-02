@@ -3,6 +3,7 @@ import tb9232033513p from "@/data/manuals/tb-9-2320-335-13p-plates.json";
 import tm932028024p1 from "@/data/manuals/tm-9-2320-280-24p-1-plates.json";
 import tm932028024p2 from "@/data/manuals/tm-9-2320-280-24p-2-plates.json";
 import type { Diagram } from "./procedures";
+import { fixCaption, spelled } from "./textFixes";
 
 /**
  * Interactive plates of the parts manuals: each illustration plate traced to SVG with its
@@ -20,7 +21,10 @@ const all: Generated[] = [
   tb9232033513p as unknown as Generated,
   tm932028024p1 as unknown as Generated,
   tm932028024p2 as unknown as Generated,
-];
+].map((g) => ({
+  ...g,
+  plates: g.plates.map((p) => ({ ...p, alt: fixCaption(p.alt, g.manual), parts: p.parts.map((x) => ({ ...x, name: spelled(x.name) })) })),
+}));
 
 /** The traced plate for a manual's figure, if it has one. Figure ids repeat across manuals. */
 export const plateFor = (manualId: string, figure: string) =>

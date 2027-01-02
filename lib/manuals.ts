@@ -17,7 +17,10 @@ import setup9281523734p from "@/data/manuals/tm-9-2815-237-34p-setup.json";
 import setup232033513p from "@/data/manuals/tb-9-2320-335-13p-setup.json";
 import tb430209 from "@/data/manuals/tb-43-0209.json";
 import tm430139 from "@/data/manuals/tm-43-0139.json";
-import { repairSections } from "./manualRepairs";
+import { repairSections, withoutPageFeet } from "./manualRepairs";
+import { fixCaption, fixGroup, fixHeading, fixText, fixTitle, spelled, withoutTitleTail } from "./textFixes";
+import { withCharts } from "./charts";
+import { withoutTableText } from "./tableText";
 import { namedImage } from "./imageNames";
 import { byDesignation } from "./data";
 
@@ -35,7 +38,11 @@ export type Block =
   | { t: "rows"; rows: string[][] }
   | { t: "fig"; id: string }
   | { t: "tbl"; id: string; key: string | null }
-  | ({ t: "setup" } & SetupBox);
+  | ({ t: "setup" } & SetupBox)
+  /** A troubleshooting chart page (lib/charts.ts). */
+  | { t: "chart"; pdf: number }
+  /** Captured text kept below a page scan, folded away. */
+  | { t: "folded"; blocks: Block[] };
 
 /** An "INITIAL SETUP" box, column by column (scripts/build_setup.py). */
 export type SetupBox = { heading: string; columns: { title: string | null; items: string[] }[][] };
@@ -340,21 +347,70 @@ const setupBoxes: Record<string, Record<string, SetupBox>> = {
   "tm-9-2320-280-34": setup932028034,
 };
 
+/** Scan errors and printed slips put right, block by block (lib/textFixes.ts). Emptied blocks go. */
+function fixBlocks(blocks: Block[], manual: string): Block[] {
+  let page = 0;
+  const fix = (x: string) => fixText(x, manual, page);
+  return blocks.flatMap((b): Block[] => {
+    switch (b.t) {
+      case "page": page = b.pdf; return [b];
+      case "h": case "p": { const text = fix(b.text); return text ? [{ ...b, text }] : []; }
+      case "step": return [{ ...b, text: fix(b.text) }];
+      case "note": return [{ ...b, kind: fix(b.kind), text: fix(b.text) }];
+      case "rows": {
+        const rows = b.rows.map((r) => r.map(fix)).filter((r) => r.some(Boolean));
+        return rows.length ? [{ ...b, rows }] : [];
+      }
+      case "setup":
+        return [{ ...b, columns: b.columns.map((c) => c.map((g) => ({ title: g.title && fix(g.title), items: g.items.map((x) => x.replace(/^([\s•]*)(.*)$/s, (_, lead: string, rest: string) => lead + fix(rest))) }))) }];
+      default: return [b];
+    }
+  });
+}
+
 /** The manuals as the site shows them: captured text with its display repairs applied. */
-export const manuals: Manual[] = captured.map((m) => ({
+export const manuals: Manual[] = captured.map((m) => {
+  const tables = Object.fromEntries(Object.entries(m.data.tables).map(([key, t]) => {
+    const fix = (x: string, page?: number) => fixText(x, m.id, page ?? t.pages[0]);
+    return [key, {
+      ...t, crops: t.crops.map((c) => namedImage(c, m.number, t.title ?? "table")),
+      title: t.title && fixCaption(t.title, m.id),
+      columns: t.columns.map((c) => fix(c)),
+      rows: t.rows.map((r) => ({ ...r, ...(r.cells && { cells: r.cells.map((c) => fix(c, r.page)) }), ...(r.group && { group: fix(r.group, r.page) }) })),
+    }];
+  }));
+  return {
   ...m,
   data: {
     ...m.data,
-    sections: repairSections(m.data.sections, m.data.figures, setupBoxes[m.id] ?? {}),
-    // Image paths carry what they show, for image search (lib/imageNames.ts).
+    toc: Object.fromEntries(Object.entries(m.data.toc).map(([k, t]) => [k, fixHeading(t)])),
+    sections: withCharts(repairSections(m.data.sections, m.data.figures, setupBoxes[m.id] ?? {}).map((s) => {
+      // "117-19" is 7-19 with a stray rule in front, the second page of that paragraph.
+      const title = fixTitle(s.title, m.id, s.id), id = s.id === "117-19" ? "7-19" : s.id;
+      const blocks = withoutTableText(withoutPageFeet(fixBlocks(s.blocks, m.id)), tables, m.data.figures);
+      const first = blocks.findIndex((b) => b.t === "p");
+      const head = blocks[first];
+      if (head?.t === "p" && first <= 2) {
+        const text = withoutTitleTail(head.text, s.title, title);
+        if (text !== head.text) blocks.splice(first, 1, ...(text ? [{ ...head, text }] : []));
+      }
+      return { ...s, id, title, blocks, section: s.section && fixGroup(s.section, m.id), chapter: s.chapter && (s.kind === "wp" ? fixGroup(s.chapter, m.id) : s.chapter) };
+    }), m.id),
+    // Image paths carry what they show, for image search (lib/imageNames.ts). They are built from
+    // the words as captured, so a spelling fix does not move an image.
     cover: { ...m.data.cover, image: namedImage(m.data.cover.image, m.number, m.subject, m.noun) },
     figures: Object.fromEntries(Object.entries(m.data.figures).map(([id, f]) => {
       const words = f.alt || f.caption;
-      return [id, { ...f, image: namedImage(f.image, m.number, words), thumb: namedImage(f.thumb, m.number, words) }];
+      return [id, {
+        ...f, image: namedImage(f.image, m.number, words), thumb: namedImage(f.thumb, m.number, words),
+        caption: f.caption && fixCaption(f.caption, m.id), alt: f.alt && fixCaption(f.alt, m.id),
+        callouts: f.callouts.map((c) => ({ ...c, label: c.label && spelled(c.label) })),
+      }];
     })),
-    tables: Object.fromEntries(Object.entries(m.data.tables).map(([key, t]) => [key, { ...t, crops: t.crops.map((c) => namedImage(c, m.number, t.title ?? "table")) }])),
+    tables,
   },
-}));
+  };
+});
 
 export const manualById = (id: string) => manuals.find((m) => m.id === id);
 

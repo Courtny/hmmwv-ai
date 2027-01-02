@@ -107,15 +107,18 @@ const MARK = /^(\d{1,2}(\.\d)?|~|➡|!)$/;
 /** A label lettered on a drawing: capitals only. */
 const LABEL = /^[A-Z][A-Z/-]*$/;
 /** A folio as printed at the foot of a page: "2-140.16", "F-3/(F-4 blank)", "Warning a", "ii". */
-const FOLIO = String.raw`(?:(?:[A-F]|\d+)-\d+(?:\.\d+)?(?:\/\([^)]* blank\))?|[A-Z]\/\([A-Z] blank\)|\d+ - \d+(?: \. \d+)?|Warning [a-z]|Index \d+|[ivx]+|\d{1,2})`;
+const FOLIO = String.raw`(?:(?:[A-Z]|\d+)-\d+(?:\.\d+)?(?:\/\([^)]* blank\))?|[A-Z]\/\([A-Z] blank\)|\d+ - \d+(?: \. \d+)?|Warning [a-z]|(?:Index|INDEX) \d+(?:\/\([^)]* blank\))?|[ivx]+|\d{1,2})`;
 /** The running foot of a changed page: folios and "Change 1", nothing else. */
 const FOOT = new RegExp(String.raw`^(?=.*\bChange \d)(?:Change \d|${FOLIO}|\s)+$`);
 
-function withoutPageFeet(blocks: Block[]) {
+/** A foot with its folio letter-spaced: "Change 1 2 2 -1 6 . 7". */
+const isFoot = (s: string) => FOOT.test(s) || FOOT.test(s.replace(/^(Change \d) (.+)$/, (_, c: string, f: string) => `${c} ${f.replace(/ /g, "")}`).replace(/^(.+) (Change \d)$/, (_, f: string, c: string) => `${f.replace(/ /g, "")} ${c}`));
+
+export function withoutPageFeet(blocks: Block[]) {
   return blocks.flatMap((b): Block[] => {
-    if (b.t === "p") return FOOT.test(b.text) ? [] : [b];
+    if (b.t === "p") return isFoot(b.text) ? [] : [b];
     if (b.t !== "rows") return [b];
-    const rows = b.rows.filter((r) => !FOOT.test(r.join(" ")));
+    const rows = b.rows.filter((r) => !isFoot(r.join(" ")));
     return rows.length ? [{ ...b, rows }] : [];
   });
 }
