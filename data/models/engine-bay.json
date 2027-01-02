@@ -1,0 +1,1097 @@
+{
+ "title": "Engine bay map",
+ "short": "Engine bay",
+ "lede": "Where everything sits under the hood. Pick a system to light up its parts, then tap one for its name, part number and parts diagram.",
+ "fits": "Basic and A1 trucks with the 6.2 liter engine and V-belts. Part numbers are the A1 ones where the two differ.",
+ "manual": "tm-9-2320-280-24p-1",
+ "figure": "",
+ "steps": [
+  "Pick a system, or tap any part."
+ ],
+ "how": [
+  [
+   "Front is at the radiator",
+   "The radiator leans back over the fan at the front. The cowl and windshield are at the back."
+  ],
+  [
+   "Right side is air and coolant",
+   "The air cleaner, intake cap and surge tank are on the passenger side."
+  ],
+  [
+   "Left side is steering and brakes",
+   "The alternator, power steering pump, steering gear, brake booster and master cylinder are on the driver side."
+  ],
+  [
+   "The engine reaches under the cowl",
+   "Its back cylinders are hard to get at from above."
+  ]
+ ],
+ "basis": [
+  "Every part is a plain shape that shows where it sits, not what it looks like. Sizes and exact places are estimated from photographs and from the operator manual's drawing of major components.",
+  "Hoses for the power steering, fuel and oil systems are not drawn. Neither are belts, wiring or the hood.",
+  "The engine and transmission are plain blocks. Their repair manuals have the real drawings."
+ ],
+ "view": [
+  -0.5,
+  -0.62,
+  0.85
+ ],
+ "order": "",
+ "layers": [
+  {
+   "label": "Checks",
+   "note": "What you open the hood to check: oil, coolant, transmission fluid, brake fluid, washer fluid and the fuel filter drain.",
+   "items": [
+    "3/4",
+    "3/2",
+    "4/1",
+    "4/2",
+    "27/3",
+    "103/8",
+    "103/9",
+    "163/7",
+    "327/32",
+    "19/1",
+    "12/23"
+   ]
+  },
+  {
+   "label": "Cooling",
+   "note": "Coolant leaves the engine at the water outlet, runs through the radiator and comes back to the water pump. The surge tank is the fill point.",
+   "items": [
+    "26/1",
+    "5/2",
+    "28/5",
+    "32/1",
+    "34/2",
+    "34/21",
+    "31/3",
+    "30/18",
+    "30/3",
+    "29/2",
+    "29/10",
+    "29/7",
+    "27/3",
+    "177/5"
+   ]
+  },
+  {
+   "label": "Air and exhaust",
+   "note": "Air comes in at the cap, through the air cleaner and across the air horn to the intake manifold.",
+   "items": [
+    "12/3",
+    "12/6",
+    "12/23",
+    "12/8",
+    "12/10",
+    "8/7",
+    "7/3",
+    "8/10",
+    "8/11"
+   ]
+  },
+  {
+   "label": "Fuel",
+   "note": "The lift pump pulls fuel from the tank and pushes it through the filter to the injection pump.",
+   "items": [
+    "9/1",
+    "19/1",
+    "10/2"
+   ]
+  },
+  {
+   "label": "Oil",
+   "note": "Oil is cooled in the cooler on top of the radiator.",
+   "items": [
+    "4/22",
+    "6/7",
+    "3/2",
+    "3/4",
+    "4/2",
+    "4/1",
+    "5/2"
+   ]
+  },
+  {
+   "label": "Electrical",
+   "note": "The batteries are not here. They sit under the right front seat.",
+   "items": [
+    "35/6",
+    "44/2"
+   ]
+  },
+  {
+   "label": "Steering and brakes",
+   "note": "One pump does three jobs. Fluid goes from the pump to the brake booster, on to the steering gear, through the cooler and back. The fan clutch taps the same pressure.",
+   "items": [
+    "174/5",
+    "174/11",
+    "164/1",
+    "163/7",
+    "171/1",
+    "178/13",
+    "34/2",
+    "177/5"
+   ]
+  }
+ ],
+ "howTitle": "Finding your way around",
+ "mainTags": [
+  "26/1",
+  "12/23",
+  "27/3",
+  "35/6",
+  "163/7",
+  "164/1",
+  "19/1",
+  "12/10",
+  "174/5",
+  "171/1",
+  "44/2",
+  "1/2",
+  "104/1",
+  "5/2",
+  "327/32",
+  "12/3",
+  "6/7"
+ ],
+ "slug": "engine-bay",
+ "figures": [
+  {
+   "id": "1",
+   "slug": "fig-1-engine-and-container-assembly"
+  },
+  {
+   "id": "4",
+   "slug": "fig-4-engine-oil-pan-pump-and-filler-tube"
+  },
+  {
+   "id": "104",
+   "slug": "fig-104-transmission-assembly"
+  },
+  {
+   "id": "2",
+   "slug": "fig-2-engine-mounting-brackets"
+  },
+  {
+   "id": "8",
+   "slug": "fig-8-air-intake-and-exhaust-manifolds"
+  },
+  {
+   "id": "12",
+   "slug": "fig-12-air-cleaner-air-horn-and-related-parts"
+  },
+  {
+   "id": "7",
+   "slug": "fig-7-crankcase-depression-regulator-valve-and-mounting-hardware"
+  },
+  {
+   "id": "10",
+   "slug": "fig-10-fuel-injection-pump-and-fuel-filter-lines"
+  },
+  {
+   "id": "9",
+   "slug": "fig-9-fuel-pump-and-mounting-hardware"
+  },
+  {
+   "id": "19",
+   "slug": "fig-19-fuel-filter-assembly-water-separator-and-mounting-hardware"
+  },
+  {
+   "id": "6",
+   "slug": "fig-6-oil-filter-adapter-and-oil-line-fittings"
+  },
+  {
+   "id": "3",
+   "slug": "fig-3-engine-oil-dipstick-and-tube-assembly"
+  },
+  {
+   "id": "103",
+   "slug": "fig-103-transmission-mounting-hardware-fluid-dipstick-and-tube-assembly"
+  },
+  {
+   "id": "26",
+   "slug": "fig-26-radiator-and-mounting-hardware"
+  },
+  {
+   "id": "5",
+   "slug": "fig-5-engine-and-transmission-oil-cooler-and-engine-oil-cooler-lines"
+  },
+  {
+   "id": "28",
+   "slug": "fig-28-radiator-shroud-and-related-parts"
+  },
+  {
+   "id": "32",
+   "slug": "fig-32-fan-assemblies-and-belts"
+  },
+  {
+   "id": "34",
+   "slug": "fig-34-fan-drive-and-pulley"
+  },
+  {
+   "id": "31",
+   "slug": "fig-31-water-pump-and-attaching-hardware"
+  },
+  {
+   "id": "30",
+   "slug": "fig-30-thermostat-water-crossover-and-attaching-hardware"
+  },
+  {
+   "id": "29",
+   "slug": "fig-29-radiator-hoses-ans-related-parts"
+  },
+  {
+   "id": "27",
+   "slug": "fig-27-surge-tank-and-related-parts"
+  },
+  {
+   "id": "35",
+   "slug": "fig-35-generator-60-amp-100-amp-belts-pully-and-mounting-hardware"
+  },
+  {
+   "id": "44",
+   "slug": "fig-44-starter-motor-cable-assemblies-and-mounting-hardware"
+  },
+  {
+   "id": "174",
+   "slug": "fig-174-power-steering-pump-pulley-and-mounting-hardware"
+  },
+  {
+   "id": "171",
+   "slug": "fig-171-power-steering-gear-and-mounting-hardware"
+  },
+  {
+   "id": "178",
+   "slug": "fig-178-power-steering-oil-cooler-hydro-booster-and-fan-clutch-hydraulic-lines-a"
+  },
+  {
+   "id": "177",
+   "slug": "fig-177-power-steering-and-hydro-booster-hydraulic-lines-and-fittings"
+  },
+  {
+   "id": "163",
+   "slug": "fig-163-master-cylinder-assembly"
+  },
+  {
+   "id": "164",
+   "slug": "fig-164-hydro-booster"
+  },
+  {
+   "id": "327",
+   "slug": "fig-327-windshield-wiper-motor-wiper-assembly-and-washer-bottle"
+  },
+  {
+   "id": "179",
+   "slug": "fig-179-frame-assembly-body-mount-brackets-and-transmission-crossmember"
+  }
+ ],
+ "cut": null,
+ "spin": null,
+ "conflicts": [],
+ "ghost": [],
+ "parts": [
+  {
+   "n": "1/2",
+   "name": "Engine",
+   "note": "The 6.2 liter diesel, shown as a plain block. It sits behind the front axle, and its back cylinders are under the cowl.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Engine repair manual",
+     "/manuals/tm-9-2815-237-34/"
+    ],
+    [
+     "Engine parts manual",
+     "/manuals/tm-9-2815-237-34p/"
+    ]
+   ],
+   "pn": "12338770-4",
+   "nsn": "",
+   "tm": "ENGINE,DIESEL 6.2 LITER,USBL EFF 100,000 AND ABOVE",
+   "qty": "1"
+  },
+  {
+   "n": "4/22",
+   "name": "Oil pan",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5588022",
+   "nsn": "2815011687912",
+   "tm": "OIL PAN 6.2 LITER",
+   "qty": "1"
+  },
+  {
+   "n": "104/1",
+   "name": "Transmission",
+   "note": "Shown as a plain shape. Only its front end is in the bay.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339146",
+   "nsn": "2520011612136",
+   "tm": "TRANSMISSION,HYDRAU",
+   "qty": "1"
+  },
+  {
+   "n": "2/7",
+   "name": "Engine mounts",
+   "note": "Rubber mounts, one each side.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5568310",
+   "nsn": "5342011899982",
+   "tm": "MOUNT,RESILIENT",
+   "qty": "2"
+  },
+  {
+   "n": "8/7",
+   "name": "Intake manifold",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "23500035",
+   "nsn": "2815011687909",
+   "tm": "MANIFOLD,INTAKE",
+   "qty": "1"
+  },
+  {
+   "n": "8/10",
+   "name": "Exhaust manifold, right",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338788",
+   "nsn": "2815011687917",
+   "tm": "MANIFOLD,EXHAUST R.H",
+   "qty": "1"
+  },
+  {
+   "n": "8/11",
+   "name": "Exhaust manifold, left",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338787",
+   "nsn": "2815011687918",
+   "tm": "MANIFOLD,EXHAUST",
+   "qty": "1"
+  },
+  {
+   "n": "12/23",
+   "name": "Air cleaner",
+   "note": "On the right side. The filter element is inside.",
+   "torque": "",
+   "modeled": true,
+   "pn": "L-111D30",
+   "nsn": "2940011885117",
+   "tm": "AIR CLEANER,INTAKE",
+   "qty": "1"
+  },
+  {
+   "n": "12/8",
+   "name": "Air cleaner hose",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338380",
+   "nsn": "4720011858152",
+   "tm": "HOSE,PREFORMED",
+   "qty": "1"
+  },
+  {
+   "n": "12/10",
+   "name": "Air horn",
+   "note": "Carries clean air across to the intake manifold. It is marked NO STEP.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5584559",
+   "nsn": "4710012781053",
+   "tm": "TUBE,AIR HORN INTAK",
+   "qty": "1"
+  },
+  {
+   "n": "12/6",
+   "name": "Air intake tube",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "CPR104420-1-28",
+   "nsn": "",
+   "tm": "TUBE,METALLIC MAKE FROM TUBING,P/N CPR104420-1,28 INCHES LONG",
+   "qty": "1"
+  },
+  {
+   "n": "12/3",
+   "name": "Air intake cap",
+   "note": "The mushroom cap that pokes through the hood at the right rear.",
+   "torque": "",
+   "modeled": true,
+   "pn": "F-6D9K090B",
+   "nsn": "2940011891809",
+   "tm": "CAP,AIR CLEANER INT",
+   "qty": "1"
+  },
+  {
+   "n": "7/3",
+   "name": "CDR valve",
+   "note": "Crankcase depression regulator. It pulls crankcase fumes back into the intake.",
+   "torque": "",
+   "modeled": true,
+   "pn": "25042462",
+   "nsn": "2990011479284",
+   "tm": "VALVE,POSITIVE CRAN",
+   "qty": "1"
+  },
+  {
+   "n": "10/2",
+   "name": "Fuel injection pump",
+   "note": "In the valley on top of the engine, under the air horn.",
+   "torque": "",
+   "modeled": true,
+   "pn": "DB2829-4879",
+   "nsn": "2910013269221",
+   "tm": "PUMP,FUEL,METERING 6.2 LITER,USE WITH 1990 ENGINE AND ABOVE",
+   "qty": "1"
+  },
+  {
+   "n": "9/1",
+   "name": "Fuel lift pump",
+   "note": "Mechanical pump low on the right front of the engine. It feeds the fuel filter.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342893",
+   "nsn": "2910011687905",
+   "tm": "PUMP,FUEL,CAM ACTUA",
+   "qty": "1"
+  },
+  {
+   "n": "19/1",
+   "name": "Fuel filter and water separator",
+   "note": "On the cowl. Drain the water from it with the draincock.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339198",
+   "nsn": "4330011891007",
+   "tm": "FILTER-SEPARATOR,LI",
+   "qty": "1"
+  },
+  {
+   "n": "6/7",
+   "name": "Oil filter",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "PF1218",
+   "nsn": "4330013988484",
+   "tm": "FILTER ELEMENT,FLUI",
+   "qty": "1"
+  },
+  {
+   "n": "3/2",
+   "name": "Engine oil dipstick tube",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339170",
+   "nsn": "4710011961642",
+   "tm": "TUBE ASSEMBLY,METAL",
+   "qty": "1"
+  },
+  {
+   "n": "3/4",
+   "name": "Engine oil dipstick",
+   "note": "On the left side.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339168",
+   "nsn": "6680011794350",
+   "tm": "GAGE ROD-CAP,LIQUID",
+   "qty": "1"
+  },
+  {
+   "n": "4/2",
+   "name": "Oil filler neck",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "14071059",
+   "nsn": "2590011474285",
+   "tm": "FILLER NECK",
+   "qty": "1"
+  },
+  {
+   "n": "4/1",
+   "name": "Oil filler cap",
+   "note": "At the front of the engine.",
+   "torque": "",
+   "modeled": true,
+   "pn": "AX2022-02",
+   "nsn": "2590011965228",
+   "tm": "CAP,FILLER OPENING",
+   "qty": "1"
+  },
+  {
+   "n": "103/9",
+   "name": "Transmission dipstick tube",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5582840",
+   "nsn": "4710011883238",
+   "tm": "TUBE,BENT,METALLIC FOR DEEP WATER FORDING REFER TO 3305",
+   "qty": "1"
+  },
+  {
+   "n": "103/8",
+   "name": "Transmission dipstick",
+   "note": "At the right rear, by the cowl.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339167",
+   "nsn": "6680011849214",
+   "tm": "GAGE ROD-CAP,LIQUID FOR DEEP WATER FORDING REFER TO 3305",
+   "qty": "1"
+  },
+  {
+   "n": "26/1",
+   "name": "Radiator",
+   "note": "Leans back over the fan to keep the hood low. Air comes down through the hood grille.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12446985",
+   "nsn": "2930014059885",
+   "tm": "RADIATOR,ENGINE COO",
+   "qty": "1"
+  },
+  {
+   "n": "5/2",
+   "name": "Oil cooler",
+   "note": "Lies on top of the radiator. It cools both engine oil and transmission fluid.",
+   "torque": "",
+   "modeled": true,
+   "pn": "19111",
+   "nsn": "2930011687911",
+   "tm": "COOLER,LUBRICATING",
+   "qty": "1"
+  },
+  {
+   "n": "28/5",
+   "name": "Fan shroud",
+   "note": "Shown as a plain ring. The real one ducts the fan up to the radiator.",
+   "torque": "",
+   "modeled": true,
+   "pn": "5935356",
+   "nsn": "2930013175358",
+   "tm": "SHROUD,FAN,RADIATOR",
+   "qty": "1"
+  },
+  {
+   "n": "32/1",
+   "name": "Fan",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "4735-38449-02",
+   "nsn": "4140012118403",
+   "tm": "IMPELLER,FAN,CENTRI",
+   "qty": "1"
+  },
+  {
+   "n": "34/2",
+   "name": "Fan clutch",
+   "note": "Hydraulic. Power steering fluid pressure releases it, so with no pressure the fan runs all the time.",
+   "torque": "",
+   "modeled": true,
+   "pn": "1090-06404-01",
+   "nsn": "2930011687870",
+   "tm": "IMPELLER,FAN,AXIAL",
+   "qty": "1"
+  },
+  {
+   "n": "34/21",
+   "name": "Fan pulley",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338781",
+   "nsn": "3020011883885",
+   "tm": "PULLEY,GROOVE",
+   "qty": "1"
+  },
+  {
+   "n": "31/3",
+   "name": "Water pump",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "251-591",
+   "nsn": "2930013535794",
+   "tm": "PUMP,COOLING SYSTEM 6.2 AND 6.5 DETUNED,USE WITH 1990 ENGINE AND ABOVE",
+   "qty": "1"
+  },
+  {
+   "n": "30/18",
+   "name": "Water crossover",
+   "note": "Joins the two cylinder heads at the front. The thermostat sits in it.",
+   "torque": "",
+   "modeled": true,
+   "pn": "23500012",
+   "nsn": "2930011883682",
+   "tm": "WATER OUTLET,ENGINE 6.2 LITER",
+   "qty": "1"
+  },
+  {
+   "n": "30/3",
+   "name": "Water outlet",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "14028918",
+   "nsn": "2930011474198",
+   "tm": "WATER OUTLET,ENGINE",
+   "qty": "1"
+  },
+  {
+   "n": "29/2",
+   "name": "Upper radiator hose",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339160",
+   "nsn": "4720011883909",
+   "tm": "HOSE,PREFORMED INLET",
+   "qty": "1"
+  },
+  {
+   "n": "29/10",
+   "name": "Lower radiator tube",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "5578604",
+   "nsn": "4710011880028",
+   "tm": "TUBE,BENT,METALLIC LOWER",
+   "qty": "1"
+  },
+  {
+   "n": "29/7",
+   "name": "Lower radiator hose",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339162",
+   "nsn": "4720011873386",
+   "tm": "HOSE,PREFORMED LOWER",
+   "qty": "1"
+  },
+  {
+   "n": "27/3",
+   "name": "Coolant surge tank",
+   "note": "Check and top up the coolant here, not at the radiator. At the right rear, by the windshield.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12340061",
+   "nsn": "2930012565350",
+   "tm": "TANK,RADIATOR,OVERF",
+   "qty": "1"
+  },
+  {
+   "n": "35/6",
+   "name": "Alternator, 60 amp",
+   "note": "High on the left front of the engine. Other trucks carry a 100 or 200 amp unit in the same place.",
+   "torque": "",
+   "modeled": true,
+   "pn": "10929868",
+   "nsn": "2920009092483",
+   "tm": "GENERATOR,ENGINE AC",
+   "qty": "1"
+  },
+  {
+   "n": "44/2",
+   "name": "Starter",
+   "note": "Low on the right side, at the back of the engine.",
+   "torque": "",
+   "modeled": true,
+   "pn": "MFY-6701UT",
+   "nsn": "2920011687891",
+   "tm": "STARTER,ENGINE,ELEC 24 VOLT",
+   "qty": "1"
+  },
+  {
+   "n": "174/5",
+   "name": "Power steering pump",
+   "note": "Low on the left front. One pump feeds the brake booster, the steering gear and the fan clutch.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339495",
+   "nsn": "2530011687876",
+   "tm": "PUMP ASSEMBLY,POWER",
+   "qty": "1"
+  },
+  {
+   "n": "174/11",
+   "name": "Power steering pump pulley",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338773",
+   "nsn": "3020012101391",
+   "tm": "PULLEY,GROOVE",
+   "qty": "1"
+  },
+  {
+   "n": "171/1",
+   "name": "Steering gear",
+   "note": "Bolted to the left frame rail.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Steering gear in 3D",
+     "/models/steering-gear/"
+    ],
+    [
+     "Steering linkage in 3D",
+     "/models/steering-linkage/"
+    ]
+   ],
+   "pn": "12460232",
+   "nsn": "2530014231796",
+   "tm": "STEERING GEAR",
+   "qty": "1"
+  },
+  {
+   "n": "178/13",
+   "name": "Power steering cooler",
+   "note": "A finned tube at the front of the radiator stack.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342142",
+   "nsn": "2520013162630",
+   "tm": "COOLER,FLUID,TRANSM",
+   "qty": "1"
+  },
+  {
+   "n": "177/5",
+   "name": "Fan clutch control valve",
+   "note": "A solenoid valve. It sends or cuts the fluid pressure that releases the fan clutch.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12339982",
+   "nsn": "4810011925817",
+   "tm": "VALVE,SOLENOID",
+   "qty": "1"
+  },
+  {
+   "n": "163/7",
+   "name": "Brake master cylinder",
+   "note": "On the left side of the cowl. Check the brake fluid here.",
+   "torque": "",
+   "modeled": true,
+   "pn": "12342898",
+   "nsn": "2530013579776",
+   "tm": "CYLINDER ASSEMBLY,H",
+   "qty": "1"
+  },
+  {
+   "n": "164/1",
+   "name": "Hydro-booster",
+   "note": "Brake booster run by power steering fluid instead of engine vacuum.",
+   "torque": "",
+   "modeled": true,
+   "links": [
+    [
+     "Service brake in 3D",
+     "/models/service-brake/"
+    ]
+   ],
+   "pn": "5939396",
+   "nsn": "2530013579708",
+   "tm": "BRAKE BOOSTER ASSEM",
+   "qty": "1"
+  },
+  {
+   "n": "327/32",
+   "name": "Windshield washer reservoir",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "203600",
+   "nsn": "2540013868790",
+   "tm": "RESERVOIR,WINDSHIEL",
+   "qty": "1"
+  },
+  {
+   "n": "179/2",
+   "name": "Frame rail, left",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338246",
+   "nsn": "2510012491599",
+   "tm": "RAIL ASSEMBLY,FRAM L.H",
+   "qty": "1"
+  },
+  {
+   "n": "179/15",
+   "name": "Frame rail, right",
+   "note": "",
+   "torque": "",
+   "modeled": true,
+   "pn": "12338247",
+   "nsn": "2510012491600",
+   "tm": "FRAME,STRUCTURAL,VE R.H",
+   "qty": "1"
+  }
+ ],
+ "pieces": [
+  {
+   "k": "1:2",
+   "n": "1/2",
+   "color": "slate"
+  },
+  {
+   "k": "4:22",
+   "n": "4/22",
+   "color": "slate"
+  },
+  {
+   "k": "104:1",
+   "n": "104/1",
+   "color": "slate"
+  },
+  {
+   "k": "2:7",
+   "n": "2/7",
+   "color": "rubber"
+  },
+  {
+   "k": "8:7",
+   "n": "8/7",
+   "color": "steel"
+  },
+  {
+   "k": "8:10",
+   "n": "8/10",
+   "color": "dark"
+  },
+  {
+   "k": "8:11",
+   "n": "8/11",
+   "color": "dark"
+  },
+  {
+   "k": "12:23",
+   "n": "12/23",
+   "color": "dark"
+  },
+  {
+   "k": "12:8",
+   "n": "12/8",
+   "color": "rubber"
+  },
+  {
+   "k": "12:10",
+   "n": "12/10",
+   "color": "rubber"
+  },
+  {
+   "k": "12:6",
+   "n": "12/6",
+   "color": "olive"
+  },
+  {
+   "k": "12:3",
+   "n": "12/3",
+   "color": "olive"
+  },
+  {
+   "k": "7:3",
+   "n": "7/3",
+   "color": "steel"
+  },
+  {
+   "k": "10:2",
+   "n": "10/2",
+   "color": "hot"
+  },
+  {
+   "k": "9:1",
+   "n": "9/1",
+   "color": "hot"
+  },
+  {
+   "k": "19:1",
+   "n": "19/1",
+   "color": "hot"
+  },
+  {
+   "k": "6:7",
+   "n": "6/7",
+   "color": "brass"
+  },
+  {
+   "k": "3:2",
+   "n": "3/2",
+   "color": "brass"
+  },
+  {
+   "k": "3:4",
+   "n": "3/4",
+   "color": "amber"
+  },
+  {
+   "k": "4:2",
+   "n": "4/2",
+   "color": "brass"
+  },
+  {
+   "k": "4:1",
+   "n": "4/1",
+   "color": "amber"
+  },
+  {
+   "k": "103:9",
+   "n": "103/9",
+   "color": "steel"
+  },
+  {
+   "k": "103:8",
+   "n": "103/8",
+   "color": "amber"
+  },
+  {
+   "k": "26:1",
+   "n": "26/1",
+   "color": "dark"
+  },
+  {
+   "k": "5:2",
+   "n": "5/2",
+   "color": "brass"
+  },
+  {
+   "k": "28:5",
+   "n": "28/5",
+   "color": "dark"
+  },
+  {
+   "k": "32:1",
+   "n": "32/1",
+   "color": "amber"
+  },
+  {
+   "k": "34:2",
+   "n": "34/2",
+   "color": "steel"
+  },
+  {
+   "k": "34:21",
+   "n": "34/21",
+   "color": "steel"
+  },
+  {
+   "k": "31:3",
+   "n": "31/3",
+   "color": "steel"
+  },
+  {
+   "k": "30:18",
+   "n": "30/18",
+   "color": "steel"
+  },
+  {
+   "k": "30:3",
+   "n": "30/3",
+   "color": "steel"
+  },
+  {
+   "k": "29:2",
+   "n": "29/2",
+   "color": "rubber"
+  },
+  {
+   "k": "29:10",
+   "n": "29/10",
+   "color": "steel"
+  },
+  {
+   "k": "29:7",
+   "n": "29/7",
+   "color": "rubber"
+  },
+  {
+   "k": "27:3",
+   "n": "27/3",
+   "color": "olive"
+  },
+  {
+   "k": "35:6",
+   "n": "35/6",
+   "color": "dark"
+  },
+  {
+   "k": "44:2",
+   "n": "44/2",
+   "color": "dark"
+  },
+  {
+   "k": "174:5",
+   "n": "174/5",
+   "color": "hot"
+  },
+  {
+   "k": "174:11",
+   "n": "174/11",
+   "color": "steel"
+  },
+  {
+   "k": "171:1",
+   "n": "171/1",
+   "color": "olive"
+  },
+  {
+   "k": "178:13",
+   "n": "178/13",
+   "color": "steel"
+  },
+  {
+   "k": "177:5",
+   "n": "177/5",
+   "color": "steel"
+  },
+  {
+   "k": "163:7",
+   "n": "163/7",
+   "color": "amber"
+  },
+  {
+   "k": "164:1",
+   "n": "164/1",
+   "color": "olive"
+  },
+  {
+   "k": "327:32",
+   "n": "327/32",
+   "color": "steel"
+  },
+  {
+   "k": "179:2",
+   "n": "179/2",
+   "color": "olive"
+  },
+  {
+   "k": "179:15",
+   "n": "179/15",
+   "color": "olive"
+  },
+  {
+   "k": "ctx:cowl",
+   "n": "",
+   "color": "steel",
+   "ctx": true
+  }
+ ]
+}

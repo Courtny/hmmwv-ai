@@ -102,7 +102,7 @@ export default async function SectionPage({ params }: { params: Promise<{ manual
         {s.kind === "wp" && modelsFor(m.id, s.id).length > 0 && (
           <div className="tm-procs">
             {modelsFor(m.id, s.id).map((x) => (
-              <Link key={x.slug} href={modelPath(x)} className="card"><span className="mono">3D model</span><strong>{x.title}</strong><span>Take it apart, cut it in half, and tap a part for its number</span></Link>
+              <Link key={x.slug} href={modelPath(x)} className="card"><span className="mono">3D model</span><strong>{x.title}</strong><span>{x.layers ? "See where it sits under the hood" : "Take it apart, cut it in half, and tap a part for its number"}</span></Link>
             ))}
           </div>
         )}

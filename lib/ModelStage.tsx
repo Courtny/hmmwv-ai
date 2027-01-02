@@ -6,20 +6,21 @@ import type { Model, ModelPart } from "./models";
 type Packed = { v: string; i: string; n: number } | null;
 type Row = { k: string; whole: Packed; half: Packed; cap: Packed };
 type Live = { set: (s: Partial<View>) => void; stop: () => void };
-type View = { at: number; cut: boolean; ghost: boolean; spin: boolean; tags: boolean; pick: string | null; solo: boolean };
+type View = { at: number; cut: boolean; ghost: boolean; spin: boolean; tags: boolean; pick: string | null; solo: boolean; layer: string[] | null };
 
 const COLORS: Record<string, number> = {
   olive: 0x6b7450, hot: 0xff3a06, amber: 0xe0a100, steel: 0xaab0b0, slate: 0x66706f, dark: 0x33342f, rubber: 0x3b3a35, brass: 0xb08d3c,
 };
 const ease = (t: number) => t * t * (3 - 2 * t);
 
-/** The 3D assembly: take it apart with the slider, cut it in half, tap a part. three.js loads only here. */
+/** The 3D assembly: take it apart with the slider, cut it in half, tap a part. A map (model.layers) lights up one system at a time instead. three.js loads only here. */
 export function ModelStage({ model, poster, plates }: { model: Model; poster: string; plates: { id: string; href: string; label: string }[] }) {
   const last = model.steps.length - 1;
   const box = useRef<HTMLDivElement>(null), labels = useRef<HTMLDivElement>(null), live = useRef<Live | null>(null);
   const [at, setAt] = useState(last), [goal, setGoal] = useState(last);
   const [cut, setCut] = useState(false), [ghost, setGhost] = useState(false), [spin, setSpin] = useState(false), [tags, setTags] = useState(true);
-  const [pick, setPick] = useState<string | null>(null), [solo, setSolo] = useState(false);
+  const [pick, setPick] = useState<string | null>(null), [solo, setSolo] = useState(false), [layer, setLayer] = useState<string | null>(null);
+  const layers = model.layers, lit = layers?.find((l) => l.label === layer);
   const [state, setState] = useState<"loading" | "ready" | "failed">("loading"), [got, setGot] = useState(0);
   const part = model.parts.find((p) => p.n === pick);
 
@@ -49,7 +50,7 @@ export function ModelStage({ model, poster, plates }: { model: Model; poster: st
     return () => { gone = true; live.current?.stop(); live.current = null; };
   }, [model]);
 
-  useEffect(() => { live.current?.set({ at, cut, ghost, spin, tags, pick, solo }); }, [at, cut, ghost, spin, tags, pick, solo, state]);
+  useEffect(() => { live.current?.set({ at, cut, ghost, spin, tags, pick, solo, layer: lit?.items ?? null }); }, [at, cut, ghost, spin, tags, pick, solo, lit, state]);
 
   // the play button walks the slider to the other end
   useEffect(() => {
@@ -80,27 +81,37 @@ export function ModelStage({ model, poster, plates }: { model: Model; poster: st
       <div className="mdl">
         <div className="mdl-stage" ref={box}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          {state !== "ready" && <img src={poster} alt={`${model.title}, exploded view`} width={1200} height={900} />}
+          {state !== "ready" && <img src={poster} alt={`${model.title}, ${layers ? "3D view" : "exploded view"}`} width={1200} height={900} />}
           <div className="mdl-tags" ref={labels} aria-hidden="true" />
           {state === "loading" && <p className="mono mdl-wait" role="status">Loading the 3D model{got > 0 && `, ${(got / 1e6).toFixed(1)} MB`}</p>}
           {state === "failed" && <p className="mono mdl-wait" role="status">The 3D model did not load. The parts list below still works.</p>}
         </div>
         <div className="mdl-side">
+          {layers ? (
+            <div className="mdl-layers">
+              <p aria-live="polite">{lit ? lit.note : model.steps[0]}</p>
+              <div role="group" aria-label="Systems">
+                <button type="button" aria-pressed={!lit} onClick={() => { setLayer(null); setSolo(false); }}>All</button>
+                {layers.map((l) => <button key={l.label} type="button" aria-pressed={l.label === layer} onClick={() => { setLayer(l.label === layer ? null : l.label); setSolo(false); if (pick && !l.items.includes(pick)) setPick(null); }}>{l.label}</button>)}
+              </div>
+            </div>
+          ) : (
           <div className="mdl-step">
             <p aria-live="polite">{at > 0.02 && <span className="mono">Step {Math.min(last, Math.ceil(at - .02))} of {last}</span>}{model.steps[Math.min(last, Math.ceil(at - .02))]}</p>
             <button type="button" className="mdl-play" onClick={() => { setSpin(false); setGoal(at > 0 && goal > 0 ? 0 : last); }}>{at > 0 && goal > 0 ? "Assemble" : "Take apart"}</button>
             <input type="range" min={0} max={last} step={.01} value={at} onChange={(e) => slide(+e.target.value)} aria-label="Take the assembly apart" />
           </div>
+          )}
           <div className="mdl-tools">
             {model.cut && toggle(cut, setCut, "Cut in half", (on) => { if (on) setSpin(false); })}
             {model.ghost.length > 0 && toggle(ghost, setGhost, "See inside")}
             {model.spin && toggle(spin, setSpin, model.spin.note, (on) => { if (on) { setCut(false); setSolo(false); setGoal(0); if (model.ghost.length) setGhost(true); } })}
-            {toggle(tags, setTags, "Item numbers")}
+            {toggle(tags, setTags, layers ? "Names" : "Item numbers")}
           </div>
           <div className="mdl-card">
             {part ? (
               <>
-                <span className="mono">Item {part.n.replace("/", ", item ").replace(/^(\d+), item/, "of figure $1, item")}</span>
+                <span className="mono">{layers ? `Figure ${part.n.replace("/", ", item ")}` : `Item ${part.n.replace("/", ", item ").replace(/^(\d+), item/, "of figure $1, item")}`}</span>
                 <h2>{part.name}</h2>
                 {part.note && <p>{part.note}</p>}
                 <dl>
@@ -110,10 +121,10 @@ export function ModelStage({ model, poster, plates }: { model: Model; poster: st
                   {part.torque && <><dt>Torque</dt><dd>{part.torque}</dd></>}
                   <dt>Name in the TM</dt><dd>{part.tm}</dd>
                 </dl>
-                <p className="mono"><a href={(plates.find((p) => part.n.startsWith(`${p.id}/`)) ?? plates[0]).href}>Open the parts plate</a></p>
+                <p className="mono mdl-links"><a href={(plates.find((p) => part.n.startsWith(`${p.id}/`)) ?? plates[0]).href}>Open the parts plate</a>{part.links?.map(([t, href]) => <a key={href} href={href}>{t}</a>)}</p>
               </>
             ) : (
-              <><h2>Tap any part</h2><p>Its name, part number, quantity and torque show here. Drag to turn the model. Pinch or scroll to zoom.</p></>
+              <><h2>Tap any part</h2><p>{layers ? "Its name, part number and parts diagram show here." : "Its name, part number, quantity and torque show here."} Drag to turn the model. Pinch or scroll to zoom.</p></>
             )}
           </div>
         </div>
@@ -135,7 +146,8 @@ export function ModelStage({ model, poster, plates }: { model: Model; poster: st
 function start(T: typeof Three, Orbit: typeof import("three/examples/jsm/controls/OrbitControls.js").OrbitControls, el: HTMLDivElement, tagBox: HTMLDivElement, model: Model,
   mesh: { scale: number; parts: Row[] }, onPick: (n: string | null) => void): Live {
   const last = model.steps.length - 1;
-  const see: View = { at: last, cut: false, ghost: false, spin: false, tags: true, pick: null, solo: false };
+  const see: View = { at: last, cut: false, ghost: false, spin: false, tags: true, pick: null, solo: false, layer: null };
+  const names = model.layers ? new Map(model.parts.map((p) => [p.n, p.name])) : null, main = new Set(model.mainTags ?? []);
   const ren = new T.WebGLRenderer({ antialias: true, alpha: true });
   ren.setPixelRatio(Math.min(2, devicePixelRatio));
   el.prepend(ren.domElement);
@@ -181,7 +193,7 @@ function start(T: typeof Three, Orbit: typeof import("three/examples/jsm/control
     };
     put(whole, row.whole, skin); put(half, row.half, skin); put(half, row.cap, face);
     g.add(whole, half); root.add(g);
-    return { k: row.k, n: meta.n, move: meta.move ?? [], first: meta.move ? Math.min(...meta.move.map((m) => m[0])) : last, g, whole, half, skin, face, ink, sp, pivot, bounds, mid: bounds.getCenter(new T.Vector3()) };
+    return { k: row.k, n: meta.n, ctx: !!meta.ctx, dim: false, move: meta.move ?? [], first: meta.move ? Math.min(...meta.move.map((m) => m[0])) : last, g, whole, half, skin, face, ink, sp, pivot, bounds, mid: bounds.getCenter(new T.Vector3()) };
   });
   const offset = (p: (typeof pieces)[number], v: number) => {
     const o = new T.Vector3();
@@ -193,6 +205,7 @@ function start(T: typeof Three, Orbit: typeof import("three/examples/jsm/control
   const fit = (v: number, d: Three.Vector3) => {
     const R = new T.Vector3(0, 1, 0).cross(d).normalize(), U = d.clone().cross(R), pts: Three.Vector3[] = [];
     for (const p of pieces) {
+      if (p.ctx) continue;
       const o = offset(p, v), { min, max } = p.bounds;
       for (let i = 0; i < 8; i++) pts.push(new T.Vector3((i & 1 ? max : min).x + o.x, (i & 4 ? max : min).z + o.z, -((i & 2 ? max : min).y + o.y)));
     }
@@ -229,29 +242,40 @@ function start(T: typeof Three, Orbit: typeof import("three/examples/jsm/control
   const isGhost = (n: string) => see.ghost && model.ghost.includes(n);
   const paint = () => {
     for (const p of pieces) {
-      const on = see.pick === p.n, dim = !on && ((see.solo && see.pick != null) || isGhost(p.n));
+      const on = !p.ctx && see.pick === p.n, dim = p.ctx || (!on && ((see.solo && see.pick != null) || isGhost(p.n) || (see.layer != null && !see.layer.includes(p.n))));
       p.whole.visible = !see.cut; p.half.visible = see.cut;
       for (const m of [p.skin, p.face]) {
         m.emissiveIntensity = on ? .55 : 0;
         if (m.transparent !== dim) { m.transparent = dim; m.needsUpdate = true; }
         m.opacity = dim ? .13 : 1; m.depthWrite = !dim;
       }
+      p.dim = dim;
       p.ink.opacity = dim ? .25 : .6;
     }
     dirty = true;
   };
-  const pool = new Map<string, HTMLElement>();
+  const pool = new Map<string, HTMLElement>(), sight = new T.Raycaster();
+  /** On a map, a name shows only when its part can be seen: nothing solid stands between the camera and it. */
+  const hidden = (p: (typeof pieces)[number], at: Three.Vector3) => {
+    const way = at.clone().sub(cam.position), far = way.length();
+    sight.set(cam.position, way.normalize()); sight.far = far - 12;
+    const solid = pieces.filter((q) => !q.dim && q.n !== p.n).flatMap((q) => q.whole.children.filter((c) => (c as Three.Mesh).isMesh));
+    return sight.intersectObjects(solid, false).length > 0;
+  };
   const drawTags = () => {
     const w = el.clientWidth, h = el.clientHeight, used: number[][] = [], t = new T.Vector3(), done = new Set<string>();
     const order = pieces.slice().sort((a, b) => +(b.n === see.pick) - +(a.n === see.pick));
     for (const p of order) {
-      if (done.has(p.n)) continue;
+      if (p.ctx || done.has(p.n)) continue;
       let tag = pool.get(p.n);
-      if (!tag) { tag = document.createElement("b"); tag.textContent = p.n; tagBox.append(tag); pool.set(p.n, tag); }
+      if (!tag) { tag = document.createElement("b"); tag.textContent = names?.get(p.n) ?? p.n; tagBox.append(tag); pool.set(p.n, tag); }
       const o = offset(p, see.at);
-      t.set(p.mid.x + o.x, p.bounds.max.z + o.z, -(p.mid.y + o.y)).project(cam);
-      const x = (t.x + 1) * w / 2, y = (1 - t.y) * h / 2 - 9, wide = p.n.length > 3 ? 46 : 26;
-      const show = see.tags && !(see.cut && !p.half.children.length) && (see.at > p.first - .3 || p.n === see.pick) && x > 14 && x < w - 14 && y > 12 && y < h - 12
+      t.set(p.mid.x + o.x, p.bounds.max.z + o.z, -(p.mid.y + o.y));
+      const covered = !!names && p.n !== see.pick && hidden(p, t);
+      t.project(cam);
+      const x = (t.x + 1) * w / 2, y = (1 - t.y) * h / 2 - 9, text = names?.get(p.n) ?? p.n, wide = names ? text.length * 7.4 + 14 : p.n.length > 3 ? 46 : 26;
+      const wanted = !names || p.n === see.pick || (!(see.solo && see.pick != null) && (see.layer ? see.layer.includes(p.n) : main.has(p.n)));
+      const show = wanted && !covered && see.tags && !(see.cut && !p.half.children.length) && (see.at > p.first - .3 || p.n === see.pick) && x > wide / 2 && x < w - wide / 2 && y > 12 && y < h - 12
         && !used.some((u) => Math.abs(u[0] - x) < (wide + u[2]) / 2 && Math.abs(u[1] - y) < 22);
       if (show) { used.push([x, y, wide]); done.add(p.n); tag.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%)`; }
       tag.hidden = !show; tag.className = p.n === see.pick ? "on" : "";
@@ -275,7 +299,7 @@ function start(T: typeof Three, Orbit: typeof import("three/examples/jsm/control
     if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 7) return;
     const r = el.getBoundingClientRect();
     ray.setFromCamera(new T.Vector2((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2), cam);
-    const targets = pieces.filter((p) => !isGhost(p.n)).flatMap((p) => (see.cut ? p.half : p.whole).children.filter((c) => (c as Three.Mesh).isMesh));
+    const targets = pieces.filter((p) => !p.ctx && !isGhost(p.n)).flatMap((p) => (see.cut ? p.half : p.whole).children.filter((c) => (c as Three.Mesh).isMesh));
     const hit = ray.intersectObjects(targets, false)[0];
     onPick(hit ? (hit.object.userData.n as string) : null);
   });

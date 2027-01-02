@@ -21,3 +21,13 @@ Put printed sizes and estimates in `basis`, so readers know which is which.
 ## Part numbers that depend on the truck
 
 Many items are printed once per truck or per assembly. Pick the `pn` that matches the page's `fits` line, and keep the whole page to one truck. When one part number is printed twice with different quantities, add `use="..."` with words from the right row. When the list disagrees with itself, say so in the item's `note`.
+
+## A map instead of a teardown
+
+`engine-bay.py` shows where parts sit, with plain shapes. It differs from the others in four ways:
+- `figure=""`, and every piece is keyed `figure:item`, because the parts come from many figures.
+- `layers` lists the systems to light up (label, a line about how the system runs, and piece keys). The page shows a button for each instead of the teardown slider.
+- `tags` lists the pieces named on the picture before a system is picked. Names of parts hidden behind others are not shown.
+- A piece keyed `ctx:<name>` is there for bearings only: always faint, not in the parts list.
+An item can carry `links=[[text, href]]` to another model or a manual. A link to something that is not on the site fails the build.
+Keep engines, transmissions and electrical units as plain outside shapes.

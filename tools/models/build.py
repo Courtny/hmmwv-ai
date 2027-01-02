@@ -139,21 +139,39 @@ def build(path, step=None, checks=True):
     out.write_text('{"scale":%d,"parts":[\n' % scale + ",\n".join(json.dumps(r, separators=(",", ":")) for r in rows) + "\n]}\n")
     used, pieces = {}, []
     for k in parts:
+        if k.startswith("ctx:"):                      # context only: always faint, no item, cannot be picked
+            pieces.append(dict(k=k, n="", color="steel", ctx=True))
+            continue
         fig, n, _ = items(k, S)
         ref = (fig, n)
         label = str(n) if fig == S["figure"] else f"{fig}/{n}"
         pieces.append(dict(k=k, n=label, **({"move": stages(S["moves"][k])} if S["moves"].get(k) else {}), color=S["colors"].get(k, S["colors"].get(label, "steel"))))
         used.setdefault(ref, label)
     info, figs = [], {}
-    for ref in sorted(set(used) | {(items(k, S)[0], items(k, S)[1]) for k in S["items"]}, key=lambda r: (r[0] != S["figure"], r[0], r[1])):
+    refs = set(used) | {(items(k, S)[0], items(k, S)[1]) for k in S["items"]}
+    if S.get("layers"):                               # a map lists its parts in the order they are drawn
+        seen = list(used)
+        refs = seen + sorted(refs - set(seen))
+    else:
+        refs = sorted(refs, key=lambda r: (r[0] != S["figure"], r[0], r[1]))
+    for ref in refs:
         label = str(ref[1]) if ref[0] == S["figure"] else f"{ref[0]}/{ref[1]}"
         it = S["items"].get(label.replace("/", ":"))
         if not it:
             raise SystemExit(f"{path.stem}: item {label} has no entry in items")
         row, slug = printed(S["manual"], ref[0], ref[1], it.get("pn"), it.get("use"))
         figs[ref[0]] = slug
-        info.append(dict(n=label, name=it["name"], note=it.get("note", ""), torque=it.get("torque", ""), modeled=ref in used, **row))
+        info.append(dict(n=label, name=it["name"], note=it.get("note", ""), torque=it.get("torque", ""), modeled=ref in used, **({"links": it["links"]} if it.get("links") else {}), **row))
     page = {k: S[k] for k in ("title", "short", "lede", "fits", "manual", "figure", "steps", "how", "basis", "view", "order") if k in S}
+    if S.get("layers"):
+        lab = lambda k: (lambda f, n, _: str(n) if f == S["figure"] else f"{f}/{n}")(*items(k, S))
+        for L in S["layers"]:
+            lost = [k for k in L["keys"] if k not in parts]
+            if lost:
+                raise SystemExit(f"{path.stem}: layer {L['label']} names pieces that do not exist: {lost}")
+        page["layers"] = [dict(label=L["label"], note=L["note"], items=[lab(k) for k in L["keys"]]) for L in S["layers"]]
+        page["howTitle"] = S.get("how_title", "")
+        page["mainTags"] = [lab(k) for k in S.get("tags", [])]
     page.update(slug=path.stem, figures=[dict(id=f, slug=s) for f, s in figs.items()], cut=axis if S["cut"] else None, spin=S.get("spin"), conflicts=S.get("conflicts", []),
                 ghost=S.get("ghost", []), parts=info, pieces=pieces)
     (ROOT / f"data/models/{path.stem}.json").write_text(json.dumps(page, indent=1, ensure_ascii=False) + "\n")

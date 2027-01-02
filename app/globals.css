@@ -571,6 +571,15 @@ body:has(.dw) .frame{max-width:none;margin:0;border:0}
 .mdl-list button>span:nth-child(2){display:flex;flex-direction:column;line-height:1.3}.mdl-list strong{font-weight:500}
 .mdl-list .mono{overflow-wrap:anywhere}
 .mdl-list button:hover{background:var(--tint)}.mdl-list button[aria-current]{background:var(--olive);color:var(--paper)}.mdl-list button[aria-current] .mono{color:var(--paper)}
+.mdl-layers{display:flex;flex-direction:column;gap:12px;padding:16px;border-bottom:1px solid var(--line)}
+.mdl-layers p{margin:0;font-weight:500;min-height:5.8em}
+.mdl-layers div{display:flex;flex-wrap:wrap;gap:6px}
+.mdl-layers button{min-height:44px;padding:0 14px;border:1px solid var(--ink);border-radius:0;background:var(--paper);color:var(--ink);font:400 11px var(--mono);text-transform:uppercase;cursor:pointer}
+.mdl-layers button:hover{background:var(--tint)}
+.mdl-layers button[aria-pressed=true]{background:var(--olive);border-color:var(--olive);color:var(--paper)}
+.mdl-layers button:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
+.mdl-links{display:flex;flex-direction:column;gap:6px}
+.mdl-tags b{white-space:nowrap}
 .mdl-steps{margin:0;padding-left:28px;max-width:70ch;display:flex;flex-direction:column;gap:8px}
 .mdl-steps li::marker{font:500 14px var(--mono);color:var(--olive)}
 .mdl-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}

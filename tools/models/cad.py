@@ -217,3 +217,14 @@ def gear_outline(n, r, add=.95, ded=1.2, phase=0.0, slack=.1):
 
 def snapring(x0, x1, ri, ro, gap=7):
     return ring(x0, x1, ri, ro) - box(x0 - 1, x1 + 1, 0, ro + 2, -gap / 2, gap / 2)
+
+
+def hose(points, r):
+    """Round hose through a row of points, with rounded bends."""
+    s = None
+    for a, b in zip(points, points[1:]):
+        e = rod(a, b, r)
+        s = e if s is None else s + e
+    for p in points[1:-1]:
+        s += Pos(*p) * Sphere(r)
+    return s

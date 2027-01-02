@@ -10,7 +10,7 @@ for (const slug of slugs) {
   await page.goto(`${site}/models/${slug}/`);
   await page.addStyleTag({ content: ".mdl-stage{position:fixed!important;inset:0 auto auto 0;width:1200px!important;height:900px!important;z-index:99}" });
   await page.waitForSelector(".mdl-stage canvas", { timeout: 120000 });
-  await page.getByRole("button", { name: "Item numbers" }).evaluate((b) => b.click());
+  await page.getByRole("button", { name: /^(Item numbers|Names)$/ }).evaluate((b) => b.click());
   await page.waitForTimeout(2500);
   // Chrome encodes the WebP, so no image library is needed
   const png = (await page.screenshot({ clip: { x: 0, y: 0, width: 1200, height: 900 } })).toString("base64");
