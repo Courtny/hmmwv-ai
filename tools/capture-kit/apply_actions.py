@@ -180,5 +180,18 @@ def grow(figs):
     print("crops grown to include callouts:", changed)
 
 grow(final)
+# Optional adj/key_fixes.json: {"pNNN-imgKK": {"caption":..., "alt":..., "callouts":[{"n","label"}], "callout_confidence":0.9, "note":"..."}}
+# keyed by the ids this script assigns. Use it after adjudication split a crop, so each figure lists only its own callouts.
+if os.path.exists("adj/key_fixes.json"):
+    KF = json.load(open("adj/key_fixes.json")); seen = set()
+    for m in final:
+        f = KF.get(m["id"])
+        if not f: continue
+        seen.add(m["id"])
+        for k in ("caption", "alt", "callout_confidence"):
+            if k in f: m[k] = f[k]
+        if "callouts" in f: m["callouts"] = [dict(n=str(c["n"]), label=c.get("label")) for c in f["callouts"]]
+        m.setdefault("notes", []).append("caption and key checked against the page after adjudication" + (": " + f["note"] if f.get("note") else ""))
+    print("key fixes applied:", len(seen), "unmatched:", sorted(set(KF) - seen))
 json.dump(final, open(f"{OUT}/manifest.json", "w"), indent=1)
 print("\n".join(log)); print("figures now", len(final), "on", len({m['pdf_page'] for m in final}), "pages")

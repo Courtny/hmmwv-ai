@@ -739,8 +739,13 @@ def render_cover(pdf: Path, pub: Path) -> dict:
 
     with tempfile.TemporaryDirectory() as tmp:
         png = Path(tmp) / "cover.png"
-        subprocess.run(["sips", "-s", "format", "png", str(pdf), "--resampleWidth", "900", "--out", str(png)],
-                       check=True, capture_output=True)
+        if shutil.which("sips"):
+            subprocess.run(["sips", "-s", "format", "png", str(pdf), "--resampleWidth", "900", "--out", str(png)],
+                           check=True, capture_output=True)
+        else:  # not on macOS: PyMuPDF renders the same page at the same width
+            import fitz
+            page = fitz.open(str(pdf))[0]
+            page.get_pixmap(matrix=fitz.Matrix(900 / page.rect.width, 900 / page.rect.width), alpha=False).save(str(png))
         img = cv2.imread(str(png), cv2.IMREAD_UNCHANGED)
     if img.ndim == 3 and img.shape[2] == 4:
         # A cover drawn as boxes on a transparent page: put it on white paper, not black.
