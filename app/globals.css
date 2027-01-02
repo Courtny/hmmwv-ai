@@ -16,9 +16,37 @@ a{color:inherit}a:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto}
 .brand{display:flex;align-items:center;gap:14px;padding:14px 16px;font-weight:600;font-size:19px;line-height:26px;letter-spacing:-.02em;text-transform:uppercase}
 .mark{display:block;flex:none}
-.top nav{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(100px,auto)}
-.top nav a{border-left:1px solid var(--line);padding:10px 12px 22px;font:400 11px/1.5 var(--mono);text-transform:uppercase}
-.top nav a:hover{background:var(--olive);color:var(--paper)}
+/* Main menu (lib/SiteNav.tsx): three groups that drop down, and Search. On a phone, one Menu button opens all the groups. */
+.top{position:relative;z-index:30}
+.nav{display:flex}.nav-groups{display:flex}.nav-group{position:relative;display:flex}
+.nav-top{display:flex;align-items:center;gap:10px;min-width:120px;padding:0 16px;border:0;border-left:1px solid var(--line);border-radius:0;background:none;color:inherit;font:400 11px/1.5 var(--mono);text-transform:uppercase;cursor:pointer}
+.nav-top:hover,.nav-top[aria-expanded=true]{background:var(--olive);color:var(--paper)}
+.nav-top:focus-visible{outline:2px solid var(--hot);outline-offset:-2px}
+.nav-top.here{box-shadow:inset 0 -3px var(--olive)}
+.nav-tick{width:8px;height:6px;margin-left:auto;background:currentColor;clip-path:polygon(0 0,100% 0,50% 100%)}
+[aria-expanded=true]>.nav-tick{transform:scaleY(-1)}
+.nav-group ul{display:none;position:absolute;top:100%;right:0;width:300px;margin:0;padding:0;list-style:none;background:var(--paper);border:1px solid var(--line)}
+.nav-group.open ul{display:block}
+.nav-group li+li{border-top:1px solid var(--line)}
+.nav-group li a{display:block;padding:12px 16px}
+.nav-group li strong{display:block;font-weight:500;font-size:16px;line-height:1.3}
+.nav-group li span{display:block;margin-top:2px;color:var(--muted);font-size:13px;line-height:1.35}
+.nav-group li a:hover,.nav-group li a:focus-visible{background:var(--olive);color:var(--paper)}.nav-group li a:hover span,.nav-group li a:focus-visible span{color:inherit}
+.nav-group li a.here{box-shadow:inset 3px 0 var(--olive)}
+.nav-head,.nav-menu{display:none}
+@media(max-width:800px){
+  .bar{position:relative}.nav,.nav-group{position:static}
+  .nav-top{min-width:0;padding:0 14px}.nav-menu{display:flex}.nav-group .nav-top{display:none}
+  .top .brand{gap:10px;padding:14px 12px;font-size:min(17px,4.2vw);white-space:nowrap}
+  .nav-groups{display:none}
+  .menu-open .nav-groups{display:block;position:absolute;top:100%;left:-1px;right:-1px;max-height:calc(100dvh - 60px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-bottom-color:var(--ink)}
+  .nav-group{display:block}.nav-group+.nav-group{border-top:1px solid var(--line)}
+  .nav-head{display:block;margin:0;padding:14px 16px 4px;color:var(--olive);font:400 11px/1.5 var(--mono);text-transform:uppercase}
+  .nav-group ul{display:grid;position:static;width:auto;border:0;background:none}
+  .nav-group li+li{border-top:0}.nav-group li a{padding:8px 16px}
+}
+@media(max-width:400px){.top .brand{gap:8px;padding:14px 10px}.top .mark{width:64px;height:auto;overflow:visible}.nav-top{padding:0 11px}}
+@media(max-width:359px){.top .mark{display:none}}
 /* Footer: outlined wordmark over a green bar */
 .foot{margin-top:96px;border-top:1px solid var(--line)}
 .word{position:relative;padding:34px 40px}
@@ -132,14 +160,6 @@ html:has(.drawer[open]){overflow:hidden}
 .part-smr{margin:0}.part-smr>div{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
 .part-smr dt{color:var(--ink);font-weight:500}.part-smr dd{margin:0;font-size:14px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-/* Eight links and the name need about 1220px; below that the menu gets its own row */
-@media(max-width:1220px){
-  .bar{grid-template-columns:1fr}
-  .top nav{grid-auto-columns:1fr;border-top:1px solid var(--line)}.top nav a:first-child{border-left:0}
-}
-@media(max-width:860px){
-  .top nav a{font-size:10px;padding:10px 6px 14px}
-}
 @media(max-width:700px){.wrap{padding:0 20px}.word{padding:22px 12px}.sec{padding-top:44px}.wrap>.sec+.sec{margin-top:44px;padding-top:32px}}
 /* Procedures: traced diagram with linked callouts */
 .wrap.wide{max-width:1280px}
@@ -504,7 +524,6 @@ body:has(.dw) .frame{max-width:none;margin:0;border:0}
 .checks dd{margin:0;padding:8px 12px}
 @media(max-width:600px){.wire{grid-template-columns:minmax(0,1fr)}.checks>li{grid-template-columns:36px minmax(0,1fr)}}
 /* Phone header: six items do not fit one row, so two rows of three */
-@media(max-width:600px){.top nav{grid-auto-flow:row;grid-template-columns:repeat(12,minmax(0,1fr))}.top nav a{grid-column:span 3;padding:12px 10px;border-left:0}.top nav a:nth-child(n+5){grid-column:span 4;border-top:1px solid var(--line)}.top nav a:not(:nth-child(1),:nth-child(5)){border-left:1px solid var(--line)}}
 
 /* ---------- Search ---------- */
 .hits{display:flex;flex-direction:column}
@@ -515,8 +534,6 @@ body:has(.dw) .frame{max-width:none;margin:0;border:0}
 .hit mark{background:none;color:inherit;font-weight:600;box-shadow:inset 0 -.4em 0 color-mix(in srgb,var(--amber) 45%,transparent)}
 .more{align-self:flex-start;margin-top:12px;border:1px solid var(--ink);background:none;color:var(--ink);font:500 12px var(--mono);text-transform:uppercase;padding:14px 18px;cursor:pointer}
 .more:hover{background:var(--olive);border-color:var(--olive);color:var(--paper)}
-/* On a phone, search sits beside the name so the nav keeps its two rows */
-@media(max-width:600px){.top .bar{position:relative}.top nav a.find{position:absolute;top:0;right:0;border:0;border-left:1px solid var(--line);height:54px;display:flex;align-items:center;padding:0 12px}.top .brand{padding-right:72px;gap:10px;font-size:min(17px,4.3vw);white-space:nowrap}}
 @media(max-width:600px){.j1t th,.j1t td{padding-left:10px;padding-right:10px}}
 
 /* ---------- 3D models: stage beside its controls, then the parts list ---------- */

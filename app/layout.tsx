@@ -6,6 +6,7 @@ import { Geist_Mono, Inter_Tight } from "next/font/google";
 import { SITE_URL, SITE_NAME, JsonLd, abs } from "@/lib/seo";
 import { FooterWord } from "@/lib/FooterWord";
 import { Logo } from "@/lib/Logo";
+import { SiteNav } from "@/lib/SiteNav";
 import { photoById } from "@/lib/data";
 import { Analytics } from "@vercel/analytics/next";
 
@@ -37,7 +38,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <div className="frame">
           <header className="top"><div className="bar">
             <Link href="/" className="brand"><Logo className="mark" />Humvee Reference</Link>
-            <nav aria-label="Main"><Link href="/variants/">Variants</Link><Link href="/photos/">Photos</Link><Link href="/tables/">Tables</Link><Link href="/models/">3D Models</Link><Link href="/manuals/">Technical Manuals</Link><Link href="/troubleshooting/">Troubleshooting</Link><Link href="/glossary/">Glossary</Link><Link href="/search/" className="find">Search</Link></nav>
+            <SiteNav />
           </div></header>
           <main id="main">{children}</main>
           <footer className="foot">
