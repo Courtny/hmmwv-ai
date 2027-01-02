@@ -16,7 +16,7 @@ a{color:inherit}a:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto}
 .brand{display:flex;align-items:center;gap:14px;padding:14px 16px;font-weight:600;font-size:19px;line-height:26px;letter-spacing:-.02em;text-transform:uppercase}
 .mark{display:block;flex:none}
-.top nav{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(130px,auto)}
+.top nav{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(100px,auto)}
 .top nav a{border-left:1px solid var(--line);padding:10px 12px 22px;font:400 11px/1.5 var(--mono);text-transform:uppercase}
 .top nav a:hover{background:var(--olive);color:var(--paper)}
 /* Footer: outlined wordmark over a green bar */
@@ -132,10 +132,13 @@ html:has(.drawer[open]){overflow:hidden}
 .part-smr{margin:0}.part-smr>div{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
 .part-smr dt{color:var(--ink);font-weight:500}.part-smr dd{margin:0;font-size:14px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media(max-width:860px){
+/* Eight links and the name need about 1220px; below that the menu gets its own row */
+@media(max-width:1220px){
   .bar{grid-template-columns:1fr}
-  .top nav{grid-auto-columns:1fr;border-top:1px solid var(--line)}
-  .top nav a{font-size:10px;padding:10px 6px 14px}.top nav a:first-child{border-left:0}
+  .top nav{grid-auto-columns:1fr;border-top:1px solid var(--line)}.top nav a:first-child{border-left:0}
+}
+@media(max-width:860px){
+  .top nav a{font-size:10px;padding:10px 6px 14px}
 }
 @media(max-width:700px){.wrap{padding:0 20px}.word{padding:22px 12px}.sec{padding-top:44px}.wrap>.sec+.sec{margin-top:44px;padding-top:32px}}
 /* Procedures: traced diagram with linked callouts */
@@ -501,7 +504,7 @@ body:has(.dw) .frame{max-width:none;margin:0;border:0}
 .checks dd{margin:0;padding:8px 12px}
 @media(max-width:600px){.wire{grid-template-columns:minmax(0,1fr)}.checks>li{grid-template-columns:36px minmax(0,1fr)}}
 /* Phone header: six items do not fit one row, so two rows of three */
-@media(max-width:600px){.top nav{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))}.top nav a{padding:12px 10px;border-left:0}.top nav a:not(:nth-child(3n+1)){border-left:1px solid var(--line)}.top nav a:nth-child(n+4){border-top:1px solid var(--line)}}
+@media(max-width:600px){.top nav{grid-auto-flow:row;grid-template-columns:repeat(12,minmax(0,1fr))}.top nav a{grid-column:span 3;padding:12px 10px;border-left:0}.top nav a:nth-child(n+5){grid-column:span 4;border-top:1px solid var(--line)}.top nav a:not(:nth-child(1),:nth-child(5)){border-left:1px solid var(--line)}}
 
 /* ---------- Search ---------- */
 .hits{display:flex;flex-direction:column}
